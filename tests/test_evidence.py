@@ -4,10 +4,28 @@ from pathlib import Path
 import tempfile
 import unittest
 
-from tools import check_history, check_copies, check_registry, comparisons
+from tools import check_history, check_copies, check_registry, comparisons, compare_images
 
 
 class EvidenceIndex(unittest.TestCase):
+    def test_reused_images_are_not_new_document_counts(self):
+        self.assertEqual(compare_images.replay(), {"identical pixels":3, "different pixels":2,
+                                                  "different sizes":3})
+        self.assertEqual(compare_images.compare_fields((20,30),(20,30),True,0,0), "identical files")
+        self.assertEqual(compare_images.compare_fields((20,30),(20,30),False,0,0), "identical pixels")
+        self.assertEqual(compare_images.compare_fields((20,30),(20,30),False,1,1), "different pixels")
+        self.assertEqual(compare_images.compare_fields((20,30),(30,20),False), "different sizes")
+
+    def test_pixel_comparison_never_resizes_or_conflates_byte_changes(self):
+        for same, changed, peak in [(True,1,1), (False,0,1), (False,1,0),
+                                     (False,601,1), (False,4,256), (False,None,None)]:
+            with self.assertRaises(ValueError):
+                compare_images.compare_fields((20,30), (20,30), same, changed, peak)
+        with self.assertRaises(ValueError):
+            compare_images.compare_fields((1,2), (2,1), False, 0, 0)
+        with self.assertRaises(ValueError):
+            compare_images.compare_fields((1,2), (2,1), True)
+
     def test_comparison_index(self):
         rows = comparisons.comparisons()
         self.assertEqual(len({r['family_id'] for r in rows}), 31)

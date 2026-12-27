@@ -89,12 +89,12 @@ class FormReview(unittest.TestCase):
 class ReleaseCounts(unittest.TestCase):
     def test_primary_sample_and_sensitivity(self):
         result = screen.evaluate()
-        self.assertEqual(result["tiers"], {screen.HIGH: 4, screen.REVIEW: 22})
-        self.assertEqual(result["strict_pair_rule"], {screen.HIGH: 3, screen.REVIEW: 23})
+        self.assertEqual(result["tiers"], {screen.HIGH: 4, screen.REVIEW: 23})
+        self.assertEqual(result["strict_pair_rule"], {screen.HIGH: 3, screen.REVIEW: 24})
         self.assertEqual(result["without_code_only_groups"],
-                         dict(groups=20, linked_pages=224, tiers={screen.HIGH: 4, screen.REVIEW: 16}))
+                         dict(groups=21, linked_pages=225, tiers={screen.HIGH: 4, screen.REVIEW: 17}))
         self.assertEqual(result["paired_without_code_only"]["tiers"],
-                         {screen.HIGH: 3, screen.REVIEW: 17})
+                         {screen.HIGH: 3, screen.REVIEW: 18})
         self.assertEqual([k for k, v in result["review"].items() if v["tier"] == screen.HIGH],
                          ["T01", "T08", "T09", "T23"])
         self.assertEqual(result["review"]["T14"]["basis"], "rating or capacity")
@@ -104,15 +104,21 @@ class ReleaseCounts(unittest.TestCase):
         r = screen.evaluate()
         self.assertEqual((r["earlier_sample_size"], r["earlier_direct_conflict_pages"]),
                          (194, 106))
-        self.assertEqual((r["earlier"], r["additional"], r["linked_pages"]), (158, 99, 257))
-        self.assertEqual(r["urls_touching_tier"], {screen.HIGH: 80, screen.REVIEW: 179})
+        self.assertEqual((r["earlier"], r["additional"], r["linked_pages"]), (158, 100, 258))
+        self.assertEqual(r["urls_touching_tier"], {screen.HIGH: 80, screen.REVIEW: 180})
         self.assertEqual(r["urls_in_both"], 2)
-        self.assertEqual(sum(r["pages_by_case"].values()), 317)
-        self.assertEqual(r["by_channel"]["supplier"], 7)
+        self.assertEqual(sum(r["pages_by_case"].values()), 318)
+        self.assertEqual(r["by_channel"]["supplier"], 8)
         self.assertEqual([r["pages_by_case"][k] for k in ("T23", "T24", "T25")], [2, 2, 2])
         self.assertEqual(r["pages_by_case"]["T07"], 46)
         self.assertEqual(r["pages_by_case"]["T12"], 15)
         self.assertEqual(sum(r["by_channel"].values()), r["linked_pages"])
+
+    def test_range_page_is_one_case_and_one_url(self):
+        r = screen.evaluate()
+        self.assertEqual(r["pages_by_case"]["T27"], 1)
+        self.assertEqual(r["review"]["T27"]["tier"], screen.REVIEW)
+        self.assertEqual(r["review"]["T27"]["basis"], "rating or capacity")
 
     def test_corrupt_mappings_fail_loudly(self):
         with tempfile.TemporaryDirectory() as d:

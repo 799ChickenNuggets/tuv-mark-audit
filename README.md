@@ -4,20 +4,20 @@
 
 One certificate image says **chain block**. Another says **flat woven lifting sling**. Both show the same registration, test report, date, holder and six model codes. TÜV Rheinland’s register lists the sling.
 
-I used spare OpenAI tokens and Codex to read the small print in marketplace pictures and product PDFs, then checked the claims against public records. I found **26 distinct document issues across 257 commercial page URLs** in a targeted search. Several sites repeat a whole gallery on every listing.
+I used spare OpenAI tokens and Codex to read the small print in marketplace pictures and product PDFs, then checked the claims against public records. I found **27 distinct document issues across 258 commercial page URLs** in a targeted search. Several sites repeat a whole gallery on every listing.
 
 | Review category | Groups | Distinct URLs | Examples |
 |---|---:|---:|---|
 | **Likely fraud** | **4** | 80 | Chain block versus sling, different holders on a cable-tie annex and a round sling, heater number registered to a hot tub |
-| **Suspicious** | **22** | 179 | A 10-tonne hoist linked to ratings ending at 5 tonnes, two German wheel loaders citing four other models, unresolved sales codes |
+| **Suspicious** | **23** | 180 | A 10-tonne hoist linked to ratings ending at 5 tonnes, two German wheel loaders citing four other models, unresolved sales codes |
 
-Two supplier pages appear in both rows, so 80 + 179 − 2 = 257. One pair of round-sling copies even shares the same 15-digit serial number.
+Two supplier pages appear in both rows, so 80 + 180 − 2 = 258. One pair of round-sling copies even shares the same 15-digit serial number.
 
-**None of the 26 has been confirmed counterfeit in this investigation.** “Likely fraud” means the document looks materially altered. It makes no finding about a person, a seller’s knowledge or a product’s safety.
+**None of the 27 has been confirmed counterfeit in this investigation.** “Likely fraud” means the document looks materially altered. It makes no finding about a person, a seller’s knowledge or a product’s safety.
 
-The heater is the weakest of the four. It accounts for 71 URLs and depends on a different comparison number and a possible editing trace. Requiring paired copies supported by the register gives **3 likely and 23 suspicious**. The stricter pairings account for nine URLs.
+The heater is the weakest of the four. It accounts for 71 URLs and depends on a different comparison number and a possible editing trace. Requiring paired copies supported by the register gives **3 likely and 24 suspicious**. The stricter pairings account for nine URLs.
 
-[Read the method and all findings](docs/SCREENING.md) · [Browse the coded evidence](data/screen.csv) · [Check the paired fields](data/pairs.csv)
+[Read the method and all findings](docs/SCREENING.md) · [Browse the coded evidence](data/screen.csv) · [Check the paired fields](data/pairs.csv) · [Test for image reuse](docs/REPRODUCE.md#compare-decoded-images)
 
 ## Which copies did regulators actually flag?
 

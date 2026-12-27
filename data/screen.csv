@@ -25,6 +25,7 @@ T23,supplier,Round sling,scan,base,different_copy holder record_backs_copy same_
 T24,supplier,Ratchet tie-down II,scan,base,holder,,"The register and document name different companies. Six model designations and the date agree. Check rebranding, authorised production and related registrations."
 T25,supplier,Flat woven sling,scan,base,holder,,The register names a different holder. Seven model designations and the date agree. The two supplier ranges also carry the other two documents in this set.
 T26,product site,Inverter test report,test_report,linked_order,client dated_copy models order_matches same_report,,"Two reports share a reference but differ in client, dates and model range. A certificate letter and issuer order support one report. A product link also points to another model family. Co-licensing or revisions remain possible."
+T27,supplier,Hand chain hoist range,scan,base,models rating,,"The document lists four hoist ratings. The base registration, a related approval and two later entries list the same three, omitting 2 tonnes. Check for an annex or a register omission. One range gallery only."
 X01,Ecer,Sealed light fitting,scan,digits,same_template,B3,The document explicitly explains the directive transition. The digits alone do not link the main registration.
 X02,Ecer,Circuit breaker,scan,digits,same_template,B8,Similar layout and a result for the digits with different letters are insufficient.
 X03,Ecer,Circuit breaker,scan,digits,same_template,B9,Similar layout and a result for the digits with different letters are insufficient.

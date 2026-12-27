@@ -1,15 +1,15 @@
 # How the two categories work
 
-**26 document groups on 257 commercial pages.** Three groups have paired copies with materially different text and a register entry supporting one version. A fourth rests on circumstantial evidence. The other 22 have unresolved discrepancies. No newly screened document has been confirmed counterfeit by its issuer in this investigation.
+**27 document groups on 258 commercial pages.** Three groups have paired copies with materially different text and a register entry supporting one version. A fourth rests on circumstantial evidence. The other 23 have unresolved discrepancies. No newly screened document has been confirmed counterfeit by its issuer in this investigation.
 
-[Review the 29 decisions](../data/screen.csv) · [Check the pairs](../data/pairs.csv) · [Run the review](../tools/screen.py) · [Examine known cases](HISTORY.md)
+[Review the 30 decisions](../data/screen.csv) · [Check the pairs](../data/pairs.csv) · [Run the review](../tools/screen.py) · [Examine known cases](HISTORY.md)
 
 ## Read the results first
 
 | Category | Groups | Distinct page URLs | Meaning |
 |---|---:|---:|---|
 | Likely fraud | 4 | 80 | Documentary evidence suggests a material alteration. Three strong pairs account for nine URLs. |
-| Suspicious | 22 | 179 | A specific inconsistency remains unresolved. It may have an ordinary explanation. |
+| Suspicious | 23 | 180 | A specific inconsistency remains unresolved. It may have an ordinary explanation. |
 
 These are priorities for checking documents. They carry no numerical probability and make no finding about intent, a seller’s conduct, safety, conformity or legal liability. A page may repeat a range-wide gallery. Its presence does not establish a claim about every product on that page.
 
@@ -42,16 +42,17 @@ T01 is the least certain. On one unscaled image, 5,732 of 5,742 pixels immediate
 | T20 | A German shop links a system certificate covering three capacities. It omits the roughly 2 kWh size offered. | A separate battery paper lists that size. The complete system needs its own scope check. |
 | T24–T25 | The same two sites as T23 show two additional scans. The holder differs from both register entries. Dates and distinctive model lists agree. | Check all original grants and brand licences. This is one shared gallery with three separate report references. |
 | T26 | Two inverter reports carry the same reference but differ in client, dates and models. One has an order that can be traced through a certificate letter to the register. A product link also points to another model family. | Check the report issue log. The files suggest a common production site. Co-licensing or revisions remain possible. |
+| T27 | A hand-hoist scan lists 1, 2, 3 and 5 tonnes. The base record, a related approval and two later entries all omit 2 tonnes. | Check the original annex and registry completeness. A later entry displays a future issue date. The image is on one product-range page, with no attributed individual offer. |
 
 The Mexican lifting-equipment set accounts for 40 URLs across two portals. Seven groups cover ten directly linked registration references. One pair of PDFs displays 19 sales codes over eight underlying model identifiers matching the register. In another set an extra text layer adds codes over a blank area. Both mappings could be legitimate. Different distributor identifiers, masking and PDF layers by themselves do not establish deception. T16 relies on a transcription of the TÜV SÜD result for the exact revision.
 
-Four groups concern declarations, sales sheets or the choice of a linked download. Twenty-one concern scans or an annex. One concerns a test report. A citation error and alteration of an issuer document are different questions.
+Four groups concern declarations, sales sheets or the choice of a linked download. Twenty-two concern scans or an annex. One concerns a test report. A citation error and alteration of an issuer document are different questions.
 
 ## How to repeat the search
 
-One discovery pass ran local OCR on 1,350 inputs, comprising 498 image files and 852 rendered PDF pages. Those files had 1,271 distinct digests. Native PDF text and supplier tables also supplied leads. This is a workload measure for one search stream. The inputs include repeated versions, annexes, controls and unrelated pages. They are unsuitable as a denominator for the 26 findings.
+One discovery pass ran local OCR on 1,350 inputs, comprising 498 image files and 852 rendered PDF pages. Those files had 1,271 distinct digests. Native PDF text and supplier tables also supplied leads. This is a workload measure for one search stream. The inputs include repeated versions, annexes, controls and unrelated pages. They are unsuitable as a denominator for the 27 findings.
 
-1. **Start with the claim.** Search product pages, supplier galleries, linked manuals, declarations and certificates. Useful queries combine the local product name with `"TÜV Rheinland" "0001"`, `"Zertifikat" "Genehmigungsinhaber"` or `"Certificate of Conformity" "Report No."`. Follow the actual product and download links. Keep a search excerpt only as a lead.
+1. **Start with the claim.** Search product pages, supplier galleries, linked manuals, declarations and certificates. Useful queries combine the local product name with `"TÜV Rheinland" "0001"`, `"Zertifikat" "Genehmigungsinhaber"` or `"Certificate of Conformity" "Report No."`. Follow the actual product and download links. For a supplier range page, require an active document in the product presentation. A navigation link to a corporate page has no weight for the individual item. Keep a search excerpt only as a lead.
 2. **Preserve each source.** Keep the requested and final URLs, time in UTC, source bytes, SHA-256, page or panel, displayed label, model and context. Distinguish a product-specific link from a shared gallery. Ignore redirects to unrelated profiles. Compare any selectable PDF text with the rendered page, especially after redaction or translation.
 3. **Read the face.** [Extract candidates](REPRODUCE.md#3-generate-candidates-from-your-own-files) from OCR or visible text. Check the original image, especially letters, 0/O and 1/I. Transcribe the issuer, mark, printed prefix, digits, suffix and revision separately. Keep secondary report, order, issue, expiry, holder, factory, scope, model and rating fields separate. Leave unreadable information blank.
 4. **Verify the right credential.** A mark ID can refer to multiple documents, as [Rheinland explains](https://tuv.com/gb-en/consumer-products-retail/product-categories/certipedia-information-page). Try the full printed reference in [Certipedia](https://www.certipedia.com/) or [TÜV SÜD’s explorer](https://www.tuvsud.com/en-us/customer-hub/ps-cert/). Record the returned fields and date, including former or invalid entries. [TÜV SÜD gives a field comparison guide](https://www.tuvsud.com/en-gb/resource/certificate-finder/certificates-with-qr-code).
@@ -59,6 +60,12 @@ One discovery pass ran local OCR on 1,350 inputs, comprising 498 image files and
 6. **Find a competing explanation.** Search the exact report, model, holder and product for a second copy, an annex, a replacement number or an amendment. Check for distribution codes, name changes, rebranding, related companies and [certification of a component](COMPONENTS.md). A seller can be different from the holder. A right answer on one model cannot be transferred to the whole catalogue.
 7. **Look for prior warnings separately.** Search the full number, distinctive digit blocks, report, holder, model and variants within each [published warning view](../data/warning-views.csv) and relevant authority notices. Inspect every hit in context. Record which variant was described and what the alert actually said.
 8. **Group before counting.** Count one underlying document issue per family, then take the union of final product or range URLs. Merge translations, image resizes, co-issued references used for one claim and reposts. Keep independent registrations with different reports separate even when two documents use the same retail code list. Assign the highest applicable label once.
+
+### A file can change without changing the document
+
+I checked [eight more pairs of commercial images](../data/reuse-checks.csv) from two sets of supplier sites. None had matching file hashes. Three pairs had identical decoded pixels, including transparency. Two differed on just 88 out of 480,000 pixels, by at most one level on an 8-bit channel. The five retained the same holder, product and date on both sites. The other three paired a thumbnail with a larger copy, so a direct pixel comparison was inappropriate. Their older company wording also needs care.
+
+These eight pairs are outside the 27 findings. Shared image data can reflect a common supplier. Counting a changed file as a changed certificate would overstate the evidence. Even small differences require reading the fields, since changing a single digit can matter. See the [image comparison commands](REPRODUCE.md#compare-decoded-images).
 
 ## Decision rules
 
@@ -82,18 +89,18 @@ For the lighting and refrigerator comparisons, the older texts apply to differen
 
 | Rule | Likely fraud | Suspicious | Distinct URLs |
 |---|---:|---:|---:|
-| As published | 4 | 22 | 257 |
-| Require issuer-supported paired copies | 3 | 23 | 257 |
-| Set aside the six sales-code-only groups | 4 | 16 | 224 |
-| Both restrictions | 3 | 17 | 224 |
+| As published | 4 | 23 | 258 |
+| Require issuer-supported paired copies | 3 | 24 | 258 |
+| Set aside the six sales-code-only groups | 4 | 17 | 225 |
+| Both restrictions | 3 | 18 | 225 |
 
-T14 remains under both restrictions because of the load rating. The six sales-code questions cluster around related products and portals. Neither rule provides a measured false-positive rate. The screen was developed using the earlier set and public examples, with one new holder lead already known. Additional model, capacity, report and sales-code distinctions were added during review. There is no independent labelled holdout or probability calibration.
+T14 and T27 remain under both restrictions because the issues concern specific load ratings. T27 compares the printed model list with the issuer record. The scan is historical and its expiry plays no role in the decision. The six sales-code questions cluster around related products and portals. Neither rule provides a measured false-positive rate. The screen was developed using the earlier set and public examples, with one new holder lead already known. Additional model, capacity, report and sales-code distinctions were added during review. There is no independent labelled holdout or probability calibration.
 
 ## What was counted
 
 - **Earlier cohort.** Four deliberately selected Ecer profiles supplied 194 distinct final product URLs. The earlier criterion counted 106 pages with three same-prefix conflicts. The broader screen retains 158. The 52 extra URLs come from six pages linking a separate licence problem and 46 pages linking the refrigerator family. The 106 are included in the 158.
-- **New discoveries.** 99 additional final URLs have retained evidence. Thirty come from another Ecer gallery, 13 from Made-in-China, seven from supplier range pages, 40 from Mexican distributor pages, seven from German product pages and two from inverter pages. The extra set contains selected matches only. It has no sampling denominator.
-- **Overlap.** Summing the case rows yields 317 appearances. The same page can carry several issues. Combining the page patterns gives 257 unique URLs. Two supplier pages carry both labels, so 80 + 179 − 2 = 257. URLs are neither independent sellers nor sales.
+- **New discoveries.** 100 additional final URLs have retained evidence. Thirty come from another Ecer gallery, 13 from Made-in-China, eight from supplier range pages, 40 from Mexican distributor pages, seven from German product pages and two from inverter pages. The extra set contains selected matches only. It has no sampling denominator.
+- **Overlap.** Summing the case rows yields 318 appearances. The same page can carry several issues. Combining the page patterns gives 258 unique URLs. Two supplier pages carry both labels, so 80 + 180 − 2 = 258. URLs are neither independent sellers nor sales.
 
 A group can span several registries or claims. Conversely, the same shop may host separate reports. Historic notices, reports already flagged by an issuer and files without an active product connection stay outside these totals. A second panel in one small gallery image may show a number previously mentioned by a regulator. Its fine print is too soft to tie it to the warned version. It contributes no extra finding.
 
@@ -113,6 +120,6 @@ The [pair table](../data/pairs.csv) preserves field equality with local labels. 
 
 The [decisions](../data/screen.csv), [earlier page groups](../data/followup-pages.csv) and [additional page groups](../data/screen-pages.csv) reproduce labels, deduplication and sensitivity to the rules. Identities, links, numbers, hashes and source images for unresolved allegations are withheld. A reader cannot independently confirm their OCR, linkage or authenticity from these tables. For a fully traceable example, start with the [regulator documents](HISTORY.md).
 
-Across six overlapping [issuer views](../data/warning-views.csv) captured on 27 December 2026, 476 distinct normalised terms were checked, including comparison and excluded material. No exact warning for a retained version was identified. Name and model fragments led to a real warning on a **different** inverter report. Other matches included a geographic name and a string crossing a word boundary in a footwear entry. A regulator search also found an overlap on an excluded panel. [Rheinland describes the limits of its list](https://tuv.com/us-en/warning-list). A search miss cannot establish novelty, lack of awareness or approval. [Three historical regulator notices](WARNING-SEARCH.md) explicitly report issuer confirmation despite missing search terms.
+Across six overlapping [issuer views](../data/warning-views.csv) captured on 27 December 2026, 494 distinct normalised terms were checked, including comparison and excluded material. No exact warning for a retained version was identified. Name and model fragments led to a real warning on a **different** inverter report. Other matches included a geographic name and a string crossing a word boundary in a footwear entry. A regulator search also found an overlap on an excluded panel. [Rheinland describes the limits of its list](https://tuv.com/us-en/warning-list). A search miss cannot establish novelty, lack of awareness or approval. [Three historical regulator notices](WARNING-SEARCH.md) explicitly report issuer confirmation despite missing search terms.
 
 [Back to the results](../README.md) · [Data dictionary](DATA.md) · [Corrections](../CONTRIBUTING.md)

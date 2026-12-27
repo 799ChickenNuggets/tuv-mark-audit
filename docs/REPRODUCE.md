@@ -7,6 +7,7 @@ Run these commands from the repository root with Python 3.10 or later. The defau
 ```sh
 python3 tools/screen.py --summary
 python3 tools/compare_pairs.py
+python3 tools/compare_images.py
 python3 tools/check_history.py
 python3 tools/comparisons.py --check
 python3 tools/check_registry.py --check
@@ -20,7 +21,7 @@ python3 -m unittest discover -s tests
 
 | Check | Expected result |
 |---|---|
-| [Commercial screen](SCREENING.md) | 26 groups on 257 URLs. Four in the higher tier, 22 in the other. Omit `--summary` for JSON including all rules and counts. |
+| [Commercial screen](SCREENING.md) | 27 groups on 258 URLs. Four in the higher tier, 23 in the other. Omit `--summary` for JSON including all rules and counts. |
 | [Masked pair review](../data/pairs.csv) | T08, T09 and T23 meet the same-copy requirements. T01 has a different comparison number. |
 | [Expanded historical set](HISTORY.md) | 124 groups, 31 reported originals and 37 scans. The generated index must match the comparison table. |
 | [Marketplace follow-up](EXPANDED.md) | Three scans across 106 of 194 selected pages. Omit `--summary` for JSON with every document count. |
@@ -44,6 +45,18 @@ python3 tuv_audit.py identify anchor.webp sling.webp
 Both originals matched I03 at collection. A match returns prior readings for an exact digest. A different file returns `matched_graphic: null`. Inspect the live file before interpreting any difference. Some CDNs serve alternative formats, and sellers can change pages.
 
 When all seven images are available with names `I01.webp` through `I07.webp`, run `python3 tuv_audit.py verify --images DIR`. Use `--data DIR` to select another directory with the [same table structure](DATA.md).
+
+### Compare decoded images
+
+Run `python3 tools/compare_images.py` to check the arithmetic in the [eight cross-site comparisons](../data/reuse-checks.csv). The public table provides measurements only. The source graphics for this set are withheld.
+
+To measure two of your own upright, single-frame images, install Pillow in your environment and pass both paths.
+
+```sh
+python3 tools/compare_images.py first.png second.png
+```
+
+The tool checks SHA-256 and compares 8-bit RGBA samples at their native coordinates. It does not rescale, colour-correct or align images. It reports no pixel distance for different sizes. Image dimensions, file equality and per-channel differences describe the files, never legal authenticity.
 
 ## 3. Generate candidates from your own files
 

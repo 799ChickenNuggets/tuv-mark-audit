@@ -6,8 +6,9 @@ Read every number as a string, especially `0001` and leading-zero holder numbers
 
 | File | One row per | What to use it for |
 |---|---|---|
-| [screen.csv](../data/screen.csv) | Document group | 26 retained cases and three exclusions. The tool derives the labels from coded observations. |
+| [screen.csv](../data/screen.csv) | Document group | 27 retained cases and three exclusions. The tool derives the labels from coded observations. |
 | [screen-pages.csv](../data/screen-pages.csv) | Additional URL pattern | Each weighted row lists all reviewed groups on those pages. Combine with the earlier page table through `prior_images`. |
+| [reuse-checks.csv](../data/reuse-checks.csv) | Cross-site image pair | Eight additional comparisons, excluded from the findings. Records whether the hashes agree, dimensions, number of pixels with any differing channel and maximum difference on a 0–255 scale. Blank pixel fields mean different dimensions. |
 | [pairs.csv](../data/pairs.csv) | Side of a comparison | Four groups with a displayed file, comparison and register. See [field coding](SCREENING.md#what-readers-can-reproduce). |
 | [historical-references.csv](../data/historical-references.csv) | Official reference group | H001–H124. Join by `family_id` to the [source and image tables](HISTORY.md#tables-and-reproducibility). |
 | [example-copies.csv](../data/example-copies.csv) | File and page | Five sources for H057 and H095, including two warning attachments. A blank page means a standalone image. Filenames are deterministic local names. The three commercial files are outside the historical body count. |

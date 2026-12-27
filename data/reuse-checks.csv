@@ -1,0 +1,9 @@
+pair,width_a,height_a,width_b,height_b,same_file,changed_pixels,max_channel_difference,result
+C01,600,800,600,800,0,88,1,different pixels
+C02,600,800,600,800,0,88,1,different pixels
+C03,600,800,600,800,0,0,0,identical pixels
+C04,600,800,600,800,0,0,0,identical pixels
+C05,600,800,600,800,0,0,0,identical pixels
+C06,190,300,630,891,0,,,different sizes
+C07,190,300,630,891,0,,,different sizes
+C08,190,300,630,891,0,,,different sizes
