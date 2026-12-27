@@ -4,9 +4,19 @@ import unittest
 
 import tuv_audit
 from tools.check_followup import DATA, recount
+from tools.check_components import check as component_check
 
 
 class FollowupTests(unittest.TestCase):
+    def test_components(self):
+        counts = component_check()
+        self.assertEqual((counts["pdfs"], counts["distinct_digests"], counts["bed_manuals"],
+                          counts["hosts"], counts["files_verified"]), (5, 5, 4, 3, 0))
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / "C01.pdf").write_bytes(b"incorrect data")
+            with self.assertRaises(ValueError):
+                component_check(Path(d))
+
     def test_denominators(self):
         a = recount()
         self.assertEqual((a["pages"], a["any_reviewed_image"], a["same_base_conflict"]),
@@ -46,6 +56,9 @@ class AdditionalFormats(unittest.TestCase):
         for text, expected, sheet in (
             ("HD 12345678 0007", "HD 12345678", "0007"),
             ("DD1234567-3", "DD 1234567-3", None),
+            ("SX 1234567-1", "SX 1234567-1", None),
+            ("A3 12345678 0002", "A3 12345678", "0002"),
+            ("CU 12345678", "CU 12345678", None),
             ("N8A 10 01 00000 001", "N8A 10 01 00000 001", None),
             ("N8 10 01 00000 004", "N8 10 01 00000 004", None),
             ("E8A100100000003", "E8A 10 01 00000 003", None),

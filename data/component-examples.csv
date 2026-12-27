@@ -1,0 +1,6 @@
+example,host,document,certificate_page,position,context_page,pages,reference,report,printed_date,source_pdf,captured_utc,sha256
+C01,Amazon,bed manual,16,lower left,18,18,AN 50489215 0001,60387434 001,2021-01-25,https://m.media-amazon.com/images/I/C1hLBkYo7BL.pdf,2026-12-27T08:04:08.250119+00:00,e029482126d0555248d0193811120c232cd7665d567b84c46290cbfa56b34d4c
+C02,Kaufland,bed manual,12,upper right,8,12,AN 50489215 0001,60387434 001,2021-01-25,https://media.cdn.kaufland.de/regulatory/product_manual/original/0c933c9d4d8d8dd9b8ad34b012a8ec9e.pdf,2026-12-27T08:04:13.078636+00:00,cac7b50c4fec46a73439a44c36efae3eee050927c9a4c57cc09ecd1083f2566e
+C03,OTTO,bed manual,18,full page,16,22,AN 50489215 0001,60387434 001,2021-01-25,https://d.otto.de/files/7f41d7fb-3b34-4d85-9e30-accd8d56fe9a.pdf,2026-12-27T08:05:26.617377+00:00,6e2f7852974789fdda3cf7354dbbd5706255c0822563440cc92c431245cd00f6
+C04,OTTO,bed manual,21,full page,17,21,AN 50489215 0001,60387434 001,2021-01-25,https://d.otto.de/files/153f8704-fad4-4800-a7f9-6fab392dc779.pdf,2026-12-27T08:05:30.185136+00:00,52fc88c743e9e534d1d0e9f9be72bcf772a7c15c1c131dc1533081dc2dfcc4d2
+C05,OTTO,document bundle,4,full page,,4,AN 50489215 0001,60387434 001,2021-01-25,https://d.otto.de/files/7a53e438-7880-401a-bb16-afdb4f5081d6.pdf,2026-12-27T08:05:27.624525+00:00,491d4e07582e0ca516b826cc103b9ef89a3755247a1a75ea208a424252ee2db5

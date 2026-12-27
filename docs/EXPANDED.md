@@ -24,6 +24,8 @@ A2 and A3 each cite low voltage in the heading and electromagnetic compatibility
 
 ## Why 113 appearances equal 106 pages
 
+For a comparison, see [four bed manuals that include power-adapter paperwork](COMPONENTS.md). Those files are outside these counts.
+
 Seven pages link both lighting scans. A page is counted once in each applicable row, then once in the union.
 
 | Mutually exclusive group | Distinct product URLs |

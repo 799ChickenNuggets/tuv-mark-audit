@@ -8,6 +8,7 @@ Read every number as a string, especially `0001` and leading-zero holder numbers
 |---|---|---|
 | [followup-documents.csv](../data/followup-documents.csv) | Reviewed image, 12 | Local document, profile and shared-number codes. The prefix comparison is against the returned record. |
 | [followup-pages.csv](../data/followup-pages.csv) | Distinct pattern, 10 | Profile, space-separated image codes, subset also present in body text and weight in product pages. Use a union when counting overlaps. |
+| [component-examples.csv](../data/component-examples.csv) | Separate [commercial PDF](COMPONENTS.md), 5 | Manual or document bundle, host, PDF page, repeated fields, URL, time and file digest. No overlap is assumed with the Ecer page counts. |
 | [authority-notices.csv](../data/authority-notices.csv) | Selected public notice, 8 | Five authority findings and three separate checks. The probe preserves leading zeroes. The URL points to the notice. |
 | [warning-views.csv](../data/warning-views.csv) | Selected view, 6 | Issuer, language, capture information and units in rows or text lines. The rows overlap. SÜD has a capture day only. |
 

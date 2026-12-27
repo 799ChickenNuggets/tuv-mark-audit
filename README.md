@@ -5,6 +5,7 @@
 | What you can check | What the evidence supports |
 |---|---|
 | [Marketplace follow-up](docs/EXPANDED.md) | Three direct conflicts and nine different-prefix leads. Public counts can be reproduced without identifying the sellers. |
+| [Four bed manuals, one adapter reference](docs/COMPONENTS.md) | Open the certificate pages hosted by Amazon, Kaufland and OTTO. A component can explain repeated paperwork. |
 | [Five authority notices](docs/AUTHORITY-NOTICES.md) | Regulators documented particular falsified copies. Their numbers were absent from the issuer warning views checked. These are separate cases. |
 | [Original artwork study](docs/FINDINGS.md) | Thirty selected listings, seven graphics and six linked examples. No confirmed misuse in this sample. |
 
@@ -41,6 +42,7 @@ Python 3.10+ suffices for text, hashing, consistency checks and tests. No accoun
 ```sh
 python3 tuv_audit.py verify
 python3 tools/check_followup.py
+python3 tools/check_components.py
 python3 tools/check_notices.py
 python3 tuv_audit.py extract examples/excerpt.txt
 python3 -m unittest discover -s tests
@@ -57,6 +59,7 @@ python3 tuv_audit.py extract graphic.webp
 - **extract** runs local Tesseract for images or parses UTF-8 text. [Apple Vision and repeatable field OCR](docs/REPRODUCE.md) are optional. A result is a search lead.
 - **verify** checks the data relationships. Use `--images DIR` to check all seven original files when available. Without that flag, it reports zero image files verified.
 - **check_followup.py** recounts the de-identified image and page groups. **check_notices.py** checks the public notice ledger and can replay the warning searches for reviewers holding the preserved pages.
+- **check_components.py** checks the five document examples. With `--pdfs DIR` it also verifies local copies of the files.
 
 The public files omit the two priority listing URLs, source HTML and third-party image copies. [The data dictionary](docs/DATA.md) describes the release boundary. Public reference numbers and example URLs may identify businesses.
 

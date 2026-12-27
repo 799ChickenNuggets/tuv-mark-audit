@@ -19,10 +19,10 @@ DATA = Path(__file__).resolve().parent / "data"
 # No fuzzy substitution. In particular S≠5, I≠1, O≠0 and AE≠AK.
 SEP = r"[ \t-]*"
 RH = re.compile(
-    r"(?<!\w)(AN|AQ|AM|AE|AK|BP|HD|DD|S|R)" + SEP +
+    r"(?<!\w)(AN|AQ|AM|AE|AK|A3|BP|CU|HD|DD|S|R)" + SEP +
     r"([0-9]{8})(?:" + SEP + r"([0-9]{4}))?(?!\w)(?![ \t-]+[0-9]{4,}\b)"
 )
-RH_DASH = re.compile(r"(?<!\w)(HD|DD)" + SEP + r"([0-9]{7}-[0-9]+)(?![\w-])")
+RH_DASH = re.compile(r"(?<!\w)(HD|DD|SX)" + SEP + r"([0-9]{7}-[0-9]+)(?![\w-])")
 OLD = re.compile(r"(?<!\w)(Z1A|M8A|N8A?|E8A)" + SEP + r"([0-9]{2})" + SEP +
                  r"([0-9]{2})" + SEP + r"([0-9]{5})" + SEP + r"([0-9]{3})(?!\w)")
 NEW = re.compile(r"(?<!\w)(Z1A?|M8A?|G1|G2M?|G3M|V1)[ \t.-]*([0-9]{6})[ \t.-]*"
