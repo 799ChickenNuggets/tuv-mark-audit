@@ -1,10 +1,15 @@
 # Reproduce the checks
 
-Run these commands from the repository root with Python 3.10 or later. The built-in checks read local files. They use no network connection, API key or external Python package.
+Run these commands from the repository root with Python 3.10 or later. The default checks read local files and use the standard library. The optional [H036 PDF verifier](HISTORY.md#h036--what-the-pdf-displays-and-what-it-stores) has separate dependencies.
 
 ## 1. Check the published data
 
 ```sh
+python3 tools/screen.py --summary
+python3 tools/compare_pairs.py
+python3 tools/check_history.py
+python3 tools/comparisons.py --check
+python3 tools/check_registry.py --check
 python3 tools/check_followup.py --summary
 python3 tools/check_components.py
 python3 tools/check_notices.py
@@ -15,8 +20,13 @@ python3 -m unittest discover -s tests
 
 | Check | Expected result |
 |---|---|
+| [Commercial screen](SCREENING.md) | 26 groups on 257 URLs. Four in the higher tier, 22 in the other. Omit `--summary` for JSON including all rules and counts. |
+| [Masked pair review](../data/pairs.csv) | T08, T09 and T23 meet the same-copy requirements. T01 has a different comparison number. |
+| [Expanded historical set](HISTORY.md) | 124 groups, 31 reported originals and 37 scans. The generated index must match the comparison table. |
 | [Marketplace follow-up](EXPANDED.md) | Three scans across 106 of 194 selected pages. Omit `--summary` for JSON with every document count. |
 | [Component examples](COMPONENTS.md) | Four bed manuals and one additional PDF. Supply `--pdfs DIR` to check the file contents. |
+| [Warning search misses](WARNING-SEARCH.md) | 34 groups. The product register was checked separately for 29, using 37 queries. |
+| [Worked examples](HISTORY.md#h057--face-masks-added-to-a-medical-certificate) | Five public files for two cases. Download or recheck exact files with `tools/check_copies.py`. |
 | [Regulator notices](AUTHORITY-NOTICES.md) | Five findings and three comparison cases. The default checks the metadata only. |
 | [Original study](FINDINGS.md) | 30 listings, seven distinct graphics, six repeated hashes, 13 regions, nine references and 54 appearances. |
 | [Sample text](../examples/excerpt.txt) | Candidate IDs in JSON Lines. The input combines selected fields to illustrate parsing. |

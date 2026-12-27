@@ -2,6 +2,21 @@
 
 Read every number as a string, especially `0001` and leading-zero holder numbers. CSV is UTF-8 with a header. Times use UTC. Identifiers are local to the individual study. No entry establishes a seller's intent.
 
+## Two-category review
+
+| File | One row per | What to use it for |
+|---|---|---|
+| [screen.csv](../data/screen.csv) | Document group | 26 retained cases and three exclusions. The tool derives the labels from coded observations. |
+| [screen-pages.csv](../data/screen-pages.csv) | Additional URL pattern | Each weighted row lists all reviewed groups on those pages. Combine with the earlier page table through `prior_images`. |
+| [pairs.csv](../data/pairs.csv) | Side of a comparison | Four groups with a displayed file, comparison and register. See [field coding](SCREENING.md#what-readers-can-reproduce). |
+| [historical-references.csv](../data/historical-references.csv) | Official reference group | H001–H124. Join by `family_id` to the [source and image tables](HISTORY.md#tables-and-reproducibility). |
+| [example-copies.csv](../data/example-copies.csv) | File and page | Five sources for H057 and H095, including two warning attachments. A blank page means a standalone image. Filenames are deterministic local names. The three commercial files are outside the historical body count. |
+| [registry-checks.csv](../data/registry-checks.csv) | Product register query | 37 checks on the 29 Rheinland groups in [the warning search subset](WARNING-SEARCH.md). Join by `family_id`. A query may return only the base or an unrelated prefix. Status is as displayed at capture. These responses are separate from the 193 authority bodies. |
+
+`issuer_link` describes the evidentiary link. A `version` includes the stated revision. A `base` matches the prefix and number only. A `digits` result cannot support an issuer match. A `linked_order` joins a report to an order through a separate certificate letter. An associated licence is checked independently. The [screening rules](SCREENING.md#decision-rules) give the conditions for each category.
+
+The `channel` field identifies the discovery stream. Product sites include manufacturer and distribution pages. The `evidence` field distinguishes images and annexes from claims in a declaration, sales sheet, download or test report. `observations` and `prior_images` are space-separated sets. A blank image set denotes additional material. `question` states the unresolved issue or the reason for setting it aside.
+
 ## Follow-up and public verification examples
 
 | File | One row per | Join or purpose |

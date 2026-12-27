@@ -1,0 +1,13 @@
+case,side,base,version,report,issued,technical,holder,scope
+T01,display,A,V1,R1,D1,sizes1,H1,heater
+T01,comparison,B,V1,R2,D1,sizes1,H2,heater
+T01,register,A,,,D2,,H3,spa
+T08,display,A,V1,R1,D1,rows1,H1,cable ties
+T08,comparison,A,V1,R1,D1,rows1,H2,cable ties
+T08,register,A,,,D1,,H2,cable ties
+T09,display,A,V1,R1,D1,models1,H1,chain block
+T09,comparison,A,V1,R1,D1,models1,H1,flat sling
+T09,register,A,,,D1,models1,H1,flat sling
+T23,display,A,V1,R1,D1,serial1,H1,round sling
+T23,comparison,A,V1,R1,D1,serial1,H2,round sling
+T23,register,A,,,D1,,H2,round sling
