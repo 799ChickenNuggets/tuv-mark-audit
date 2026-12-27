@@ -1,20 +1,27 @@
-# Reproducing the checks
+# Reproduce the checks
 
-For the [expanded sample](EXPANDED.md), run `python3 tools/check_followup.py` from the repository root. For the [authority notices](AUTHORITY-NOTICES.md), run `python3 tools/check_notices.py`. These datasets are separate from the original sample below.
+Run these commands from the repository root with Python 3.10 or later. The built-in checks read local files. They use no network connection, API key or external Python package.
 
-The extractor also recognises selected historical N8, N8A and E8A forms, HD and DD references with eight digits, selected A3 and CU references, seven-digit hyphenated HD, DD and SX numbers, and selected G and V references with a revision. The letter prefix and revision remain part of the match. A recognized pattern is only a candidate. The original lookup table has no records added from the confidential follow-up.
-
-## 1. Check the public release
-
-Run from the repository root with Python 3.10+.
+## 1. Check the published data
 
 ```sh
-python3 -m unittest discover -s tests
+python3 tools/check_followup.py --summary
+python3 tools/check_components.py
+python3 tools/check_notices.py
 python3 tuv_audit.py verify
 python3 tuv_audit.py extract examples/excerpt.txt
+python3 -m unittest discover -s tests
 ```
 
-The expected totals are 30 listings, seven distinct graphics, six repeated hashes, 13 selected regions, nine distinct references and 54 appearances. The sample text is a parser exercise assembled from individual fields. It is not a raw OCR result.
+| Check | Expected result |
+|---|---|
+| [Marketplace follow-up](EXPANDED.md) | Three scans across 106 of 194 selected pages. Omit `--summary` for JSON with every document count. |
+| [Component examples](COMPONENTS.md) | Four bed manuals and one additional PDF. Supply `--pdfs DIR` to check the file contents. |
+| [Regulator notices](AUTHORITY-NOTICES.md) | Five findings and three comparison cases. The default checks the metadata only. |
+| [Original study](FINDINGS.md) | 30 listings, seven distinct graphics, six repeated hashes, 13 regions, nine references and 54 appearances. |
+| [Sample text](../examples/excerpt.txt) | Candidate IDs in JSON Lines. The input combines selected fields to illustrate parsing. |
+
+These checks verify counts and relationships in the tables. They cannot authenticate a document. Without source files, the reported number of images, PDFs and snapshots checked is zero.
 
 ## 2. Compare actual file bytes
 
@@ -26,7 +33,7 @@ python3 tuv_audit.py identify anchor.webp sling.webp
 
 Both originals matched I03 at collection. A match returns prior readings for an exact digest. A different file returns `matched_graphic: null`. Inspect the live file before interpreting any difference. Some CDNs serve alternative formats, and sellers can change pages.
 
-When all seven images are available with names `I01.webp` through `I07.webp`, run `python3 tuv_audit.py verify --images DIR`. The internal review package also supports `--data DIR`. A Git checkout alone does not include that private material.
+When all seven images are available with names `I01.webp` through `I07.webp`, run `python3 tuv_audit.py verify --images DIR`. Use `--data DIR` to select another directory with the [same table structure](DATA.md).
 
 ## 3. Generate candidates from your own files
 
@@ -45,6 +52,8 @@ The tool reads files locally. Text is normalized with Unicode NFKC, matched with
 
 The narrow parser supports selected Rheinland prefixes, historical and revision-style SÜD references, and explicitly labeled 10-digit mark IDs. Missing prefixes, split lines, unrelated number formats and glyph confusion can cause misses. No speculative character repair is performed. A local subset match cannot establish model coverage. `prefix_conflict` blocks a join when only the digits match. `absent_from_local_subset` says nothing about a live register.
 
+Supported formats include selected A3, CU, HD, DD, SX, N8, N8A, E8A, G and V references. Revisions and letter prefixes are significant. The local lookup table covers the original study only.
+
 ## 4. Replay the two-engine baseline
 
 Optional. The captured environment used Python 3.12, Tesseract 5.5.4 via tesserocr, and the versions in [requirements-replay.txt](../tools/requirements-replay.txt). Platform-specific wheels may differ. Supply your own local English Tesseract model. The reference `eng.traineddata` SHA-256 was `8280aed0782fe27257a68ea10fe7ef324ca0f8d85bd2fd145d1c2b560bcb66ba`.
@@ -57,7 +66,7 @@ python3 -m venv .venv
 
 Provide one or more matching WebPs. Each digest is processed once. The script refuses mismatched bytes, decodes grayscale, uses the fixed tight boxes and resizes each line to 48 pixels high with cubic interpolation. Tesseract uses 12 pixels of white padding, a single-line layout and an alphanumeric whitelist. RapidOCR uses recognition only. No contrast or threshold variants are selected in the baseline.
 
-`--check` compares raw strings with the saved outputs. Differences can arise from decoding or engine versions. This tests repeatability, not the correctness of any printed number. The publication includes all misses from that pass. Separate exploratory OCR included contrast, threshold and small box variations. No accuracy score was estimated.
+`--check` compares raw strings with the saved outputs. Differences can arise from decoding or engine versions. This tests repeatability. A repeatable reading can still be wrong. The publication includes all misses from that pass. Separate exploratory OCR included contrast, threshold and small box variations. No accuracy score was estimated.
 
 ## 5. Verify the claim separately
 

@@ -1,4 +1,8 @@
-# How the review was done
+# How the 30 original listings were checked
+
+This method covers the [Made-in-China.com study](FINDINGS.md). The [Ecer comparison](EXPANDED.md#how-the-comparison-worked) used a separate sample and counted distinct product URLs.
+
+OpenAI Codex assisted with public searches, coding, image comparisons, tests and writing. The published scripts run locally. OCR readings were checked against images and issuer records where possible.
 
 ## Scope and sampling
 
@@ -27,14 +31,14 @@ Four supplier catalogs were examined. English and German copies with the same nu
 
 Only the five selected TÜV Rheinland base numbers have matching records in the sample. The four historical TÜV SÜD references include one attestation. The separate issuer warning was used to demonstrate a documented falsification and was excluded from case counts.
 
-## What was and was not tested
+## Limits of the OCR comparison
 
 No machine-learning model was fitted. The manually selected fields and registry-assisted readings are not an independent test set. Multiple revisions and duplicated pixels can inflate performance. The stored [raw OCR comparison](../data/ocr_baseline.csv) uses the first fixed preprocessing pass on each selected field, including misses. It illustrates error modes. There is no claim of precision, recall or calibrated confidence.
 
-A future benchmark should predefine eligibility and abstention, use independent transcription with adjudication, group by supplier and artwork family across splits, hold out later captures, and report exact prefix, base and sheet recovery separately by resolution and language. Include blank images and unrelated ID formats. Compare every method on the same held-out items.
+## What readers can verify
 
-## Retention and disclosure
+The tables include local case IDs, text read from the graphics, image hashes, pixel positions, issuer records and [six public examples](../data/examples.csv). Links to comparison listings and issuer records can identify businesses. The tables omit the two unresolved listing URLs, the original scans and the page files.
 
-The public release includes pseudonymous case IDs, identifiers read from images, hashes, positions, public issuer metadata and six example URLs. Those URLs and issuer records can identify companies. It excludes original scans, full HTML, contacts, and direct links to the two priority listings. The private evidence package preserves detailed crosswalks. Public users cannot verify every historical capture from this repository alone.
+A matching hash establishes that a file has the same bytes as the recorded copy. It cannot establish the file’s origin, capture time or accuracy. A changed live page cannot establish what appeared there previously.
 
-A changed live page or failed request does not invalidate a historical capture. A matching hash proves equality of bytes given the recorded digest. It does not by itself prove origin, time or truth. For corrections, see [Contributing](../CONTRIBUTING.md).
+[Back to the investigation](../README.md) · [Run the checks](REPRODUCE.md) · [Corrections](../CONTRIBUTING.md)

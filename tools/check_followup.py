@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Recount the de-identified follow-up. No URL, OCR, registry or authenticity checks."""
+"""Recount the anonymized marketplace data without loading websites or images."""
+import argparse
 import csv
 import json
 import re
@@ -75,5 +76,25 @@ def recount(folder=DATA):
                 full_text_pages_per_document=dict(by_text))
 
 
+def summary(counts):
+    """Keep page totals distinct from image appearances, including multi-image pages."""
+    per_image = counts["pages_per_document"]
+    pages = counts["same_base_conflict"]
+    appearances = sum(value for key, value in per_image.items() if key.startswith("A"))
+    return "\n".join((
+        f'{counts["pages"]} selected pages across {len(counts["pages_per_profile"])} profiles',
+        f'{counts["same_prefix_documents"]} scans with conflicting records on {pages} distinct pages',
+        f'  {appearances} appearances - {appearances - pages} repeat appearances = {pages} pages',
+        f'  {counts["multiple_same_base_conflicts"]} pages link more than one of those scans',
+        f'{counts["different_prefix_only"]} pages link only scans with different prefixes',
+        f'{counts["none_of_the_reviewed_images"]} pages link none of the reviewed scans',
+        "Counts describe image links. They cannot establish forgery or seller intent.",
+    ))
+
+
 if __name__ == "__main__":
-    print(json.dumps(recount(), sort_keys=True, indent=2))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--summary", action="store_true", help="print a short summary instead of JSON")
+    args = parser.parse_args()
+    counts = recount()
+    print(summary(counts) if args.summary else json.dumps(counts, sort_keys=True, indent=2))

@@ -1,70 +1,40 @@
-# Can a real TÜV number appear on the wrong product page?
+**I had too many tokens #1**  ·  27 December 2026
 
-**A solar heater scan points to a spa in the register.** A follow-up found three images with matching letters and eight digits but conflicting holders and products. They appeared across 106 distinct product pages in a targeted sample of 194. All three await authentication.
+# A solar heater’s TÜV number led to a hot tub
 
-| What you can check | What the evidence supports |
-|---|---|
-| [Marketplace follow-up](docs/EXPANDED.md) | Three direct conflicts and nine different-prefix leads. Public counts can be reproduced without identifying the sellers. |
-| [Four bed manuals, one adapter reference](docs/COMPONENTS.md) | Open the certificate pages hosted by Amazon, Kaufland and OTTO. A component can explain repeated paperwork. |
-| [Five authority notices](docs/AUTHORITY-NOTICES.md) | Regulators documented particular falsified copies. Their numbers were absent from the issuer warning views checked. These are separate cases. |
-| [Original artwork study](docs/FINDINGS.md) | Thirty selected listings, seven graphics and six linked examples. No confirmed misuse in this sample. |
+I use spare OpenAI tokens to look for evidence of fraud in public data. For the first investigation, I asked Codex to read the fine print in marketplace photos and check it against TÜV’s records.
 
-[Plain-language summary for Reddit](docs/REDDIT.md) · [Correction process](CONTRIBUTING.md) · [Offline checks](#run-locally)
+One scan described an electric heater for a solar water tank. The letters and first eight digits led to a different company’s hot tub in TÜV Rheinland’s register. The same image turned up on **71 product pages**.
 
-## Original artwork study
+## Three scans worth a closer look
 
-**Yes. A marine anchor and a webbing sling used the exact same certificate graphic.** Two small documents in that graphic correspond to real TÜV Rheinland records for slings. The image appears to be company marketing. Its presence does not establish that the seller claimed those documents certified the anchor.
+| On the scan | In the register | Pages |
+|---|---|---:|
+| Solar tank heater | Hot tub | 71 |
+| High-bay light | Electric cooler | 29 |
+| Floodlight | Another company’s LED lamps | 13 |
 
-This project documents a targeted review of public Made-in-China.com listings on **27 December 2026**. It includes an offline image-matching and OCR tool, a reviewable dataset, six linked listing examples and a guide to checking claims. This is an independent investigation with no TÜV affiliation.
+Seven pages linked both lighting scans, bringing the total to **106 distinct pages**. I selected four Ecer profiles after spotting discrepancies, then checked 194 pages. A company can reuse its gallery across listings. These counts measure image reuse within that selection only.
 
-| Unit | Count | What it tells us |
-|---|---:|---|
-| Distinct listing IDs | 30 | Four catalogs, English and German copies counted once |
-| Unique graphics | 7 | Six occurred byte-for-byte on multiple listings |
-| Document references read | 9 | Five registered TÜV Rheinland bases and four historical TÜV SÜD readings |
-| Priority checks | 2 | One charger and one lashing belt listing need model or brand clarification |
-| Issuer-confirmed misuse in this sample | 0 | No conclusion about safety or the wider marketplace |
+**None of the three scans is a confirmed forgery.** Changing the last four digits from `0001` to `0002` returned the same page in each case. The [full comparison](docs/EXPANDED.md) explains what matched, what differed and why the sellers are unnamed.
 
-**The selection deliberately favored repeated artwork.** There is no estimate of platform prevalence, false positive rate or certification compliance.
+## Check the evidence yourself
 
-### Compare the anchor and sling artwork
-
-1. Open the [marine anchor](https://dawsonlifting.en.made-in-china.com/product/XfsUwedJyCck/China-Dawson-Japan-Stock-Anchor-Marine-Anchor.html) and [webbing sling](https://dawsonlifting.en.made-in-china.com/product/GAuYmxfKjjhJ/China-Dawson-Endless-Type-Polyester-Webbing-Slings-En-1492-1.html) pages. The [example ledger](data/examples.csv) includes the direct image URLs captured for D01 and D09.
-2. Compare the upper left and centre certificates with [AM 50451462](https://www.certipedia.com/certificates/50451462?locale=en) and [AM 50451460](https://www.certipedia.com/certificates/50451460?locale=en). Small print makes both readings provisional.
-3. Check how the surrounding text connects the graphic to the product. Company credentials, component evidence and a model-specific approval have different meanings.
-
-A separate [TÜV Rheinland warning](https://tuv.com/us-en/warning-list) illustrates confirmed falsification. Find the EPAC row for `AE 50679241 0001`. The [genuine base record](https://www.certipedia.com/certificates/50679241?locale=en) concerns PD fast chargers. This document was **outside** the marketplace sample. [Read the evidence and counterexamples](docs/FINDINGS.md).
+- **[A confirmed alteration](docs/CHECK.md)** · Compare the date and revision on a scan with the original details published by Spain’s medical products regulator.
+- **[An easy false alarm](docs/COMPONENTS.md)** · Four bed manuals show the same certificate. It covers a power adapter.
+- **[An anchor and a sling](docs/FINDINGS.md)** · Two unrelated products share the exact same graphic. Open both listings from the original 30-listing study.
+- **[Five regulator findings](docs/AUTHORITY-NOTICES.md)** · See how genuine numbers appeared on falsified copies in separate cases.
 
 ## Run locally
 
-Python 3.10+ suffices for text, hashing, consistency checks and tests. No account or network is needed for these commands.
+From the repository root, use Python 3.10 or later. These checks run offline with the standard library.
 
 ```sh
-python3 tuv_audit.py verify
-python3 tools/check_followup.py
-python3 tools/check_components.py
-python3 tools/check_notices.py
+python3 tools/check_followup.py --summary
 python3 tuv_audit.py extract examples/excerpt.txt
 python3 -m unittest discover -s tests
 ```
 
-With a local copy of a source image, use its actual path in place of `graphic.webp`.
+The first command recounts the anonymized page data. The second extracts candidate references from sample text. For photos, see the [OCR guide](docs/REPRODUCE.md#3-generate-candidates-from-your-own-files).
 
-```sh
-python3 tuv_audit.py identify graphic.webp
-python3 tuv_audit.py extract graphic.webp
-```
-
-- **identify** compares SHA-256 with the seven known graphics. A match returns earlier readings. A resized or re-encoded image can have a different hash.
-- **extract** runs local Tesseract for images or parses UTF-8 text. [Apple Vision and repeatable field OCR](docs/REPRODUCE.md) are optional. A result is a search lead.
-- **verify** checks the data relationships. Use `--images DIR` to check all seven original files when available. Without that flag, it reports zero image files verified.
-- **check_followup.py** recounts the de-identified image and page groups. **check_notices.py** checks the public notice ledger and can replay the warning searches for reviewers holding the preserved pages.
-- **check_components.py** checks the five document examples. With `--pdfs DIR` it also verifies local copies of the files.
-
-The public files omit the two priority listing URLs, source HTML and third-party image copies. [The data dictionary](docs/DATA.md) describes the release boundary. Public reference numbers and example URLs may identify businesses.
-
-## Before raising a concern
-
-Check the issuer, full prefix, scope, model variants, holder, brand, relevant date and any separate approval. An expired scan or an empty search is insufficient for a public accusation. [Method](docs/METHODS.md) · [Correction process](CONTRIBUTING.md) · [Report a suspected mark to the TÜV Trademark Association](https://tuev-markenverbund.de/en/missbrauch-melden).
-
-No automatic reporting, scraping or seller scoring is included. This repository does not grant rights to any third-party logo, scan or product photograph.
+[Data dictionary](docs/DATA.md) · [Methods](docs/METHODS.md) · [Reproduce the checks](docs/REPRODUCE.md) · [Corrections](CONTRIBUTING.md) · [Independence and rights](NOTICE.md)

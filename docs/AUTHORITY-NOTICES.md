@@ -1,6 +1,6 @@
 # Five falsified copies identified by regulators
 
-**National authorities describe the copies below as falsified.** The distinguishing fields matter. The same number may appear on a legitimate document for a genuine holder. None of these five is a new finding about a marketplace seller.
+**Spain’s and Romania’s medical authorities identified these five falsified copies.** A genuine document can carry the same number. None of the five altered versions was matched to a new marketplace listing in this study.
 
 On 27 December 2026 the specified number fragments did not appear in the public warning material checked for the corresponding issuer. **Whether TÜV already knew about these cases is unknown.** Selection deliberately focused on missing number matches. There is no estimate of warning-list coverage.
 
@@ -45,11 +45,11 @@ The [authority data](../data/authority-notices.csv) preserve the full reference,
 - For Rheinland, five tables were checked in [English](https://tuv.com/de-en/warning-list), [US English](https://tuv.com/us-en/warning-list), [German](https://tuv.com/de-de/warnliste), [legacy German](https://origin.tuv.com/germany/de/warnliste/) and the [Chinese interface](https://certification.tuv.com/cn-zh/jing-gao-lie-biao). Their rows overlap. The Chinese interface includes German text. The issuer expressly limits completeness.
 - For SÜD, 6,637 numbered lines of [German public-list text](https://www.tuvsud.com/de-de/dienstleistungen/produktpruefung-und-produktzertifizierung/zertifikatsdatenbank/tuev-sued-pruefzeichen/liste-gefaelschter-zertifikate) were searched. The digest covers the saved JSON of indexed text. A separate spot check of the [Austrian view](https://www.tuvsud.com/de-at/dienstleistungen/produktpruefung-und-produktzertifizierung/zertifikatsdatenbank/tuev-sued-pruefzeichen/liste-gefaelschter-zertifikate) gave the same results for N5, K2 and K3.
 - The script decodes HTML entities, uppercases text and retains A–Z and digits. It searches within each row or text line. Two known number fragments must be present in each view. Name, product and date comparisons were also reviewed manually. The script does not judge a document.
-- Entries without numbers, split text, image-only records, redirects, multilingual variants, older notices, private reports and later changes can all escape this check. A zero is a search result only.
+- Entries without numbers, split text, image-only records, redirects, multilingual variants, older notices and later changes can all escape this check. A zero is a search result only.
 
 ```sh
 python3 tools/check_notices.py
-# For reviewers with the restricted captures
+# Optional replay using identical source files
 python3 tools/check_notices.py --snapshots /path/to/snapshots
 ```
 

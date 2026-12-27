@@ -24,8 +24,8 @@ Read every number as a string, especially `0001` and leading-zero holder numbers
 | [references.csv](../data/references.csv) | Distinct document reference, 9 | Base, sheet if applicable, subject, verification, source IDs, qualifications |
 | [appearances.csv](../data/appearances.csv) | Case and depicted reference, 54 | Expansion of listings × regions by graphic |
 | [records.csv](../data/records.csv) | Issuer record or scope page, 11 | Models, holder, type, issue or displayed date, status, URL. Includes separate controls |
-| [sources.csv](../data/sources.csv) | Selected source, 22 | Source ID, role, URL, timestamp and hash of response or local note |
-| [S01.json](../data/S01.json) | Transcription | Interactive TÜV SÜD search result. Its digest covers this JSON, not an issuer response |
+| [sources.csv](../data/sources.csv) | Selected source, 20 | Source ID, role, URL, timestamp and hash of response or local note |
+| [S01.json](../data/S01.json) | Transcription | Interactive TÜV SÜD search result. Its digest covers this JSON transcription |
 | [examples.csv](../data/examples.csv) | Public comparison, 6 | EN, DE and image URLs, zero-based position and expected image hash |
 | [ocr_baseline.csv](../data/ocr_baseline.csv) | Selected field, 13 | Raw output of two fixed line recognizers. Empty means no text |
 
@@ -51,6 +51,6 @@ Image positions are pixels from the top left of an upright raster. The tight rec
 | tag | near_match, broad_family | Plausible punctuation variant, or missing exact variant |
 | tag | supported_elsewhere, corporate_context | Separate model support, or general company art |
 
-R01–R09 are Certipedia references. R06a and R06b are two scope pages of one base. S01 is separate from the historical SÜD references. W01–W03 are renderings of one warning list, not three confirmations. M01–M03 are manufacturer sources. V01–V05 are reporting, legal and explanatory sources.
+R01–R09 are Certipedia references. R06a and R06b are two pages of one record. S01 is a separate, later entry. A shared model string alone cannot establish that two holders are related. W01–W03 are different views of the same warning list. M01–M03 are manufacturer sources. V01, V04 and V05 link to guidance from the association and issuer.
 
-The private package also has S02, a transcription of four follow-up searches. No alternate holder is associated with a marketplace listing based only on a shared model string.
+[Back to the investigation](../README.md) · [Reproduce the checks](REPRODUCE.md)

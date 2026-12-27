@@ -3,7 +3,7 @@ import tempfile
 import unittest
 
 import tuv_audit
-from tools.check_followup import DATA, recount
+from tools.check_followup import DATA, recount, summary
 from tools.check_components import check as component_check
 
 
@@ -36,6 +36,20 @@ class FollowupTests(unittest.TestCase):
         self.assertEqual(a["full_text_pages_per_document"]["A1"], 42)
         self.assertEqual(a["same_base_conflict"], 71 + 29 + 13 - 7)
 
+    def test_summary(self):
+        output = summary(recount())
+        self.assertIn("194 selected pages across 4 profiles", output)
+        self.assertIn("3 scans with conflicting records on 106 distinct pages", output)
+        self.assertIn("113 appearances - 7 repeat appearances = 106 pages", output)
+        self.assertIn("80 pages link only", output)
+        self.assertIn("8 pages link none", output)
+
+    def test_summary_counts_extra_appearances_per_page(self):
+        # A page with three linked A images contributes two extra appearances.
+        counts = recount()
+        counts["pages_per_document"]["A2"] += 1
+        self.assertIn("114 appearances - 8 repeat appearances = 106 pages", summary(counts))
+
     def test_broken_rows(self):
         with tempfile.TemporaryDirectory() as d:
             folder = Path(d)
@@ -44,7 +58,7 @@ class FollowupTests(unittest.TestCase):
             p = folder / "followup-pages.csv"
             original = p.read_text()
             for extra in ("G1,A1,,29", "G1,A2,A2,1", "G1,,A1,1", "G1,A1 A1,,1",
-                          "G2,A2,,0", "G2,Z1,,3", "G3,B5,,-4", "G2,A3,A3,1,private"):
+                          "G2,A2,,0", "G2,Z1,,3", "G3,B5,,-4", "G2,A3,A3,1,extra"):
                 with self.subTest(extra=extra):
                     p.write_text(original + extra + "\n")
                     with self.assertRaises(ValueError):

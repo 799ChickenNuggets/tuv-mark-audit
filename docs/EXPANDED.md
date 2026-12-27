@@ -1,63 +1,68 @@
-# A heater on the scan, a spa in the register
+# Three certificate images that disagree with the register
 
-**Three images carry real TÜV Rheinland base numbers for other holders and products.** One appears to have been altered. The issuer has yet to authenticate any of the three. An image conflict tells us nothing on its own about the safety of a physical product or who made the document.
-
-This targeted follow-up took place on 27 December 2026. It is separate from the [30-listing artwork study](FINDINGS.md) and the [regulator-confirmed examples](AUTHORITY-NOTICES.md).
+The same letter prefix and eight digits appear in the scan and in [TÜV Rheinland’s Certipedia](https://www.certipedia.com/) for each of the three images below. In each case the holder and product differ. These are **unresolved discrepancies**. The public records alone cannot establish forgery, seller intent or product safety.
 
 ## What the images show
 
-A base here means the printed letters plus eight digits. The final four digits are kept as a separate field. They were not independently verified.
-
-| Image | Printed scope | Scope at the same base in [Certipedia](https://www.certipedia.com/) | Pages linking the image |
+| Image | Printed scope | Register entry | Pages |
 |---|---|---|---:|
 | A1 | Auxiliary electric heater for a solar storage tank | Whirlpool bath | 71 |
 | A2 | High-bay light | Electric cooler | 29 |
-| A3 | Floodlight | Self-ballasted LED lamps under a different holder and models | 13 |
+| A3 | Floodlight | Self-ballasted LED lamps under another holder and model range | 13 |
 
-**A1 is the strongest lead.** A second heater document uses a different, closely spaced registration and report number. Its product, three model families and date agree with its own register entry. Both images have the same date and the same nine size values. The first has unusually uniform white areas around variable text. This combination warrants a comparison with the issue files. Common forms, image compression and authorised amendments remain possible explanations for individual features. The second image itself has an unresolved company-name difference.
+### A1 · A heater and a hot tub
 
-The English and German versions of the spa record disagree on model codes. They agree on the holder, product class, order number and issue date. The essential conflict survives that discrepancy.
+A second heater scan helped put the first in context. The two scans have the same date, the same nine size values and very similar registration and test report numbers. The second scan’s product, three model families and date agree with its own register entry. Its company name still differs.
 
-A2 and A3 each cite low voltage in the heading and electromagnetic compatibility in the body. The cooler record is dated more than two years after A2's printed issue date and shows as no longer valid. The lamp record for A3 was valid when checked. A full history of amendments, model aliases, licensing and test reports is needed.
+The first scan has unusually uniform white areas around some text. That raises the possibility of editing. Standard forms, compression and authorized changes could explain individual features. Neither scan establishes how the other was made.
 
-**Nine further images have a weaker discrepancy.** Their digits led to records with different letter prefixes. Three of these images share a numeric core and have different suffixes. They remain separate from the three matches above. Four historical references to TÜV SÜD were reviewed separately and are excluded from all twelve.
+The English and German versions of the hot tub record disagree on model codes. They agree on the holder, product class, order number and issue date.
+
+### A2 and A3 · Two lighting documents
+
+Both headings cite low voltage. The body text refers to electromagnetic compatibility. The cooler record was issued more than two years after A2’s printed date and showed as no longer valid. The lamp record for A3 showed as valid on 27 December 2026.
+
+### What the search can miss
+
+Changing the final four digits of each of the three references from `0001` to `0002` led to the same respective page with identical file contents. Those results support a comparison of the prefix and eight digits only. A complete match would also require the exact document version and its permitted models and brands.
+
+[In another case](AUTHORITY-NOTICES.md#why-the-exact-version-matters), the full reference and eight digits alone produced different status results. Search behavior can vary by record.
 
 ## Why 113 appearances equal 106 pages
 
-For a comparison, see [four bed manuals that include power-adapter paperwork](COMPONENTS.md). Those files are outside these counts.
+Seven pages linked both lighting scans. Counting each page once gives **71 + 29 + 13 − 7 = 106**.
 
-Seven pages link both lighting scans. A page is counted once in each applicable row, then once in the union.
-
-| Mutually exclusive group | Distinct product URLs |
+| Exclusive group | Distinct product URLs |
 |---|---:|
-| A1 | 71 |
-| A2 without A3 | 22 |
-| A3 without A2 | 6 |
-| Both A2 and A3 | 7 |
-| Only different-prefix images | 80 |
-| None of the twelve | 8 |
+| Heater | 71 |
+| High-bay light without floodlight | 22 |
+| Floodlight without high-bay light | 6 |
+| Both lighting images | 7 |
+| Only images with a different letter prefix | 80 |
+| None of the twelve images | 8 |
 | **Total** | **194** |
 
-The 194 pages came from four Ecer profiles selected **after** suspicious images surfaced. Five further requests redirected to a profile and were excluded. Of the 194 distinct final product URLs, 186 linked at least one of the twelve images and 106 linked A1, A2 or A3. This selection cannot estimate marketplace prevalence. Page counts measure repeated publication, never independent incidents, products sold or people exposed.
+On 27 December 2026, four Ecer profiles were selected **after** discrepancies surfaced. Five further requests redirected to a profile and were excluded. Of the 194 distinct final product URLs, 186 linked at least one of the twelve images. A shared gallery can appear on dozens of pages. A link alone cannot establish that the seller claimed a particular model was certified or that anyone bought it.
 
-## What was checked
+The [original 30 listings](FINDINGS.md), [bed manuals](COMPONENTS.md) and [authority notices](AUTHORITY-NOTICES.md) are separate samples. None of these counts estimates how common the problem is across a marketplace.
 
-1. **Discovery.** Public search results, marketplace listings, supplier galleries and product PDFs were screened. The selected set uses image links found on Ecer. Copies on EveryChina and supplier sites corroborate the readings. The wider search has no defensible denominator.
-2. **Reading.** OCR proposed characters for visual checking. The printed reference and report number were also found in the OCR of 30 renderings across the twelve documents. Reposted copies are dependent evidence. Unknown digits and report numbers require separate treatment.
-3. **Linkage.** Exact image URLs were resolved from `data-original` or `src`. Each document counts once per final product URL. The twelve images have 375 page–image links. For 342, the complete reference also occurred in body text after retaining only letters A–Z and digits. Text on 29 heater pages had an extra letter. A shared gallery may include explicit scope limits. A link does not prove that visitors saw the image or that the trader claimed approval for that SKU.
-4. **Register.** The prefix, holder, product, date, model and status were compared. Searches changing the last four digits of A1–A3 from `0001` to `0002` reached the same respective page and returned identical bytes. That result applies to these searches only. See [a case where the exact lookup matters](AUTHORITY-NOTICES.md#why-the-exact-version-matters).
-5. **Public warnings.** No case match was located using 85 terms on each of five overlapping Rheinland tables and the indexed German SÜD list. Each source returned both of its positive control terms. Two lists from the same issuer can contain many of the same rows. The [Rheinland warning list](https://tuv.com/de-en/warning-list) is expressly incomplete. A missing match cannot establish novelty, lack of prior reports or approval.
-6. **Exclusions.** A clearer copy of a cable document supported a different reading from the nearby page text. Its product, manufacturer and date agreed with the issuer entry. It was excluded. An expired record or a shared number alone is insufficient.
+## How the comparison worked
+
+1. **Find the images.** Public search results, marketplace listings, supplier galleries and product PDFs led to the selected Ecer pages. Copies on EveryChina and supplier sites helped check the small print. Reposts of the same image count as one document.
+2. **Read the fields.** Optical character recognition (OCR) and visual checks covered 30 renderings of twelve documents. Both the printed reference and the test report number were recoverable in the OCR for all 30 renderings.
+3. **Check page links.** The image addresses came from `data-original` or `src`. Each document counts once per final product URL. Across the twelve images there were 375 page–image links. For 342, the complete printed reference also appeared in the page text after removing punctuation and spaces and normalizing case. On 29 heater pages the text contained an extra letter.
+4. **Keep partial matches separate.** Nine further images shared digits with records carrying different letter prefixes. Three of the nine shared a numeric core and had different suffixes. Four historical TÜV SÜD references were reviewed separately and are outside the twelve.
+5. **Check alternatives.** A clearer copy of a cable document supported a different reading from the nearby page text. Its product, manufacturer and date agreed with the issuer entry, so it was excluded.
+6. **Check public warnings.** A search of 85 terms in each of five overlapping Rheinland tables and the indexed German SÜD text produced no relevant match. Each source returned both known control terms. [Rheinland’s list](https://tuv.com/de-en/warning-list) is expressly incomplete. A missing entry cannot establish approval or novelty.
 
 ## Recount the pages
 
 ```sh
-python3 tools/check_followup.py
-python3 -m unittest discover -s tests
+python3 tools/check_followup.py --summary
 ```
 
-[Document groups](../data/followup-documents.csv) assign local labels A1–A3 and B1–B9. `K` groups encode shared digits. [Page groups](../data/followup-pages.csv) combine identical profile, image and repeated-text sets. Blank cells mean an empty set. The integer weight is the number of final URLs with that pattern. Profile labels G1–G4 apply only here.
+[Document groups](../data/followup-documents.csv) assign labels A1–A3 and B1–B9. A shared `K` code means the images have the same digits. [Page groups](../data/followup-pages.csv) combine identical profile, image and repeated-text sets. Each row’s weight is the number of final URLs with that pattern. Profile labels G1–G4 apply only here.
 
-**Release boundary.** The public data allow a recount. They cannot independently establish the OCR, original page linkage or document authenticity. Unresolved parties, images, identifiers, direct links and hashes for these twelve documents are withheld. A private evidence package preserves the inputs for the issuer. The [public authority examples](AUTHORITY-NOTICES.md) have separate sources.
+To avoid identifying businesses through unresolved claims, the tables omit the image files, URLs, registration numbers and hashes. Anyone can reproduce the counts. Independently checking the OCR, page links or authenticity would require the original material.
 
-The next useful evidence is an answer from the issuing body about the exact files, reports, revisions and permitted names. [Report suspected misuse privately](https://tuev-markenverbund.de/en/missbrauch-melden). Please avoid naming or contacting sellers based on this study.
+[Back to the investigation](../README.md) · [Check a certificate](CHECK.md) · [Data dictionary](DATA.md)

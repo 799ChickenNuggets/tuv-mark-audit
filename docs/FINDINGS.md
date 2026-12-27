@@ -27,7 +27,7 @@ Five charger listings carried I01. Three adapter listings carried I02, a larger 
 
 The two lower documents read [AN 50500807](https://www.certipedia.com/certificates/50500807?locale=en) and [AQ 50500815](https://www.certipedia.com/certificates/50500815?locale=en). The register covers YZ-series switch power supplies. The records have different regulatory bases. Neither identifies the marketed charger code explicitly. The small digits, especially on I01, require original-document confirmation.
 
-**Counterevidence matters.** A separate [AQ 50500899](https://www.certipedia.com/certificates/50500899?locale=en) entry describes a battery charger for the same certificate holder and order. The advertised device might be a private label, or a component could explain the image. Obtain the actual model mapping and clarify input versus output ratings. The review did not infer a defect from the power figures.
+**Counterevidence matters.** A separate [AQ 50500899](https://www.certipedia.com/certificates/50500899?locale=en) entry describes a battery charger for the same certificate holder and order. The device could be sold under another brand, or a component might explain the image. The model mapping and the difference between input and output ratings remain unresolved. The review did not infer a defect from the power figures.
 
 ## Lashing belts and an old certificate
 
@@ -35,7 +35,7 @@ Four pages showed `Z1A 14 11 89751 001`. I05 states that its validity ended on 2
 
 A [different TÜV SÜD entry](https://www.tuvsud.com/en-us/customer-hub/ps-cert/?q=Z1+089751+0014+Rev.+00) displayed Valid, the same holder and all five models printed on I05. The record was transcribed from the interactive search. It is not evidence that the earlier document was genuine, automatically renewed or linked to every brand. [Field note](../data/S01.json).
 
-One listing showed GS and TÜV SÜD graphics on the product photos. Its brand and three item codes did not match the later record literally. Searching the shared model stem returned eight hits, seven under other holders. One punctuation variant appeared under other holders. Searches for the two exact suffixed codes and the brand returned zero each. A model string can recur under multiple holders. The public search cannot exclude private labels or additional annexes.
+One listing showed GS and TÜV SÜD graphics on the product photos. Its brand and three item codes did not match the later record literally. Searching the shared model stem returned eight hits, seven under other holders. One punctuation variant appeared under other holders. Searches for the two exact suffixed codes and the brand returned zero each. A model string can recur under multiple holders. Brand variants and additional annexes could explain the difference.
 
 ## A ladder that would be easy to flag incorrectly
 
@@ -51,4 +51,6 @@ Some bicycle models in that row, EB2, EB8 and EB3, have a [separate register rec
 
 ## Where the evidence ends
 
-The sample cannot establish import into a particular country, physical safety, consumer exposure, deception or intent. Only the issuer or competent authority can resolve the outstanding scope questions. Preserve the context and original images, and use [the private reporting route](https://tuev-markenverbund.de/en/missbrauch-melden) if evidence warrants it.
+The sample cannot establish import into a particular country, physical safety, consumer exposure, deception or intent. The unresolved questions concern the models and brands covered by the original documents.
+
+[Back to the investigation](../README.md) · [Check a certificate](CHECK.md) · [Methods](METHODS.md)
