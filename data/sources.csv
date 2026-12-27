@@ -1,0 +1,23 @@
+source,kind,subject,url,utc,sha256
+R01,issuer register,AN 50500807,https://www.certipedia.com/certificates/50500807?locale=en,2026-12-27T05:10:51.720073Z,3da7f40d162bb04e52d001da10650e59178d70cbac89c04a71991923f05cfc5c
+R02,issuer register,AQ 50500815,https://www.certipedia.com/certificates/50500815?locale=en,2026-12-27T05:10:53.570429Z,0205b1999ff9541366985b2885920a3bc0c56ece12ddfb4798fa06f21dea4865
+R03,issuer register,AQ 50500899,https://www.certipedia.com/certificates/50500899?locale=en,2026-12-27T05:14:22.991855Z,29fae4a7caf8c9f6b6b031e2b6c3a71a3097ce769c4861b09441190dc251984c
+R04,issuer register,AM 50451462,https://www.certipedia.com/certificates/50451462?locale=en,2026-12-27T05:10:48.490254Z,45d98204f35df101b006c129efde9fcb4f019b145419d83303ad2a6bdbe61848
+R05,issuer register,AM 50451460,https://www.certipedia.com/certificates/50451460?locale=en,2026-12-27T05:10:52.832031Z,e8ce1bb0c2ab16dc4ab340593770722696a8175bd391772fa2420ed767996f9b
+R06a,issuer register,S 50541324,https://www.certipedia.com/certificates/50541324?locale=en&page_number=1,2026-12-27T05:07:21.024724Z,4ada3fb785589cbc0de8b6675102445576cee8fb036232545f96f6bf6b2d33cc
+R06b,issuer register,S 50541324,https://www.certipedia.com/certificates/50541324?locale=en&page_number=2,2026-12-27T05:07:22.816586Z,34e37a92b2283015f0609434fc82fe6e7ff92c3a41451f74706efbbfb796bd54
+R07,issuer register,S 50680779,https://www.certipedia.com/certificates/50680779?locale=en,2026-12-27T05:07:12.355043Z,16d3dcb64758e5266ae4f2f6b9d9a0e1203d3932bd7918e90c8e0f1209fa4d2a
+R08,issuer register,AE 50679241,https://www.certipedia.com/certificates/50679241?locale=en,2026-12-27T04:59:16.241489Z,7e66ce4e1aa09df1a69fb4d34d3238d88a01bc628994f716407435be5e952a0b
+R09,issuer register,AE 50654604,https://www.certipedia.com/certificates/50654604?locale=en,2026-12-27T05:01:09.081374Z,8f94fdf3dbcfcd7266f1418c039cd0a0bcfdd9f1cb91d56c14fa18d0965a0301
+W01,issuer warning,Warnliste · AE 50679241 0001 · EPAC,https://tuv.com/de-de/warnliste,2026-12-27T05:15:37.251554Z,ccfc4920cd98681acd65536e069bd5a40d2308d6707c7f9ecc0edd599b1ed43b
+W02,issuer warning,Warnliste · EPAC · alternate issuer page,https://origin.tuv.com/germany/de/warnliste/,2026-12-27T04:59:16.525592Z,c7fdde22b44b5061b9eda26e55dd214612916b8fa9761ebec7ff64698aa8b133
+W03,issuer warning,Warning list · EPAC,https://tuv.com/us-en/warning-list,2026-12-27T04:59:16.281654Z,9212a15fd99a1c67a6c23c9da777c9f7580d167f7dd55681b5424b7238a1f5b4
+M01,manufacturer,Zhejiang Youmay · certificate library,https://www.youmaychina.com/cert,2026-12-27T05:23:30.677737Z,1a2a8594a14c8cda7c964918dd1c8ad3248155039b020969f9607730b0000fb4
+M02,manufacturer,Youmay · AC03A document,https://img1.jihui88.com/upload/l/l2/liwang/picture/2026/03/18/b3df01d6-a857-4af4-9515-278ede3adcf8.jpg,2026-12-27T05:24:05.068527Z,2358cd24f56ae9d6271e41e4524bc6864c7cc1cf5c2a3ceb2ba968be1a096638
+M03,manufacturer,Youmay · AC03G document,https://img1.jihui88.com/upload/l/l2/liwang/picture/2026/03/18/72044e68-2417-4841-9a2e-c9cabbdf8d7a.jpg,2026-12-27T05:24:03.709712Z,8f5781beff9adb4cbb8a1cd4a5ba413af0ffc92735f3c63b51f1de3fda5c7673
+V01,contact,TÜV Markenverbund · Report misuse,https://tuev-markenverbund.de/en/missbrauch-melden,2026-12-27T05:11:02.161366Z,554f06eb51bee101329f960ef6b9ab997bd494a1f2d86ccea67e4fae41ab3f59
+V02,contact,LAGetSi Berlin · Produktsicherheit,https://www.berlin.de/lagetsi/technik/geraete/produktsicherheit/,2026-12-27T05:11:02.454011Z,e23b09f0a2dc42764293911c20b09cb11521fc00bf4fae68643d38367bd96e0a
+V03,law,§ 24 ProdSG · Pflichten des Herstellers und des Einführers,https://www.gesetze-im-internet.de/prodsg_2021/__24.html,2026-12-27T05:11:02.781165Z,c5b3979c9bc09b6c505e548497b5cc17fb6fb05550601fa55b321c5df72965ec
+V04,issuer guidance,Certipedia · IDs and certificates,https://tuv.com/gb-en/consumer-products-retail/product-categories/certipedia-information-page,2026-12-27T05:08:03.532857Z,35e03d699a7e6a99d65c039c59cf79d8bbe65c0e8139a10235a355bb9901c654
+V05,association guidance,TÜV Markenverbund · mark FAQ,https://tuev-markenverbund.de/en/faq-markenverwendung,2026-12-27T05:08:00.720148Z,cc16d55f106e3ce2c6680174d6297d91a516f10d9ebae3acd76f8a3c0381784c
+S01,issuer UI · transcription only,Z1 089751 0014 Rev. 00,https://www.tuvsud.com/en-us/customer-hub/ps-cert/?q=Z1+089751+0014+Rev.+00,2026-12-27T05:16:42Z,23dfbccde9d73b9fb626785304ff53562037103e00482a05f93a16358534bdc9

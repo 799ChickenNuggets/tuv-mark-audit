@@ -1,0 +1,7 @@
+# Optional reference environment for tools/replay.py. No OCR models are redistributed.
+numpy==2.5.5
+opencv-python==5.1.0.95
+tesserocr==2.13.0
+rapidocr-onnxruntime==1.4.4
+onnxruntime==1.32.0
+Pillow==13.0.0

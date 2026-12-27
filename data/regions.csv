@@ -1,0 +1,14 @@
+graphic,ref,position,reading,x,y,w,h,context_x,context_y,context_w,context_h
+I01,T01,bottom left,assisted,178,713,61,11,102,682,154,73
+I01,T02,bottom centre,assisted,403,725,60,11,350,680,138,84
+I02,T01,bottom left,assisted,240,960,79,13,157,903,192,103
+I02,T02,bottom centre,clear,541,976,80,13,457,917,169,100
+I03,T03,top left,assisted,104,79,57,12,46,41,134,74
+I03,T04,top centre,assisted,456,80,58,12,382,42,146,69
+I04,T05,top right,clear,753,72,93,10,733,47,181,64
+I04,T06,bottom left,clear,75,546,104,13,48,519,221,64
+I04,T07,bottom centre,clear,419,543,96,11,397,518,173,54
+I04,T08,bottom right,clear,755,543,97,11,725,510,211,66
+I05,T05,upper left,clear,111,101,119,19,66,65,338,96
+I06,T09,front centre,assisted,387,142,51,9,382,108,162,70
+I07,T09,front centre,assisted,387,138,51,9,382,99,162,70

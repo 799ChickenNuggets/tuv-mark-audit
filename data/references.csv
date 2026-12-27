@@ -1,0 +1,10 @@
+ref,issuer,base,sheet,subject,source_ids,verification,notes
+T01,TÜV Rheinland,AN 50500807,0001,switch power supply,R01,registered_base,LVD conformity document. Small type. Registry plus visual comparison across sizes.
+T02,TÜV Rheinland,AQ 50500815,0001,switch power supply,R02,registered_base,UK electrical equipment rules. Larger image provides clearer digits.
+T03,TÜV Rheinland,AM 50451462,0001,flat woven webbing sling,R04,registered_base,Low-resolution reading. Product and holder match the issuer record. Confirm from original.
+T04,TÜV Rheinland,AM 50451460,0001,roundsling,R05,registered_base,Low-resolution reading. Product and holder match the issuer record. Confirm from original.
+T05,TÜV SÜD,Z1A 14 11 89751 001,,lashing belts,,image_only,Valid until 2019-11-23 as printed on I05. S01 is separate.
+T06,TÜV SÜD,Z1A 14 11 89751 002,,flat lifting sling,,image_only,"Bottom left. Historical document, no independent validation."
+T07,TÜV SÜD,M8A 14 11 89751 003,,flat lifting sling,,image_only,"Bottom centre. Attestation of conformity, no independent validation."
+T08,TÜV SÜD,Z1A 14 11 89751 004,,round sling,,image_only,"Bottom right. Historical document, no independent validation."
+T09,TÜV Rheinland,S 50541324,0001,ladder,R06a R06b,registered_base,Front document. Larger manufacturer image M02 and both register pages corroborate the reading.
