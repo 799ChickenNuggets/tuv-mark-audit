@@ -1,0 +1,13 @@
+document,profile,number_group,prefix_match
+A1,G1,K01,same
+A2,G2,K02,same
+A3,G2,K03,same
+B1,G2,K04,different
+B2,G2,K05,different
+B3,G2,K06,different
+B4,G2,K07,different
+B5,G3,K08,different
+B6,G3,K08,different
+B7,G3,K08,different
+B8,G4,K09,different
+B9,G4,K10,different

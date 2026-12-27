@@ -1,0 +1,7 @@
+view,issuer,language,format,units,url,captured_utc,sha256
+RH-EN,Rheinland,DE English,embedded_rows,209,https://tuv.com/de-en/warning-list,2026-12-27T06:29:40.021835+00:00,3e22a31df7e24bb375316d9b9ddc74174fe721b5aea0f5938a9bae5e559a2fd6
+RH-US,Rheinland,US English,embedded_rows,209,https://tuv.com/us-en/warning-list,2026-12-27T04:59:16.281654+00:00,9212a15fd99a1c67a6c23c9da777c9f7580d167f7dd55681b5424b7238a1f5b4
+RH-DE,Rheinland,DE German,embedded_rows,208,https://tuv.com/de-de/warnliste,2026-12-27T05:15:37.251554+00:00,ccfc4920cd98681acd65536e069bd5a40d2308d6707c7f9ecc0edd599b1ed43b
+RH-LEGACY,Rheinland,DE German legacy,html_table,222,https://origin.tuv.com/germany/de/warnliste/,2026-12-27T04:59:16.525592+00:00,c7fdde22b44b5061b9eda26e55dd214612916b8fa9761ebec7ff64698aa8b133
+RH-CN,Rheinland,CN Chinese interface,embedded_rows,208,https://certification.tuv.com/cn-zh/jing-gao-lie-biao,2026-12-27T07:38:20.632469+00:00,f3c4875b4d2cac895830bad86f1a52454048765ee732e284ba4a797fd89b3439
+SUD-DE,SUD,DE German,indexed_lines,6637,https://www.tuvsud.com/de-de/dienstleistungen/produktpruefung-und-produktzertifizierung/zertifikatsdatenbank/tuev-sued-pruefzeichen/liste-gefaelschter-zertifikate,2026-12-27,b450a2511b246512e99794435b3ccbe3096f7cfd856d907af235110da1ed9399

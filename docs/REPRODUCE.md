@@ -1,5 +1,9 @@
 # Reproducing the checks
 
+For the [expanded sample](EXPANDED.md), run `python3 tools/check_followup.py` from the repository root. For the [authority notices](AUTHORITY-NOTICES.md), run `python3 tools/check_notices.py`. These datasets are separate from the original sample below.
+
+The extractor also recognises selected historical N8, N8A and E8A forms, HD and DD references with eight digits or a seven-digit hyphenated number, and selected G and V references with a revision. The letter prefix and revision remain part of the match. A recognized pattern is only a candidate. The original lookup table has no records added from the confidential follow-up.
+
 ## 1. Check the public release
 
 Run from the repository root with Python 3.10+.

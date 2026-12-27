@@ -1,6 +1,19 @@
 # Data dictionary
 
-Read every number as a string, especially `0001` and leading-zero holder numbers. CSV is UTF-8 with a header. Times use UTC. Listings use short case IDs for joins. No entry is a finding of fraud.
+Read every number as a string, especially `0001` and leading-zero holder numbers. CSV is UTF-8 with a header. Times use UTC. Identifiers are local to the individual study. No entry establishes a seller's intent.
+
+## Follow-up and public verification examples
+
+| File | One row per | Join or purpose |
+|---|---|---|
+| [followup-documents.csv](../data/followup-documents.csv) | Reviewed image, 12 | Local document, profile and shared-number codes. The prefix comparison is against the returned record. |
+| [followup-pages.csv](../data/followup-pages.csv) | Distinct pattern, 10 | Profile, space-separated image codes, subset also present in body text and weight in product pages. Use a union when counting overlaps. |
+| [authority-notices.csv](../data/authority-notices.csv) | Selected public notice, 8 | Five authority findings and three separate checks. The probe preserves leading zeroes. The URL points to the notice. |
+| [warning-views.csv](../data/warning-views.csv) | Selected view, 6 | Issuer, language, capture information and units in rows or text lines. The rows overlap. SÜD has a capture day only. |
+
+[Follow-up method](EXPANDED.md) · [Notice selection and source limits](AUTHORITY-NOTICES.md)
+
+## Original artwork study
 
 | File | One row per | Join or purpose |
 |---|---|---|

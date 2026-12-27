@@ -19,13 +19,14 @@ DATA = Path(__file__).resolve().parent / "data"
 # No fuzzy substitution. In particular S≠5, I≠1, O≠0 and AE≠AK.
 SEP = r"[ \t-]*"
 RH = re.compile(
-    r"(?<!\w)(AN|AQ|AM|AE|AK|BP|S|R)" + SEP +
+    r"(?<!\w)(AN|AQ|AM|AE|AK|BP|HD|DD|S|R)" + SEP +
     r"([0-9]{8})(?:" + SEP + r"([0-9]{4}))?(?!\w)(?![ \t-]+[0-9]{4,}\b)"
 )
-OLD = re.compile(r"(?<!\w)(Z1A|M8A)" + SEP + r"([0-9]{2})" + SEP +
+RH_DASH = re.compile(r"(?<!\w)(HD|DD)" + SEP + r"([0-9]{7}-[0-9]+)(?![\w-])")
+OLD = re.compile(r"(?<!\w)(Z1A|M8A|N8A?|E8A)" + SEP + r"([0-9]{2})" + SEP +
                  r"([0-9]{2})" + SEP + r"([0-9]{5})" + SEP + r"([0-9]{3})(?!\w)")
-NEW = re.compile(r"(?<!\w)(Z1A?|M8A?)" + SEP + r"([0-9]{6})" + SEP +
-                 r"([0-9]{4})[ \t]+REV\.?[ \t]*([0-9]{2})(?!\w)")
+NEW = re.compile(r"(?<!\w)(Z1A?|M8A?|G1|G2M?|G3M|V1)[ \t.-]*([0-9]{6})[ \t.-]*"
+                 r"([0-9]{4})[ \t.]+REV\.?[ \t]*([0-9]{2})(?!\w)")
 MARK = re.compile(r"(?<!\w)(?:CERTIPEDIA(?:[ \t]+ID)?|TEST[ \t]*MARK[ \t]+ID|"
                   r"PRÜFZEICHEN[ \t-]*ID|TÜV[ \t]+RHEINLAND[ \t]+ID|TUV[ \t]+RHEINLAND[ \t]+ID)"
                   r"[ \t:#-]*([0-9]{10})(?!\w)")
@@ -47,7 +48,8 @@ def extract(text):
     for line_no, raw in enumerate(text.splitlines(), 1):
         line = unicodedata.normalize("NFKC", raw).upper()
         found = []
-        for pattern, kind in ((RH, "rheinland_candidate"), (OLD, "sud_historical_candidate"),
+        for pattern, kind in ((RH, "rheinland_candidate"), (RH_DASH, "rheinland_candidate"),
+                              (OLD, "sud_historical_candidate"),
                               (NEW, "sud_revision_candidate"), (MARK, "mark_id_candidate")):
             for m in pattern.finditer(line):
                 g = m.groups()
