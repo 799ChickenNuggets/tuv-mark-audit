@@ -1,0 +1,104 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  ffb95bda134a02a1b897a0d475d5d5458e678ec8b49223c0cc207cc260bf9719
+
+Page title
+KOLDBLUE NARO Deli Display Refrigerator with R290 Cooling
+
+Selected text in the captured page
+KOLDBLUE NARO Deli Display Refrigerator with R290 Plug-In Cooling, 2500 mm
+Key attributes
+Other recommendations for your business
+1500 mm Refrigerated Deli Display Case with Lift-Up Glass and Under-Storage
+Curved Glass Meat Display Refrigerator 2000 mm with Fan Cooling and Automatic Defrost
+I7 THEA Fresh Meat Serve-Over Display Fridge 0 to +6°C, 2500 mm
+1500 mm Deli Display Fridge with Rear Storage and Fan Cooling, 0 to +6°C
+I7 THEA Deli Display Fridge with Sliding Glass and 90-Degree Corner Design
+Fan-Cooled Deli Display Fridge with -2 to +8°C Range and Custom Lengths
+Serve Over Deli Display Fridge with Rear Storage, LED Lighting, 1935 mm
+Fan-Cooled Deli Display Fridge 2000 mm, 175 L, 0 to +6°C
+PHEA 375R Meat Display Counter Chiller with SS 304 Interior, 0 to +6°C
+I7 THEA 250 Serve-Over Display Cooler with Digital Temperature Controller
+Parameter Product Information
+Product Curved lift-up front glass deli display refrigerator with built-in rear stock compartment
+Brand KOLDBLUE
+Model number NARO
+Detailed-description model reference NARO 250C; verify the exact model and configuration on the purchase order
+Thermostat Dixell digital thermostat
+Compressor configuration Self-contained plug-in
+Refrigerant R290
+Temperature class 3M0, 3M1, 3M2
+Glass type Curved lift-up front glass
+End panel Panoramic end panel
+Additional structure described Rear storage cabinet and second inner glass shelf
+Interior material in attributes Panoramic end panel
+Interior material in detailed description 201 stainless steel; confirm the material specification for the ordered configuration
+Lighting described Inner top LED lights
+Dimensions stated in detailed description Length 2,500 mm with end panel; depth 1,060 mm; height 1,200 mm
+Other dimensions stated Bottom shelf depth 740 mm
+Loading capacity stated 160 kg/m²
+Place of origin China
+Minimum order quantity 5 units
+Supply ability 100 units per month
+Indicative delivery time 25 days; confirm the schedule, order basis, and shipping terms in the contract
+Packaging stated Wooden crate
+Price By negotiation
+Payment terms listed L/C, D/P, T/T, Western Union, ; agree the applicable method in the sales contract
+Product certifications listed in attributes CE, CB, SABER, GEMS; request documentation applicable to the exact model and destination market
+Custom option described Custom color
+Timeframe Consolidated product categories and HS codes Target region / major markets Consolidated shipment profile
+2026 Q3 Display chiller showcases; HS 84185000 Pakistan Project-scale shipment comprising multiple display chillers, with an aggregate declared net weight of approximately 8.2 metric tonnes.
+2026 Q3 Refrigerated display cabinets and spare parts; HS 8418500090, 8418999000 Ecuador Consolidated showcase shipment exceeding 5 metric tonnes, accompanied by a smaller spare-parts component including condenser- and valve-related items.
+Supplier's popular products
+Trade Alert - Delivery new products to you
+5000000-6000000
+Model Number
+Model number
+Detailed-description model reference
+NARO 250C; verify the exact model and configuration on the purchase order
+Loading capacity stated
+160 kg/m²
+Product certifications listed in attributes
+CE, CB, SABER, GEMS; request documentation applicable to the exact model and destination market
+LED illumination, a second inner glass shelf, and a panoramic end panel are described configuration features; verify inclusion for the selected model.
+The description presents the unit for chilled deli, meat, and prepared-food retail display. Select the operating temperature class according to the intended product and applicable food-safety requirements.
+Certifications and Compliance
+The certificates listed below are reproduced with their stated names, issuing bodies, standards, dates, and scopes. Product-level applicability depends on the exact certificate schedule, model, configuration, destination market, and current validity; buyers should match these details to the offered unit and obtain the relevant documentation before purchase.
+Scope clarification: the supplied certificate records cover refrigerated cabinets, upright refrigerators, counter refrigerators, and the manufacture and sales of refrigeration equipment and related listed products. The ISO 9001 record is a quality-management-system certificate, not a product conformity certificate. These records should not be interpreted as confirming that every NARO configuration or every certification listed in the product attributes is covered.
+CE-EMC — Certificate N8 08 12 68837 001
+Issuer: TÜV SÜD Product Service GmbH
+Standard: EN 60335-2/A2:2006
+CE-EMC — Certificate AE 50204847 0001
+Issuer: TÜV Rheinland LGA Products GmbH
+Standard: EC Council Directive 2004/108/EC
+CE-EMC — Certificate AE 50204847 0002
+CE-EMC — Certificate AE 50204847 0003
+ISO 9001 — Certificate AMT-CN-171165
+Standard: ISO 9001:2008
+Project-scale shipment comprising multiple display chillers, with an aggregate declared net weight of approximately 8.2 metric tonnes.
+Consolidated showcase shipment exceeding 5 metric tonnes, accompanied by a smaller spare-parts component including condenser- and valve-related items.
+Recurring activity across Asia and Latin America, combining standard commercial refrigeration units with model-specific configurations.
+Match the supplier’s legal entity name, manufacturing address, contract party, invoice entity, and customs declaration details across transaction documents.
+Request recent bills of lading, commercial invoices, packing lists, and model-specific photographs for the intended cabinet configuration.
+Confirm destination-country shipping experience and applicable import, electrical-safety, energy-efficiency, refrigerant, and environmental requirements.
+Obtain written confirmation of model, dimensions, refrigerant, voltage, frequency, temperature class, compressor configuration, glass arrangement, warranty, spare-parts support, and after-sales arrangements.
+What is the minimum order quantity, and can a mixed-model order be arranged?
+The listed minimum order quantity is 5 units. Mixed-model quantities, color variants, and configuration combinations should be agreed in writing, with each model and quantity itemized in the quotation and purchase order.
+Can the supplier provide inspection records, test reports, or material certificates?
+Agree the required inspection and document package before production, such as a pre-shipment inspection report, functional test record, electrical-safety documentation, refrigerant and model identification, and applicable material certificates or third-party reports. Confirm document scope, issuing party, model references, and acceptance criteria before order release.
+How should the stated 25-day delivery time be interpreted?
+What after-sales and technical support arrangements should bulk buyers document?
+Approve the precise model, drawings, bill of materials, dimensions, interior material, glass configuration, accessories, and color before production.
+Verify certificate scope and model applicability, and independently validate supplier and transaction documentation before payment and shipment release.
+PRIMA 1DF Upright Glass Door Freezer with 400 L Capacity and Dixell Control
+3.75 m Remote Multideck Display Fridge with 6 Heated Glass Doors
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+efea2d1ce5471c1f  22127060_s-w800xh800.jpg
+59e62ad8d75b166a  22127247_s-w800xh800.jpg
+15a362adcf291cd4  22127377_s-w800xh800.jpg
+e6e9d9dd48a18c17  22127487_s-w800xh800.jpg

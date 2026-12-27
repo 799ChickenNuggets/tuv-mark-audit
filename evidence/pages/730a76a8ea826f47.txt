@@ -1,0 +1,30 @@
+Public page extract
+Source host  www.hepsa.mx
+Source SHA-256  730a76a8ea826f47956d9633b28954da77631b9492ef9f8ab4f1cd445d6fde56
+
+Page title
+ME-2030 ESLINGA PLANA OJO A OJO POLIÉSTER AMARILLO 3T 4M FS7:1 WESTON
+
+Selected text in the captured page
+Product Pdf
+Preguntas
+ME-2030
+ESLINGA
+3 TONELADAS
+Certificado de calidad :
+Basado en 0 opiniones.
+2.15kg
+Cumple con normas internacionales de seguridad: JB/T8521.1-2007, EN1492-1:2000+A1:2008
+Capacidad: 3 toneladas
+EP214 ESLINGA DE POLIÉSTER PLANA TIPO OJO-OJO REFORZADA 1"X4M 2 CAPAS URREA
+EP214 ESLINGA DE POLIÉSTER PLANA TIPO OJO-OJO REFORZADA 1"X4M 2 CAPAS URREAAlta resistencia a la tensión100% Poliéster que permite mayor durabilidadAp..
+EP215 ESLINGA DE POLIÉSTER PLANA TIPO OJO-OJO REFORZADA 1"X5M 2 CAPAS URREA
+EP215 ESLINGA DE POLIÉSTER PLANA TIPO OJO-OJO REFORZADA 1"X5M 2 CAPAS URREAAlta resistencia a la tensión100% Poliéster que permite mayor durabilidadAp..
+EP232 ESLINGA DE POLIÉSTER PLANA TIPO OJO-OJO REFORZADA 3"X2M 2 CAPAS URREA
+EP232 ESLINGA DE POLIÉSTER PLANA TIPO OJO-OJO REFORZADA 3"X2M 2 CAPAS URREAFabricados en poliéster de alta tenacidad con recubrimiento UVResistentes a..
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+26e7116233d453ee  1c9c76cc68d9bc7897bad8bf0c13042e-CTeslingaPlanaOjoAOjo-1.pdf
+fc52a6a61c50b157  391aeb0b4512f07e070542833ebf90ab-FTEslingaPlanaOjoAoJO 1.pdf

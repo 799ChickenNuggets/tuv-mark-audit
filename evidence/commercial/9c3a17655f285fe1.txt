@@ -1,0 +1,145 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  9c3a17655f285fe11497e76a21367a35e55b4b0ac5e8291112bc138fd24c94f1
+
+Page title
+IP65 Flush Mount Distribution Board | NBSe TSM
+
+Selected text in the captured page
+IP65 Flush Mount Distribution Board with Flame Retardant ABS Panel, 2 to 45 Ways
+Key attributes
+Other recommendations for your business
+IP65 Surface-Mount Distribution Board with Fire-Resistant ABS and PC Lid
+IP65 Surface-Mount Weatherproof Distribution Board, 4–36 Way Modular ABS Enclosure
+IP65 Flush Mount Weatherproof Distribution Board 63A Fire-Resistant ABS Enclosure
+IP65 Surface Mount Distribution Board with Fire-Resistant ABS Enclosure, 4 to 36 Ways
+IP65 Weatherproof Distribution Board, Surface Mount, 90 × 140 × 60 mm ABS
+NBSe TSM IP65 Outdoor Distribution Board, Two-Way Single-Phase ABS Enclosure
+NBSe TSM-S Weatherproof Distribution Board 4 to 36 Ways, Surface Mount
+20-Way Weatherproof Distribution Board, IP65 ABS Enclosure, 450 × 230 × 80 mm
+IP65 Surface Mount Distribution Board with Fire-Resistant ABS Body and PC Lid
+Metal Distribution Board, Flush Type
+Product Specifications
+Product type Distribution box
+Model TSM
+Brand NBSe
+Enclosure protection rating IP65 (as stated in supplied product attributes)
+Body material Fire-resistant ABS with polycarbonate lid; steel-and-plastic construction described
+Color Gray or white
+Listed external size 90 L × 140 W × 60 H mm
+Origin Zhejiang, China
+Certification attribute CE listed in supplied product attributes; certificate scope should be checked against the specific model and configuration
+Minimum order quantity 100 pieces
+Indicative lead time 10–15 days, subject to order confirmation and configuration
+Supply capacity 20,000 pieces per month
+Packaging Export carton
+Price Negotiable
+Payment terms L/C, T/T, Western Union
+Available ways 2, 4, 6, 8, 10, 12, 15, 18, 24, 36, and 45 ways, as shown in the dimensional reference tables
+Function and Construction
+Dimensional Reference
+Metal Base Dimensions
+Way count Length (mm) Width (mm) Height (mm)
+2 99 140 60
+4 107 190 85
+6 143 190 85
+8 179 190 85
+Plastic Base Dimensions
+2 90 140 60
+4 112 200 66
+6 150 200 66
+8 184 200 66
+Cover Surface Dimensions
+Way count Length (mm) Width (mm) Height (mm) B (mm)
+2 95 150 27 75
+4 136 222 27 86
+6 172 222 27 122
+8 208 222 27 158
+12 280 222 27 230
+15 334 222 27 283
+18 398 252 27 338
+24 300 345 27 232
+36 341 503 27 265
+45 365 505 27 285
+Product Detail Images
+Manufacturer Profile
+Certificates and Scope
+RCCB CB testing report
+BN60 10 kA CB testing report
+ISO 9001:2015
+RCCB NBSL1-100 CE
+MCB NBSB1-63 CE
+RCCB BF62 CE
+Export and Fulfillment Experience
+Consolidated Shipment Overview
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+2026-06-04 MCB production components and mechanical parts (85389019, 73209090, 73181510, 73182310, 73182400, 39269099); corrugated packaging (48191000) Vietnam Approximately 227,000 component pieces and 892 packaging pieces
+Bulk Buyer Due-Diligence Checks
+Bulk Procurement FAQ
+Procurement Team Checklist
+Supplier's popular products
+Trade Alert - Delivery new products to you
+1000000-1200000
+Model Number
+10-15days
+IP65
+IP65 listed in the supplied product attributes
+Supply capacity
+Model
+IP65 (as stated in supplied product attributes)
+90 L × 140 W × 60 H mm
+Certification attribute
+CE listed in supplied product attributes; certificate scope should be checked against the specific model and configuration
+Supports overcurrent and overvoltage protection when fitted with compatible protective devices.
+The listed 90 × 140 × 60 mm external size corresponds to the 2-way plastic base reference. Confirm the selected model’s complete assembled dimensions and mounting cut-out before installation.
+Certificate records are shown with their stated product or management-system scope. They should not be interpreted as blanket approval of every model or configuration in this listing. Buyers should verify certificate validity, issuing-body records, model coverage, and applicable market requirements for the specific order.
+Certificate
+HU-001389-M1
+TÜV Rheinland InterCert Kft.
+IEC 60898-1:2002 (Ed. 1) + A1 + A2, EU Group Differences
+2016-01-25
+1317GQ10005R1M
+2017-12-01
+Design, development, production, and service of miniature circuit breakers, earth-leakage circuit breakers, and molded-case circuit breaker products within the qualification certificate scope
+AN 50285263 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+2015-04-16
+AN 50293384 0001
+2015-04-01
+AN 50282314 0001
+2015-05-15
+2026-05-05 to 2026-05-06
+2026-06-04
+2026-06-23
+2026-07-08
+Confirm the exact model, way count, base material, cover configuration, and approved drawings.
+Define sample approval or first-article inspection criteria before authorizing bulk production.
+The product description states that finished products are inspected by a quality-control department before shipment. Agree the inspection plan and required records in advance, such as dimensional inspection results, visual checks, material documentation, or a third-party inspection report. A material test certificate or test report should be requested only where applicable to the specified materials or finished product.
+What technical information is needed before installation?
+What after-sales and technical support should be agreed?
+Approve model number, way count, materials, color, dimensions, and technical drawings.
+Confirm certificate model coverage, validity, standards, and destination-market applicability.
+Specifications, performance information, certifications, and export records are synthesized from manufacturer documentation, third-party databases, and customs data. This content is for reference only and does not guarantee absolute accuracy or timeliness. Buyers should independently verify product and supplier details before placing orders or transferring payments. ECER and its affiliates do not endorse, certify, or guarantee any supplier, product, or supplier conduct, and assume no liability for the accuracy of supplier-provided information.
+ABN103C 3-Pole Magnetic Molded Case Circuit Breaker 15–100 A IEC 60947-2
+BM60 20A Type C Miniature Circuit Breaker, DIN Rail Mount, 50/60 Hz
+NBSe N30-32 1P+N Miniature Circuit Breaker 32A 230V Type C
+NBSB1-63 1P 40A Miniature Circuit Breaker, 6kA AC 50/60Hz Overload Protection
+BF62 Residual Current Circuit Breaker 2P 4P 6 to 63 A for Electrical Protection
+NBSM30-125 Industrial Miniature Circuit Breaker 100A 230/400V AC 6kA DIN Rail
+NBSe ABN203C Three Pole MCCB, 100–250 A, 750 V Insulation Rating
+GV2-ME32C Motor Protection Circuit Breaker 24–32 A Thermal Magnetic Trip
+BN60 Miniature Circuit Breaker 1–63 A, 10 kA, DIN Rail Mounted
+BF62 Residual Current Circuit Breaker 6–63 A, 6 kA RCCB for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 2P or 4P, 240/415 V
+BN60 DC Miniature Circuit Breaker, 1000V, 35 mm DIN Rail, 1–4 Pole
+DZ47-63 Low Voltage Micro Circuit Breaker 1–63A, 230/400V, 35mm DIN Rail
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+856d8acc6d380c60  24593756_s-w800xh800.jpg
+22eca76bf9426c60  24594248_s-w800xh800.jpg
+652afa0c7bff1cb9  24594455_s-w800xh800.jpg

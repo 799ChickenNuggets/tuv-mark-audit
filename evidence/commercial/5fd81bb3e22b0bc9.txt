@@ -1,0 +1,38 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  5fd81bb3e22b0bc9fdb66349454cf519fee28823a6dc608d8da8c628997e7076
+
+Page title
+Ungültiges Zertifikat
+
+Selected text in the captured page
+Kontakt
+Zertifikatsnr. AE 50486725
+Zertifikatsinhaber
+Ningbo Bosheng Electric Co., Ltd.
+Yunhuan Industrial Zone
+Simen Town
+Yuyao City
+315400 Zhejiang
+China
+Zertifikatsnummer
+AE 50486725
+Zertifiziertes Produkt
+Kühlbox (Electric Cooler)
+Produktspezifikation:
+BS-1016 BS-1022 BS-1016A BS-1022A BS1029
+BS-208A XG-208A BS-208B XG-208B BS-215
+XG-215 BS-230 XG-230 BS-232 XG-232
+BS-1025 BS-1030 BS-1007 BS-1007C BS-1030C
+BS-1025C BS-1030A BS-1025A
+Prüfgrundlage(n)
+EN 55014-1:2017
+EN 55014-2:2015
+EN IEC 61000-3-2:2019
+EN 61000-3-3:2013+A1
+EN 50498:2010
+Diese Standards geben den Status zum Zeitpunkt der Erstellung des Zertifikates wieder.
+Für mehr Standards und/oder Änderungen vergleichen Sie bitte die letzte Seite des Zertifikats.
+Ausstellungsdatum
+2020-11-18
+Dieses Zertifikat ist nicht mehr gültig.

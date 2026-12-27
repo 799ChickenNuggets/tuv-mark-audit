@@ -1,0 +1,126 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  cb63b6ac11c30df536f70ca052d00651494624caf715c77da2f901a1e661ba3e
+
+Page title
+300 L Pressurized Flat Plate Solar Water Heater
+
+Selected text in the captured page
+300 L Pressurized Flat Plate Solar Water Heater with 304 and 316 Stainless Steel Tanks
+Key attributes
+Other recommendations for your business
+Centralized Pressurized Flat Plate Solar Water Heater 3000L and 5000L Systems
+300 L Pressurized Flat Plate Solar Water Heater with Blue Titanium Collector
+200L Blue Titanium Flat Plate Solar Water Heater with 2 kW Electric Booster
+100L and 150L Flat Plate Solar Water Heater with Blue-Coated Collector
+300L Pressurized Flat Plate Solar Water Heater with 6 Bar Tank Pressure
+250 L Pressurized Flat Plate Solar Water Heater with 2 kW Electric Booster
+150L 200L Pressurized Flat Plate Solar Water Heater with Blue Titanium Collector
+Integrated Flat Plate Solar Water Heater with 100 to 300 L Stainless Steel Tank
+150L–300L Flat Plate Solar Water Heater with Copper Collector and Steel Tank
+300 L Flat Plate Solar Water Heater with 2 m² Collector for Kitchen Use
+304 Outer Tank Integrated Mini Solar Water Heater Pressurized Blue Titanium
+Product Specifications
+Parameter Listed specification
+Product structure Integrated
+Operating principle Pressurized (product attribute listing)
+Capacity 300 L (product attribute listing)
+Model number 300L (product attribute listing); SC01 appears in legacy description
+Collector Flat plate
+Flat-plate specification Blue titanium
+Tank materials Outer tank: 304 stainless steel as stated in product title; inner tank: stainless steel 316
+Material listing Copper and aluminum
+Bracket Stainless steel 201; listed angle options: 0°, 20°, 30° or 45°
+Origin China; Zhejiang is stated in the detailed description
+Brand PASSION / OEM
+Certification field CE (product attribute listing)
+Minimum order quantity 1 unit
+Monthly supply capability 5,000 units
+Price Negotiable
+Payment terms L/C or T/T
+Delivery time 10 working days, subject to order confirmation and payment terms
+Packaging Cartons, plywood cases or pallets; detailed description distinguishes wooden cases for LCL and export cartons for FCL
+Warranty stated in product description 6 years; confirm the covered components and terms in the sales contract
+Flat-Plate Collector: Recorded Engineering Data
+Parameter Recorded value
+Cover material Tempered textured glass
+Cover thickness 4 mm
+Cover transmittance 87%
+External dimensions 2,000 × 1,060 × 75/82/95 mm
+Aperture area 2 m²
+Absorber dimensions (L × W × T) 1,840 × 980 × 0.15 (unit not specified in source)
+Absorber material Red copper
+Absorber surface coating Black chrome / blue sputtered
+Construction Fin-and-tube with ultrasonic welding
+Header material Copper T2
+Header tube dimensions 1,886 mm × Ø10 mm × 0.458 (source notation; confirm wall thickness and tube count)
+Solar absorptance α = 0.93 ± 0.05
+Thermal emittance ε = 0.12 ± 0.02
+Insulation Fiberglass insulation with black backing; rear thickness 25 mm
+Thermal conductivity ≤ 0.048 W/(m·K) at a stated test temperature of 70°C
+Frame / bracket material Aluminum alloy is specified in the collector description; system attribute separately lists stainless steel 201 bracket
+Back plate 0.3 mm galvanized steel plate
+Maximum operating temperature 200°C (collector description)
+Maximum pressure 1,400 kPa (collector description)
+Maximum working temperature 120°C (collector description)
+Maximum working pressure 10 bar (collector description)
+Sealing gasket EPDM
+Daily output volume 105–300 L (source description; actual yield depends on operating and environmental conditions)
+Heat retention More than 72 hours (legacy product table; test conditions not stated)
+Warranty and service life references Six-year warranty and approximate 15-year service life are stated in the product description; contractual coverage and operating assumptions should be confirmed
+Product Description and Application
+Construction and operating features
+Installation and commissioning considerations
+Product Image
+Manufacturer Profile
+Certification Records
+Procurement and Quality-Control Reference
+Control point Recommended order documentation and verification
+Model and configuration Approve a drawing and bill of materials identifying capacity, tank materials, collector type, pressure class, support angle and included accessories.
+Materials Specify grades and applicable acceptance criteria in the purchase contract. Request material certificates for stainless steel and copper components where required by the project.
+Dimensional inspection Agree critical dimensions, tolerances, sampling plan and measurement methods on the approved drawing before production.
+Pressure and leak testing Define the test medium, pressure, duration, acceptance criteria and report format for the tank and assembled circuit in line with the applicable design and local code.
+Collector verification Confirm collector dimensions, glazing, absorber coating and thermal-performance test method; request available model-specific test reports.
+Third-party inspection Where required, agree inspection stage, sampling level, laboratory or inspection body, and report deliverables before order placement.
+Packaging Approve export packing configuration, moisture barrier, cushioning, edge protection, palletization and package markings to suit route, handling and container loading.
+Warranty and service Record warranty duration, covered components, exclusions, claim evidence, spare-parts arrangements and technical support responsibilities in the contract.
+Supplier Trade Data
+Bulk Buyer FAQ
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Listed capacity
+Capacity
+Model number
+300L (product attribute listing); SC01 appears in legacy description
+Certification field
+≤ 0.048 W/(m·K) at a stated test temperature of 70°C
+Six-year warranty and approximate 15-year service life are stated in the product description; contractual coverage and operating assumptions should be confirmed
+Use the approved model-specific installation drawing to set the bracket angle, orientation, pipe connections and collector clearances.
+Use qualified installers and follow the approved product instructions, local electrical requirements for auxiliary heating, and applicable site safety procedures.
+The following certificate records are presented with their stated issuer, dates, standards and scope. Certification applies only within the scope and configuration documented by the relevant certificate.
+CE certificate
+Certificate number: IT041448PS170410
+Standards: Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+Certificate number: AN 50313305 T0001
+Issuer: TÜV Rheinland LGA Products GmbH
+Standard: Low Voltage Directive 2006/95/EC
+The product description also names SRCC, ISO 9001:2008, CCC, Solar Keymark and SGS. These are manufacturer-stated references; individual certificate records and scopes are not displayed here. Verify current validity and applicability to the ordered model using the relevant certificate documentation.
+Model and configuration
+Approve a drawing and bill of materials identifying capacity, tank materials, collector type, pressure class, support angle and included accessories.
+Specify grades and applicable acceptance criteria in the purchase contract. Request material certificates for stainless steel and copper components where required by the project.
+Confirm collector dimensions, glazing, absorber coating and thermal-performance test method; request available model-specific test reports.
+Record warranty duration, covered components, exclusions, claim evidence, spare-parts arrangements and technical support responsibilities in the contract.
+Identify the material grades and critical dimensions on an approved drawing and purchase specification. Agree inspection methods, sampling and acceptance criteria before production. Request material certificates for specified components and retain inspection records linked to the shipment batch.
+Can inspection reports or third-party test reports be provided?
+How should the stated 10-working-day lead time be interpreted?
+What after-sales and technical support terms should buyers confirm?
+Confirm the ordered model, capacity, materials, pressure rating and included accessories against an approved, revision-controlled specification.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

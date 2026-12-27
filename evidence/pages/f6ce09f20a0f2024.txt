@@ -1,0 +1,148 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  f6ce09f20a0f20240dea4e1c776a08b2ff37ad19ce68004dc5651e0ad099dd2d
+
+Page title
+10 Ton Low Headroom Electric Wire Rope Hoist
+
+Selected text in the captured page
+10 Ton Low Headroom Electric Wire Rope Hoist with Schneider Motor, 9 m Lift
+Key attributes
+Other recommendations for your business
+CD1 Electric Wire Rope Hoist 1–25 Ton with Custom Lift Heights for Crane Handling
+Yellow MD1 Double-Speed Electric Wire Rope Hoist, 0.25–20 Ton Capacity
+CD1 Electric Wire Rope Hoist 0.25–20 t with 3–30 m Lifting Height
+10 Ton SH Electric Wire Rope Hoist for Overhead Bridge Cranes, Double Speed
+CD1 2 Ton Electric Wire Rope Hoist with 8 m/min Lifting Speed for Industrial Use
+PA600B Mini Electric Wire Rope Hoist, 600 kg Double Hook, 220/230 V Pendant Control
+JCYC CD1 MD1 Electric Wire Rope Hoist 0.25–50 Ton Custom Color
+CD1 Electric Wire Rope Hoist 5 Ton with 20 m/min Travel Speed for Crane Systems
+CD1 Electric Wire Rope Hoist 1 Ton, 6 m Lift for Single Girder Cranes
+500 kg CD1 MD1 Electric Wire Rope Hoist with Pendant Control and 8 m/min Lift Speed
+10 Ton Low-Headroom Electric Wire Rope Hoist with Schneider Motor
+Product Specifications
+Parameter Listed value
+Product name 10 ton low-headroom electric wire rope hoist
+Model number ECO
+Rated capacity 10 t (10,000 kg)
+Motor Schneider, as specified in the product attributes
+Lifting height 9 m
+Lifting speed 0–5 m/min
+Traveling speed 0–20 m/min
+Voltage and frequency 220–440 V, 50/60 Hz; confirm the exact supply and control voltage for the destination installation
+Minimum order quantity 1 piece
+Indicative listed price USD 1,980; confirm the final commercial quotation, configuration, and trade terms
+Listed delivery time 5 working days; confirm schedule against configuration, order acceptance, and shipping terms
+Supply ability 500 units per month, as stated in the product listing
+Packaging Plywood case
+Payment terms T/T
+Origin and brand China; JCYC
+Listing certification field CE, ISO; verify the applicable certificate, model, scope, and validity for the ordered configuration
+ECO Series Reference Parameters
+Capacity (kg) FEM ISO Lift height (m) Lift speed (m/min) Trolley speed (m/min) Lift motor (kW) Trolley motor (kW)
+3,200 2m M5 6 / 9 / 12 0–5 0–20 3.2 0.4
+3,200 2m M5 6 / 9 / 12 0–8 0–20 4.5 0.4
+5,000 2m M4 6 / 9 / 12 / 18 0–5 0–20 4.9 0.4
+5,000 2m M4 6 / 9 / 12 / 18 0–8 0–20 7.5 0.4
+10,000 2m M5 6 / 9 / 12 / 18 0–5 0–20 9 0.4 × 2
+16,000 2m M5 6 / 9 / 12 / 18 0–3.5 0–20 404* 0.8 × 2
+20,000 1Am M4 6 / 9 / 12 / 18 0–3.5 0–20 404* 0.8 × 2
+Design, Operating Features and Application
+Modular low-headroom arrangement
+Noise, enclosure and duty information
+Crane and retrofit compatibility
+Installation and commissioning checks
+Technical Drawing and Factory Overview
+Manufacturer Profile
+Certification and Test Document Records
+Company Export Fulfillment and Global Market Activity
+Representative Shipment Overview
+Timeframe Consolidated product categories and HS codes Target region / markets Consolidated volume / shipment profile
+2011 Q3 Chain blocks, electric hoists, loading chains, hand winches, and related lifting equipment; HS code not reported Pakistan / South Asia Consolidated machinery consignment with multiple palletized lifting-equipment items
+2018 Q3 Hoist accessories; HS code not reported Pakistan / South Asia Compact accessory-oriented shipment
+2023 Q4 Industrial lifting equipment and manual hoists; HS 842519 Russia / Eastern Europe Heavy industrial-equipment batch
+2023 Q4 Forged or machined industrial clamp component; HS 7326191000 Kazakhstan / Central Asia Heavy component shipment for industrial machinery applications
+Procurement Verification Checklist
+Buyer FAQ and Procurement Due Diligence
+Buyer Due-Diligence Checklist
+Supplier's popular products
+Trade Alert - Delivery new products to you
+Model Number
+ECO series electric wire rope hoist, model ECO, offered in a 10-ton capacity configuration. The listed configuration specifies a Schneider motor, 9 m lifting height, and variable lifting and trolley speeds.
+Rated capacity: 10 t
+Hoist type: low-headroom electric wire rope hoist
+Model: ECO
+Listed lifting height: 9 m
+Lifting speed: 0–5 m/min
+Traveling speed: 0–20 m/min
+Voltage: 220–440 V, 50/60 Hz
+10 ton low-headroom electric wire rope hoist
+Model number
+Rated capacity
+10 t (10,000 kg)
+9 m
+0–5 m/min
+0–20 m/min
+Voltage and frequency
+220–440 V, 50/60 Hz; confirm the exact supply and control voltage for the destination installation
+Listing certification field
+CE, ISO; verify the applicable certificate, model, scope, and validity for the ordered configuration
+Values below reproduce the supplied ECO series technical table. They describe multiple capacities and configurations and are not all specific to the 10-ton order configuration.
+Capacity (kg)
+2m
+Confirm supporting structure and runway capacity, mounting dimensions, hook path, clearances, and travel limits before installation.
+Match the nameplate voltage, frequency, phase, control circuit, and protection devices to the site electrical supply.
+Before service, inspect wire-rope reeving, hook and safety latch, brakes, end stops, limit devices, fasteners, and emergency controls.
+Do not exceed rated capacity; keep personnel clear of suspended loads and maintain inspection and maintenance records.
+Technical drawing identified for a 10-ton hoist with 9 m lifting height.
+Product focus represented in the supplied profile: cranes, hoists, lifting equipment, and related machinery
+The following records and certificate images were supplied in the company profile. Certificate scope is product-specific: a corporate certificate or test document for a different equipment category must not be interpreted as certification of this ECO 10-ton hoist. Buyers should verify the issuing body, validity, model coverage, standards, and destination-market applicability against the original documents.
+Certificate: TS2450041-2017
+Issuer: Chongqing Municipal Bureau of Quality and Technical Supervision
+Issued: 2014-10-14
+Scope: CD1 wire-rope hoists up to 16 t, MD1 up to 16 t, HC up to 32 t, and HB explosion-proof wire-rope hoists (dIIBT4) up to 16 t.
+CE Certificate
+Certificate: GB/1067/5542/15
+Issued: 2015-08-24
+Scope: QDH series chain pneumatic hoist.
+Standards: EN 14492-2:2006+A1:2009; EN ISO 12100:2010.
+Certificate: M.2015.103.4838
+Issuer: UDEM International Certification Auditing Training Centre Industry and Trade Co. Ltd.
+Issued: 2015-07-07
+Scope: Electric chain hoist.
+Directives: 2006/42/EC Machinery Directive and 2014/35/EU Low Voltage Directive.
+Special Equipment Type-Test Certificate
+Certificate: TX4000-24-12-0158
+Issuer: Jiangsu Special Equipment Safety Supervision and Inspection Institute
+Issued: 2012-11-06
+Scope: CD1 electric wire-rope hoists from 0.5 t through 16 t.
+Issued: 2012-01-05
+Scope: CDi electric wire-rope hoists up to 16 t.
+TÜV Certificate
+Certificate: AM 50265397 0001
+Issuer: TÜV Rheinland LGA Products GmbH
+Issued: 2013-09-17
+Scope: Chain hoist (lever hoist).
+Directive: EC Machinery Directive 2006/42/EC.
+Explosion-Protection Conformity Certificate
+Certificate: CNEX09.0779
+Issued: 2015-05-03
+Scope: HBSQ 5 t explosion-proof chain block.
+Certificate: 07662086AA01
+Issued: 2008-02-01
+Standard: EN 61326:1997+A3:2003.
+Certificate: TX4000-24-12-0157
+Scope: HB explosion-proof electric hoists, 0.5 t to 16 t, marking dIIBT4.
+Certificate: TX4000-24-12-0160
+Issued: 2012-07-05
+Scope: LD electric single-girder cranes up to 16 t.
+Certificate: TX4000-24-12-0159
+Issued: 2012-11-01
+Scope: MDi electric wire-rope hoists up to 16 t.
+Certificate: TX4000-24-12-0161
+Issued: 2012-08-01
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+8d5647ed65c19932  20135935_s-w800xh800.jpg

@@ -1,0 +1,112 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  66424fc62b4c5c8fb641f19e77777b0f809033cd29b3fa8c6260177a5df6cae1
+
+Page title
+465 L Island Freezer and Chiller Display Case
+
+Selected text in the captured page
+465 L Supermarket Island Freezer and Chiller with Low-E Sliding Glass Doors
+Key attributes
+Other recommendations for your business
+900 L Commercial Chest Freezer with R290, Sliding LOW-E Glass Lids and Static Cooling
+I7 VENUS 210 Island Display Freezer 900L with Sliding Glass Lids
+I7 OCEANUS Commercial Island Freezer with Sliding Glass Top, -18 to -22°C
+2500 mm Curved Glass Island Chest Freezer with Static Cooling and Automatic Defrost
+Sliding Glass Island Freezer for Frozen Food Display at −18 to −22 °C
+Modular Supermarket Island Freezer with Dual Temperature Display and LED Lighting
+Commercial Island Freezer 868 L, 2000 mm, R290 Static Cooling with Sliding Glass Doors
+I7 JUMBO Static Plug-In Island Freezer, R290, -16°C to -22°C
+I7 VENUS Commercial Island Freezer with Sliding Glass Lids, 800 L and R404A
+VISION 200G Dual-Temperature Supermarket Island Freezer 320 L, 220 V
+465 L Interchangeable Island Chiller and Freezer Display Case
+Product Specifications
+Product type Island refrigerated display case; interchangeable chiller and freezer modes
+Brand and model KOLDBLUE — VISION 250P
+Capacity 465 L
+Cabinet dimensions Length 2,563 mm × depth 1,043 mm × height 990 mm
+Shelf depth 716 mm
+Loading capacity 160 kg/m²
+Temperature class Chiller -3M0; freezer -3L1
+Top door Low-E sliding glass; flexible opening direction
+Compressor Secop self-contained compressor
+Refrigerant R290
+Fan motor SAIWEI EC evaporator and condenser fan motors
+Temperature control Carel digital thermostat
+Defrost and condensate handling Automatic hot-gas defrost with self-evaporating water tray
+Lighting Internal LED lighting
+Optional configuration Inverter compressor
+Customization Custom exterior color
+Application Hypermarkets and retail stores displaying ice cream and chilled foods
+Minimum order quantity 5 units
+Supply ability 100 units per month
+Delivery time 25 days, subject to confirmed order specifications and schedule
+Price By negotiation
+Payment terms L/C, D/P, T/T, Western Union or , subject to contract agreement
+Packaging Wooden crate
+Place of origin China
+Listed certification attributes CE, CB, SABER and GEMS
+Functional Design
+Product Details
+Manufacturer Profile
+Certification Records
+Export Fulfillment and Global Buyer Markets
+Timeframe / period Consolidated product categories and HS codes Target region / major markets Consolidated volume / shipment profile
+2026 Q3 Refrigerated showcases and commercial display cabinets; HS 84185000, 8418500000, 8418500090 Ecuador and Peru Multi-unit commercial consignments covering glass-front and vertical display formats with associated equipment components.
+2026 Q3 Display chiller showcases; HS 84185000 Pakistan Project-scale shipment of multiple display chiller units, with reported aggregate declared net weight of approximately 8.2 metric tonnes.
+2026 Q3 Refrigerated display cabinets and spare parts; HS 8418500090, 8418999000 Ecuador Consolidated showcase shipment exceeding 5 metric tonnes, accompanied by a smaller spare-parts component including condenser- and valve-related items.
+Procurement Due-Diligence Checklist
+Supplier Trade Data Disclaimer
+Bulk Buyer FAQ and Procurement Checks
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+5000000-6000000
+Model Number
+Certification
+Model
+Capacity
+Brand and model
+Loading capacity
+160 kg/m²
+Listed certification attributes
+Confirm the selected operating mode, ambient conditions, electrical supply, installation clearances and product loading plan against the final technical submittal before procurement.
+The product-detail source describes the cabinet configuration and technical features above. No product-detail image assets were supplied in the source content.
+The following certificate records are presented with their stated issuer, standard, date and scope. Certificate coverage is limited to the product or management-system scope printed in each record; it should not be interpreted as universal certification of the VISION 250P or every configuration.
+Certificate:
+TÜV SÜD Product Service GmbH
+EN 60335-2/A2:2006
+AE 50204847 0001
+TÜV Rheinland LGA Products GmbH
+EC Council Directive 2004/108/EC
+AE 50204847 0002
+AE 50204847 0003
+ISO 9001
+AMT-CN-171165
+ISO 9001:2008
+The CE-EMC records identify refrigerated cabinets, upright refrigerators or counter refrigerators as their respective scopes. The ISO 9001 record states a company quality-management scope. Buyers should check the original certificates, current validity, applicable model/configuration and destination-market requirements before relying on them for a transaction. The product attribute list separately identifies CE, CB, SABER and GEMS; obtain applicable model- and market-specific documentation for the selected order.
+Project-scale shipment of multiple display chiller units, with reported aggregate declared net weight of approximately 8.2 metric tonnes.
+Consolidated showcase shipment exceeding 5 metric tonnes, accompanied by a smaller spare-parts component including condenser- and valve-related items.
+Recurring shipments combining standard commercial refrigeration units with model-specific configurations.
+Match the supplier, contracting party, manufacturer address, invoice entity and customs-declaration name across transaction documents.
+Request recent bills of lading, commercial invoices, packing lists and shipment photographs relevant to the proposed model and configuration.
+Record the model, voltage, frequency, refrigerant, dimensions, temperature class, compressor configuration, glass specification, warranty and spare-parts terms in the purchase contract.
+What is the minimum order quantity, and can a mixed-model order be discussed?
+The listed MOQ is 5 units. Confirm whether mixed models, operating modes or exterior colors can be combined within that quantity, and obtain written pricing and production confirmation for the exact order mix.
+Agree a pre-shipment inspection plan and acceptance criteria covering model identity, dimensions, finish, door operation, controls, lighting, temperature operation and packaging. Request available factory test reports and applicable third-party documentation. Material test certificates or third-party tests should be requested where relevant to specified materials or destination-market requirements.
+How should the stated 25-day delivery time be interpreted?
+What technical details must be finalized for chiller or freezer operation?
+How can buyers verify certification applicability and destination compliance?
+Review the original certificate, issuer, number, validity, stated scope and referenced model or product family. Separately confirm applicable electrical-safety, EMC, energy-efficiency, refrigerant and environmental requirements for the import market; a company or broader product-family record should not be assumed to cover every ordered configuration.
+PRIMA 1DF Upright Glass Door Freezer with 400 L Capacity and Dixell Control
+3.75 m Remote Multideck Display Fridge with 6 Heated Glass Doors
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+efea2d1ce5471c1f  22127060_s-w800xh800.jpg
+59e62ad8d75b166a  22127247_s-w800xh800.jpg
+15a362adcf291cd4  22127377_s-w800xh800.jpg
+e6e9d9dd48a18c17  22127487_s-w800xh800.jpg

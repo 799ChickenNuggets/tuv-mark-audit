@@ -1,0 +1,115 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  6366da142339041f863afbd074197f7f2e313fa0ccf1e88c0588e10a04c6c85e
+
+Page title
+240W UFO LED High Bay Light 5000K IP65 | DUALRAYS
+
+Selected text in the captured page
+DUALRAYS HB5 240W UFO LED High Bay Light 5000K IP65 IK08
+Key attributes
+Other recommendations for your business
+150W UFO LED High Bay Light, DIP-Switchable, 150 lm/W, IP65, Selectable CCT
+3-in-1 Switchable LED High Bay Light 100–300W IP65 IK08
+300W HB5 LED High Bay Light with DIP Power Selection and IP65 Protection
+100W UFO LED High Bay Light with Selectable Power, Tri-CCT and IP65 Protection
+HB5 UFO LED High Bay Light 200W IP65 IK08 for Industrial Warehouses
+IP65 IK08 UFO LED High Bay Light, 120W to 200W, 100–277V AC
+HB5 Industrial LED High Bay Light 100W to 300W with Selectable Optics and Controls
+100–200W UFO LED High Bay Light with Selectable CCT and IP65 Protection
+6500K UFO LED High Bay Light with IP65 IK08 Protection and 100–277V Input
+Dimmable UFO LED High Bay Light 100W to 150W IP65 IK08 for Industrial Spaces
+DUALRAYS LIGHTING HB5 240W UFO LED High Bay Light
+Technical Specifications
+Parameter Specification / available configuration
+Model number DR-HB100DNN-8XX-BCP-DHGBX01 (as supplied)
+Brand / customization DUALRAYS; OEM, ODM, and OBM options listed
+Rated power 240 W title configuration. DIP settings documented for 240 W: 150/200/240 W. Other platform ratings include 100, 150, 200, and 300 W.
+Input supply 100–277 VAC, 50/60 Hz; 140–280 VDC
+Power factor / THD PF ≥0.97; THD <20%
+Light source / color SMD2835 LEDs; standard CRI >80 Ra, higher-CRI option >90 Ra. Single CCT options: 3000 K, 4000 K, 5000 K, 5700 K, or 6500 K. Three-CCT options are also described.
+Optical options 60°, 90°, and 120° beam angles listed in technical specifications. A separate product description identifies 60°/90°/110° switchable optics as an optional 200 W PROLine configuration.
+Housing / finish High-pressure die-cast ADC12 aluminum; powder-coated finish. Metallic black RAL 9017 standard; other colors optional, with black RAL 9017 and white RAL 9016 listed in attributes.
+Diffuser / sealing Injected PC diffuser; silicone foam sealing gaskets
+Protection / safety IP65; IK08; Class I; RG0 photobiological risk group listed
+Controls / dimming ON/OFF, 1–10 V, DALI-2, and Zigbee listed. PIR or microwave motion sensing, daylight threshold/harvesting, and emergency options are described.
+Surge protection DM 6 kV / CM 6 kV listed; optional Type 2, 10 kV / 20 kA SPD described. Confirm driver and SPD configuration.
+Operating environment −30 to +60 °C; 5–85% RH, non-condensing
+Mounting Loop hanging and bracket mounting specified; ceiling and wall mounting are also described as options
+Recommended mounting height 5–15 m
+Dimensions, 240 W A: Ø360 mm; B: Ø300 mm; C: 125 mm; D: 184 mm; E: 205 mm
+240 W package reference Inner box: 380 × 380 × 150 mm; carton: 790 × 393 × 402 mm; 5 pieces/carton; unit net weight 3.1 kg; carton gross weight 18.2 kg
+Electrical connection 0.3 m, 3 × 1.0 mm² standard lead; dimming and customized cable options listed. Confirm conductor count, cable length, and plug before order.
+Supply capability / MOQ 100,000 pieces/month stated supply ability; 1 piece stated minimum order quantity
+Delivery / trade terms 5–15 business days stated delivery time. Ex-Works for order value below USD 50,000; FOB Shenzhen for order value of USD 50,000 or more.
+Payment terms L/C, T/T, and Western Union listed
+Packaging / plug Neutral, OEM, or ODM packaging; European or Australian plug options listed
+Origin / logistics Shenzhen, China; Netherlands warehouse listed
+Price Negotiated after inquiry
+OEM service Private label stated as free of charge for quantities above 100 pieces per model
+Product Description and Product Media
+Installation and operating guidance
+All supplied product-description images
+Manufacturer Overview
+Certifications and Compliance Records
+Manufacturer Export Fulfillment Evidence
+Timeframe Product category and HS code Target market Shipment profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial consignment; recorded gross weight 120 kg.
+Buyer due-diligence checklist
+Buyer FAQ and Procurement Checklist
+Procurement due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+3*1.0mm2 or 5*1.0mm2(Dimming) or Customized
+240 W model; DIP-selectable settings listed as 150/200/240 W
+IP65 / IK08, as specified in the product documentation
+Model number
+DR-HB100DNN-8XX-BCP-DHGBX01 (as supplied)
+240 W title configuration. DIP settings documented for 240 W: 150/200/240 W. Other platform ratings include 100, 150, 200, and 300 W.
+SMD2835 LEDs; standard CRI >80 Ra, higher-CRI option >90 Ra. Single CCT options: 3000 K, 4000 K, 5000 K, 5700 K, or 6500 K. Three-CCT options are also described.
+60°, 90°, and 120° beam angles listed in technical specifications. A separate product description identifies 60°/90°/110° switchable optics as an optional 200 W PROLine configuration.
+High-pressure die-cast ADC12 aluminum; powder-coated finish. Metallic black RAL 9017 standard; other colors optional, with black RAL 9017 and white RAL 9016 listed in attributes.
+Protection / safety
+IP65; IK08; Class I; RG0 photobiological risk group listed
+ON/OFF, 1–10 V, DALI-2, and Zigbee listed. PIR or microwave motion sensing, daylight threshold/harvesting, and emergency options are described.
+5–15 m
+Dimensions, 240 W
+240 W package reference
+Inner box: 380 × 380 × 150 mm; carton: 790 × 393 × 402 mm; 5 pieces/carton; unit net weight 3.1 kg; carton gross weight 18.2 kg
+0.3 m, 3 × 1.0 mm² standard lead; dimming and customized cable options listed. Confirm conductor count, cable length, and plug before order.
+Private label stated as free of charge for quantities above 100 pieces per model
+Technical specifications
+Technical graphic
+Safety guidance
+Certification records are presented with their stated product scopes. Several records cover other luminaire categories, such as LED panel lights, flood lights, street lights, and tri-proof lights, and should not be interpreted as certification of this specific HB5 configuration. Confirm certificate validity, model coverage, and destination-market acceptance for the exact ordered product.
+TUV-EMC Certificate
+Certificate AE 50606998 0001; TÜV Rheinland LGA Products GmbH; issued 2018-04-08. Scope stated: fixed luminaire, UFO LED high-bay light. Verify model coverage with the certificate holder.
+TUV-LVD Certificate
+Certificate AE 50486725 0001; TÜV Rheinland LGA Products GmbH; issued 2018-04-02. Scope stated: fixed luminaire, UFO LED high-bay light.
+SAA Certificate
+Certificate SAA201977; SAA Approvals Pty Ltd; issued 2020-09-09. Scope stated: UFO LED high-bay light. Confirm the certificate’s current status and exact model listing.
+SAA Certificate of Suitability record
+Certificate SAA201977; SAA Approvals Pty Ltd; issued 2020-09-09. Scope stated: UFO LED high-bay light; listed standard AS/NZS 60598.2.1:2014 including amendments and AS/NZS 60598.1:2017 including amendment A1.
+ISO 9001:2015
+Certificate 130637; NQA; issued 2021-12-14. Stated scope: research and development and production of LED lamps for export. This is a management-system scope, not a model-specific product approval.
+ISO 14001:2015
+Certificate 130638; NQA; issued 2021-12-14. Stated scope: research and development and production of LED lamps for export. This is a management-system scope, not a model-specific product approval.
+RoHS Certificate
+Certificate DER17121R001; Shenzhen DE-Testing Detection Co., Ltd.; issued 2018-03-15. Stated scope: LED flood light. Confirm applicability to the exact high-bay model and supplied bill of materials.
+TUV/GS
+Certificate Z1A 18 06 05099 001; TÜV SÜD Product Service GmbH; issued 2018-06-11. Stated scope: fixed general-purpose luminaires (LED panel light), not identified as the HB5 high-bay model.
+120 kg gross weight
+One documented commercial consignment; recorded gross weight 120 kg.
+Request recent bills of lading, customs declarations, commercial invoices, packing lists, and product photographs for relevant shipments.
+Confirm experience shipping the ordered model and configuration to the intended destination market.
+Verify applicable electrical safety, EMC, energy-efficiency, and restricted-substance requirements for the destination.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+2f0e2dc1ca73843d  31180115_s-w800xh800.jpg
+141636c45201f338  31180123_s-w800xh800.jpg

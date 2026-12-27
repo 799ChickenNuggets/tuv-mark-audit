@@ -130,7 +130,7 @@ def audit(folder=None):
         check(any("WUXIOWGELS" in x for x in tables["SUD-DE"]), "K3 contextual match missing")
         results.update(snapshots_checked=len(tables)+len(cases), numeric_hits=counts)
     else:
-        results["note"] = "Metadata only. Historical HTML and indexed lines are not distributed."
+        results["note"] = "Metadata only. Run tools/check_evidence.py to search the saved warning rows."
     return results
 
 

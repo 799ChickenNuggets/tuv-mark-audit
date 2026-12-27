@@ -1,0 +1,142 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  33a7d216cdf91d59b93beab652a66477e895a509545b52607abb9f30cd587c81
+
+Page title
+NBSL1-100 Residual Current Circuit Breaker 6 kA
+
+Selected text in the captured page
+NBSL1-100 Residual Current Circuit Breaker 16–100 A 10–300 mA 6 kA
+Key attributes
+Other recommendations for your business
+BF62 Residual Current Circuit Breaker 2P 4P 6 to 63 A for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 6 kA RCCB for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 2P or 4P, 240/415 V
+4 Pole RCCB Circuit Breaker 40A 30mA for 400V Three-Phase Systems
+BF62 Double Pole RCCB 40 A 30 mA Residual Current Circuit Breaker
+BF62 RCCB Residual Current Circuit Breaker 6–63 A 10–300 mA DIN Rail
+NBSL1-100 100 A 4P Residual Current Circuit Breaker, 30–300 mA, 50/60 Hz
+BF62 40A Residual Current Circuit Breaker, 230V 1P+N, Flame-Resistant Housing
+NBSL1-100 Residual Current Circuit Breaker 100 A 230/415 V Type A or AC
+4-Pole 25A 30mA Type A RCCB Residual Current Circuit Breaker 50/60Hz
+NBSL1-100 Series Residual Current Circuit Breaker with Overcurrent Protection
+Technical Specifications
+Parameter Value / Configuration
+Product / model Residual current circuit breaker; NBSL1-100 series
+Rated operating voltage (Ue) 230 V for 1P+N; 400 V for 3P+N, per detailed product description
+Rated current (In) 16, 25, 32, 40, 50, 63, 80, 100 A, per detailed product description; product attributes separately list 6–63 A
+Rated residual current (IΔn) 10, 30, 100, 300 mA, per detailed product description; product attributes list 30, 100, 300 mA
+Poles 1P+N and 3P+N in detailed description; product attributes also list 1, 2, 3, and 4 poles
+Tripping type Electronic or electromagnetic
+Trip characteristic Type A, AC, or S, as stated in product description
+Rated frequency 50/60 Hz
+Rated insulation voltage (Ui) 500 V
+Rated residual making and breaking capacity (IΔm) 800 A
+Rated residual short-circuit current limit (IΔc) 6,000 A
+Rated short-circuit current limit (Inc) 6,000 A
+Rated making and breaking capacity (Im) 800 A
+Maximum breaking time 0.3 s, as stated in product description
+Rated impulse withstand voltage (Uimp) 6 kV
+Mechanical life More than 10,000 operations per detailed description; product attributes list 10,000 times
+Endurance 4,000, as listed in product attributes
+Standards stated IEC 61008-1 / IEC 61008; product attribute also lists IEC 61008-1
+Protection degree IP20
+Operating temperature -5°C to +40°C; product description states the 24-hour average should not exceed the specified operating range
+Humidity At 40°C: up to 50%; at 20°C: up to 90%. Condensation due to humidity changes is considered in the stated conditions.
+Altitude Up to 2,000 m
+Pollution degree / installation category Pollution degree 2; installation category III
+Magnetic field condition No more than five times the geomagnetic field, per product description
+Mounting TH35-7.5 DIN rail; installation face angle stated as no more than 5° from vertical
+Terminal connection Cable or U-type busbar; conductor cross-section 1.5–25 mm²; copper terminal size 25 mm²
+Tightening torque 3.5 N·m
+Incoming wiring Upper or lower incoming for ELM type; upper incoming only for ELE type, as stated in product description
+Color White
+Brand / OEM NBSE / OEM
+Minimum order quantity 100 pieces
+Supply capacity 30,000 pieces per month in product attributes; manufacturer FAQ states 400,000 pieces per month. Confirm allocation and product-specific capacity for the order.
+Packaging Export carton
+Indicative delivery time 10–20 days in product attributes; manufacturer FAQ gives approximately 30 days for 30,000 pieces. Confirm production schedule and shipment terms for each order.
+Payment terms L/C, T/T, Western Union listed in product attributes. Manufacturer FAQ describes T/T with a 30% deposit and 70% balance against copy of bill of lading.
+Warranty 2 years, as listed in product attributes; confirm warranty conditions in the sales contract.
+Price Negotiable
+Place of origin China
+Product Description and Installation
+Operating principle and application
+Installation and wiring reference
+Operation principle illustration
+Product image
+Manufacturer Profile
+Certifications and Test Documentation
+RCCB CB Testing Report
+BN60 10 kA CB Testing Report
+ISO 9001:2015
+RCCB NBSL1-100 CE
+MCB NBSB1-63 CE
+RCCB BF62 CE
+Manufacturer Export and Fulfillment Record Summary
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+2026-05-05 to 2026-05-06 Residual-current and molded-case circuit breaker products — HS 85362012, 85362013 Vietnam Approx. 28,400 finished units
+2026-05-05 to 2026-05-06 Circuit-breaker components, mechanical parts, fasteners, and plastic parts — HS 85389019, 73209090, 73181510, 73182310, 73182400, 39269099 Vietnam Approx. 480,000 pieces; supporting production components
+2026-05-05 to 2026-05-06 Corrugated paperboard packaging and printing accessory — HS 48191000, 84439990 Vietnam Approx. 5,947 pieces
+2026-06-04 Circuit-breaker components and mechanical parts — HS 85389019, 73209090, 73181510, 73182310, 73182400, 39269099 Vietnam Approx. 227,000 pieces; supporting production components
+2026-06-04 Corrugated paperboard packaging — HS 48191000 Vietnam Approx. 892 pieces
+2026-06-23 Molded-case circuit breakers — HS 85362013 Vietnam Approx. 20,040 finished units
+2026-06-23 Circuit-breaker components and mechanical parts — HS 85389019, 73209090, 73181510, 73182310, 73182400, 39269099 Vietnam Approx. 418,000 pieces; supporting production components
+2026-06-23 Corrugated paperboard packaging — HS 48191000 Vietnam Approx. 1,784 pieces
+2026-07-08 Molded-case circuit breakers — HS 85362013 Vietnam 39,960 finished units
+2026-07-08 Circuit-breaker components and mechanical parts — HS 85389019, 73209090, 73181510, 73182310, 73182400, 73182400, 39269099 Vietnam Approx. 280,000 pieces; supporting production components
+2026-07-08 Corrugated paperboard packaging — HS 48191000 Vietnam 1,467 pieces
+Buyer due-diligence checklist
+Supplier Trade Data Disclaimer
+Buyer FAQ and Procurement Checklist
+Procurement due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+1000000-1200000
+Model Number
+10-20days
+IEC61008-1
+Model NBSL1-100
+Rated current range: 16–100 A*
+Breaking capacity: 6 kA listed
+Standard: IEC 61008
+230 / 400 V
+Operating voltage by pole configuration
+Short-circuit current limit stated in technical data
+IP20
+Product / model
+Rated operating voltage (Ue)
+230 V for 1P+N; 400 V for 3P+N, per detailed product description
+16, 25, 32, 40, 50, 63, 80, 100 A, per detailed product description; product attributes separately list 6–63 A
+Rated insulation voltage (Ui)
+500 V
+Rated residual making and breaking capacity (IΔm)
+800 A
+6,000 A
+Rated making and breaking capacity (Im)
+Rated impulse withstand voltage (Uimp)
+IEC 61008-1 / IEC 61008; product attribute also lists IEC 61008-1
+-5°C to +40°C; product description states the 24-hour average should not exceed the specified operating range
+Up to 2,000 m
+TH35-7.5 DIN rail; installation face angle stated as no more than 5° from vertical
+Supply capacity
+30,000 pieces per month in product attributes; manufacturer FAQ states 400,000 pieces per month. Confirm allocation and product-specific capacity for the order.
+Install on a TH35-7.5 profile rail in the stated installation category III environment.
+Use the stated conductor range of 1.5–25 mm² and tighten terminals to 3.5 N·m, subject to the model-specific terminal markings and installation instructions.
+Documents below are shown with their recorded issuer, standard, date, and stated scope. A certificate or test report applies only to the product or management-system scope written on that document. Similar product-family names do not establish certification of every NBSL1-100 configuration; verify model references, validity, and market applicability against the document and order requirements.
+Certificate number:
+HU-001389-M1
+TÜV Rheinland InterCert Kft.
+IEC 60898-1:2002 (Ed. 1) + A1 + A2, EU Group Differences
+2016-01-25
+1317GQ10005R1M
+2017-12-01
+Design, development, production, and service of miniature circuit breakers, earth-leakage circuit breakers, and molded-case circuit breakers within the scope of the qualification certificate.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+856d8acc6d380c60  24593756_s-w800xh800.jpg
+22eca76bf9426c60  24594248_s-w800xh800.jpg
+652afa0c7bff1cb9  24594455_s-w800xh800.jpg

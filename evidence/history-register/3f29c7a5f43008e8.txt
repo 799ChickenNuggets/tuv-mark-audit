@@ -1,0 +1,36 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  3f29c7a5f43008e88ca92bbc0ae4662d70eabee68a7dd982eb3ff6bbc6f1c1a4
+
+Page title
+Certificate No. AK 60105871
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+Fronius International GmbH
+Günter-Fronius-Str. 1
+4600 Thalheim bei Wels
+Austria
+Certificate Number
+AK 60105871
+Order Number
+8740617
+Certified Product
+PV-Inverter (Photovoltaic Grid Tied Inverter)
+Model Designation:
+FRONIUS
+FRONIUS ECO FRONIUS ECO 25.0-3-S
+FRONIUS ECO FRONIUS ECO 27.0-3-S
+Fulfilled Standards
+G59/3/09.2013
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2015-10-30
+Certificate Type
+Certificate of Conformity
+The certificate of conformity (CoC) refers to the product specified in the certificate. The certificate demonstrates that a product sample was tested and evaluated at a specific time, and found to be in conformity with the assessment requirements specified in the certificate.
+A CoC is relevant to importers and exporters to prove that products comply with local regulations.
+This certificate does not imply an assessment of the product’s production and does not permit the use of a TÜV Rheinland test mark.
+Further Information

@@ -1,0 +1,29 @@
+Public page extract
+Source host  www.welldoneslings.com
+Source SHA-256  d5bd0f5279f3b3a0f81c7bfb36b18abde5e6562c24b0f207f7c5e04be33577ab
+
+Page title
+Qingdao Well Done Imp & Exp Co., Ltd. | Quality Trade Solutions
+
+Selected text in the captured page
+About Us
+Company Profile
+Certificates
+Latest News
+Steel Snow Chains and Plastic Snow Chains...
+Cargo Control Products for Flatbed Trailer
+Overseas Customer Visit Our Company for O...
+Recovery Strap Introduction
+What is a chain sling?
+Qingdao Well Done Imp & Exp Co., Ltd. ---Chinese Manufacturer, Supplier, Factory. An ISO 9001 certified firm, passed German Rhineland TUV/GS authentication, professional supplier in the field of cargo control, lifting and rigging solution. Our main products including lashing strap, webbing and round sling, chain and wire rope, cargo bar and cargo lock plank, rigging hardware, etc.
+ratchet tie down strap EN12195-2
+eye webbing sling
+polyester webbing sling
+50MM 5T ratchet strap
+Room709, Building 27, Shouchuang Airport International Center, No. 6 Changcheng South Road, Chengyang District, Qingdao, Shandong, China
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+b5257da587eaed55  Ratchet-strap-TUV.jpg
+7d1b8fc545a66cdf  Webbing-sling-TUV.jpg

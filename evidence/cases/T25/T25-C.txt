@@ -1,0 +1,30 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  e2ff2f16e0b6635566e8b255cafefd9a63902d0e4c143952651cbdae99b6252a
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. S 50423317
+Certificate Holder
+Sunrise Rigging (Yancheng) Co.,Ltd
+No.38, Cao Yankou Industrial Park,
+Shanggang Town, Jianhu County,
+Yancheng City
+224700 Jiangsu
+China (Mainland)
+Certificate Number
+S 50423317
+Certified Product
+Lifting Strap (Flat Woven Webbing Sling)
+Model Designation:
+HSB1000 HSB2000 HSB3000 HSB4000 HSB5000 HSB6000 HSB8000
+Fulfilled Standards
+EN 1492-1+A1:2008
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2019-04-22
+This certificate is no longer valid.

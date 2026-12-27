@@ -1,0 +1,30 @@
+Public page extract
+Source host  www.apollohoist.com
+Source SHA-256  1f036cbca7de24f97b71f243f7c48eef3ff87ea668cd69a36d6eb9ab7c6c12d4
+
+Page title
+KAWASAKI Lifting Equipment | Apollo Hoisting - Apollo
+
+Selected text in the captured page
+KAWASAKI
+Kawasaki brand hoisting machinery history
+Main product
+Enterprise Certificate of Honor --Company Qualifications--
+quality assurance
+Enterprise Certificate of Honor --Product Certificate--
+Enterprise Certificate of Honor -- Patent certificate --
+KAWASAKI & APOLLO
+ISO9001, ISO2000 quality system certification, and obtained European Community CE/GS safety certification.
+LEVER HOIST
+CHAIN HOIST
+ELECTRIC HOIST
+to produce Kawasaki brand hoisting machinery.
+Today, Apollo Hoisting has developed into one of the leading lifting machinery manufacturers in China. Its products include
+electric hoists, manual hoists, trucks, jacks, G80, G100 chains
+and hardware accessories and other lifting products, which are widely used in industrial and mining industries. Enterprises, logistics and warehousing, construction, ports and terminals and other fields. The company has complete production equipment, strong technical force and strict quality management system. Its products have passed ISO9001 quality management system certification, CE certification and other certifications.
+:** Apollo Hoisting is the only Chinese company authorized to produce Kawasaki brand lifting machinery, and the product quality is guaranteed.
+: **Apollo Hoisting actively introduces foreign advanced technology, and its products have superior performance.
+: **Apollo Hoisting has a strict quality management system, and its products have passed ISO9001 quality management system certification, CE certification and many other certifications.
+
+Image filename in the page source (data-lazy-src)
+9c6e7f507a2950d7  GS-1.jpg

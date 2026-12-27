@@ -1,0 +1,45 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  3ba196679e6f217cbbd255e5967291ee16992690727f4076f9ae803f7bef1bd3
+
+Page title
+Product attestations matching "BS-1016"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "BS-1016" found 8 results.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+Ningbo Bosheng Electric Co., Ltd.
+China (Mainland)
+GS-Mark Approval
+Cooling Box
+BS-1016, BS-1022 BS-1016A,BS-1022A,B...
+1111324771
+Conf. Elec. Equip. (Safety) Reg. 2016
+BS-1016 BS-1022 BS-1016A BS-1022A BS...
+50517890
+Conf. Electromagnetic Com. Reg. 2016
+50522128
+BS-1016, BS-1022, BS-1016A, BS-1022A...
+50564954
+BS-1016,BS-1022,BS-1016A,BS-1022A,BS...
+50566794
+Certificate of Conformity EMC
+50596669
+Certificate of Conf. Low Voltage D.
+50752301
+50756989
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

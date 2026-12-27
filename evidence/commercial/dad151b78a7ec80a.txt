@@ -1,0 +1,139 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  dad151b78a7ec80afaa5af1fc29950b6744c0e351c0324f22de63c399f84e302
+
+Page title
+NBSe DDC 2-Pole Differential Circuit Breaker 10–30 A
+
+Selected text in the captured page
+NBSe DDC 2-Pole Differential Circuit Breaker 10–30 A with 500 mA Leakage Setting
+Key attributes
+Other recommendations for your business
+Adjustable Residual Current Circuit Breaker 2P 4P 5–60A Fire-Resistant PG Series
+PG Adjustable Earth Leakage Circuit Breaker 2P 4P 10A to 60A 300mA 500mA
+DDC Selective Earth Leakage Circuit Breaker 2P 500mA Adjustable Current 3kA
+DDC Double-Pole Differential Circuit Breaker 30–60 A with Adjustable Current Settings
+DDC230 Adjustable Current RCBO Circuit Breaker 2 Pole 3 kA
+DDC Selective Branch Differential Circuit Breaker 2P 4P 300 mA 500 mA 3 kA
+DDC 2-Pole Molded-Case Circuit Breaker 220/240 V with 3 kA Breaking Capacity
+NBSE PG Adjustable Earth Leakage Circuit Breaker 2P 5–60 A for AC Distribution
+Adjustable Differential Circuit Breaker 10–60 A, 2P or 4P, 300/500 mA
+DDC Earth Leakage Circuit Breaker 220/240 V, Adjustable 5–90 A, 2P or 4P
+NBSe DDC 2-Pole Differential Circuit Breaker, 10–30 A, 500 mA
+Technical Specifications
+Product model DDC
+Product type Differential circuit breaker; molded-case type as stated in the product attributes
+Poles 2P for the listed product; 4P is described as another series configuration
+Rated current (In) 10–30 A; listed settings: 10 A, 15 A, 20 A, 25 A and 30 A
+Residual-current setting 500 mA for the titled configuration; 300 mA and 500 mA are listed as available options
+Rated operational voltage Attribute listing: 220/240 V; product description: Ue 230/400 V. Confirm the applicable voltage against the selected pole configuration and approved datasheet.
+Breaking capacity 3 kA, as stated in the product description
+Standard NFC 61450, as supplied in the product attributes
+Shell Described as fire-proof; material grade and test classification to be confirmed in the product documentation
+Brand NBSE / OEM
+Origin China
+Supply ability 30,000 pieces per month
+Minimum order quantity 100 pieces
+Price Negotiable
+Delivery time 15–25 days, subject to order confirmation and configuration
+Packaging Export carton
+Payment terms L/C, T/T and Western Union
+Attribute certification claim CE, ISO 9000; review certificate scope and validity for the ordered model before procurement
+DDC Current-Setting Reference
+Series range Listed current settings Poles stated for DDC family Procurement note
+5–15 A 5 A, 10 A, 15 A 2P or 4P Confirm exact model and setting.
+10–30 A 10 A, 20 A, 30 A 2P or 4P Separate setting list in the product description.
+10–30 A 10 A, 15 A, 20 A, 25 A, 30 A 2P or 4P Matches the titled current-selection range.
+30–60 A 30 A, 45 A, 60 A 2P or 4P Confirm availability and rating for the selected pole count.
+60–90 A 60 A, 75 A, 90 A 2P or 4P Confirm availability and rating for the selected pole count.
+Product Description and Application
+Described Features
+Outshell and Installation Dimensions
+Installation and Commissioning Guidance
+Manufacturer Profile
+Certificates and Scope
+RCCB CB Testing Report
+BN60 10 kA CB Testing Report
+ISO 9001:2015
+RCCB NBSL1-100 CE Certificate
+MCB NBSB1-63 CE Certificate
+RCCB BF62 CE Certificate
+Manufacturer Export and Fulfillment Profile
+Consolidated Shipment Overview
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+2026-06-04 MCB production components and mechanical parts (85389019, 73209090, 73181510, 73182310, 73182400, 39269099); corrugated packaging (48191000) Vietnam About 227,000 component pieces and 892 packaging pieces.
+Bulk-Buyer Due-Diligence Checklist
+Bulk-Buyer FAQ
+Procurement Review Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+1000000-1200000
+Model Number
+15-25days
+NFC61450
+Adjustable-current DDC circuit breaker for electrical distribution and control applications. The listed product configuration is 2-pole, with 10–30 A rated-current selections and a 500 mA residual-current option.
+10–30 A
+Product model
+10–30 A; listed settings: 10 A, 15 A, 20 A, 25 A and 30 A
+Rated operational voltage
+Attribute listing: 220/240 V; product description: Ue 230/400 V. Confirm the applicable voltage against the selected pole configuration and approved datasheet.
+Breaking capacity
+Attribute certification claim
+CE, ISO 9000; review certificate scope and validity for the ordered model before procurement
+5–15 A
+5 A, 10 A, 15 A
+Confirm exact model and setting.
+10 A, 20 A, 30 A
+10 A, 15 A, 20 A, 25 A, 30 A
+30–60 A
+30 A, 45 A, 60 A
+60–90 A
+60 A, 75 A, 90 A
+Operation described as not affected by ambient-temperature variation; operating limits should be verified in the technical datasheet.
+Manufacturer-stated 36-calendar-month guarantee period; confirm the start date, coverage and remedy terms in the order contract.
+Have a qualified electrical professional verify the circuit design, voltage, pole count, current setting, residual-current setting and breaking capacity before installation.
+Isolate and verify the circuit is de-energized before mounting or wiring. Follow the model-specific wiring diagram, terminal markings and applicable electrical regulations.
+Record the model, selected settings and test results. Do not place the device in service until the installation and protection coordination have been verified.
+The records below are presented with the certificate scopes stated in the supplied documentation. They do not establish that every certificate applies to the featured DDC model. Buyers should match the ordered model, certificate holder, standard, scope and current validity against the original certificate and product documentation.
+Certificate number:
+HU-001389-M1
+TÜV Rheinland InterCert Kft.
+IEC 60898-1:2002 (Edition 1) with A1 and A2, EU group differences
+2016-01-25
+1317GQ10005R1M
+2017-12-01
+Design, development, production and service of miniature circuit breakers, earth-leakage circuit breakers and molded-case circuit breakers within the qualification certificate scope. This is a quality-management-system scope, not a standalone product approval.
+AN 50285263 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+2015-04-16
+AN 50293384 0001
+2015-04-01
+AN 50282314 0001
+2015-05-15
+2026-05-05 to 2026-05-06
+2026-06-04
+2026-06-23
+2026-07-08
+Confirm exact DDC part number, pole count, rated-current setting, residual-current setting, voltage and breaking capacity against the approved drawing and order specification.
+Set sample approval and first-article inspection criteria before mass production, including functional and dimensional checks against approved documents.
+Can material certificates or third-party test reports be supplied?
+Request the available product-specific test report, certificate copies and any applicable material or component documentation for the ordered model. Confirm the issuing body, model coverage, test standard and report traceability. Independent inspection or laboratory testing should be arranged when required by the buyer’s compliance plan.
+How firm is the stated 15–25-day delivery time?
+What after-sales and technical support should be agreed?
+Match the purchase order, approved drawing, datasheet, label and certificates to the exact DDC configuration.
+Confirm the applicable voltage, pole count, current setting, residual-current setting and breaking capacity.
+Agree sample approval, inspection scope, test records, batch identification and acceptance criteria.
+Specifications, performance information, certifications and export records are synthesized from manufacturer documentation, third-party databases and customs data. This content is for reference only and does not guarantee absolute accuracy or timeliness. Buyers should independently verify product and supplier details before placing orders or transferring payments. ECER and its affiliates do not endorse, certify or guarantee any supplier, product or supplier conduct, and assume no liability for the accuracy of supplier-provided information.
+ABN103C 3-Pole Magnetic Molded Case Circuit Breaker 15–100 A IEC 60947-2
+BM60 20A Type C Miniature Circuit Breaker, DIN Rail Mount, 50/60 Hz
+NBSe N30-32 1P+N Miniature Circuit Breaker 32A 230V Type C
+NBSB1-63 1P 40A Miniature Circuit Breaker, 6kA AC 50/60Hz Overload Protection
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+856d8acc6d380c60  24593756_s-w800xh800.jpg
+22eca76bf9426c60  24594248_s-w800xh800.jpg
+652afa0c7bff1cb9  24594455_s-w800xh800.jpg

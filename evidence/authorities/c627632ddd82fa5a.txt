@@ -1,0 +1,18 @@
+Public health authority notice · text extract
+Source host  www.anm.ro
+Source SHA-256  c627632ddd82fa5ad6067e3910805ff7c99eb4bb9c5f7c4fd5ceffd56058bc51
+
+Important notification – NAMMDR
+
+Important notification
+30.09.2021
+To the attention of all importers and distributors of medical devices
+The NAMMDR warns all importers and distributors of medical devices not to introduce on the Romanian market medical devices of type Electrocardiograph, Transcutaneous Jaundice Detector, Spirometer, Automatic External Defibrillator, manufactured by Guangzhou MeCan Medical Limited, China, if they have received the falsified EC certificate of conformity no. G1 067514 0018 Rev.00, which would have been issued by Notified Body TÜV SÜD Product Service GmbH, Germany (0123) on 2019-01-09, valid until 2024-01-08.
+For personal verification of the validity of the EC Certificate of Conformity held, we recommend interested parties to verify any information of this kind, posted by the issuing Notified Bodies on their own websites, such as:
+TÜV SÜD Product Service GmbH, Germany (0123)
+Database of issued certificates:
+ (search criterion: second group of digits of the certificate number).
+Database of falsified certificates:
+TÜV Rheinland LGA Products GmbH, Germany (0197)
+ (search criterion: second group of digits of the certificate number)
+To prevent the entry into the legal distribution chain, especially in the context of the COVID-19 pandemic, of non-compliant medical devices, which do not comply with applicable regulatory requirements, please exercise extra caution, please check the NAMMDR website for such information and make sure that the products you purchase come from distributors approved by our institution, in line with the provisions of Art. 926 of Law 95/2006 on healthcare reform, republished, as further amended and supplemented.

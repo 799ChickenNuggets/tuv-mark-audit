@@ -1,0 +1,30 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  750285749eb261d6276c63744422c3cbc6c5c8a4777c401132428801270c2206
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. R 50293382
+Certificate Holder
+Wenzhou New Blue Sky Electrical
+Co., Ltd.
+Wuniu Industry Zone
+Wenzhou
+325103 Zhejiang
+China (Mainland)
+Certificate Number
+R 50293382
+Certified Product
+Circuit Breaker (Miniature Circuit-breaker)
+Model Designation:
+NBSB1-63
+Fulfilled Standards
+EN 60898-1:2003+A1+A11+A12+A13
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2015-04-01
+This certificate is no longer valid.

@@ -1,0 +1,18 @@
+Public page extract
+Source host  single-market-economy.ec.europa.eu
+Source SHA-256  a22a040c3d4773f1efc365426e459ba8aee967443d201ac4bde47659befc1049
+
+Page title
+Low voltage (LVD) - Internal Market, Industry, Entrepreneurship and SMEs
+
+Selected text in the captured page
+Low voltage (LVD)
+Directive 2014/35/EU
+Publications
+Publications in the Official Journal
+Summary list of titles and references of harmonised standards
+Directive 2006/95/EC
+of the European Parliament and of the Council of 12 December 2006 on the harmonisation of the laws of Member States relating to Electrical Equipment designed for use within certain voltage limits
+Low voltage directive - Guidelines on application and recommendations
+The references published under Directive 2014/35/EU on Low voltage are found in the Commission implementing decisions listed below. The summary list below gives a consolidated overview of all publications in the Official Journal.
+on the harmonised standard EN 60335-2-14:2006 on particular requirements for kitchen machines drafted in support of Directive 2014/35/EU of the European Parliament and the Council - OJ L, 2025/1464, 18.7.2025

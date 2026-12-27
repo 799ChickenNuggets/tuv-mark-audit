@@ -1,0 +1,28 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  3b96105bf12d7580420cda09424cefa2aed8bacd566c9364d214624ec53131e1
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. S 50327768
+Certificate Holder
+Page Mill Road 1501
+94304 Palo Alto
+United States
+Certificate Number
+S 50327768
+Certified Product
+Switching Power Supply (AC Adapter)
+Model Designation:
+HSTNN-CA15
+Fulfilled Standards
+EN 60950-1:2006+A11+A1+A12+A2
+AfPS GS 2014:01 Par. 3.1
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2015-12-14
+This certificate is no longer valid.

@@ -1,0 +1,139 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  08334b70e45abac5d4cf9108ca9bd455cd5575c0fac3c3da154dc0644d6f0264
+
+Page title
+75W LED Linear Retrofit Light with DALI Dimming
+
+Selected text in the captured page
+75W LED Linear Light Retrofit, 12,750 lm, 1,430 mm with DALI Dimming
+Key attributes
+Other recommendations for your business
+2 ft 20 W IP65 LED Moisture-Proof Lamp with Optional 4 W Emergency Backup
+D5 IP65 LED Moisture-Proof Light with Selectable CCT and DIP Power, 600–1500 mm
+5 ft 60 W D5 LED Moisture-Proof Light with DIP Power and 3-CCT Selection
+150W LED Outdoor Flood Light, 22,500 lm, IP66, 5-Year Warranty
+900W LED Sports Ground Floodlight with Meanwell Driver for Stadiums and Arenas
+1000W Modular LED Sports Floodlight IP65 for Stadiums and Sports Grounds
+600W LED Basketball Court Floodlight, 96,000 lm, IP65, Meanwell ELG/HLG Driver
+300 W LED Sports Ground Floodlight IP66 with Dimming and Selectable Optics
+200W LED Stadium Floodlight with 25,000 lm Output for Sports Grounds
+600W IP65 LED Sports Ground Floodlight, Aluminum and PC, 96,000 lm Output
+12750 Lumen RAL9016 75W LED Linear Light Retrofit
+Technical specifications
+Parameter Specification
+Product type LED linear light retrofit
+Model number DR-ULM075-DE5D
+Brand DUALRAYS
+Rated power 75 W
+Luminous output 12,750 lm ±5%
+Length 1,430 mm
+LED source SMD 2835
+Driver BOKE DALI driver
+Dimming DALI; 1–10 V is identified as an optional configuration in the product description
+Input voltage AC 220–240 V / DC 180–264 V, as listed in the supplied specification
+Driver output voltage DC 32 V
+Lens / cover Milky cover / PC lens; E-type and C-type PC lens options are described
+Finish color RAL 9016
+Line configuration 7 lines listed; the description also references 5-line and 7-line options
+Operating temperature −40°C to +55°C
+Warranty 5 years, as stated in the product description
+Certification field CE, RoHS, LM79, LM80, TUV/GS (as listed by the supplier)
+Origin Shenzhen, China
+Product description and configuration
+Configuration options described
+Reference dimensions and electrical data
+Item Unit / symbol Description
+Model — DR-ULM075-DE5D
+Length mm 1,430
+Replacement value W 2.80 W, as stated in the original product table; confirm its intended meaning with the supplier before using it for a replacement calculation.
+LED source — SMD 2835
+Driver — BOKE DALI driver
+Cover — Milky cover / PC lens
+AC input V AC 220–240 V / DC 180–264 V, as listed
+Driver output V DC 32 V
+Warranty Years 5 years
+Operating temperature °C −40 to +55°C
+Applications and installation considerations
+Commercial and supply terms
+Item Supplier-listed term
+Price Negotiable
+Minimum order quantity 8 pieces
+Supply capability 50,000 pieces per month
+Delivery time 5–15 business days
+Payment terms L/C, T/T, Western Union
+Packaging Neutral packaging; OEM and ODM packaging available
+Place of origin Shenzhen, China
+Manufacturer profile
+Certifications and compliance records
+Record Issuer / reference Recorded scope and relevance
+TÜV/GS TÜV SÜD Product Service GmbH Certificate Z1A 18 06 05099 001 Issued 2018-06-11 Fixed general-purpose luminaires (LED panel light); standards listed include EN 60598 series, EN 62471, EN 62493, and AfPS GS 2014:01 PAK. The stated scope is LED panel lighting, not this linear-light model.
+TÜV LVD TÜV SÜD Product Service GmbH Certificate N8A 18 06 05099 003 Issued 2018-06-11 Fixed general-purpose luminaires (LED panel light); EN 60598 and related standards are listed. Scope is panel lighting.
+TÜV EMC TÜV SÜD Product Service GmbH Certificate E8A 18 06 05099 002 Issued 2018-06-15 Fixed general-purpose luminaires (LED panel light); EMC standards EN 55015, EN 61547, EN 61000-3-2, and EN 61000-3-3 are listed. Scope is panel lighting.
+ISO 9001:2015 NQA Certificate 130637 Issued 2021-12-14 Scope: research and development and production of LED lamps for export.
+ISO 14001:2015 NQA Certificate 130638 Issued 2021-12-14 Scope: research and development and production of LED lamps for export.
+RoHS certificate Shenzhen DE-Testing Detection Co., Ltd. DER17121R001 Issued 2018-03-15 Scope recorded as LED flood light. Confirm model-specific material compliance documentation for this product.
+SAA certificates SAA Approvals Pty Ltd Multiple records, 2020 Scopes listed include LED flood lights, street lights, tri-proof lights, high bays, UFO high bays, and panel lights. These records do not establish approval for the subject linear-light model.
+IK10 / IP67 / IP69K reports Shenzhen LCS and Shenzhen Anbotek Records dated 2018 and 2022 Test-record scopes include enclosure impact testing or D6 LED tri-proof light. Do not interpret these reports as ratings for the DR-ULM075-DE5D.
+Other safety and EMC records TÜV Rheinland, UL LLC, and SAA Approvals Documented scopes include tri-proof lights, flood lights, UFO high bays, hazardous-location luminaires, and other named products or models. Scope is product-specific as recorded.
+LM-79 / LM-80 Listed in the product attribute certification field Reports or certificate identifiers are not detailed in the supplied records. Request the relevant model- and component-specific reports during technical review.
+Industry membership and awards SSLA and other listed organizations Membership and recognition documents are organizational records and are not product safety certifications.
+Selected certificate documents
+Export fulfillment evidence and market footprint
+Timeframe / period Consolidated product categories and HS codes Target region / major markets Consolidated volume / shipment profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial batch; recorded gross weight 120 kg.
+Buyer due-diligence checklist
+Bulk buyer FAQ and procurement checklist
+Procurement due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+Model
+DR-ULM075-DE5D
+75 W
+Model number
+DALI; 1–10 V is identified as an optional configuration in the product description
+Input voltage
+AC 220–240 V / DC 180–264 V, as listed in the supplied specification
+Driver output voltage
+DC 32 V
+Certification field
+CE, RoHS, LM79, LM80, TUV/GS (as listed by the supplier)
+This retrofit linear luminaire is specified at 75 W and 12,750 lm ±5%, with a 1,430 mm body, SMD 2835 LED source, and BOKE DALI driver. The product description presents interchangeable cover options and dimming and wiring configurations.
+Dimming choices: DALI or 1–10 V, subject to the selected driver configuration.
+The supplier describes the universal linear model as a plug-and-play retrofit intended to simplify replacement. Confirm compatibility with the existing fixture and wiring before work begins.
+2.80 W, as stated in the original product table; confirm its intended meaning with the supplier before using it for a replacement calculation.
+AC 220–240 V / DC 180–264 V, as listed
+The company’s stated business roles and the product’s technical specifications are presented separately to support supplier and product-level review.
+The supplier’s available certificate records include management-system, product-safety, EMC, environmental, test-report, intellectual-property, and membership documents. Scope statements below distinguish the documented product categories from this specific linear-light model.
+TÜV/GS
+TÜV SÜD Product Service GmbH
+Certificate Z1A 18 06 05099 001
+Issued 2018-06-11
+Fixed general-purpose luminaires (LED panel light); standards listed include EN 60598 series, EN 62471, EN 62493, and AfPS GS 2014:01 PAK. The stated scope is LED panel lighting, not this linear-light model.
+TÜV LVD
+Certificate N8A 18 06 05099 003
+Fixed general-purpose luminaires (LED panel light); EN 60598 and related standards are listed. Scope is panel lighting.
+TÜV EMC
+Certificate E8A 18 06 05099 002
+Issued 2018-06-15
+Fixed general-purpose luminaires (LED panel light); EMC standards EN 55015, EN 61547, EN 61000-3-2, and EN 61000-3-3 are listed. Scope is panel lighting.
+References AT18240EC200491 and AT18240SC200244
+Issued 2022-09-23/24
+Records identify D6 LED tri-proof light and a listed model family, including DR-TPL-series models. They do not identify the DR-ULM075-DE5D model.
+ISO 9001:2015
+Certificate 130637
+Issued 2021-12-14
+ISO 14001:2015
+Certificate 130638
+RoHS certificate
+DER17121R001
+Issued 2018-03-15
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+6022d3f415af1d12  19454346_s-w800xh800.jpg

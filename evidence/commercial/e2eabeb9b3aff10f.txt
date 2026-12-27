@@ -1,0 +1,54 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  e2eabeb9b3aff10f5cfa969cf8dc59ac7d413d5c27a929cb6fb52c257c4a477f
+
+Page title
+Product attestations matching "Haining Solar"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "Haining Solar" found 8 results.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+Chint Solar (HaiNing) Co., Ltd.
+China (Mainland)
+SNI Product Approval
+Photovoltaic Modules
+Brand : ASTRONERGY List of type or s...
+0000088690
+Photovoltaic Modulesv
+Brand : Next Energy List of type or ...
+0000088801
+Solarbest Energy-Tech (Zhejiang) Co., Ltd.
+Certificate of Conf. Low Voltage D.
+PV Module
+ZSB-Mxxx,SE-Mxxx(xxx=80-100,in steps...
+50212364
+Chint New Energy Technology Co., Ltd.
+Certificate of Conformity
+Solar Cell
+CHSC-183.5RN16SB-N Mono N-TOPCon: 18...
+50620161
+CHSC-183.5RN16SB-N; N-TOPCon; 182.3m...
+50640169
+CHSC-183.5RN16SB-N CHSC-183.75RN16SB...
+50640917
+CHINT NEW ENERGY TECHNOLOGY CO., LTD.
+PLS
+Solar Photo-voltaic (PV) Roof-mounted module
+Brand: Astronergy Model: CHSM66RN(DG...
+TRSG-2-26061
+TRSG-5-26063
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

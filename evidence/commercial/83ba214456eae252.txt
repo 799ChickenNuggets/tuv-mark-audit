@@ -1,0 +1,128 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  83ba214456eae252e96adb698777927cc8a927e514b67eb0de33bcb2d6c880cf
+
+Page title
+NBSL1-100 4P 100A Residual Current Circuit Breaker
+
+Selected text in the captured page
+4P 100A Residual Current Circuit Breaker RCCB with 30 to 300 mA Options
+Key attributes
+Other recommendations for your business
+BF62 Residual Current Circuit Breaker 2P 4P 6 to 63 A for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 6 kA RCCB for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 2P or 4P, 240/415 V
+4 Pole RCCB Circuit Breaker 40A 30mA for 400V Three-Phase Systems
+BF62 Double Pole RCCB 40 A 30 mA Residual Current Circuit Breaker
+BF62 RCCB Residual Current Circuit Breaker 6–63 A 10–300 mA DIN Rail
+NBSL1-100 100 A 4P Residual Current Circuit Breaker, 30–300 mA, 50/60 Hz
+BF62 40A Residual Current Circuit Breaker, 230V 1P+N, Flame-Resistant Housing
+NBSL1-100 Residual Current Circuit Breaker 100 A 230/415 V Type A or AC
+4-Pole 25A 30mA Type A RCCB Residual Current Circuit Breaker 50/60Hz
+4P Safety Residual Current Circuit Breaker — NBSL1-100 Series
+Technical Specifications
+Parameter Specification
+Series / model NBSL1-100
+Device type Residual current circuit breaker (RCCB); electronic or electromagnetic tripping options
+Poles 4P product title and attribute; detailed series description lists 1P+N and 3P+N configurations
+Rated current 100 A product attribute; series range stated as 16, 25, 32, 40, 50, 63, 80, and 100 A
+Rated operating voltage 230 V (1P+N) / 400 V (3P+N) in the detailed description; product attributes list 240/415 V
+Rated frequency 50/60 Hz
+Rated residual operating current (IΔn) 10, 30, 100, or 300 mA series options; product attributes list 30, 100, and 300 mA
+Tripping characteristics Type A, AC, or S series options; confirm required type when ordering
+Rated insulation voltage (Ui) 500 V
+Rated residual making and breaking capacity (IΔm) 800 A
+Rated residual short-circuit current limit (IΔc) 6,000 A
+Rated short-circuit current limit (Inc) 6,000 A in the detailed description; product attribute lists 6 kA/10 kA breaking capability. Verify the exact configuration and test basis.
+Rated making and breaking capacity (Im) 800 A
+Maximum breaking time 0.3 s, as stated for the series
+Rated impulse withstand voltage (Uimp) 6 kV
+Mechanical endurance More than 10,000 operating cycles, as stated in the product description
+Installation TH35-7.5 DIN rail; installation-face inclination within 5° of vertical
+Terminal conductor cross-section 1.5–25 mm²; copper terminal size stated as 25 mm²
+Tightening torque 3.5 N·m
+Wiring direction Upper or lower incoming connection for ELM type; upper incoming only for ELE type
+Operating temperature −5 °C to +40 °C; the source also states that the 24-hour average does not exceed the specified limit
+Altitude / pollution degree Up to 2,000 m / Pollution degree 2
+Applicable standard stated by product description IEC 61008 and GB 16916
+Product attribute standard IEC 61008-1
+Origin / brand China / NBSE or OEM
+Supply and delivery Attribute listing: 30,000 pcs per month; 10–20 days stated delivery time. Confirm order-specific capacity and schedule.
+Packaging / payment Export carton; L/C, T/T, or Western Union
+Application and Installation
+Product Description and Technical Images
+Manufacturer Profile
+Certifications and Compliance Records
+RCCB CB Testing Report
+BN60 10 kA CB Testing Report
+ISO 9001:2015
+RCCB NBSL1-100 CE
+MCB NBSB1-63 CE
+RCCB BF62 CE
+Manufacturer Export and Fulfillment Records
+Consolidated Shipment Overview
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+5–6 May 2026 Molded-case and residual-current circuit breaker products; HS 85362012, 85362013 Vietnam Approximately 28,400 pieces; finished breaker shipment record
+23 June 2026 Molded-case circuit breakers; HS 85362013 Vietnam Approximately 20,040 pieces
+8 July 2026 Molded-case circuit breakers; HS 85362013 Vietnam 39,960 pieces
+4 June 2026 Breaker components and mechanical parts; HS 85389019, 73209090, 73181510, 73182310, 73182400, 39269099; packaging HS 48191000 Vietnam Approximately 227,892 pieces across components and packaging
+23 June 2026 Breaker components, mechanical parts, and packaging; HS 85389019, 73209090, 73181510, 73182310, 73182400, 39269099, 48191000 Vietnam Approximately 419,784 pieces across components and packaging
+8 July 2026 Breaker components, mechanical parts, and packaging; HS 85389019, 73209090, 73181510, 73182310, 73182400, 39269099, 48191000 Vietnam Approximately 281,467 pieces across components and packaging
+Buyer Due-Diligence Checklist
+Buyer FAQ and Procurement Checklist
+Procurement Team Checklist
+Supplier's popular products
+Trade Alert - Delivery new products to you
+1000000-1200000
+Model Number
+10-20days
+4P; 100 A rated current; 50/60 Hz
+Rated voltage
+240/415 V listed in attributes; detailed description specifies 230 V (1P+N) or 400 V (3P+N)
+Series / model
+100 A product attribute; series range stated as 16, 25, 32, 40, 50, 63, 80, and 100 A
+Rated operating voltage
+230 V (1P+N) / 400 V (3P+N) in the detailed description; product attributes list 240/415 V
+Rated insulation voltage (Ui)
+500 V
+Rated residual making and breaking capacity (IΔm)
+800 A
+6,000 A
+6,000 A in the detailed description; product attribute lists 6 kA/10 kA breaking capability. Verify the exact configuration and test basis.
+Rated making and breaking capacity (Im)
+Rated impulse withstand voltage (Uimp)
+TH35-7.5 DIN rail; installation-face inclination within 5° of vertical
+−5 °C to +40 °C; the source also states that the 24-hour average does not exceed the specified limit
+Up to 2,000 m / Pollution degree 2
+IEC 61008 and GB 16916
+IEC 61008-1
+Attribute listing: 30,000 pcs per month; 10–20 days stated delivery time. Confirm order-specific capacity and schedule.
+Voltage, pole configuration, breaking-capacity declarations, trip type, and incoming-wiring arrangement vary across the source descriptions or series options. Confirm the exact ordering code, nameplate ratings, applicable standard, and test documentation for the selected unit before approval.
+Confirm system voltage, conductor arrangement, pole count, rated current, residual-current setting, and trip characteristic against the installation design.
+Mount on a TH35-7.5 DIN rail with the device face within 5° of vertical, as stated in the product documentation.
+The stated environmental limits are −5 °C to +40 °C, altitude up to 2,000 m, and pollution degree 2. Humidity guidance in the source is 50% maximum at 40 °C and 90% maximum at 20 °C, with condensation effects considered.
+The records below are presented with their stated names, standards, dates, and scopes. Certificate scope is specific to the listed product or management-system activity; the presence of a record does not establish that every NBSL1-100 configuration is covered. Confirm validity, model applicability, issuing-body records, and destination-market requirements for the exact order.
+Certificate number:
+HU-001389-M1
+TÜV Rheinland InterCert Kft.
+IEC 60898-1:2002 (Ed. 1) + A1 + A2, EU Group Differences
+1317GQ10005R1M
+Design, development, production, and service of miniature circuit breakers, earth-leakage circuit breakers, and molded-case circuit breaker products within the qualification certificate scope.
+AN 50285263 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+AN 50293384 0001
+AN 50282314 0001
+Match the ordered model, pole configuration, current rating, trip type, voltage, and residual-current setting to approved drawings and nameplate details.
+Agree on sample approval or first-article inspection criteria before mass production.
+The manufacturer describes quality inspection at production stages. Buyers can define incoming-material checks, dimensional and visual inspection, functional and electrical tests, sampling plans, and release criteria. Specify required test reports and whether independent third-party inspection is needed. The source does not identify an MTC requirement for this electrical product, so define any material documentation explicitly.
+What after-sales and technical support should be confirmed?
+Which certificates and standards apply to the exact ordered model?
+Product information references IEC 61008-1, IEC 61008, and GB 16916, and lists CE, CB, RoHS, and WEEE. The displayed certification records have individual scopes and dates, including records for RCCB, MCB, and quality-management activities. Verify the applicable certificate, current validity, exact model coverage, and target-market compliance before purchase.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+856d8acc6d380c60  24593756_s-w800xh800.jpg
+22eca76bf9426c60  24594248_s-w800xh800.jpg
+652afa0c7bff1cb9  24594455_s-w800xh800.jpg

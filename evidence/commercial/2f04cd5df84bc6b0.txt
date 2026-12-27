@@ -1,0 +1,38 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  2f04cd5df84bc6b0aa862796f1989faca7e10473c412e0c81cc0baa4aa226792
+
+Page title
+Product attestations matching "Abest lighting"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "Abest lighting" found 4 results.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+Shenzhen Abest Lighting Co., Ltd.
+China (Mainland)
+Certificate of Conformity EMC
+Fixed Luminaire
+A2102-600-80W A2102-900-100W A2102-9...
+50319039
+A2001-600-20W A2001-600-30W A2001-90...
+50327576
+Certificate of Conf. Low Voltage D.
+A2107-1500-240W-NM A2107-1500-240W-M...
+50455706
+A2107-1500-240W-NM A2107-1500-240W-N...
+50460778
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

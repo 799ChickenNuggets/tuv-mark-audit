@@ -1,0 +1,15 @@
+Public page extract
+Source host  single-market-economy.ec.europa.eu
+Source SHA-256  02b42286a73e3c9023c1bd2c2bc51fe1a101caf8d6b8612f8964ea9b3f8f4cf9
+
+Page title
+Electromagnetic compatibility (EMC) - Internal Market, Industry, Entrepreneurship and SMEs
+
+Selected text in the captured page
+Electromagnetic compatibility (EMC)
+Directive 2014/30/EU
+Publications
+Publications in the Official Journal
+Summary list of titles and references of harmonised standards under Directive 2014/30/EU for EMC
+Directive 2004/108/EC
+Guide to assist the common application of the Directive 2004/108/EC

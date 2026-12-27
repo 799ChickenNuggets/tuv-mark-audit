@@ -1,0 +1,15 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  a3dc50442d7e1108aa8d23032167515da23accda5319b631c0f91b1c2fb31085
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate Holder:
+Dalian Rongbang Medical Healthy Devices Co., Ltd.
+This certificate is no longer valid.
+
+Link text in the register page
+Certificate No. DD 2100648-1

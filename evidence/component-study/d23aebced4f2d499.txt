@@ -1,0 +1,53 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  d23aebced4f2d499b5f7186bbae3d017d8cf40ca44a214be76dfbf3c7c0f0039
+
+Page title
+Certificate No. AE 50741116
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+Supstrong Electric Appliances (Dongguan)
+Co., Ltd
+Room 601, Building 10, No. 3 Puxin Road,
+Longbeiling, Tangxia Town,
+Dongguan City
+523715 Guangdong
+China (Mainland)
+Certificate Number
+AE 50741116
+Order Number
+170454043
+Certified Product
+Food dehydrator (Food Dehydrator)
+Model Designation:
+FD-1042, FD-1043, FD-1044, FD-1044B,
+FD-1045, FD-1050, FD-1055, FD-1034,
+FD-1034A, FD-1034B, FD-1034C, FD-1035,
+FD-1035A, FD-1035B, FD-1035C, FD-1036,
+FD-1036A, FD-1036B, FD-1036C, FD-1037,
+FD-1037A, FD-1037B, FD-1037C, FD-1038,
+FD-1039, FD-1040, FD-1041, FD-1056,
+FD-1057, FD-1058, FD-1059, FD-1041A,
+FD-1059A, FD-1046, FD-1047, FD-1048,
+FD-1049, FD-1049A, FD-1051, FD-1052,
+FD-1053, FD-1054
+Fulfilled Standards
+EN IEC 55014-1:2021
+EN IEC 55014-2:2021
+EN IEC 61000-3-2:2019+A1+A2
+EN 61000-3-3:2013+A1+A2
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2026-08-19
+Certificate Type
+Certificate of Conformity EMC
+CoC (Certificate of Conformity)
+Certificate of Conformity
+The certificate of conformity (CoC) refers to the product specified in the certificate. The certificate demonstrates that a product sample was tested and evaluated at a specific time, and found to be in conformity with the assessment requirements specified in the certificate.
+A CoC is relevant to importers and exporters to prove that products comply with local regulations.
+This certificate does not imply an assessment of the product’s production and does not permit the use of a TÜV Rheinland test mark.
+The holder of the certificate is authorized to use this certificate in connection in with the EC declaration of conformity unless the product is altered.
+Further Information

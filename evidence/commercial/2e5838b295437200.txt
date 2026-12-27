@@ -1,0 +1,125 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  2e5838b295437200a911f19a543e592f6d76b39978e4b32b5e4be713895d485a
+
+Page title
+180W IP66 LED Street Light | Dualrays S4 Series
+
+Selected text in the captured page
+Dualrays S4 Series 180W LED Street Light with IP66 Aluminium Housing
+Key attributes
+Other recommendations for your business
+Dualrays S4 180W LED Street Light, 150 lm/W, IP66 for Roadway Lighting
+30W LED Street Light S4 Series with IP66 IK10 Protection and 100–277V Input
+DUALRAYS S4 Series 120W LED Street Light, IP66 Adjustable Roadway Luminaire
+150W LED Street Light, IP66 Die-Cast Aluminum, 18,000–22,500 lm Output
+DUALRAYS 60W IP66 LED Street Light, 7,200–9,000 lm for Roadway Projects
+SSL5 30W All-in-One Solar LED Street Light IP66 with 160 lm/W Efficiency
+Smart LED Street Light 180W, 140 lm/W, IP66 Dimming for Roadway Lighting
+Dualrays S4 Series 120W IP66 LED Street Light with Dimming and Control Options
+DUALRAYS S4 120W LED Street Light with IP66 Protection and Adjustable Head
+120 W IP66 LED Street Light with Zigbee or DALI Dimming and Roadway Optics
+Dualrays S4 Series 180W LED Street Light
+Product Specification Table
+Product / series Dualrays S4 Series LED street light
+Rated power 180 W
+Model number S4 Series
+Ingress protection IP66, as stated in the product specifications
+Housing and optical materials Aluminium alloy housing; detailed description lists aluminium, PC and toughened glass
+LED source SMD3030; listed LED brand: LUXEON
+LED driver options Meanwell ELG/HLG or Sosen; confirm the selected driver in the order specification
+Rated service life 50,000 hours listed; detailed description also states L80/B10 at 50,000 hours
+Warranty 5 years in the product attributes and FAQ; the description elsewhere mentions up to 7 years. Confirm the contractual warranty for the selected model.
+Junction temperature <80°C
+Colour rendering index >70 Ra
+Power factor 0.95
+Total harmonic distortion <10%, as stated in the detailed product description
+SDCM <6, as stated in the detailed product description
+Protection class Class I, as stated in the detailed product description
+Luminous efficacy Up to 150 lm/W stated in the product description; confirm the applicable test report and configuration
+Certifications listed for product CE, RoHS, TUV/GS, LM79 and LM80 are listed in the product attributes. Verify certificate scope and model coverage for the ordered luminaire.
+Origin Shenzhen, China
+Minimum order quantity 1 piece listed
+Production capacity 50,000 pieces per month listed as delivery capacity; confirm allocation and schedule for the order.
+Packaging Neutral or colour-box packaging; 1 piece per carton; stated carton dimensions: 590 × 380 × 200 mm
+Payment terms L/C, T/T, Western Union or PayPal, subject to mutually agreed contract terms
+Price Quotation on request; pricing depends on specification, quantity and delivery terms
+Features and Configuration Options
+Serviceable modular construction
+Thermal and housing design
+Mounting and adjustment
+Optical choices
+Controls and protection options
+Lighting characteristics
+Application Environments
+Product, Installation and Logistics Images
+Company Information
+Established
+Employee range
+Business roles
+Product category
+Product origin listed
+Brand
+Certificates and Technical Credentials
+SAA Certificate — LED Street Light
+SAA Certificate of Suitability — LED Street Light
+ISO 9001:2015 Quality Management
+ISO 14001:2015 Environmental Management
+RoHS Certificate — LED Flood Light Scope
+IK10 Test Report
+TÜV/GS Certificate — LED Panel Light Scope
+TÜV LVD Certificate — LED Panel Light Scope
+TÜV EMC Certificate — LED Panel Light Scope
+SAA Certificate — LED Flood Light
+UL Certificate — Hazardous-Location Luminaires
+National High-Tech Enterprise Record
+Export Fulfilment Evidence and Market Activity
+Timeframe Product category and HS code Destination region Shipment profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama, Central America One documented commercial batch; recorded gross weight 120 kg
+Procurement Due-Diligence Checklist
+Supplier Trade Data Disclaimer
+Buyer FAQ and Compliance Checklist
+Pre-Order Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+USD155.68 to USD203.58
+A modular outdoor luminaire with an aluminium-alloy housing, IP66 protection rating and a stated 180 W rated input power. The product documentation describes adjustable mounting, multiple optical options and control-system accessories.
+180 W rated power
+IP66 stated rating
+50,000-hour stated life
+180 W
+Model number
+IP66, as stated in the product specifications
+SMD3030; listed LED brand: LUXEON
+50,000 hours listed; detailed description also states L80/B10 at 50,000 hours
+5 years in the product attributes and FAQ; the description elsewhere mentions up to 7 years. Confirm the contractual warranty for the selected model.
+Up to 150 lm/W stated in the product description; confirm the applicable test report and configuration
+Certifications listed for product
+CE, RoHS, TUV/GS, LM79 and LM80 are listed in the product attributes. Verify certificate scope and model coverage for the ordered luminaire.
+Production capacity
+50,000 pieces per month listed as delivery capacity; confirm allocation and schedule for the order.
+High-pole or wall installation is described. Adjustable head positions are listed as ±10°/−90° for models below 90 W and ±15°/−90° for models above 90 W; confirm the 180 W configuration with the supplier.
+The certificates shown are records supplied for the manufacturer. Their scopes differ by product, model, standard and purpose; a certificate for another luminaire category or a corporate system is not, by itself, evidence of approval for this S4 street-light configuration.
+Certificate SAA201953; SAA Approvals Pty Ltd; AS/NZS 60598.2.3:2015 and AS/NZS 60598.1:2017 Inc A1; issued 13 August 2020. Confirm model coverage and current validity against the certificate.
+Certificate SAA201953; SAA Approvals Pty Ltd; scope recorded as LED Street Light; issued 13 August 2020. Verify the exact product model and certificate status.
+NQA certificate 130637, issued 14 December 2021. Recorded scope: research and production of LED lamps for export. This is a management-system scope, not product-specific approval for the S4 street light.
+NQA certificate 130638, issued 14 December 2021. Recorded scope: research and production of LED lamps for export. This management-system record does not certify the performance of an individual luminaire.
+Certificate DER17121R001; Shenzhen DE-Testing Detection Co., Ltd.; scope recorded as LED Flood Light; issued 15 March 2018. Request documentation confirming applicability to the ordered street-light model.
+Report LCS180904034BS; Shenzhen Southern LCS Compliance Testing Laboratory Ltd.; IEC 62262:2002; issued 10 September 2018. Confirm the tested product and configuration before applying this evidence to a purchase.
+Certificate Z1A 18 06 05099 001; TÜV SÜD Product Service GmbH; issued 11 June 2018. Scope recorded as fixed general-purpose luminaires (LED Panel Light), not specifically the S4 street light.
+Certificate N8A 18 06 05099 003; TÜV SÜD Product Service GmbH; issued 11 June 2018. Scope recorded as fixed general-purpose luminaires (LED Panel Light); verify product and model applicability separately.
+Certificate E8A 18 06 05099 002; TÜV SÜD Product Service GmbH; issued 15 June 2018. The recorded scope is fixed general-purpose luminaires (LED Panel Light).
+Certificate SAA202549; SAA Approvals Pty Ltd; AS/NZS 60598.2.5:2018 and AS/NZS 60598.1:2017 Inc A1; issued 12 October 2020. This record concerns flood lights, not the S4 street-light model.
+Certificate 20151023-E475887; UL LLC; issued 23 October 2015. Scope lists specified hazardous-location high-bay models; it does not identify the S4 street light.
+Certificate GR202244203204; issued 19 December 2022. This is an enterprise-level designation, not a product safety or performance certificate.
+The manufacturer’s supplied certification inventory also includes SAA records for floodlights, high-bay lights, tri-proof lights and panel lights; CE-EMC and CE-LVD records for specified tri-proof light model lists; IP67/IP69K reports for a D6 tri-proof light; trademark registrations; software registrations; patents; membership and enterprise awards. Those records have distinct scopes and should not be interpreted as S4 street-light approvals. Request the original, current documents and verify issuing-body status and model coverage for the destination market.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+6022d3f415af1d12  19454346_s-w800xh800.jpg
+f19dc2005e8902fc  31180057_s-w800xh800.jpg

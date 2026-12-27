@@ -1,0 +1,126 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  771372b3da18d5dc78b35a52cc8ed078f91be94b0b39bc8045c58a3e91e40deb
+
+Page title
+20W 2ft Full-Plastic LED Tri-Proof Light | DUALRAYS
+
+Selected text in the captured page
+20W 2ft Full-Plastic LED Tri-Proof Light with 100–277V Input for Industrial Lighting
+Key attributes
+Other recommendations for your business
+2 ft 20 W IP65 LED Moisture-Proof Lamp with Optional 4 W Emergency Backup
+D5 IP65 LED Moisture-Proof Light with Selectable CCT and DIP Power, 600–1500 mm
+5 ft 60 W D5 LED Moisture-Proof Light with DIP Power and 3-CCT Selection
+150W LED Outdoor Flood Light, 22,500 lm, IP66, 5-Year Warranty
+900W LED Sports Ground Floodlight with Meanwell Driver for Stadiums and Arenas
+1000W Modular LED Sports Floodlight IP65 for Stadiums and Sports Grounds
+600W LED Basketball Court Floodlight, 96,000 lm, IP65, Meanwell ELG/HLG Driver
+300 W LED Sports Ground Floodlight IP66 with Dimming and Selectable Optics
+200W LED Stadium Floodlight with 25,000 lm Output for Sports Grounds
+600W IP65 LED Sports Ground Floodlight, Aluminum and PC, 96,000 lm Output
+Dualrays D2 Series 20W 2 ft Full-Plastic LED Tri-Proof Light
+Key Product Specifications
+Model number DR-TPL020-EG22
+Rated power 20 W
+Input voltage AC 100–277 V, 50/60 Hz (listed product attribute); detailed series table also lists AC 200–240 V standard with AC 100–277 V optional
+Luminous flux 2,400 / 3,200 lm ±5% (product attributes). Series table lists 2,400 / 2,800 lm ±5% for the 20 W variant.
+System efficacy 120 lm/W or 140 lm/W optional in the series table; verify the selected output configuration.
+LED source SMD2835; feature description names EPISTAR / SAN’AN LEDs.
+Color temperature 5,000 K standard; 3,000 K, 4,000 K, 5,700 K and 6,500 K optional
+Color rendering index Ra >80 standard; Ra >70 listed as an option
+Beam angle 120°
+Power factor / THD Power factor >0.94; THD <10%
+Ingress protection IP66 in the detailed product description; IP65 in the series specification table. Confirm the rating for the ordered model and configuration.
+Impact protection IK10 in the model-specific description; IK08 in the series specification table. Confirm the tested rating for the ordered model.
+Housing / diffuser material PC + PC, as listed in the series specification table; described as full-plastic construction.
+Nominal length 2 ft / 600 mm. Series dimensions also list 74 mm for dimensions B and C.
+Service life reference 50,000 hours at Ta = 30°C, L70, as stated in the series specification table; feature text also states L80/B10 at 50,000 hours.
+Switching cycle 100,000 cycles before failure (product attribute)
+Lumen maintenance >90% at 6,000 hours (product attribute)
+Operating temperature −40°C to +50°C (series table source formatting normalized)
+Mounting Suspended or ceiling/surface mounting options; installation accessories and mounting method depend on configuration.
+Warranty Three years in the product title; five years in the detailed description. Contract confirmation recommended before order placement.
+Commercial and Supply Information
+Indicative listed price US$24.98 per piece
+Minimum order quantity 6 pieces
+Listed delivery time 5–15 business days
+Listed supply capacity 100,000 pieces per month
+Payment terms listed Western Union, T/T and L/C
+Packaging Neutral packaging or color-box packaging
+Origin Shenzhen, China
+Brand DUALRAYS
+Power supply options DUALRAYS-developed flicker-free driver; BOKE DIP-switch power-adjustable driver
+Optional controls 1–10 V dimming, DALI, Zigbee, daylight or microwave sensor, CCT adjustment and emergency configuration, subject to model and driver compatibility
+Product Description and Engineering Details
+Design and operating features
+Model-family reference
+Parameter 2 ft 4 ft 4 ft 5 ft Series note
+Source model identifier DR-TP020-BG2XPX DR-TP030-BG4XPX DR-TP040-BG4XPX DR-TP050-BG5XPX One source entry also lists DR-TP040-BG5XPX for a 4 ft, 40 W variant.
+System power 20 W 30 W 40 W 50 W Variant-dependent
+Luminous flux 2,400 / 2,800 lm ±5% 3,600 / 4,200 lm ±5% 4,800 / 5,600 lm ±5% 6,000 / 7,000 lm ±5% 120 / 140 lm/W options are listed for the series.
+Rated input AC 200–240 V, 50/60 Hz; AC 100–277 V, 50/60 Hz listed as optional.
+Length reference 600 mm 1,200 mm 1,200 mm 1,500 mm Source dimension table lists nominal 2 ft, 4 ft and 5 ft lengths.
+Reference options and installation
+Manufacturer Profile
+Certifications and Test Evidence
+Export Fulfillment Evidence and Global Buyer Markets
+Timeframe / period Consolidated product categories and HS code Target region / market Shipment profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial batch; recorded gross weight 120 kg
+Procurement verification points
+Buyer FAQ and Procurement Due-Diligence Checklist
+Procurement due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+220~240VAC/ 50/60Hz, 180-264VDC
+A 20 W, 2 ft LED tri-proof luminaire for industrial, commercial and service-area lighting. Product documentation identifies model
+DR-TPL020-EG22
+20 W rated power
+Model number
+20 W
+Input voltage
+AC 100–277 V, 50/60 Hz (listed product attribute); detailed series table also lists AC 200–240 V standard with AC 100–277 V optional
+2,400 / 3,200 lm ±5% (product attributes). Series table lists 2,400 / 2,800 lm ±5% for the 20 W variant.
+SMD2835; feature description names EPISTAR / SAN’AN LEDs.
+IP66 in the detailed product description; IP65 in the series specification table. Confirm the rating for the ordered model and configuration.
+IK10 in the model-specific description; IK08 in the series specification table. Confirm the tested rating for the ordered model.
+50,000 hours at Ta = 30°C, L70, as stated in the series specification table; feature text also states L80/B10 at 50,000 hours.
+Listed supply capacity
+1–10 V dimming, DALI, Zigbee, daylight or microwave sensor, CCT adjustment and emergency configuration, subject to model and driver compatibility
+20 W model with a 120° beam angle and SMD2835 LED source.
+Flicker-free driver option and 1–10 V dimming; DALI and Zigbee options are described in the product documentation and require configuration confirmation.
+The source material includes a related model-family table. These entries are reference variants and are not all specifications for model DR-TPL020-EG22.
+Source model identifier
+DR-TP020-BG2XPX
+DR-TP030-BG4XPX
+DR-TP040-BG4XPX
+DR-TP050-BG5XPX
+One source entry also lists DR-TP040-BG5XPX for a 4 ft, 40 W variant.
+30 W
+40 W
+50 W
+AC 200–240 V, 50/60 Hz; AC 100–277 V, 50/60 Hz listed as optional.
+Emergency versions are described for other family models, with 1, 2 or 3 hours of emergency operation and model-specific battery packs. These are not confirmed as standard for the 20 W model.
+Records below are shown with their stated certificate or report scope. A corporate certificate, product-family report or certificate covering another luminaire type should not be interpreted as proof that every listed model is covered. Confirm model applicability, certificate status and destination-market requirements against original documents before procurement.
+SAA Certificate — Tri-Proof Light
+Certificate SAA202174; SAA Approvals Pty Ltd; issued 2020-09-08. Scope stated as non-prescribed LED tri-proof light.
+SAA Certificate — LED Tri-Proof Light
+Certificate SAA202174; AS/NZS 60598.2.1:2014, including amendments 1–2, and AS/NZS 60598.1:2017 including A1; issued 2020-09-08.
+CE-EMC Certificate — D6 Model List
+AT18240EC200491; Shenzhen Anbotek Compliance Laboratory Limited; issued 2022-09-24. EMC directive 2014/30/EU. Stated models include DR-TPL020-FG2XPM and related D6 variants; verify coverage for the ordered model DR-TPL020-EG22.
+CE-LVD Certificate — D6 LED Tri-Proof Light
+AT18240SC200244; Shenzhen Anbotek Compliance Laboratory Limited; issued 2022-09-23. Scope stated as D6 LED Tri-proof Light; standards include EN 60598-1:2015+A1:2018, EN 60598-2-1:1989 and EN 62493:2015.
+IP67 Test Report — D6 LED Tri-Proof Light
+Report 18290KC20123601; Shenzhen Anbotek Compliance Laboratory Limited; issued 2022-09-30. IEC 60529:1989 with AMD1:1999 and AMD2:2013; stated scope: D6 LED Tri-proof Light.
+IP69K Test Report — D6 LED Tri-Proof Light
+Report 18290KC20123701; Shenzhen Anbotek Compliance Laboratory Limited; issued 2022-09-30. IEC 60529:1989 with AMD1:1999 and AMD2:2013; stated scope: D6 LED Tri-proof Light.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+30aaac30a572371e  31180075_s-w800xh800.jpg
+d0f73f3013d56723  31180098_s-w800xh800.jpg

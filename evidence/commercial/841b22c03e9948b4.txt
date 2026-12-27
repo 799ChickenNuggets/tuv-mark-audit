@@ -1,0 +1,43 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  841b22c03e9948b428a09a2b22a725343f7ca1df0c2e494c13556233ade9d8ab
+
+Page title
+Zertifikatsnr. AE 50282314
+
+Selected text in the captured page
+Kontakt
+Gültiges Zertifikat
+Zertifikatsinhaber
+VESTEL TICARET A.S.
+LEVENT 199 BUYUKDERE CAD. NO:199
+34394 SISLI, ISTANBUL,
+Türkei
+Zertifikatsnummer
+AE 50282314
+Auftragsnummer
+174021424
+Zertifiziertes Produkt
+Bügeleisen (Steam Station)
+Produktspezifikation:
+VESTEL KEHRIBAR BUHAR JENERATÖRLÜ ÜTÜ
+Prüfgrundlage(n)
+EN 61000-3-3:2008
+EN 55014-2:1997+A1+A2
+EN 61000-3-2:2006+A1+A2
+EN 55014-1:2006+A1+A2
+Diese Standards geben den Status zum Zeitpunkt der Erstellung des Zertifikates wieder.
+Ausstellungsdatum
+2014-05-06
+Zertifikatstyp
+Konformitätsbesch. EMV Richtl.
+CoC (Certificate of Conformity, dt.
+Konformitätszertifikat)
+Konformitätszertifikat
+Das Konformitätszertifikat (CoC) bezieht sich auf das Produkt, das im Zertifikat spezifiziert ist. Das Zertifikat zeigt, dass ein Produktmuster zu einem bestimmten Zeitpunkt geprüft und bewertet wurde, und dass dieses die Beurteilungskriterien, die im Zertifikat festgelegt sind, erfüllt.
+Ein CoC betrifft Importeure und Exporteure und es beweist, dass ein Produkt den örtlichen Vorschriften entspricht.
+Dieses Zertifikat beinhaltet keine Beurteilung der Herstellung des Produktes und das Anbringen eines Prüfzeichens von TÜV Rheinland ist nicht gestattet.
+Der Halter des Zertifikates ist autorisiert, das Zertifikat in Verbindung mit der EC-Konformitätserklärung zu verwenden, es sei denn, das Produkt wurde verändert.
+Weiterführende Links
+Mehr Informationen zu VESTEL TICARET A.S. anfordern
+Alle Bescheinigungen für Produkte von VESTEL TICARET A.S.

@@ -1,0 +1,108 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  8f4532199da963edb9f49d5d186bf1f088cfcbc6598e634296fd29785861c5a5
+
+Page title
+I7 GAEA MP Open Display Fridge for Retail Food
+
+Selected text in the captured page
+I7 GAEA MP Open Display Fridge with 5 Shelves, +2°C to +8°C Cooling
+Key attributes
+Other recommendations for your business
+Commercial Refrigerated Preparation Worktable FISH 200 with R290 Static Cooling
+SMART 187 Open Display Fridge 1100L Plug-In Cabinet with Top Canopy
+KOLDBLUE GAEA Open Display Fridge with 5 Adjustable Shelves and LED Lighting
+I7 RHEA Open Display Fridge Island, 2 to 8°C, 1800 × 880 × 1500 mm
+I7 GAEA Open Display Fridge 2500 mm Remote Multideck Chiller for Supermarkets
+Semi Vertical Open Display Refrigerator 1000 mm for Chilled Retail Merchandising
+Semi Vertical Oval Island Open Display Cooler 1875 mm for Chilled Retail Merchandising
+I7 SMART 125 Open Display Chiller, 750 L, 1310 x 750 x 2000 mm
+3.75 m Open Display Fridge with Automatic Defrost and Adjustable Shelves
+SMART 187 Open Display Fridge with Four Shelves, 2 to 8°C for Fresh Produce
+Plug-In Open Refrigerated Display Cabinet for Shops
+Product Specifications
+Model number I7 GAEA MP
+Compressor Plug-in Embraco compressor
+Operating temperature +2°C to +8°C
+Thermostat Digital temperature controller
+Power supply options 220 V / 50 Hz; 220 V / 60 Hz
+Shelving Base shelf plus five upper shelves
+Fan motor EBM
+Expansion valve Danfoss
+Lighting LED
+Color Custom
+Brand name SINCOOL
+Certification listed for product CE
+Place of origin China
+Packaging Wooden crate
+Minimum order quantity 1 piece
+Price Negotiable
+Payment terms T/T or L/C
+Listed delivery time 25–40 working days
+GAEA MP Series: Reference Model Comparison
+Model Dimensions (L × W × H), mm Volume Temperature Weight Compressor Refrigerant Quantity per 40HQ
+GAEA 90MP 980 × 850 × 2,000 765 L +2°C to +8°C 250 kg Embraco R449a 24 pcs
+GAEA 125MP 1,330 × 750 × 2,000 0 L (as listed) +2°C to +8°C 335 kg Embraco R449a 21 pcs
+GAEA 187MP 1,955 × 850 × 2,000 1,100 L +2°C to +8°C 385 kg Embraco R449a 12 pcs
+GAEA 250MP 25 × 750 × 2,000 (as listed) 1,500 L +2°C to +8°C 450 kg Embraco R449a 8 pcs
+Product Description
+Product Images
+Manufacturer Profile
+Certifications and Listed Records
+Company Export Activity and Global Markets
+Consolidated Representative Shipment Overview
+Timeframe / Period Consolidated Product Categories and HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+2026 Q3 Refrigeration spare parts, including valves, condensers, and baskets; HS 8418999000 Ecuador Supporting parts shipment associated with commercial refrigeration equipment.
+2026 Q3 Display chiller showcases; HS 84185000 Pakistan One consolidated shipment of approximately 17 display chiller units and approximately 8.2 metric tonnes net product weight.
+Procurement Due-Diligence Checklist
+Bulk Buyer FAQ
+Supplier's popular products
+Trade Alert - Delivery new products to you
+5000000-6000000
+Model Number
+25-40 Working Days
+Product model
+Model number
+220 V / 50 Hz; 220 V / 60 Hz
+Certification listed for product
+The following dimensions and capacities are reference series data. Confirm the selected model, finished dimensions, usable volume, and loading plan in the final technical documentation before ordering.
+Model
+250 kg
+R449a
+335 kg
+385 kg
+450 kg
+Confirm the listed “0 L” volume and the GAEA 250MP length dimension against the approved model drawing. Container quantities are indicative loading figures and depend on packing arrangement and shipment conditions.
+The records below identify the certificate names, numbers, and issuing organizations as supplied in the manufacturer information. They are displayed as company-provided certification records; certificate scope, covered models, validity, and applicability to the specific I7 GAEA MP finished unit must be checked against the original certificate and relevant destination-market requirements.
+Certificate No. N8081268837001
+Issuing body: TUV SUD
+Certificate No. AE502048470001
+Issuing body: TUV Rheinland
+Certificate No. AE502048470002
+Certificate No. AE502048470003
+ISO 9001
+Certificate No. AMT-CN-171165
+Multi-batch activity exceeding 10 metric tonnes across display cases, vertical coolers, and open-front refrigerated cabinets.
+One consolidated shipment of approximately 17 display chiller units and approximately 8.2 metric tonnes net product weight.
+Commercial refrigerated showcases and related refrigeration equipment; HS 84185000-series and HS 84189999
+Match the exporter name, manufacturing address, model, HS classification, and contractual entity across invoices, certificates of origin, inspection documents, and shipping records.
+Confirm destination-market requirements for electrical safety, EMC, refrigerants, environmental rules, energy efficiency, and any applicable RoHS or other compliance documentation.
+Verify the ordered cabinet’s dimensions, rated voltage and frequency, refrigerant, compressor configuration, operating temperature, warranty terms, and service arrangements.
+Define the approved bill of materials, component brands, finish and color standard, workmanship criteria, dimensional inspection points, and acceptance tolerances in the purchase specification. Obtain the manufacturer’s inspection plan and agree on measurable acceptance criteria before production; material test certificates should be requested when applicable to the specified materials.
+Set the required documentation before order placement, such as a production inspection report, functional test results, electrical test records, temperature performance records, serial-number list, and applicable third-party inspection. Request material test certificates (MTCs) only for materials and components for which such records are relevant, and verify that certificates identify the covered product or production lot.
+What after-sales and technical support terms should be agreed?
+Confirm the contracting and beneficiary entities, manufacturing address, approved model, quantities, scope, and payment milestones.
+Review current certificates and confirm their issuing body, validity, scope, model coverage, and destination-market relevance.
+PRIMA 1DF Upright Glass Door Freezer with 400 L Capacity and Dixell Control
+3.75 m Remote Multideck Display Fridge with 6 Heated Glass Doors
+8FT Open Display Fridge LFG-BP884 with +2 to +8°C Cooling and Night Curtain
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+efea2d1ce5471c1f  22127060_s-w800xh800.jpg
+59e62ad8d75b166a  22127247_s-w800xh800.jpg
+15a362adcf291cd4  22127377_s-w800xh800.jpg
+e6e9d9dd48a18c17  22127487_s-w800xh800.jpg

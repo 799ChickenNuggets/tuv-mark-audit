@@ -1,0 +1,31 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  a98477371f22cf7280d883a78d530a8393cc6013d4e1ab554c8f3d182497f20a
+
+Page title
+Product attestations matching "AN 50326843 0001"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "AN 50326843 0001" found one result.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+PONOVO POWER CO., LTD.
+China (Mainland)
+Certificate of Conformity EMC
+Measuring Instrument
+PW636i PW460 PW436i PW366i PW866i PW...
+50326843
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

@@ -1,0 +1,7 @@
+Public page extract
+Source host  tuev-markenverbund.de
+Source SHA-256  554f06eb51bee101329f960ef6b9ab997bd494a1f2d86ccea67e4fae41ab3f59
+
+Selected text in the captured page
+Do you suspect any abuse of the “TÜV” trademark?
+You can help us to protect the public from dangerous products and preserve the integrity of TÜV certification by reporting any suspected fake marks or certificates. Please send us a photograph with the TÜV mark and all the details of the product / test object and the user.

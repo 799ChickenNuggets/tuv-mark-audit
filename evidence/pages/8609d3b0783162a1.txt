@@ -1,0 +1,107 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  8609d3b0783162a17449c674d39da509ce507532c6bdaf9fa4431479e40b6bde
+
+Page title
+2500 mm Plug-In Deli Display Refrigerator with R290
+
+Selected text in the captured page
+2500 mm Plug-In Self-Service Deli Display Refrigerator with R290 Refrigerant
+Key attributes
+Other recommendations for your business
+1500 mm Refrigerated Deli Display Case with Lift-Up Glass and Under-Storage
+Curved Glass Meat Display Refrigerator 2000 mm with Fan Cooling and Automatic Defrost
+I7 THEA Fresh Meat Serve-Over Display Fridge 0 to +6°C, 2500 mm
+1500 mm Deli Display Fridge with Rear Storage and Fan Cooling, 0 to +6°C
+I7 THEA Deli Display Fridge with Sliding Glass and 90-Degree Corner Design
+Fan-Cooled Deli Display Fridge with -2 to +8°C Range and Custom Lengths
+Serve Over Deli Display Fridge with Rear Storage, LED Lighting, 1935 mm
+Fan-Cooled Deli Display Fridge 2000 mm, 175 L, 0 to +6°C
+PHEA 375R Meat Display Counter Chiller with SS 304 Interior, 0 to +6°C
+I7 THEA 250 Serve-Over Display Cooler with Digital Temperature Controller
+Model PHEA SV / PHEA 250SV as described
+Cabinet length, excluding end panels 2500 mm
+Depth 1177 mm
+Height 1500 mm
+Bottom shelf depth 872 mm
+Upper shelf depth 350 mm / 400 mm
+Shelf loading capacity Upper shelf: 160 kg/m²; bottom shelf: 220 kg/m²
+Temperature classes and ranges 3M1: −1 to +5°C; 3M2: −1 to +7°C; 3H1: +1 to +10°C
+Compressor and refrigerant Self-contained Secop compressor; R290
+Evaporator fan motor SAIWEI EC
+Temperature controller Dixell digital thermostat
+Defrost Defrost heater fitted
+Interior material 304 stainless steel, as specified
+Display format Self-service, semi-vertical cabinet
+Glass arrangement Flat front glass with panoramic end panels
+Shelf features Price-tag holder and plexiglass front riser
+Protection accessory Stainless steel pipe bumper
+Optional configurations Inverter compressor; remote refrigeration design
+Cabinet structure Integrated plug-in type
+Application Supermarket deli and prepared food
+Brand KOLDBLUE
+Color Custom color
+Origin China
+Minimum order quantity 5 units
+Indicative production lead time 25 days; confirm schedule against order configuration and contract
+Supply capacity 100 units per month
+Packaging Wooden crate
+Price basis Negotiable
+Payment terms listed L/C, D/P, T/T, Western Union,
+Product certifications listed by supplier CE, CB, SABER, GEMS; confirm applicable model, market and current documentation before procurement
+Timeframe Consolidated Product Categories and HS Codes Target Regions and Markets Consolidated Volume and Shipment Profile
+2026 Q3 Display chiller showcases; HS 84185000 Pakistan Project-scale shipment of multiple display chiller units, with an aggregate declared net weight of approximately 8.2 metric tonnes.
+Supplier's popular products
+Trade Alert - Delivery new products to you
+5000000-6000000
+Model Number
+Technical Specifications
+Model
+Shelf loading capacity
+Upper shelf: 160 kg/m²; bottom shelf: 220 kg/m²
+Supply capacity
+Product certifications listed by supplier
+CE, CB, SABER, GEMS; confirm applicable model, market and current documentation before procurement
+Verify the nameplate voltage, frequency, phase and protective earthing against the site electrical supply before connection.
+Certification Records
+The records below reproduce the provided certificate names, identifiers, issuing bodies, standards, dates and stated scopes. Certificate scope is specific to the listed equipment or activity: the refrigeration equipment management-system scope is not, by itself, a product certification for this particular display case. Confirm certificate validity, model coverage and destination-market applicability with the relevant issuing body as part of procurement review.
+Certificate number:
+TÜV SÜD Product Service GmbH
+EN 60335-2/A2:2006
+2018-12-10
+AE 50204847 0001
+TÜV Rheinland LGA Products GmbH
+EC Council Directive 2004/108/EC
+2018-07-18
+AE 50204847 0002
+AE 50204847 0003
+ISO 9001 — Quality Management System
+AMT-CN-171165
+ISO 9001:2008
+2017-09-20
+Project-scale shipment of multiple display chiller units, with an aggregate declared net weight of approximately 8.2 metric tonnes.
+Consolidated showcase shipment exceeding 5 metric tonnes, accompanied by a smaller spare-parts component including condenser- and valve-related items.
+Recurring activity combining standard commercial refrigeration units with model-specific configurations.
+Cross-check the contracting, manufacturing, invoicing and customs-declaration entities, including any related aliases or subsidiaries.
+Request recent bills of lading, commercial invoices, packing lists and shipment photographs for the intended model and configuration.
+Agree in writing on the exact model, dimensions, refrigerant, voltage, frequency, temperature class, compressor configuration, glass arrangement, warranty and spare-parts support.
+Validate destination-market product safety, energy-efficiency and environmental requirements and confirm the scope and current status of relevant certificates.
+Can inspection records, material certificates or third-party test reports be requested?
+Specify required pre-shipment inspection checkpoints and report format in the contract. Buyers may request available material certificates for specified components, electrical and temperature test records, inspection photographs and independent third-party inspection. Define the test method, sample quantity, acceptance thresholds and responsible party before production; do not treat a certificate for a different product scope as evidence for this model.
+How should the stated 25-day lead time be interpreted?
+What after-sales and technical support terms should be agreed?
+Match the supplier's legal entity across the contract, beneficiary account, invoice and shipping documents. Approve the final technical specification, certificate scope, production samples or inspection results, packing list and shipping documents before releasing payment or authorizing dispatch in accordance with the agreed payment terms.
+Approve the model, drawings, dimensions, temperature class, refrigerant, electrical configuration and optional features.
+Confirm certificate validity, issuer details, certificate scope and destination-market compliance obligations.
+PRIMA 1DF Upright Glass Door Freezer with 400 L Capacity and Dixell Control
+3.75 m Remote Multideck Display Fridge with 6 Heated Glass Doors
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+efea2d1ce5471c1f  22127060_s-w800xh800.jpg
+59e62ad8d75b166a  22127247_s-w800xh800.jpg
+15a362adcf291cd4  22127377_s-w800xh800.jpg
+e6e9d9dd48a18c17  22127487_s-w800xh800.jpg

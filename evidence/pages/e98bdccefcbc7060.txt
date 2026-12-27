@@ -1,0 +1,23 @@
+Public page extract
+Source host  www.hepsa.mx
+Source SHA-256  e98bdccefcbc706024297d002a47d5c8960cd9e12332ff62b2c368f45d910980
+
+Page title
+ME-2025 ESLINGA PLANA OJO A OJO POLIÉSTER AMARILLO 3T 3M FS7:1 WESTON
+
+Selected text in the captured page
+Product Pdf
+Preguntas
+ME-2025
+ESLINGA
+3 TONELADAS
+Certificado de calidad :
+Basado en 0 opiniones.
+1.75kg
+Cumple con normas internacionales de seguridad: JB/T8521.1-2007, EN1492-1:2000+A1:2008
+Capacidad: 3 toneladas
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+26e7116233d453ee  64c72da4e71f563ff21a72bb4760854b-CTeslingaPlanaOjoAOjo-1.pdf

@@ -1,0 +1,148 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  7112d23cb40f53cc75d9130d405baeb72be39143e667fb0d79c1533cca6de039
+
+Page title
+Suspended Overhead Crane End Carriage 1–20 Tonnes
+
+Selected text in the captured page
+Suspended Overhead Crane End Carriage 1 to 20 Tonnes with Three-in-One Motor
+Key attributes
+Other recommendations for your business
+EOT Crane End Carriage With Three-in-One Motor for 1–20 Tonne Overhead Cranes
+Yellow Crane End Carriage for Top Running Cranes, 1 to 20 t Capacity, Custom Span
+Open Gear End Carriage for Single Girder Cranes, 1 to 20 Ton Capacity
+Single Girder Crane End Carriage GL/GD, Custom Spans from 7.5 to 22.5 m
+JCYC GL Motorized Crane End Carriage for 1–20 Ton Overhead Cranes, 380 V
+European Style Top Running Crane End Carriage for 1.6 to 20 Ton Single Girder Cranes
+JCYC-EUD Steel End Carriage for Double Girder Cranes, 1.6–32 t Capacity
+GL Single Girder Crane End Carriage 1–20 Tonnes with Dual Running Motors
+5 t Underslung Crane End Carriage with 16 m/min Geared Travel Drive
+Electric Overhead Crane End Carriage Wheel Block, 50–350 kN Load, 0.55–2.2 kW Motor
+20t Suspended Overhead Bridge Crane End Carriage
+Specification Details
+Product Suspended crane end carriage for suspended overhead bridge crane
+Other names End truck, end beam, end trolley
+Brand JCYC or OEM
+Origin China
+Drive / motor Three-in-one motor; gear-reducer motor configuration is described in the product information
+Control Air operation and ground operation
+Voltage 220–690 V, three-phase, 50/60 Hz
+Wheel / gear style Open gear; open-pinion or hollow-shaft wheel options are described
+Price Negotiable
+Lead time 15–20 days, subject to order configuration and confirmation
+Packaging Plywood case
+Payment terms L/C, D/A, D/P, T/T, Western Union,
+Certification stated for product CE and ISO 9001 (confirm applicable certificates and scope for the ordered configuration)
+Construction and Engineering Description
+Reference model series
+Model Crane configuration Wheel / motor Travel speed (m/min) A (mm) B (mm) C (mm) D (mm)
+UR2-12 1t/2t, 7.5 m 90 × 8 / 0.3 kW × 2 16 1200 1000 260 340
+UR2-15 1t/2t, 11.5 m 90 × 8 / 0.3 kW × 2 16 1500 1300 260 340
+UR2-18 1t/2t, 16.5 m 90 × 8 / 0.3 kW × 2 16 1800 1600 260 340
+UR5-15 3t/5t, 7.5 m 120 × 8 / 0.4 kW × 2 16 1500 1200 360 580
+UR5-18 3t/5t, 11.5 m 120 × 8 / 0.4 kW × 2 16 1800 1500 360 580
+UR5-22 3t/5t, 16.5 m 120 × 8 / 0.4 kW × 2 16 2200 1900 360 580
+End-carriage configurations described
+Product Details
+Manufacturer Profile
+Company profile item Information
+Company Chongqing Shanyan Crane Machinery Co., Ltd.
+Brand JCYC
+Established 1991
+Employee range 100–200
+Business activities Manufacturer, distributor/wholesaler, exporter, and seller
+Company introduction Crane equipment manufacturing expertise; JCYC brand since 1991.
+Certifications and Documented Scope
+Manufacture License of Special Equipment, People's Republic of China
+CE Certificate
+Special Equipment Type-Test Certificate
+TÜV Certificate
+Certificate of Conformity for Electrical Apparatus in Explosive Atmospheres
+Quality Certificate
+Export Fulfillment Evidence and Global Buyer Markets
+Timeframe / period Consolidated product categories and HS codes Target region / major markets Consolidated volume / shipment profile
+2011 Q3 Chain blocks, electric hoists, loading chains, hand winches, and related lifting equipment; HS code not reported. Pakistan / South Asia Consolidated machinery consignment containing multiple palletized lifting-equipment items.
+2018 Q3 Hoist accessories; HS code not reported. Pakistan / South Asia Compact accessory-oriented shipment.
+2023 Q4 Industrial lifting equipment and manual hoists; HS 842519. Russia / Eastern Europe Heavy industrial-equipment batch.
+2023 Q4 Forged or machined industrial clamp component; HS 7326191000. Kazakhstan / Central Asia Heavy component shipment associated with industrial machinery applications.
+Procurement verification points
+Bulk Buyer FAQ
+Procurement due-diligence checklist
+Supplier's popular products
+Trade Alert - Delivery new products to you
+Model Number
+Suspended crane end carriage for overhead bridge crane systems, with stated capacity options from 1 to 20 tonnes. The GL model is described with open-gear styling and a three-in-one motor configuration.
+Capacity range
+1–20 tonnes
+Model
+Voltage
+220–690 V, three-phase, 50/60 Hz
+Certification stated for product
+CE and ISO 9001 (confirm applicable certificates and scope for the ordered configuration)
+The following dimensional and drive data are listed for selected UR models. These are reference configurations and should not be interpreted as the full GL model range.
+1t/2t, 7.5 m
+90 × 8 / 0.3 kW × 2
+1t/2t, 11.5 m
+1t/2t, 16.5 m
+3t/5t, 7.5 m
+120 × 8 / 0.4 kW × 2
+3t/5t, 11.5 m
+3t/5t, 16.5 m
+Described for cranes below 32 tonnes, with a straightforward structure, service access, and two high-torque drive motors.
+A higher-capacity drive arrangement described for capacities above 50 tonnes and double-girder drive systems.
+The documents below are presented with their stated issuing body, standard, date, and product scope. Certification documents relate to the specific equipment or product categories named in each document; they should not be read as blanket certification of this end-carriage product or every manufacturer product.
+Certificate:
+TS2450041-2017
+Chongqing Quality and Technical Supervision Bureau
+2014-10-14
+Light and small lifting equipment, category B: CD1 wire-rope electric hoists up to 16 t; MD1 hoists up to 16 t; HC hoists up to 32 t; and HB explosion-proof wire-rope electric hoists (dIIbt4) up to 16 t.
+2015-08-24
+EN 14492-2:2006+A1:2009; EN ISO 12100:2010
+QDH Series chain pneumatic hoist.
+UDEM International Certification Auditing Training Centre Industry and Trade Co. Ltd.
+2015-07-07
+2006/42/EC Machinery Directive; 2014/35/EU Low Voltage Directive
+Electric chain hoist.
+TX4000-24-12-0158
+Jiangsu Special Equipment Safety Supervision Inspection Institute
+2012-11-06
+CD1 electric wire-rope hoists, 0.5–16 t.
+2012-01-05
+CDi electric wire-rope hoists up to 16 t.
+AM 50265397 0001
+TÜV Rheinland LGA Products GmbH
+2013-09-17
+EC Council Directive 2006/42/EC Machinery
+Chain hoist (lever hoist).
+CNEX09.0779
+2015-05-03
+HBSQ 5 t explosion-proof chain block.
+07662086AA01
+2008-02-01
+EN 61326:1997+A3:2003
+TX4000-24-12-0157
+HB explosion-proof electric wire-rope hoists, 0.5–16 t; HB16 t and below, Ex d II BT4.
+TX4000-24-12-0160
+2012-07-05
+LD electric single-girder cranes up to 16 t.
+TX4000-24-12-0159
+2012-11-01
+MDi electric wire-rope hoists up to 16 t.
+TX4000-24-12-0161
+2012-08-01
+MHX electric hoist gantry cranes up to 20 t.
+EC.1282.0A140418.WWMQX71
+Ente Certificazione Macchine Srl
+EN 60204-1:2006+AC:2010
+Suspended platforms, models ZLP250, ZLP500, ZLP630, ZLP800, ZLP1000, and ZLP.
+CNEx11.2765
+2014-09-14
+BLX101-40 flameproof limit switch, 380 VAC, 40 A; explosion-protection marking Ex d IIC T4 Gb; enclosure protection class IP55.
+TX 4000-04-16 0050
+National Quality Supervision and Inspection Center for Hoisting and Conveying Machinery
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+8d5647ed65c19932  20135935_s-w800xh800.jpg

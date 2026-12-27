@@ -1,0 +1,62 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  1a8dfad7c5f63aed97d80ec5432383ba5edd208c147642e6956661800da4dbaf
+
+Page title
+Product attestations matching "GN550BT"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "GN550BT" found 19 results.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+Coolmes Commercial Kitchen Equipment Mfg.Co., Ltd.
+China (Mainland)
+Certificate of Conformity (Module A)
+Refrigerator
+GN550BT GN1.2BT2
+50231726
+Certificate of Conformity EMC
+GN550TN GN1.2TN2 GN550BT GN1.2BT2
+50236731
+50316918
+GN550BT GN1.2BT2 GN550BTG GN1.2BTG G...
+50347372
+GN550TN GN1.2TN2 GN550TNG GN1.2TNG G...
+50347955
+GN550BTZ GN1.2BTZ2
+50352914
+GN550BTZ GN1.2BTZ2 GN550TNZ GN1.2TNZ2
+50359610
+GN550BT-H GN550BT/S-H
+50395235
+50480714
+GN550TN GN550TN/S GN550TN2 GN1.2TN2 ...
+50517601
+GN550TN GN550TN/S GN550TN2 GN550TNG ...
+50521917
+Supply of Machinery Reg.
+50541174
+Conf. Electromagnetic Com. Reg. 2016
+50542274
+50615179
+50615257
+GN550TN GN550TNG GN550TN/S GN550TN-S...
+50641700
+50662473
+50749554
+CB Certificate Japan
+JPTUV-076630
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

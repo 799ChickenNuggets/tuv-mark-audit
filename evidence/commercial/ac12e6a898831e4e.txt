@@ -1,0 +1,136 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  ac12e6a898831e4e1b243f4d92636524f3460de117350dc43254256c715b3795
+
+Page title
+90 W LED Street Light with NEMA Socket Option
+
+Selected text in the captured page
+90 W LED Street Light with 13,500 lm Output and 7-Pin NEMA Socket Option
+Key attributes
+Other recommendations for your business
+Dualrays S4 180W LED Street Light, 150 lm/W, IP66 for Roadway Lighting
+30W LED Street Light S4 Series with IP66 IK10 Protection and 100–277V Input
+DUALRAYS S4 Series 120W LED Street Light, IP66 Adjustable Roadway Luminaire
+150W LED Street Light, IP66 Die-Cast Aluminum, 18,000–22,500 lm Output
+DUALRAYS 60W IP66 LED Street Light, 7,200–9,000 lm for Roadway Projects
+SSL5 30W All-in-One Solar LED Street Light IP66 with 160 lm/W Efficiency
+Smart LED Street Light 180W, 140 lm/W, IP66 Dimming for Roadway Lighting
+Dualrays S4 Series 120W IP66 LED Street Light with Dimming and Control Options
+DUALRAYS S4 120W LED Street Light with IP66 Protection and Adjustable Head
+120 W IP66 LED Street Light with Zigbee or DALI Dimming and Roadway Optics
+European-Pattern Outdoor LED Street Light, 90 W
+Model number DR-ST090-DG2
+Power consumption 90 W
+Lumen output 13,500 lm ±5% (attribute listing); the series table specifies 10,800–13,500 lm ±5% for the 90 W DR-ST090-DGX reference model.
+Input voltage AC 85–277 V, 50/60 Hz (product attributes); the series reference table states AC 100–277 V, 50/60 Hz. Confirm the ordered driver input range.
+LED light source SMD3030 or SMD5050, optional
+LED driver Mean Well ELG/HLG or Sosen, subject to configuration confirmation
+Materials Aluminum, PC and toughened glass
+Pole / pipe diameter Ø60 mm
+Color temperature 3000 K, 4000 K, 5700 K or 6500 K ±200 K
+Color rendering CRI >70 Ra; >80 Ra optional
+Dimming options 0–10 V / 1–10 V, PWM, DALI or Zigbee, subject to configuration
+Wireless control interface 7-pin NEMA socket and LoRa smart-control capability are identified in the product title. Verify socket pinout, controller compatibility and communication protocol for the requested build.
+Surge protection 6–10 kV driver SPD; external 10 kV SPD or optional 20 kV Mean Well arrangement listed. Confirm the complete surge-protection configuration.
+Beam distribution Type I, Type II (long or medium), Type III (medium), Type IV or Type V (medium), optional
+Finish Black RAL 9017 or white RAL 9016
+Operating temperature −40 °C to +50 °C, stated for the reference series
+Storage temperature −40 °C to +65 °C, stated for the reference series
+Rated service-life statement >50,000 hours (Ta = 30 °C, L70), stated for the reference series
+Warranty 5 years standard; 7–10 years subject to negotiation and written agreement
+Certification availability CE, RoHS, LM-79, LM-80, TUV/GS, SAA, RCM, CB and D-Mark are listed as available options. Confirm the exact model and applicable certificate before order.
+Origin Shenzhen, China
+Monthly supply capability 50,000 pcs/month, as stated by the supplier
+Minimum order quantity 2 pcs
+Indicative lead time 5–15 business days, subject to configuration, order quantity and written order confirmation
+Price and payment Price by inquiry; Western Union, T/T or L/C listed as payment methods. Confirm the contracting entity and beneficiary independently.
+Packaging Neutral packaging; OEM/ODM packaging available
+Reference Model Series
+Parameter 30 W 60 W 90 W 120 W 150 W 180 W
+Reference model DR-ST030-DGX DR-ST060-DGX DR-ST090-DGX DR-ST120-DGX DR-ST150-DGX DR-ST180-DGX
+System power 30 W 60 W 90 W 120 W 150 W 180 W
+Lumen output 3,600–4,500 lm ±5% 7,200–9,000 lm ±5% 10,800–13,500 lm ±5% 14,400–18,000 lm ±5% 18,000–22,500 lm ±5% 21,600–27,000 lm ±5%
+System efficacy 120 lm/W; 150 lm/W optional, as stated for the series
+Input voltage AC 100–277 V, 50/60 Hz, as stated in the series reference table
+Shared options Finish, driver, dimming, beam distribution and color temperature depend on the selected configuration.
+Technical Description and Product Visuals
+30 W and 60 W versions
+90 W, 120 W, 150 W and 180 W versions
+Wireless control material
+Manufacturer Profile
+Certifications and Technical Credentials
+TÜV/GS
+TÜV-LVD
+SAA Certificate — LED Street Light
+SAA Certificate of Suitability — LED Street Light
+ISO 9001:2015 Quality Management System
+ISO 14001:2015 Environmental Management System
+SAA Certificate — LED Flood Light
+TÜV-EMC Certificate
+RoHS Certificate
+IK10 Test Report
+National High-Tech Enterprise
+SAA Certificate — LED Street Light, certificate of suitability
+Export Fulfillment Evidence and Buyer Network
+Timeframe Consolidated product categories and HS code Target region / market Consolidated volume / shipment profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama, Central America One documented commercial batch; recorded gross weight 120 kg.
+Procurement due-diligence checklist
+Supplier Trade Data Disclaimer
+Buyer FAQ and Procurement Checklist
+Pre-order due-diligence checklist
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+USD155.68 to USD203.58
+90 W
+Model number
+DR-ST090-DG2
+13,500 lm ±5% (attribute listing); the series table specifies 10,800–13,500 lm ±5% for the 90 W DR-ST090-DGX reference model.
+Input voltage
+AC 85–277 V, 50/60 Hz (product attributes); the series reference table states AC 100–277 V, 50/60 Hz. Confirm the ordered driver input range.
+SMD3030 or SMD5050, optional
+0–10 V / 1–10 V, PWM, DALI or Zigbee, subject to configuration
+Certification availability
+CE, RoHS, LM-79, LM-80, TUV/GS, SAA, RCM, CB and D-Mark are listed as available options. Confirm the exact model and applicable certificate before order.
+The manufacturer’s series table describes six wattage variants. Values below are reproduced as reference-series specifications; they do not replace confirmation of the ordered model configuration.
+30 W
+60 W
+120 W
+150 W
+180 W
+Reference model
+DR-ST030-DGX
+DR-ST060-DGX
+DR-ST090-DGX
+DR-ST120-DGX
+DR-ST150-DGX
+DR-ST180-DGX
+AC 100–277 V, 50/60 Hz, as stated in the series reference table
+Series illustration: 30 W and 60 W versions.
+Series illustration: 90 W through 180 W versions.
+Established in 2010, DUALRAYS LIGHTING Co.,LTD. is identified in the supplied company profile as a manufacturer, distributor/wholesaler, exporter and seller. The stated employee range is 50–100. Product information and the listed certifications describe a portfolio spanning LED street lights, flood lights, high-bay lights, panel lights and tri-proof luminaires.
+The following records are displayed with their stated issuing body, date and scope where supplied. Certificate existence or corporate credentials should not be interpreted as automatic product certification for this 90 W street-light model.
+Certificate Z1A 18 06 05099 001 · TÜV SÜD Product Service GmbH · Issued 11 June 2018.
+Scope: fixed general-purpose luminaires (LED panel light). Standards listed: EN 60598-2-1:1989, EN 60598-2-2:2012, EN 60598-1:2015, EN 62471:2008, EN 62493:2015 and AfPS GS 2014:01 PAK.
+Certificate N8A 18 06 05099 003 · TÜV SÜD Product Service GmbH · Issued 11 June 2018.
+Scope: fixed general-purpose luminaires (LED panel light). Standards listed: EN 60598-2-1:1989, EN 60598-2-2:2012, EN 60598-1:2015, EN 62471:2008 and EN 62493:2015.
+Certificate SAA201953 · SAA Approvals Pty Ltd · Issued 13 August 2020.
+Certificate 130637 · NQA · Issued 14 December 2021.
+Certificate 130638 · NQA · Issued 14 December 2021.
+Certificate SAA201781 · SAA Approvals Pty Ltd · Issued 4 August 2020.
+Certificate E8A 18 06 05099 002 · TÜV SÜD Product Service GmbH · Issued 15 June 2018.
+Scope: fixed general-purpose luminaires (LED panel light). Listed standards: EN 55015:2013/A1:2015, EN 61547:2009, EN 61000-3-2:2014 and EN 61000-3-3:2013.
+Certificate DER17121R001 · Shenzhen DE-Testing Detection Co., Ltd. · Issued 15 March 2018.
+Scope: LED flood light. Listed test references include IEC 62321:2008 and specified IEC 62321 amendments and parts.
+Report LCS180904034BS · Shenzhen Southern LCS Compliance Testing Laboratory Ltd. · Issued 10 September 2018.
+Standard: IEC 62262:2002. The report describes enclosure protection against external mechanical impacts; the listed record does not identify this 90 W street-light model as its tested scope.
+Certificate GR202244203204 · Issued 19 December 2022. Enterprise-level recognition; it is not a product safety approval.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+6022d3f415af1d12  19454346_s-w800xh800.jpg
+f19dc2005e8902fc  31180057_s-w800xh800.jpg

@@ -1,0 +1,38 @@
+Public page extract
+Source host  www.youmaychina.com
+Source SHA-256  1a2a8594a14c8cda7c964918dd1c8ad3248155039b020969f9607730b0000fb4
+
+Page title
+Youmay Industry|Folding ladder|Aluminum Ladders|youmay
+
+Selected text in the captured page
+Certificate
+Download
+0579-87713696
+CERTIFICATE
+AC03A
+AC03G
+AF01A
+AF03D
+ISO-2025-1
+ISO-2025-2
+BSCI-2026-1
+BSCI-2026-2
+BSCI-2026-3
+BSCI-2026-4
+BSCI-2026-5
+BSCI-2026-6
+BSCI-2026-7
+BSCI-2026-8
+BSCI-2026-9
+BSCI-2026-10
+BSCI-2026-11
+BSCI-2026-12
+BSCI-2026-13
+National High-tech Certificate (New)
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+8f5781beff9adb4c  72044e68-2417-4841-9a2e-c9cabbdf8d7a.jpg
+2358cd24f56ae9d6  b3df01d6-a857-4af4-9515-278ede3adcf8.jpg

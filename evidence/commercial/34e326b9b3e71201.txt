@@ -1,0 +1,122 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  34e326b9b3e712011449970db43c73168ff4bc941c1d7b9f61db2aba9b745d68
+
+Page title
+50W LED Pendant Light for Offices | DUALRAYS
+
+Selected text in the captured page
+50W LED Suspended Office Pendant Light, 120 lm/W, Direct and Indirect Lighting
+Key attributes
+Other recommendations for your business
+2 ft 20 W IP65 LED Moisture-Proof Lamp with Optional 4 W Emergency Backup
+D5 IP65 LED Moisture-Proof Light with Selectable CCT and DIP Power, 600–1500 mm
+5 ft 60 W D5 LED Moisture-Proof Light with DIP Power and 3-CCT Selection
+150W LED Outdoor Flood Light, 22,500 lm, IP66, 5-Year Warranty
+900W LED Sports Ground Floodlight with Meanwell Driver for Stadiums and Arenas
+1000W Modular LED Sports Floodlight IP65 for Stadiums and Sports Grounds
+600W LED Basketball Court Floodlight, 96,000 lm, IP65, Meanwell ELG/HLG Driver
+300 W LED Sports Ground Floodlight IP66 with Dimming and Selectable Optics
+200W LED Stadium Floodlight with 25,000 lm Output for Sports Grounds
+600W IP65 LED Sports Ground Floodlight, Aluminum and PC, 96,000 lm Output
+OP5 50 W LED Pendant Light, 120 lm/W
+Product Specifications
+Specification Value
+Product type Suspended LED pendant luminaire for indoor use
+Brand / model DUALRAYS / DR-OP0312-50HC32X
+System power 50 W
+System efficacy 120 lm/W
+Luminous output 4,080 lm downward / 1,920 lm upward, ±5%
+Rated input AC 200–240 V, 50/60 Hz; AC 100–277 V, 50/60 Hz optional
+LED source SMD 2835
+Correlated color temperature 5000 K standard; 3000 K, 4000 K, 5700 K, and 6500 K optional
+Color rendering index Ra >80 standard; Ra >70 optional
+Color consistency SDCM <5
+Power factor / THD Power factor >0.92; THD <10%
+Beam distribution 120° upward / 110° downward in the specification table. Product feature text separately states 120° upward / 100° downward.
+Glare rating UGR <16, as stated in product documentation
+Ingress / impact protection IP20 / IK04
+Driver BOKE fixed-power driver; DIP-switch power adjustment optional. BOKE/LIFUD driver options are described in feature text.
+Dimming options 1–10 V, DALI, or Zigbee
+Emergency option 5 W for 3 hours or customized configuration
+Sensor options Daylight sensor or microwave sensor
+Materials Aluminum and PMMA
+Finish options RAL 9016 matte white or RAL 9005 black
+Rated life 54,000 hours at Ta = 30°C, L70; feature text also states L70/B20 at 54,000 hours
+Operating temperature −40°C to +50°C
+Storage temperature −40°C to +65°C
+Installation Suspension standard; ceiling mounting is listed as optional. Wall mounting is also listed in the options section; confirm configuration before ordering.
+Supply capacity 50,000 pieces per month, as stated by the supplier
+Minimum order quantity 50 pieces
+Indicative lead time 5–15 business days, subject to order quantity, configuration, and order confirmation
+Price basis Negotiable
+Payment terms L/C, T/T, Western Union, or PayPal
+Packaging Standard package; OEM and ODM packaging available
+Origin Shenzhen, China
+Certification stated for this product Supplier lists CE (EMC+LVD), RoHS, ENEC, D-Mark, SAA, and RCM as available. Request model-specific documents for the ordered configuration.
+Design, Performance and Applications
+Product features
+Applications
+Configuration options
+Installation and Handling Guidance
+Manufacturer Profile
+Certificates and Compliance Records
+Records with a stated luminaire scope
+Additional company, product-family and intellectual-property records
+Record Issuer / reference Stated scope and relevance
+National High-Tech Enterprise Certificate GR202244203204; issued 2022-12-19 Company-level recognition record; not a product safety certification.
+Shenzhen High-Tech Enterprise Shenzhen municipal science and technology authority Company-level recognition record.
+Best Quality Innovation Award BST Testing Group Award record; does not establish product certification.
+SSLA membership Shenzhen Semiconductor Lighting Industry Development Association; stated term 2017–2020 Association membership record.
+SAA product certificates SAA Approvals Pty Ltd; records include SAA201781, SAA201953, SAA202174, SAA202549, SAA202175, SAA201977, and SAA202022 Submitted scopes include LED flood lights, street lights, tri-proof lights, high-bay lights, UFO high-bay lights, and panel lights. Each scope is limited to its named product family and approved models.
+TÜV Rheinland EMC / LVD records Examples: AE 50327768 0001, AN 50326843 0001, AE 50343218 0001, AE 50392264 0001, AE 50606998 0001, AE 50486725 0001 Submitted scopes refer to tri-proof lights, flood lights, or UFO high-bay lights, not automatically to the OP5 pendant.
+UL hazardous-location certificate UL LLC · No. 20151023-E475887 · Issued 2015-10-23 Scope lists DR-EXHB50-CG1, DR-EXHB80-CG1, and DR-EXHB200-CG1 for specified hazardous locations.
+Trademark registrations EUIPO No. 017910734; US registration No. 5,888,379; China registrations No. 35713246 and 35718721 Trademark and service-mark records; not product conformity certificates.
+Laboratory report, stated model No. 18290KC20123501 · Shenzhen Anbotek Compliance Laboratory Limited · Issued 2022-09-23 Scope stated as D6 LED tri-proof light.
+Company Export Fulfillment Evidence
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial batch; recorded gross weight 120 kg.
+Procurement verification checklist
+Buyer FAQ and Procurement Checklist
+Buyer due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+IK08
+Model
+DR-OP0312-50HC32X
+50 W
+IP20 / IK04
+Brand / model
+DUALRAYS / DR-OP0312-50HC32X
+AC 200–240 V, 50/60 Hz; AC 100–277 V, 50/60 Hz optional
+1–10 V, DALI, or Zigbee
+5 W for 3 hours or customized configuration
+54,000 hours at Ta = 30°C, L70; feature text also states L70/B20 at 54,000 hours
+Supply capacity
+Certification stated for this product
+Supplier lists CE (EMC+LVD), RoHS, ENEC, D-Mark, SAA, and RCM as available. Request model-specific documents for the ordered configuration.
+Beam-angle values differ between two product-description sections. Confirm the applicable photometric file and ordered configuration before project approval.
+IP20 and IK04 protection ratings for indoor installation.
+Adjustable 1.5 m wire-rope suspension to suit workstation mounting heights.
+1–10 V or DALI dimming options; Zigbee is also listed in the specification.
+Before installation, compare the luminaire label and approved submittal with the project supply voltage, frequency, CCT, dimming method, and mounting arrangement.
+Connect line, neutral, protective earth, and any control conductors according to the supplied wiring diagram. Keep mains wiring and low-voltage control wiring correctly identified and separated as required by local regulations.
+Do not install this IP20 luminaire where water or dust protection beyond its stated rating is required. Confirm environmental suitability before use.
+DUALRAYS presents itself as a lighting manufacturer and cross-border supplier. Its submitted company materials include LED luminaire product documentation, quality-management certificates, product-specific certificates and test records for several lighting categories, and intellectual-property registrations.
+The following records are reproduced as supplied company documentation. Certificate scope is product- and model-specific: a certificate covering panel lights, flood lights, street lights, high-bay lights, tri-proof lights, hazardous-location luminaires, or a management system must not be treated as certification of this OP5 pendant model unless the model is explicitly included in the applicable certificate.
+TÜV/GS
+No. Z1A 18 06 05099 001 · TÜV SÜD Product Service GmbH · Issued 2018-06-11. Scope: fixed general-purpose luminaires (LED panel light). Standards: EN 60598-2-1:1989, EN 60598-2-2:2012, EN 60598-1:2015, EN 62471:2008, EN 62493:2015, AfPS GS 2014:01 PAK.
+TÜV LVD
+No. N8A 18 06 05099 003 · TÜV SÜD Product Service GmbH · Issued 2018-06-11. Scope: fixed general-purpose luminaires (LED panel light). Standards: EN 60598-2-1:1989, EN 60598-2-2:2012, EN 60598-1:2015, EN 62471:2008, EN 62493:2015.
+TÜV EMC
+No. E8A 18 06 05099 002 · TÜV SÜD Product Service GmbH · Issued 2018-06-15. Scope: fixed general-purpose luminaires (LED panel light). Standards: EN 55015:2013/A1:2015, EN 61547:2009, EN 61000-3-2:2014, EN 61000-3-3:2013.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+6022d3f415af1d12  19454346_s-w800xh800.jpg
+f19dc2005e8902fc  31180057_s-w800xh800.jpg

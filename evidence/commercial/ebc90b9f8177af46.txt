@@ -1,0 +1,30 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  ebc90b9f8177af46638d8a00ac68ab74aeb521d5c3a85860535972e5cb55626a
+
+Page title
+Ungültiges Zertifikat
+
+Selected text in the captured page
+Kontakt
+Zertifikatsnr. S 50423317
+Zertifikatsinhaber
+Sunrise Rigging (Yancheng) Co.,Ltd
+No.38, Cao Yankou Industrial Park,
+Shanggang Town, Jianhu County,
+Yancheng City
+224700 Jiangsu
+China
+Zertifikatsnummer
+S 50423317
+Zertifiziertes Produkt
+Hebeband (Flat Woven Webbing Sling)
+Produktspezifikation:
+HSB1000 HSB2000 HSB3000 HSB4000 HSB5000 HSB6000 HSB8000
+Prüfgrundlage(n)
+EN 1492-1+A1:2008
+Diese Standards geben den Status zum Zeitpunkt der Erstellung des Zertifikates wieder.
+Für mehr Standards und/oder Änderungen vergleichen Sie bitte die letzte Seite des Zertifikats.
+Ausstellungsdatum
+2019-04-22
+Dieses Zertifikat ist nicht mehr gültig.

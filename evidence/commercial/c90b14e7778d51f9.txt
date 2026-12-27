@@ -1,0 +1,40 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  c90b14e7778d51f9e970f5c2ae73ea45bc0bd509d82ed038eaf5c06f87ab2b78
+
+Page title
+Certificate No. AN 50204847
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+ZHEJIANG GALAXY FUSE CO., LTD.
+No. 68,
+Zhongguang Road, Liushi, Yueqing,
+Wenzhou
+325604 Zhejiang
+China (Mainland)
+Certificate Number
+AN 50204847
+Order Number
+153167896
+Certified Product
+Fuse Link (Low-voltage Fuse for PV System)
+Model Designation:
+YRPV-30
+Fulfilled Standards
+Council Directive 2006/95/EC - Annex I
+EN 60269-1:2007+A1
+EN 60269-6:2011
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2011-07-18
+Certificate Type
+Certificate of Conf. Low Voltage D.
+CoC (Certificate of Conformity)
+The certificate of conformity (CoC) refers to the product specified in the certificate. The certificate demonstrates that a product sample was tested and evaluated at a specific time, and found to be in conformity with the assessment requirements specified in the certificate.
+A CoC is relevant to importers and exporters to prove that products comply with local regulations.
+This certificate does not imply an assessment of the product’s production and does not permit the use of a TÜV Rheinland test mark.
+The holder of the certificate is authorized to use this certificate in connection in with the EC declaration of conformity unless the product is altered.
+Further Information

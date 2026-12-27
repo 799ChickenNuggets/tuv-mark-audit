@@ -1,0 +1,30 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  c4d7fd480b7108c307780352d25f0a320c8c62fe108b4979e66aefa4db44a414
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. S 60081801
+Certificate Holder
+B Medical Systems S.à.r.l.
+17 Op Der Hei
+9809 Hosingen
+Luxembourg
+Certificate Number
+S 60081801
+Certified Product
+Deep Freezer (zum gewerblichen Gebrauch)
+Model Designation:
+MF 290 SG
+Fulfilled Standards
+EN 60335-2-24:2010
+ZEK 01.4-08/11.2011
+EN 60335-1:2002+A1+A11+A12+A2+A13+A14+A15
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2012-12-18
+This certificate is no longer valid.

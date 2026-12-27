@@ -1,0 +1,47 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  85713ebc29feb81cf660c3f6789a2405fed3353199cb4ae72e280f39bd8db0b5
+
+Page title
+Certificate No. S 50600427
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+QINGDAO WELL DONE IMP & EXP CO.,LTD
+Room 305, Building 3rd, Shouchuang
+Airport International Center,
+No.6th, Changcheng South Road,
+Qingdao
+266108 Shandong
+China (Mainland)
+Certificate Number
+S 50600427
+Order Number
+244535207
+Certified Product
+Lifting Strap (Flat Woven Webbing Sling)
+Model Designation:
+WDEWS01015 WDWS010030 WDWS020060 WDWS030090 WDWS050150 WDWS100300
+Fulfilled Standards
+EN 1492-1+A1:2008
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2023-09-05
+Certificate Type
+GS-Mark Approval
+Tested safety
+The German GS mark is a voluntary safety mark. It is not a universal quality seal, but is meant to ensure that the technical requirements for the safety of a product are met and will be monitored by an independent testing company such as TÜV Rheinland. All legal requirements for the product regarding human health and safety of are covered by the tests. Very different tests may be necessary, depending on the product.
+The manufacturer must arrange for the product to receive a so-called "type test" by an evaluation body such as TÜV Rheinland. TÜV Rheinland carries out the required tests in recognised laboratories worldwide.
+TÜV Rheinland performs checks to maintain the certification. Tests are carried out to ascertain whether the manufactured product still conforms to the tested type or whether changes have been made. Such inspections, which usually take place on an annual basis, also include a control of the quality system as well as the final examination. The aim is to determine whether mass production can ensure the safety requirements for the product.
+The award of the GS mark is governed by the Product Safety Act and limited to a maximum of five years. It expires automatically if there is any change to the tested product.
+Certified products may be labelled with the GS mark.
+More information can be found
+here
+Further Information
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+16646cdd867454d9  Certipedia_Picture.jpg

@@ -1,0 +1,39 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  52263fcd7385968669ed7b2246f9c97ba8e182c4f3b615de16f0726a4b760abc
+
+Page title
+Certificate No. AN 50546153
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+NingBo Deye Inverter Technology
+Co., Ltd.
+No. 26 South YongJiang Road, Daqi,
+Beilun NingBo
+315800 Zhejiang
+China (Mainland)
+Certificate Number
+AN 50546153
+Order Number
+244415397
+Certified Product
+PV-Inverter (Grid-connected PV Inverter)
+Model Designation:
+SUN-xK-G05-P SUN-3K-G05-P-1
+Fulfilled Standards
+EN 62109-1:2010
+EN 62109-2:2011
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2022-05-31
+Certificate Type
+Certificate of Conf. Low Voltage D.
+CoC (Certificate of Conformity)
+The certificate of conformity (CoC) refers to the product specified in the certificate. The certificate demonstrates that a product sample was tested and evaluated at a specific time, and found to be in conformity with the assessment requirements specified in the certificate.
+A CoC is relevant to importers and exporters to prove that products comply with local regulations.
+This certificate does not imply an assessment of the product’s production and does not permit the use of a TÜV Rheinland test mark.
+The holder of the certificate is authorized to use this certificate in connection in with the EC declaration of conformity unless the product is altered.
+Further Information

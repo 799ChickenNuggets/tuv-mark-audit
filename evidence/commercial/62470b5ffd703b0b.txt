@@ -1,0 +1,53 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  62470b5ffd703b0bd632c70b1765dcc1f0d58a42d16baf84411f407acba7aaff
+
+Page title
+Product attestations matching "Shanyan"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "Shanyan" found 8 results.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+Zhejiang Rayka Garden Tools Co.,Ltd.
+China (Mainland)
+GS-Mark Approval
+Pruning shears
+RC128
+1111320822
+Shanghai Meetime Lighting Co., Ltd
+Certificate of Conf. Low Voltage D.
+Halogen Light Bulbs
+JD JDD JDR/E14 JDR/E27 PAR16 PAR20 P...
+50048742
+Shanghai Shanyan Crane Machinery Co., Ltd.
+Certificate of Conformity (Module A)
+Lifting Strap
+EB 1T EB 2T EB 3T EB 5T EB 10T
+50113807
+EB-4T EB-6T EB-8T EB-12T
+50165009
+50165010
+Douwen Mobile Power Supply System Technology Development (Shanghai)
+Certificate of Conformity
+High-voltage switchgear and controlgear
+DW450-600
+50632415
+Cable
+IRS10EQ-H,IRS10EC4Q-H Series IRS05EQ...
+50641923
+50721197
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

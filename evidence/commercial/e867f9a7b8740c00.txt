@@ -1,0 +1,36 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  e867f9a7b8740c00768c1a1eb90c44152c509e4bed53b1ced04e84ba41a9bce1
+
+Page title
+Zertifikatsnr. BP 60172944
+
+Selected text in the captured page
+Kontakt
+Gültiges Zertifikat
+Zertifikatsinhaber
+Hase Safety Gloves GmbH
+Am Hillernsen Hamm 6
+26441 Jever
+Deutschland
+Zertifikatsnummer
+BP 60172944
+Auftragsnummer
+1136673
+Zertifiziertes Produkt
+Schweisserschutzhandschuhe (gemäß EN 12477/A1:2005 und gegen mechanische Risiken gemäß EN 388:2016+A1)
+Produktspezifikation:
+Schweißerschutzhandschuhe Artikel Nr. 100335 Granada
+Prüfgrundlage(n)
+EN 388:2016+A1
+EN 12477/A1:2005
+EUV 425/2016
+Diese Standards geben den Status zum Zeitpunkt der Erstellung des Zertifikates wieder.
+Ausstellungsdatum
+2023-11-07
+Zertifikatstyp
+EU-Baumusterprüfbescheinigung PSA
+Die EU-Baumusterprüfbescheinigung bezieht sich auf das in der Bescheinigung angegebene Produkt. Hiermit wird bescheinigt, dass das Produkt den Anforderungen von Anhang II der in der Bescheinigung genannten Richtlinie/Verordnung für persönliche Schutzausrüstung entspricht. Dieses Zertifikat impliziert keine Beurteilung der Produktion des Produkts und erlaubt nicht die Verwendung eines TÜV Rheinland-Prüfzeichens. Der Inhaber ist berechtigt, dieses Zertifikat im Zusammenhang mit der Konformitätserklärung zu verwenden.
+Weiterführende Links
+Mehr Informationen zu Hase Safety Gloves GmbH anfordern
+Alle Bescheinigungen für Produkte von Hase Safety Gloves GmbH

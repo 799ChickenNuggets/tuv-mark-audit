@@ -1,0 +1,147 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  3fedd52eff1f80fd75835dc7b2fae311c2bf2d022bb221a7c1f86a1a2ffe0f7d
+
+Page title
+NBSL1-100 100A Residual Current Circuit Breaker
+
+Selected text in the captured page
+NBSL1-100 100A Residual Current Circuit Breaker for 230V and 400V AC Systems
+Key attributes
+Other recommendations for your business
+BF62 Residual Current Circuit Breaker 2P 4P 6 to 63 A for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 6 kA RCCB for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 2P or 4P, 240/415 V
+4 Pole RCCB Circuit Breaker 40A 30mA for 400V Three-Phase Systems
+BF62 Double Pole RCCB 40 A 30 mA Residual Current Circuit Breaker
+BF62 RCCB Residual Current Circuit Breaker 6–63 A 10–300 mA DIN Rail
+NBSL1-100 100 A 4P Residual Current Circuit Breaker, 30–300 mA, 50/60 Hz
+BF62 40A Residual Current Circuit Breaker, 230V 1P+N, Flame-Resistant Housing
+NBSL1-100 Residual Current Circuit Breaker 100 A 230/415 V Type A or AC
+4-Pole 25A 30mA Type A RCCB Residual Current Circuit Breaker 50/60Hz
+NBSL1-100 Series Residual Current Circuit Breaker
+Technical Specifications
+Parameter Specification
+Product type Residual current circuit breaker (RCCB); electronic or electromagnetic tripping
+Model NBSL1-100
+Rated current (In) 100 A listed configuration; series range: 16, 25, 32, 40, 50, 63, 80, 100 A
+Rated operating voltage (Ue) 230 V (1P+N) / 400 V (3P+N), according to series documentation
+Rated voltage (product listing) 240 V / 415 V
+Poles Product listing: 2P. Series documentation: 1P+N and 3P+N
+Rated frequency 50/60 Hz
+Rated residual operating current (IΔn) Listing: 30, 100, 300 mA. Series documentation: 10, 30, 100, 300 mA
+Trip characteristics Series documentation lists A type, AC type, and S type. Confirm the required configuration when ordering.
+Rated insulation voltage (Ui) 500 V
+Rated residual making and breaking capacity (IΔm) 800 A
+Rated residual short-circuit current limit (IΔc) 6,000 A
+Rated short-circuit current limit (Inc) 6,000 A
+Rated making and breaking capacity (Im) 800 A
+Maximum breaking time 0.3 s, as listed in the supplied series technical data
+Rated impulse withstand voltage (Uimp) 6 kV
+Mechanical life >10,000 operations
+Applicable standards stated in documentation IEC 61008; GB 16916. The product listing separately specifies IEC 61008-1.
+Ambient operating temperature -5°C to +40°C; the supplied text also states a 24-hour average condition.
+Humidity At 40°C: up to 50% relative humidity; at 20°C: up to 90%. Condensation due to humidity changes is considered in the stated operating conditions.
+Altitude Up to 2,000 m
+Pollution degree 2
+Magnetic field condition Not more than five times the geomagnetic field, according to supplied documentation
+Installation category III
+Mounting TH35-7.5 DIN rail; installation face inclination relative to vertical not greater than 5°
+Terminal connection options Cable or U-type busbar; 35 mm DIN-rail mounting
+Conductor cross-section 1.5–25 mm²
+Terminal copper size 25 mm², as stated in manufacturer documentation
+Tightening torque 3.5 N·m
+Incoming wiring Upper or lower feed is stated for ELM type; upper feed only for ELE type. Verify exact variant before installation.
+Breaking capability (listing) 6 kA / 10 kA; confirm the applicable rating and test documentation for the ordered variant.
+Origin / brand China / NBSE or OEM
+Order terms (listing) MOQ: 100 pcs; supply ability: 30,000 pcs per month; price: negotiable
+Lead time and packaging (listing) 10–20 days; export carton. Confirm schedule and packaging specification against order quantity.
+Payment terms (listing) L/C, T/T, Western Union
+Certifications (product listing) CE, CB, CCC, RoHS, WEEE. Refer to the certification section for document names, scopes, and dates.
+Application and Installation
+Installation reference
+Product Description and Drawings
+Operating principle diagram
+Dimension diagram
+Working principle illustration
+Manufacturer Profile
+Certificates and Compliance Records
+Manufacturer Export and Fulfillment Records
+Consolidated shipment overview
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+2026-06-04 Breaker production components and mechanical parts (85389019, 73209090, 73181510, 73182310, 73182400, 39269099); corrugated packaging (48191000). Vietnam Approximately 227,000 component pieces and 892 packaging items.
+Buyer due-diligence checklist
+Buyer FAQ and Procurement Checklist
+Procurement due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+1000000-1200000
+Model Number
+10-20days
+100 A product listing; series documentation also lists 16–100 A variants.
+System voltage
+230 V (1P+N) / 400 V (3P+N) in the series technical data.
+Breaking capacity
+Listing states 6 kA / 10 kA; series technical data specifies 6 kA limits.
+Model: NBSL1-100
+Standard: IEC 61008-1 (listing)
+Model
+100 A listed configuration; series range: 16, 25, 32, 40, 50, 63, 80, 100 A
+Rated operating voltage (Ue)
+230 V (1P+N) / 400 V (3P+N), according to series documentation
+Rated voltage (product listing)
+240 V / 415 V
+Rated insulation voltage (Ui)
+500 V
+Rated residual making and breaking capacity (IΔm)
+800 A
+6,000 A
+Rated making and breaking capacity (Im)
+0.3 s, as listed in the supplied series technical data
+Rated impulse withstand voltage (Uimp)
+IEC 61008; GB 16916. The product listing separately specifies IEC 61008-1.
+-5°C to +40°C; the supplied text also states a 24-hour average condition.
+Up to 2,000 m
+TH35-7.5 DIN rail; installation face inclination relative to vertical not greater than 5°
+Certifications (product listing)
+CE, CB, CCC, RoHS, WEEE. Refer to the certification section for document names, scopes, and dates.
+The listed 6 kA / 10 kA breaking-capability options and the 6 kA short-circuit limits in the series technical text are presented separately. Confirm the exact model configuration and applicable test evidence in the purchase specification.
+Verify the rated voltage, pole arrangement, rated current, residual operating current, trip characteristic, and short-circuit coordination against the circuit design.
+Mount on a TH35-7.5 profile rail with the installation face held within the stated 5° inclination limit.
+Certificate records below are presented with their stated document scopes. A certificate or test report should be matched to the ordered model, configuration, applicable standard edition, and current compliance requirements before procurement.
+Certificate number: HU-001389-M1
+Issued by: TÜV Rheinland InterCert Kft.
+Standard: IEC 60898-1:2002 (Ed. 1) + A1 + A2, EU Group Differences
+Issued: 2016-01-25
+BN60 10 kA CB testing report
+ISO 9001:2015
+Certificate number: 1317GQ10005R1M
+Standard: ISO 9001:2015
+Issued: 2017-12-01
+Stated scope: Design, development, production, and service of miniature circuit breakers, earth-leakage circuit breakers, and molded-case circuit breakers within the qualification certificate scope.
+Certificate number: AN 50285263 0001
+Issued by: TÜV Rheinland LGA Products GmbH
+Standard: Low Voltage Directive 2006/95/EC
+Issued: 2015-04-16
+Certificate number: AN 50293384 0001
+Issued: 2015-04-01
+Stated scope: Circuit breaker (miniature circuit-breaker); this document identifies the NBSB1-63 model.
+RCCB BF62 CE
+Certificate number: AN 50282314 0001
+Issued: 2015-05-15
+Stated scope: Circuit breaker (residual current circuit-breaker); this document identifies the BF62 model.
+The CB reports reference IEC 60898-1 and overcurrent circuit-breakers; they are not presented as product-specific proof of IEC 61008 RCCB compliance. The ISO certificate describes a quality-management scope across the listed breaker categories, rather than serving as a standalone product approval. The CE documents identify distinct product models and stated scopes. Confirm document validity, model coverage, and current regulatory applicability against the procurement specification.
+Three shipment periods between 2026-05-05 and 2026-07-08, with activity across consecutive months.
+2026-05-05 to 2026-05-06
+2026-06-04
+2026-06-23
+2026-07-08
+The consolidated view combines product-aligned breaker entries with broader company shipment categories. Recorded shipment weights are listed as 0 kg in the source records and are not used here as a logistics estimate.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+856d8acc6d380c60  24593756_s-w800xh800.jpg
+22eca76bf9426c60  24594248_s-w800xh800.jpg
+652afa0c7bff1cb9  24594455_s-w800xh800.jpg

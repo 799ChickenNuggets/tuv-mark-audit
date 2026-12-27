@@ -1,0 +1,23 @@
+Public page extract
+Source host  www.hepsa.mx
+Source SHA-256  3d298759bf9cc24096f3793365627c0919aed1272656ead36464f35abb88ebec
+
+Page title
+M-01160 GARRUCHA MANUAL 3T 3M LEVANTE WESTON
+
+Selected text in the captured page
+Product Pdf
+Preguntas
+M-01160
+3 TONELADAS
+Certificado de Calidad :
+Basado en 0 opiniones.
+18.53kg
+Capacidad: 3 toneladas
+Capacidad de quiebre: 4.5 toneladas
+Peso: 27 kg
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+2fa3959fab924475  70ad239f860e49dc6583e529461ebad7-CTGarruchaManualC.pdf

@@ -1,0 +1,114 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  a26cfa7cfabbe22e4d859b1d349c3727b68a7aba2ef15981157e16a578c93f89
+
+Page title
+620 L Supermarket Island Freezer with Static Cooling
+
+Selected text in the captured page
+620 L Supermarket Island Freezer with Low-E Sliding Door and Static Cooling
+Key attributes
+Other recommendations for your business
+900 L Commercial Chest Freezer with R290, Sliding LOW-E Glass Lids and Static Cooling
+I7 VENUS 210 Island Display Freezer 900L with Sliding Glass Lids
+I7 OCEANUS Commercial Island Freezer with Sliding Glass Top, -18 to -22°C
+2500 mm Curved Glass Island Chest Freezer with Static Cooling and Automatic Defrost
+Sliding Glass Island Freezer for Frozen Food Display at −18 to −22 °C
+Modular Supermarket Island Freezer with Dual Temperature Display and LED Lighting
+Commercial Island Freezer 868 L, 2000 mm, R290 Static Cooling with Sliding Glass Doors
+I7 JUMBO Static Plug-In Island Freezer, R290, -16°C to -22°C
+I7 VENUS Commercial Island Freezer with Sliding Glass Lids, 800 L and R404A
+VISION 200G Dual-Temperature Supermarket Island Freezer 320 L, 220 V
+Product Overview
+Product Specifications
+Product type Island freezer / frozen retail display cabinet
+Model designation VENUS in attributes; VENUS 210 in product description
+Brand KOLDBLUE
+Capacity 620 L
+Cabinet dimensions Length: 2100 mm; depth: 855 mm; height: 850 mm
+Loading capacity 160 kg/m²
+Temperature class 3L1, as stated in the product description
+Cooling system Static cooling system
+Compressor arrangement Self-contained plug-in compressor
+Refrigerant R290, as stated in the product description
+Condenser fan motor EBM condenser fan motor
+Temperature control Digital thermostat
+Defrost Automatic hot-gas defrost
+Condensate management Self-evaporating water tray
+Top door Low-E sliding door, left-right direction
+Optional configurations EBM EC condenser fan motor; inverter compressor
+Cabinet finish Custom color available
+Origin China
+Minimum order quantity 5 units
+Supply ability 100 units per month, as stated by the supplier
+Indicative lead time 25 days, as stated by the supplier; confirm the start point and delivery basis in the contract
+Price By negotiation
+Payment terms L/C, D/P, T/T, Western Union, or , as listed by the supplier; agree the selected terms in the purchase contract
+Packaging Wooden crate
+Key Features and Configuration
+Product Details
+Operating and Installation Considerations
+Manufacturer Profile
+Company Anhui Socool Refrigeration Co., Ltd.
+Established 2017
+Reported employee count 100–150
+Business type Manufacturer; distributor/wholesaler; exporter
+Product focus stated in company profile Refrigerated and frozen display cabinets for supermarket applications
+Brand identified for this product KOLDBLUE
+Certifications and Scope
+CE-EMC — Certificate N8 08 12 68837 001
+CE-EMC — Certificate AE 50204847 0001
+CE-EMC — Certificate AE 50204847 0002
+CE-EMC — Certificate AE 50204847 0003
+ISO 9001 — Certificate AMT-CN-171165
+Export Fulfillment and Global Markets
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+2026 Q3 Display chiller showcases; HS 84185000 Pakistan Project-scale shipment of multiple display chiller units; reported aggregate declared net weight of approximately 8.2 metric tonnes.
+2026 Q3 Refrigerated display cabinets and spare parts; HS 8418500090, 8418999000 Ecuador Consolidated showcase shipment exceeding 5 metric tonnes, accompanied by a smaller spare-parts component, including condenser- and valve-related items.
+Procurement Due-Diligence Checklist
+Supplier Trade Data Disclaimer
+Bulk Buyer FAQ
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+5000000-6000000
+Model Number
+The product description identifies the model as VENUS 210; the attribute record lists the model as VENUS. Confirm the exact model designation and configuration on the purchase specification and order documents.
+Model designation
+Capacity
+Loading capacity
+160 kg/m²
+Certification stated in product attributes
+Custom color is available according to the supplied product details; confirm finish, color reference, and approval sample in writing.
+Install on a stable, level floor and maintain the clearances specified in the model’s installation manual for airflow, servicing, and safe operation.
+Use the electrical voltage, frequency, phase, protective devices, and grounding specified on the unit nameplate and approved technical documentation.
+Keep air circulation paths clear, avoid exceeding the stated loading capacity, and arrange product loads to preserve the cabinet’s intended airflow.
+Use qualified personnel for installation, maintenance, and any work involving the R290 refrigeration circuit; follow applicable local refrigerant safety and handling requirements.
+The certificates below are displayed with the certificate names, identifiers, issuing bodies, standards, dates, and stated scopes supplied in the company records. Their listed scopes refer to the equipment or management system named on each certificate; they do not establish that every certificate applies to this VENUS island freezer. Buyers should match the certificate, model, certificate holder, and destination-market requirements to the ordered configuration.
+TÜV SÜD Product Service GmbH
+EN 60335-2/A2:2006
+TÜV Rheinland LGA Products GmbH
+EC Council Directive 2004/108/EC
+ISO 9001:2008
+Manufacture and sales of refrigeration equipment, freezers, cabinets, and kitchen equipment. This is a management-system scope, not a product-specific certification statement.
+Project-scale shipment of multiple display chiller units; reported aggregate declared net weight of approximately 8.2 metric tonnes.
+Consolidated showcase shipment exceeding 5 metric tonnes, accompanied by a smaller spare-parts component, including condenser- and valve-related items.
+Recurring equipment shipments combining standard commercial refrigeration units and model-specific configurations.
+Request bills of lading, commercial invoices, packing lists, and product photographs for the intended model and shipment configuration.
+Confirm prior destination-market shipping experience and verify the import, electrical-safety, refrigerant, environmental, and energy-efficiency requirements applicable to the destination.
+Confirm model, dimensions, refrigerant, electrical supply, temperature range, compressor configuration, glass construction, warranty, spare parts, and service arrangements in the approved order documents.
+How should the stated 25-day lead time be interpreted?
+How can buyers verify the certificates against the ordered freezer?
+Check certificate identifiers, issuing body, certificate holder, validity status, stated product scope, and model coverage against the ordered configuration. The supplied certificate scopes include refrigerated cabinets, upright refrigerators, counter refrigerators, and a quality-management-system scope; do not assume every certificate covers this island freezer without model-specific confirmation.
+PRIMA 1DF Upright Glass Door Freezer with 400 L Capacity and Dixell Control
+3.75 m Remote Multideck Display Fridge with 6 Heated Glass Doors
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+efea2d1ce5471c1f  22127060_s-w800xh800.jpg
+59e62ad8d75b166a  22127247_s-w800xh800.jpg
+15a362adcf291cd4  22127377_s-w800xh800.jpg
+e6e9d9dd48a18c17  22127487_s-w800xh800.jpg

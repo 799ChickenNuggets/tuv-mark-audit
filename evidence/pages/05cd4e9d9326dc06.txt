@@ -1,0 +1,125 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  05cd4e9d9326dc06b6d5efb85e4b377bb27aa99b3ed58c690404c7dde9417c79
+
+Page title
+1500-Litre Evacuated Tube Solar Water Heating System
+
+Selected text in the captured page
+1500-Litre Centralized Solar Water Heating System with Evacuated Tubes
+Key attributes
+Other recommendations for your business
+50 Tube Non-Pressure Vacuum Tube Solar Collector for Hotel Hot Water Systems
+50-Tube Vacuum Tube Solar Collector with Three-Layer Glass and SUS304 Manifold
+50 Tube 3000L Vacuum Tube Solar Collector with 316L Stainless Steel Tank
+50 Tube Evacuated Tube Solar Collector with Stainless Steel 316L Inner Tank
+5000 L Non-Pressurized Vacuum Tube Solar Water Heating System with 50 Collector Tubes
+3000 L Non-Pressurized Solar Water Heater with 100-Tube Vacuum Collector
+5000L Non-Pressurized Vacuum Tube Solar Collector with 40 to 70 Glass Tubes
+50-Tube Centralized Solar Water Heating System with 58 mm Vacuum Tubes
+Non-Pressurized Vacuum Tube Solar Collector 50 Tubes 0.05 MPa for Hot Water Systems
+50-Tube Butterfly Vacuum Tube Solar Collector with SUS304 Stainless Steel Tank
+1500-Litre Centralized Non-Pressurized Solar Water Heating System
+Product category Centralized, non-pressurized solar water heater
+Product title capacity 1500 litres
+Reference model 50 tubes; model number listed as 50Tubes/2000L
+Operating pressure 0.5 bar in product attributes; 0.05 MPa in the detailed specification (equivalent values)
+Evacuated tube Al/N/Al-SS-CC, triple-element configuration; reference table specifies a three-target vacuum tube
+Manifold Stainless steel; detailed reference table identifies inner shell material as 304 2B
+Inner tank Stainless steel 316L, as stated in product attributes
+Insulation High-pressure polyurethane foam
+Bracket options Product attributes: stainless steel 201, 0°/20°/30°/45°. Reference model table: black plastic-coated galvanized steel at the same angles. Confirm material selection for the ordered configuration.
+Branding PASSION or OEM
+Supply capacity 5000 units per month, as stated by the manufacturer
+Minimum order quantity 1 unit
+Indicative delivery information Attribute: 10 working days. Detailed description: 7 days after deposit. Confirm the applicable production schedule and dispatch basis in the order contract.
+Packaging Cartons, plywood cases, or pallets; detailed description also refers to export cartons for full-container orders
+Payment terms L/C, T/T, or D/P listed in product attributes. The detailed description additionally states T/T deposit and balance terms and L/C at sight for qualifying container quantities; agree final terms in the contract.
+Price Negotiable
+Origin China
+System Operation and Applications
+Operating sequence
+Stated system characteristics
+Application settings
+Technical Specifications
+Vacuum tube diameter and length 58 mm × 1800 mm
+Tube material description High-boron, high-silicon glass; stated content 3.3
+Absorber coating / structure Gradual-change SS-AL-Nx/Cu selective absorption coating, as stated in the reference specifications
+Vacuum degree P ≤ 5 × 10 −3 ; the source does not specify the measurement unit
+Manifold reference construction Inner shell: 304 2B stainless steel; insulation: high-pressure polyurethane foam
+Anti-dust ring White silicone rubber
+Tailstock ABS
+Bracket reference configuration Black plastic-coated galvanized steel; 0°/20°/30°/45° options
+OEM service Product and package logo printing is stated as free for 20 ft, 40 ft, and 40 ft high-cube container quantities; confirm artwork, minimums, and final scope before production.
+Warranty stated in description 6 years for U-pipe solar collectors and 15 years for vacuum tubes for original-quality issues; confirm coverage, exclusions, and claim procedure in the sales agreement.
+Reference model series
+Model Tube count Contour aperture area Reference note
+PT-NC-20 20 2.58 m²
+PT-NC-25 25 3.22 m²
+PT-NC-30 30 3.88 m²
+PT-NC-40 40 5.16 m²
+PT-NC-50 50 6.44 m²
+PT-NC-60 60 7.76 m²
+Installation, Quality and Delivery
+Installation and commissioning considerations
+Commercial and logistics references
+MOQ 1 unit, as stated
+Monthly supply ability 5000 units, as stated by the manufacturer
+Lead-time references 10 working days in product attributes; 7 days after deposit in the detailed description. Confirm order quantity, configuration, production slot, and whether timing means production completion or dispatch.
+Packaging options Cartons, plywood cases, or pallets; export cartons are also specified for full-container shipments.
+Payment references L/C, T/T, and D/P in the attributes. The description specifies 30% T/T deposit with balance after receipt of the bill-of-lading copy, and L/C at sight for a stated qualifying container quantity. Contract terms govern.
+Warranty references 6 years for U-pipe solar collectors and 15 years for vacuum tubes for original-quality issues, subject to agreed warranty terms.
+Product Images and Reference Media
+Product catalogue
+Video references
+Video 1 Solar water heating system video reference
+Video 2 Solar collector video reference
+Video 3 Solar heating system video reference
+Manufacturer Profile and Certifications
+Business type Manufacturer and exporter
+Established 1996
+Employee count 100–150
+Product brand PASSION / OEM
+CE certificate — Solar Water Heater
+CE certificate — Electric Water Heating Device
+Buyer FAQ and Due-Diligence Checklist
+Procurement due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Product title capacity
+Reference model
+50 tubes; model number listed as 50Tubes/2000L
+Product attributes: stainless steel 201, 0°/20°/30°/45°. Reference model table: black plastic-coated galvanized steel at the same angles. Confirm material selection for the ordered configuration.
+Supply capacity
+Collector area and tube count vary by reference model; consult the model comparison below.
+Model
+Common reference specifications: 58 mm × 1800 mm three-target vacuum tubes; manifold and insulation construction as described above. Verify the selected model, tank volume, and included components in the approved quotation.
+Technical reference image
+Certificate number:
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+AN 50313305 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+Certificate scope clarification:
+The certificates are displayed with the product scopes stated in their records. The first identifies a solar water heater; the second identifies an electrically operated water-heating device, specifically an electric auxiliary heating solar water storage tank. Confirm certificate validity, model coverage, applicable directives, and current-market requirements for the exact ordered configuration.
+Can the system be ordered with a custom quantity, tank capacity, or project configuration?
+Agree the inspection plan and documentation package before order placement. Depending on project requirements, this may include material certificates, component traceability, dimensional inspection records, visual inspection, electrical checks for supplied powered components, circulation and controller function checks, and inspection photographs. Specify any third-party inspection or test reports contractually; do not assume they are included unless confirmed.
+Match the contracting, invoicing, certificate, and beneficiary entities and confirm authorized signatories.
+Approve a configuration schedule covering tank capacity, collector model, tube quantity, materials, bracket material and angle, controller, pump, auxiliary heater, and accessories.
+Resolve the 1500-litre title versus the 50Tubes/2000L model attribute and document the final required capacity.
+Confirm certificate authenticity, validity, product scope, model coverage, and destination-market compliance for the exact configuration.
+Record lead-time milestones, warranty coverage, spare-parts arrangements, technical documentation, and after-sales responsibilities in the contract.
+30-Tube Heat Pipe Solar Collector with 58 mm by 1800 mm Evacuated Tubes
+3LSIS 24V Solar Water Pump with Screw Impeller and Integrated MPPT Controller
+USD10/UNIT
+SR609C Solar Water Heater Controller, 220 V or 110 V, 0–99°C Temperature Range
+Solar Water Heater Circulating Pump RS15/6, 10 Bar, Three-Speed Control
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

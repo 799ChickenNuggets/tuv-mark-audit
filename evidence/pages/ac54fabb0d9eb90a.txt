@@ -1,0 +1,108 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  ac54fabb0d9eb90aa1d0c452a822c3547b40cb931c9f1e685900c29f9c2521d6
+
+Page title
+HB3 UFO LED High Bay Light 60–200W | DUALRAYS
+
+Selected text in the captured page
+HB3 UFO LED High Bay Light 60–200W with Selectable CCT and IP65 Protection
+Key attributes
+Other recommendations for your business
+150W UFO LED High Bay Light, DIP-Switchable, 150 lm/W, IP65, Selectable CCT
+3-in-1 Switchable LED High Bay Light 100–300W IP65 IK08
+300W HB5 LED High Bay Light with DIP Power Selection and IP65 Protection
+100W UFO LED High Bay Light with Selectable Power, Tri-CCT and IP65 Protection
+HB5 UFO LED High Bay Light 200W IP65 IK08 for Industrial Warehouses
+IP65 IK08 UFO LED High Bay Light, 120W to 200W, 100–277V AC
+HB5 Industrial LED High Bay Light 100W to 300W with Selectable Optics and Controls
+100–200W UFO LED High Bay Light with Selectable CCT and IP65 Protection
+6500K UFO LED High Bay Light with IP65 IK08 Protection and 100–277V Input
+Dimmable UFO LED High Bay Light 100W to 150W IP65 IK08 for Industrial Spaces
+HB3 UFO LED High Bay Light
+Procurement item Product information
+Product family HB3 UFO LED high bay, chain/loop-mount configuration; model reference DR-HB200DNN-8XX-BCP-CGBX03
+Power options Product title references 60 W, 80 W, 100 W, 150 W and 200 W. Detailed rated-power configurations specifically list 100 W, 150 W and 200 W families with selectable output steps; confirm the ordered model and setting.
+Rated power steps in detailed specification 100 W family: 60/80/100 W; 150 W family: 100/120/150 W; 200 W family: 120/150/200 W
+Luminous efficacy PROLine: 150 lm/W; PRIMELine: 170 lm/W; ULTRALine: 190 lm/W optional. Product title also references up to 150/170 lm/W.
+Delivered luminous flux at 5000 K, CRI >80 100 W family: up to 15,000 lm (PRO), 17,000 lm (PRIME), 19,000 lm (ULTRA). 150 W family: up to 22,500 / 25,500 / 28,500 lm. 200 W family: up to 30,000 / 34,000 / 38,000 lm, respectively.
+Selectable CCT Three-setting options: 3000/4000/5000 K; 3000/4500/6000 K; or 4000/5000/6000 K. Single-CCT options are also specified from 3000 K to 6500 K.
+Input supply 100–277 VAC, 50/60 Hz; detailed description also lists 140–280 VDC
+Power factor / THD Power factor ≥0.97; total harmonic distortion <20%
+Optical configuration 60°, 90° or 120° beam angle; lens optic, with PC or aluminium reflector options
+Protection / safety IP65 ingress protection; IK08 impact rating; Class I; photobiological risk group RG0 stated
+Controls ON/OFF and optional 1–10 V, DALI-2, Zigbee, PIR or microwave sensor, daylight threshold/harvesting and emergency function. Confirm driver compatibility for each option.
+Warranty 5 years stated; detailed description says extension up to 7 years may be available, subject to written agreement.
+Material High-pressure die-cast ADC12 aluminium housing with injected polycarbonate diffuser; powder-coated finish
+Mounting Loop hanging or bracket mounting; ceiling and wall mounting configurations are described as options.
+Operating environment −30°C to +60°C; 5–85% relative humidity, non-condensing. Manufacturer states indoor or semi-outdoor neutral-environment use; confirm suitability for severe environments.
+Order terms and capacity Minimum order quantity: 1 piece stated. Supply capacity: 100,000 pieces/month stated. Price: by inquiry. Lead time stated as 5–15 business days; order-specific confirmation is required.
+Packaging Neutral packaging; OEM/ODM packaging options stated. Packaging configuration and export protection should be confirmed per order.
+Origin / brand Shenzhen, China; DUALRAYS, OEM, ODM or OBM branding options stated.
+Payment methods listed L/C, T/T, Western Union and PayPal. Agree the contractual payment route and beneficiary details through formal procurement documentation.
+Design, Performance and Application
+Key construction and functional features
+Optical and electrical reference data
+Parameter Stated value / configuration
+CRI >80 Ra standard; >90 Ra option
+Surge protection 6 kV differential-mode and 6 kV common-mode stated; optional Type 2 surge protector, 10 kV / 20 kA
+Flicker / stroboscopic data Flicker factor <1%; Pst <1; SVM <0.4, as stated
+Driver options DUALRAYS-developed driver; SOSEN, Meanwell and Philips options are listed in product attributes. Confirm the selected supplier and model.
+Recommended mounting height 5–15 m
+Serviceability LED module stated as non-replaceable; driver stated as replaceable
+Ambient conditions Operating: −30°C to +60°C; storage: −30°C to +80°C; humidity 5–85% RH, non-condensing
+Installation wiring 0.3 m, 3 × 1.0 mm² standard lead stated; other conductor configurations and plug options are described. Confirm local wiring requirements and order configuration.
+Dimensions and packing references
+Power Size A Size B Size C Size D Size E
+100 W Ø250 mm Ø184 mm 119 mm 166.5 mm 197 mm
+150 W Ø290 mm Ø226 mm 119 mm 166.5 mm 197 mm
+200 W Ø330 mm Ø265 mm 119 mm 166.5 mm 197 mm
+Product Details and Visual References
+Installation, Configuration and Safe Handling
+Packaging reference from product documentation
+Power Inner box Outer carton Quantity/carton Weight stated
+100 W 260 × 260 × 150 mm 790 × 273 × 282 mm 5 pieces Unit net 2.3 kg; carton gross 14.2 kg
+150 W 300 × 300 × 150 mm 790 × 313 × 322 mm 5 pieces Unit net 2.5 kg; carton gross 14.6 kg
+150 W (listed variant) 350 × 350 × 150 mm 790 × 363 × 372 mm 5 pieces Unit net 2.8 kg; carton gross 15.2 kg
+Manufacturer Profile
+Certifications and Compliance Records
+Additional recorded credentials
+Company-Level Export Fulfillment Evidence
+Timeframe / period Consolidated product category and HS code Target region / market Consolidated shipment profile
+August 2025 Metal LED electric luminaires · HS 940549900000 Panama, Central America One documented commercial batch; recorded gross weight 120 kg.
+Procurement due-diligence checklist
+Bulk Buyer FAQ and Procurement Checklist
+Pre-order verification checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+60–200 W configurations
+IP65 / IK08 stated
+HB3 UFO LED high bay, chain/loop-mount configuration; model reference DR-HB200DNN-8XX-BCP-CGBX03
+Product title references 60 W, 80 W, 100 W, 150 W and 200 W. Detailed rated-power configurations specifically list 100 W, 150 W and 200 W families with selectable output steps; confirm the ordered model and setting.
+100 W family: 60/80/100 W; 150 W family: 100/120/150 W; 200 W family: 120/150/200 W
+100 W family: up to 15,000 lm (PRO), 17,000 lm (PRIME), 19,000 lm (ULTRA). 150 W family: up to 22,500 / 25,500 / 28,500 lm. 200 W family: up to 30,000 / 34,000 / 38,000 lm, respectively.
+Protection / safety
+IP65 ingress protection; IK08 impact rating; Class I; photobiological risk group RG0 stated
+ON/OFF and optional 1–10 V, DALI-2, Zigbee, PIR or microwave sensor, daylight threshold/harvesting and emergency function. Confirm driver compatibility for each option.
+Average luminaire life stated as 56,000 hours (L80/B10); separate operating-condition data states LED useful time ≥100,000 hours and nominal lifetime up to 100,000 hours. Confirm the applicable test basis and configuration.
+High-pressure die-cast ADC12 aluminium housing with injected polycarbonate diffuser; powder-coated finish
+Order terms and capacity
+Minimum order quantity: 1 piece stated. Supply capacity: 100,000 pieces/month stated. Price: by inquiry. Lead time stated as 5–15 business days; order-specific confirmation is required.
+Wattage steps, efficacy tier, CCT, driver, controls, beam angle, mounting hardware and certification scope vary by model and option. The purchase specification should identify each selected configuration explicitly.
+ADC12 die-cast aluminium housing; corrosion-resistant polyester powder coating.
+SMD2835 LED package; SAN’AN or Lumileds LED options are stated.
+IP65 and IK08 ratings are stated for the described product platform; verify the exact model and applicable test documentation.
+Optional 1–10 V, DALI-2, Zigbee, motion sensing, daylight control and emergency functions.
+ULOR 0 and DLOR 100% are stated in the product technical description.
+Glow-wire temperature is stated as 750°C under 30 seconds; confirm the applicable test report and model scope.
+DUALRAYS-developed driver; SOSEN, Meanwell and Philips options are listed in product attributes. Confirm the selected supplier and model.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+2f0e2dc1ca73843d  31180115_s-w800xh800.jpg
+141636c45201f338  31180123_s-w800xh800.jpg

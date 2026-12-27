@@ -1,0 +1,126 @@
+Public page extract
+Source host  www.difvan.com
+Source SHA-256  9f17a8125bce466d5f9c8e2d8e82057275edbc0e2df330636fc15d3a64dae9eb
+
+Page title
+Certifications & Compliance | ISO 9001, CE, RoHS, UL | Difvan
+
+Selected text in the captured page
+Verifiable certifications, not just logos
+All three ISO systems, certified and current
+The two documents buyers ask for by name
+UL Recognized Component — UL 62275, Edition 2
+SGS RoHS Test Report — nylon cable ties, result: Pass
+Every certification we hold, with the original scan
+The originals, side by side
+Plain-language explanations for buyers
+Certification isn’t blanket across every product — here’s exactly what applies where
+Product Line ISO 9001 ISO 14001 ISO 45001 RoHS REACH UL / TÜV CE
+Nylon Cable Ties ✓ ✓ ✓ ✓ SGS 2024 ✓ ✓ UL + TÜV ✓
+Stainless Steel Cable Ties Same site Same site Same site ✓ ✓ — ✓
+Cable Glands — nylon & metal Same site Same site Same site ✓ ✓ — ✓ EMC 2014/30
+Terminal Blocks Same site Same site Same site ✓ ✓ On request ✓ LVD + EMC
+Cable Lugs & Terminals Same site Same site Same site ✓ SGS ✓ — On request
+Heat Shrink Tubing Same site Same site Same site ✓ ✓ On request On request
+Need certificate originals?
+Common questions about our certifications
+Send Your Inquiry Now
+Certificates & Compliance
+Wenzhou Difvan Electric Co., Ltd runs all three ISO management systems — 9001, 14001 and 45001 — and backs the products themselves with UL, TÜV Rheinland, SGS and BST documentation. Every number below is printed on the scan. Click any certificate to read the original.
+ISO 9001 · 14001 · 45001
+RoHS proven by SGS report NGBPC24007626501 · REACH declared per shipment
+UL 62275 · TÜV
+UL file E225194 · TÜV Rheinland R50557065
+Safety — EU
+ISO 9001
+ISO 14001
+ISO 45001
+TÜV
+Quality, environment and worker safety — the trio most distributor onboarding forms ask for. All three were issued to Wenzhou Difvan Electric Co., Ltd by ZhongTai Union Certification Co., Ltd under CNAS accreditation C211-M, and all three are audited at least once a year. Click a certificate to read it.
+ISO 9001:2015
+GB/T 19001-2016
+29024Q12400-07R0S
+ISO 14001:2015
+GB/T 24001-2016
+29024E11742-07R0S
+ISO 45001:2018
+Occupational health & safety
+GB/T 45001-2020
+29024S11684-07R0S
+all three certificates register their scope as nylon cable tie / zip tie production. They are management-system certificates for that operation, not product certificates, and they do not extend to our cable glands, lugs or terminal blocks — although those are made at the same facility. Every certificate can be checked at ztccc.cn or in the CNCA public register at
+— the safety standard for cable ties used in electrical installations. The certificate is issued directly to Wenzhou Difvan Electric Co., Ltd at our Liushi, Yueqing factory address, not to a trading company.
+Certificate No.
+UL | 20120702-E225194
+E225994-20120823
+certification, not a UL Listing. Recognized components are intended for installation in complete equipment that is itself submitted to UL, and only product bearing the UL Recognized Component Mark is covered under UL’s Follow-Up Services. Verify the file yourself at
+Click to read the certificate
+An 8-page third-party test report from SGS-CSTC Standards Technical Services Co., Ltd. Ningbo Branch. Samples of Difvan nylon cable ties were tested against
+NGBPC24007626501
+NBIN2412004324PC01
+SGS-CSTC Standards Technical Services Co., Ltd. Ningbo Branch
+a test report names the laboratory, the sample, the method and the date — a supplier self-declaration names none of those. The report’s authenticity can be checked with SGS directly at
+Certificate Directory
+Click any thumbnail or “Read” button to open the full certificate image. See how these standards are met in practice on our
+Certificate
+ZhongTai Union Certification Co., Ltd — CNAS C211-M
+Valid to 29-Jul-2027
+Valid to 19-Oct-2028
+File E225194 · valid to 19-Oct-2028
+TÜV Rheinland — Cable Ties
+Cable ties, Type 1 — see Table A models
+TÜV Rheinland Group
+R50557065 0001-0003
+Ref. 01-ZYF-CN223PIA 001 · 23-Sep-2022
+SGS RoHS Test Report
+SGS-CSTC Standards Technical Services, Ningbo Branch
+30-Dec-2024 · retested per batch
+CE — Certificate of Compliance
+BSTXD190913336509EC
+15-Oct-2023 · report …509ER
+CE — EC Declaration of Conformity
+Centre of Testing Service (CTS), Guangzhou — ISO/IEC 17025
+Test report
+CNB3110224-00459-E
+3-Mar-2015 · earlier document
+IT1724SC30071817
+29-Jul-2023 to 30-Jul-2028
+SGS-CSTC Standards Technical Services, Ningbo
+REACH Declaration
+Certificate Scans
+Every image below is a scan of the certificate as issued to Wenzhou Difvan Electric Co., Ltd. Click any one to open and read it at full size. Full-resolution PDF copies for customs clearance or vendor onboarding are sent on request.
+TÜV — Cable Ties
+R50557065
+CTS · CNB3110224-00459-E
+ISET · IT1724SC30071817
+What Each Certification Means
+Our certificate (No. 29024Q12400-07R0S, to GB/T 19001-2016 idt ISO 9001:2015) registers its scope as the production of nylon cable ties and runs to 29 July 2027. It certifies the
+Certificate No. 29024E11742-07R0S, valid to 19 October 2028. Increasingly a hard requirement in EU and UK tenders and in the supplier questionnaires large distributors send before onboarding.
+Certificate No. 29024S11684-07R0S, to GB/T 45001-2020 idt ISO 45001:2018, valid to 29 July 2027. For buyers running ethical or ESG supplier audits, this is the certificate that answers the labour-conditions question with a third-party document rather than a self-assessment.
+UL 62275 is the safety standard for cable ties used in electrical installations. Our certificate covers nylon cable ties as a
+TÜV Rheinland
+A Constructional Data Form is the technical annex to a TÜV Rheinland certification: it records exactly what was assessed and what the product is declared to do, model by model. Ours (certificate R50557065 0001-0003, dated 23 September 2022) names Wenzhou Difvan Electric as both licence holder and factory — the factory line matters, because it means TÜV assessed the plant that actually makes the ties.
+Our nylon cable ties were tested against all ten by SGS in December 2024 (report NGBPC24007626501) with a stated conclusion of
+. That is a laboratory result, not a supplier self-declaration.
+An EU regulation governing chemical substances in manufactured goods. Our declaration confirms Difvan products do not contain SVHCs above the 0.1% w/w threshold that would trigger notification or communication duties for you as the importer. It is issued per batch or per shipment on request, so the declaration you receive matches the goods you are actually buying.
+CE marking indicates a product meets the EU health, safety and environmental requirements of the directives that apply to it, so it can legally be placed on the EEA market. For these product types CE is declared by the manufacturer, supported by third-party test reports rather than by a notified body — which is the correct route.
+— our current evidence is a Certificate of Compliance from BST Testing (Shenzhen), No.
+dated 15 October 2023, covering models M, G, PG and NPT against the
+and standards EN 61000-6-3, EN 61000-3-2, EN 61000-3-3 and EN 61000-6-1. An earlier declaration for metal glands (test report CNB3110224-00459-E, CTS 2015) remains on file and is listed in the directory above. As BST prints on the certificate, it applies to the tested samples and is not an assessment of whole production.
+— a Certificate of Compliance from
+, issued 29 July 2023 and valid to 30 July 2028, against both the Low Voltage Directive
+. As ISET states on the certificate, the verification is voluntary, a technical construction file is in place, and it does not imply an assessment of production — CE marking and the EC declaration remain the manufacturer’s duty.
+SGS is an independent testing, inspection and certification body. An SGS test report is evidence that samples were tested in a third-party laboratory to a named method — it is the document most EU and US buyers accept when they need proof rather than a supplier statement. Ours was issued by the SGS-CSTC Ningbo Branch laboratory and can be authenticated directly with SGS.
+We would rather tell you a certificate does not apply than let you find out at customs.
+UL / TÜV
+✓ UL + TÜV
+= manufactured in the same certified facility under the same management systems, but outside the registered scope printed on the ISO certificates, which names nylon cable tie / zip tie production. We flag this rather than implying blanket coverage.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+2c0703075524e835  ISO-90012015.png
+45d5db69da74e9fb  REACH-Declaration-compressed.webp
+021a925af1e3ab2c  SGS-RoHS-Test-Report.png
+a5fd913b63679da0  difvan-ul-certificate-compressed.webp
+d6389c7c6c143fd1  iso-45001-compressed.webp
+af0e98477d1cf35e  iso-9001-compressed.webp

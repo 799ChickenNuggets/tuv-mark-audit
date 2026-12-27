@@ -1,0 +1,111 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  e2cf6677c8b2f21b7115e4914c8f10754d8544f4433a12089a3de783f5a330f4
+
+Page title
+200 L Pressurized Solar Water Heater with 20 Tubes
+
+Selected text in the captured page
+200 L Pressurized Solar Water Heater with 20 Copper Heat Pipe Evacuated Tubes
+Key attributes
+Other recommendations for your business
+Integrated Heat Pipe Solar Water Heater 150–300 L with Stainless Steel Tank
+Pressurized Heat Pipe Solar Water Heater 100–300 L with 0.6 MPa Working Pressure
+300 L Pressurized Heat Pipe Solar Water Heater with 0.6 MPa Working Pressure
+300 L Pressurized Heat Pipe Solar Water Heater with 0.6 MPa Maximum Working Pressure
+200 L Heat Pipe Solar Water Heater with 6 Bar High-Pressure Tank
+200 L Pressurized Heat Pipe Solar Water Heater with SUS304 Tank, 6 Bar
+200 L Pressurized Heat Pipe Solar Water Heater with 20 Borosilicate Vacuum Tubes
+200 L Pressurized Heat Pipe Solar Water Heater with Stainless Steel Tank and Electric Backup
+200 L Pressurized Heat Pipe Solar Water Heater with SUS304 Stainless Steel Tank
+250L Rooftop Heat Pipe Solar Water Heater with 6 Bar Pressurized Tank
+200 L Pressurized Solar Water Heater with 20 Heat-Pipe Tubes
+Key procurement specifications
+Parameter Supplied specification
+Product model / capacity Product title: 200 L, 20 tubes. Attribute listing: Model Number 300 L and Capacity 300 L. Confirm the required capacity and model code in the purchase order.
+Collector Heat-pipe evacuated tube collector
+Working pressure 0.6 MPa / 6 bar maximum, as stated in the product information
+Inner tank Food-grade stainless steel is described as SUS304-2B, 1.2 mm thick; an attribute also lists Stainless Steel 316. Confirm grade and thickness for the ordered configuration.
+Outer tank 0.4 mm color steel or fluorocarbon-coated steel described; attribute listing states white tank
+Insulation 55 mm high-density polyurethane foam; density stated as 45 kg/m³
+Evacuated tube 3.3 borosilicate glass, N/Al coating; 58 mm diameter × 1,800 mm length stated for the reference series
+Tube quantity / absorber area Title configuration: 20 tubes. Description also specifies 30 tubes and 2.125 m² absorber area for a different listed configuration. Confirm against the selected model.
+Connections Male G 1/2 and G 3/4 connections stated
+Structure Integrated; tank described with ports for venting, water inlet/outlet, auxiliary electric heater and magnesium rod
+Brand / origin PASSION / OEM; China
+Indicative commercial terms Price negotiable; payment terms listed as L/C and T/T; delivery time listed as 10 working days. Confirm current terms, Incoterms and order-specific schedule.
+Packaging Cartons, plywood cases or pallets, depending on shipment configuration
+Certification attribute CE is listed; see the certification module for certificate scope and dates.
+Construction, Operating Principle and Technical Data
+Materials and construction
+Component Documented details
+Outer tank shell 0.4 mm color steel or fluorocarbon-coated steel; white tank is listed in product attributes.
+Inner tank Food-grade SUS304-2B stainless steel, 1.2 mm thick, in the detailed description. Other supplied entries list SUS316 or SUS316L as alternatives; specify the required grade in the order.
+Thermal insulation 55 mm, 45 kg/m³ high-density polyurethane foam.
+Solar tubes 3.3 borosilicate glass with selective N/Al coating; glass wall thickness stated as 1.6 mm. Reference series tube size is Ø58 × 1,800 mm.
+Vacuum level ≤ 0.005 Pa in the narrative; the reference table states ≤ 5 × 10⁻³ Pa.
+Absorptance / emissivity Solar absorptance α = 0.93–0.96 (AM1.5); emissivity εh = 0.04–0.06 at 80°C ± 5°C, as stated.
+Heat-loss coefficient ULT = 0.6–0.7 W/(m²·K), as stated in the product description.
+Heat-pipe material Reference table describes a red-copper TU1 heat pipe, 0.5 mm wall, with water working fluid; transfer power ≥150 W per listed reference specification.
+Support frame Narrative specifies 1.5 mm galvanized steel. Reference table lists coated galvanized steel, aluminum alloy and stainless steel options, with 0°, 20°, 30° or 45° tilt configurations.
+Fasteners / welding Stainless steel screws; argon arc welding is stated for tank fabrication.
+Other listed performance figures Idle-sunning parameter Y = 220–260 m²·°C/k; daily heat gain in the reference table = 8.5 MJ/m². Confirm test method, reference area and operating conditions when comparing suppliers.
+Operating principle
+Installation and operating considerations
+Reference Model Series
+Model Tank capacity Tube qty. Contour aperture area Aperture area Absorber area Configuration notes
+PT-H-15 150 L 15 1.84 m² 1.42 m² 1.22 m²
+PT-H-18 180 L 18 2.22 m² 1.70 m² 1.46 m²
+PT-H-20 200 L 20 2.47 m² 1.89 m² 1.62 m²
+PT-H-24 240 L 24 2.96 m² 2.27 m² 1.96 m²
+PT-H-25 250 L 25 3.08 m² 2.36 m² 2.04 m²
+PT-H-30 300 L 30 3.70 m² 2.83 m² 2.43 m²
+Shared reference-series details
+Evacuated tube Ø58 × 1,800 mm; high-borosilicate 3.3 glass; selective SS-AL-Nx/Cu coating; vacuum degree ≤ 5 × 10⁻³ Pa.
+Heat pipe Condenser Ø14 × 70 mm; 0.5 mm thickness; TU1 red copper with water; transfer power ≥150 W; listed working and welding pressure: 4 MPa.
+Frame options Coated galvanized steel, aluminum alloy or stainless steel; listed inclination options 0°, 20°, 30° and 45°.
+Other entries EPDM dustproof rubber; optional T/P valve, electric heater and magnesium bar; OEM logo painting on product and packaging is listed for container orders.
+Optional accessories listed
+Manufacturer Profile
+Certification Records and Scope
+CE — ISET S.R.L.
+Certificate number IT041448PS170410
+Issue date 10 April 2017
+Stated scope Solar water heater
+Referenced directives Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+CE — TÜV Rheinland LGA Products GmbH
+Certificate number AN 50313305 0001
+Issue date 6 August 2015
+Stated scope Electrically operated water-heating device: electric auxiliary heating for a solar water storage tank
+Referenced directive Low Voltage Directive 2006/95/EC
+Product Details and Reference Images
+Design and stated features
+Commercial and service terms stated in the product material
+Lead time 10 working days in the attribute listing; other product text states 7–15 working days after payment. FAQ distinguishes 10 days for LCL and 15 days for full-container orders. Confirm the applicable schedule in the order.
+Payment terms Attribute listing states L/C and T/T. Other supplied text also lists Western Union and PayPal; confirm accepted methods and beneficiary details through the platform transaction documentation.
+Trade terms / shipment FOB, CFR and CIF are stated. Shipping methods listed include sea, air, rail and truck. Confirm named place or port, Incoterms version and shipment responsibilities.
+Packaging Plywood case for LCL is stated in the FAQ; export cartons for full-container orders. Product attributes also list cartons, plywood cases and pallets.
+OEM Logo printing on product and packaging is offered in the source material; artwork, placement, minimum run and approval process should be agreed in writing.
+Bulk-Buyer FAQ
+Procurement due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Product model / capacity
+Product title: 200 L, 20 tubes. Attribute listing: Model Number 300 L and Capacity 300 L. Confirm the required capacity and model code in the purchase order.
+Food-grade stainless steel is described as SUS304-2B, 1.2 mm thick; an attribute also lists Stainless Steel 316. Confirm grade and thickness for the ordered configuration.
+55 mm high-density polyurethane foam; density stated as 45 kg/m³
+Title configuration: 20 tubes. Description also specifies 30 tubes and 2.125 m² absorber area for a different listed configuration. Confirm against the selected model.
+Certification attribute
+CE is listed; see the certification module for certificate scope and dates.
+Food-grade SUS304-2B stainless steel, 1.2 mm thick, in the detailed description. Other supplied entries list SUS316 or SUS316L as alternatives; specify the required grade in the order.
+55 mm, 45 kg/m³ high-density polyurethane foam.
+ULT = 0.6–0.7 W/(m²·K), as stated in the product description.
+Reference table describes a red-copper TU1 heat pipe, 0.5 mm wall, with water working fluid; transfer power ≥150 W per listed reference specification.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

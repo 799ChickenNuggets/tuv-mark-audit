@@ -1,0 +1,25 @@
+Public page extract
+Source host  www.microcircuitbreaker.com
+Source SHA-256  179bd20364e491cb65ea34543b38f48c235587737083102e105f9e423bbbc2cd
+
+Page title
+China Wenzhou New Blue Sky Electrical Co.,Ltd quality control
+
+Selected text in the captured page
+Wenzhou New Blue Sky Electrical Co.,Ltd Quality Control
+Your message must be between 20-3,000 characters!
+New Blue Sky Elec possessing more than 70 domestic and international patents; all of our circuit breakers have passed CCC,CB,CE,EMC,TUV,ROHS,SNI,NOM and other international authoritative certifications. Our products use improvement of structure for circuit breaker (with invention patents); sharply increased the mcb electrical performance and lower the cost.After years of R & D work, our products have become the leader in circuit breaker field.
+Certification
+BN60 10KA CB testing report
+ISO 9001:2015
+RCCB BF62 CE
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+0903ca4c9a8f478a  qd24593756-wenzhou_new_blue_sky_electrical_co_ltd.jpg
+e95cb01258d4633d  qd24594248-wenzhou_new_blue_sky_electrical_co_ltd.jpg
+cf953f7531ed7225  qd24594455-wenzhou_new_blue_sky_electrical_co_ltd.jpg
+5237b2f4a0ffb057  wenzhou_new_blue_sky_electrical_co_ltd.jpg
+960a53ac4c72f89b  wenzhou_new_blue_sky_electrical_co_ltd.jpg
+b648cdc43b4bbb8e  wenzhou_new_blue_sky_electrical_co_ltd.jpg

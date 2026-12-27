@@ -1,0 +1,108 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  1ee6aa41f231dd01e6a3cb72427d4af06b674e9d97a3a8f89eda9ac3fd73ec96
+
+Page title
+400 L Upright Glass Door Freezer and Chiller Cabinet
+
+Selected text in the captured page
+400 L Upright Glass Door Freezer and Chiller with Switchable Dual Mode
+Key attributes
+Other recommendations for your business
+PRIMA 1DF Upright Glass Door Freezer with 400 L Capacity and Dixell Control
+3-Door Upright Glass Display Freezer, 1,380 L, −16 to −22°C
+Upright Glass Door Freezer with Heated Triple-Pane Glass and 5 Adjustable Shelves
+3 Door Upright Display Freezer 1,260 L with SECOP Compressor and R290 Refrigerant
+1260 L Three Door Upright Display Freezer with SECOP Compressor, -16 to -22°C
+MAXIMA 3DF Upright Glass Door Freezer with Digital Thermostat, R290, 1875 × 730 × 2000 mm
+MAXIMA 3DF Three-Door Upright Glass Display Freezer with R290 Refrigerant
+MAXIMA 3DF R290 Three-Door Commercial Display Freezer 1,260 L, -16 to -22°C
+PRIMA 3DF Upright Glass Door Freezer 1,380 L with R290 Refrigerant
+PRIMA 1DF Upright Glass Door Freezer 400 L with LED Lighting
+TOP 2DF Dual-Mode Vertical Display Freezer and Chiller
+Product Specifications
+Parameter Specification
+Brand and model KOLDBLUE; TOP 2DF
+Cabinet dimensions (L × D × H) 1450 × 790 × 2255 mm
+Capacity 400 L
+Shelf depth 440 mm
+Loading capacity 160 kg/m²
+Temperature class Chiller: 3M0; freezer: 3L1
+Operating mode Chiller and freezer modes are interchangeable by switch
+Refrigerant R290
+Temperature control Carel digital thermostat
+Condenser fan motor SAWEI EC condenser fan motor
+Door Frameless triple-glazed anti-fog glass door
+Shelving Three-layer adjustable wire shelving with price-tag rail
+Lighting Internal vertical LED lights
+Installation configuration Self-contained plug-in unit
+Optional configuration Inverter compressor
+Customization Custom cabinet color
+Origin China
+Packaging Wooden crate
+Supply capacity 100 units per month
+Minimum order quantity 5 units
+Indicative lead time 25 days
+Price Negotiable
+Payment terms L/C, D/P, T/T, Western Union,
+Declared certifications CE, CB, SABER, GEMS
+Configuration and Operating Features
+Manufacturer Profile
+Certification Records
+CE-EMC — Refrigerated Cabinets
+CE-EMC — Upright Refrigerator
+CE-EMC — Counter Refrigerator
+ISO 9001:2008 Quality Management System
+Export Fulfillment and Global Buyer Network
+Timeframe Consolidated product categories and HS codes Target region / major markets Consolidated volume / shipment profile
+2026 Q3 Display chiller showcases; HS 84185000 Pakistan Project-scale shipment of multiple display chiller units, with an aggregate declared net weight of approximately 8.2 metric tonnes.
+2026 Q3 Refrigerated display cabinets and spare parts; HS 8418500090, 8418999000 Ecuador Consolidated showcase shipment exceeding 5 metric tonnes, accompanied by a small spare-parts component, including condenser- and valve-related items.
+Procurement Due-Diligence Checklist
+Bulk Buyer FAQ and Procurement Checks
+Pre-Order Verification Checklist
+Supplier's popular products
+Trade Alert - Delivery new products to you
+5000000-6000000
+Model Number
+Stated cabinet capacity
+Brand and model
+Capacity
+Loading capacity
+160 kg/m²
+Supply capacity
+Declared certifications
+Temperature-class designations are stated as supplied. Confirm the required operating setpoint, ambient conditions, electrical supply, and applicable local compliance requirements in the purchase specification before order approval.
+The records below identify the certificate scope, issuer, standard, and issue date as supplied. Certificate references are shown within their stated scopes; they should not be interpreted as blanket certification of every TOP 2DF configuration. The ISO 9001 record describes a management-system scope for refrigeration equipment, freezers, cabinets, and kitchen equipment. Verify current validity, model coverage, destination-market requirements, and certificate documentation during procurement.
+Certificate number:
+TÜV SÜD Product Service GmbH
+EN 60335-2/A2:2006
+AE 50204847 0001
+TÜV Rheinland LGA Products GmbH
+EC Council Directive 2004/108/EC
+AE 50204847 0002
+AE 50204847 0003
+AMT-CN-171165
+Project-scale shipment of multiple display chiller units, with an aggregate declared net weight of approximately 8.2 metric tonnes.
+Consolidated showcase shipment exceeding 5 metric tonnes, accompanied by a small spare-parts component, including condenser- and valve-related items.
+Recurring market activity combining standard commercial refrigeration units with model-specific configurations.
+Match the contracting supplier, manufacturer, invoice issuer, manufacturing address, and customs-declaration entity before issuing a purchase order or letter of credit.
+Request recent bills of lading, commercial invoices, packing lists, and product photographs for the intended model and shipment configuration.
+Confirm destination-market shipping experience and applicable electrical, safety, refrigerant, environmental, energy-efficiency, and labeling requirements.
+Record the agreed model, dimensions, refrigerant, voltage and frequency, temperature range, compressor configuration, glass construction, warranty, spare-parts support, and after-sales terms in the contract.
+Can the supplier provide inspection records, material certificates, or third-party test reports?
+Include requested documents in the order specification. Buyers may request a pre-shipment inspection report, functional test records, electrical-safety documentation, and applicable material or component certificates. Confirm report issuer, test scope, tested model and configuration, acceptance criteria, and whether independent inspection is permitted before shipment.
+How should the stated 25-day delivery time be interpreted?
+What technical details should be confirmed before installation and commissioning?
+Confirm model identity, quantity, dimensions, temperature classes, required operating range, and selected options.
+Review certificate documents, validity, issuer, standard, and exact product scope against local requirements.
+3.75 m Remote Multideck Display Fridge with 6 Heated Glass Doors
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+efea2d1ce5471c1f  22127060_s-w800xh800.jpg
+59e62ad8d75b166a  22127247_s-w800xh800.jpg
+15a362adcf291cd4  22127377_s-w800xh800.jpg
+e6e9d9dd48a18c17  22127487_s-w800xh800.jpg

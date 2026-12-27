@@ -1,0 +1,79 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  649ea5cb30ee6e13ea19736694018ac142900e89b2e61e8f52f3ea0c870e1601
+
+Page title
+Product attestations matching "QINGDAO EVERUN MACHINERY"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "QINGDAO EVERUN MACHINERY" found 82 results.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+QINGDAO EVERUN MACHINERY CO., LTD
+China (Mainland)
+Certificate of Conformity (Module A)
+Wheel Loader
+ER06 ER12 ER16 ER20
+50257603
+ER08
+50383103
+ER11H, ER11HT
+50660995
+ER08E ER08EH Mtech 1.5E
+50683742
+Certificate of Conformity
+ER16 ER416+ ER416T+ Mtech4.5 ER1500 ...
+50686064
+ER08 ER408+ ER408T+ Mtech3.0 ER1200 ...
+50686070
+ER11H Mtech2.5 ER11H-F Mtech2.5-F ER...
+50686071
+ER12 ER412+ ER412T+ Mtech4.0
+50686076
+ER20 ER420+ ER420T+ Mtech5.5 ER2500 ...
+50686082
+ER06-C ER406-C Mtech2.0-C ER06-F ER4...
+50686092
+EREL10-C Mtech2.5-C EREL10-F Mtech2....
+50686098
+EREL05 Mtech1.2E
+50686104
+Construction Machinery
+ERT1500 MtechT135H
+50686107
+ER1220-C Mtech1160-C ER1220-F Mtech1...
+50686133
+50686135
+ER06-C ER406-C Mtech2.0-C
+50686250
+ER1220-F Mtech 1160-F
+50687892
+ER1220-C Mtech 1160-C
+50688179
+ERT1500 Mtech T135H
+50688821
+50691073
+ER06-F ER406-F Mtech2.0-F
+50692302
+ER11H-F Mtech2.5-F
+50695521
+ER11HT-F Mtech2.5T-F
+50696240
+ER08 ER408+ ER408T+ Mtech3.0 ER16 ER...
+50696951
+EREL1000-C Mtech2.5TE-C EREL1000-F M...
+50700694
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

@@ -1,0 +1,15 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  6090f6d794727b5dbb86bf842481f12324482d91de59b401505fb0df8717b07a
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate Holder:
+Henan Lantian Medical Supplies Co., Ltd.
+This certificate is no longer valid.
+
+Link text in the register page
+Certificate No. DD 60115803

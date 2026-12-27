@@ -1,0 +1,31 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  418e25c21655b634e32e26acb3317d7c0d223f3b509c2ef5f630a196d30cb4c0
+
+Page title
+Product attestations matching "LED Tri-proof Light Abest"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "LED Tri-proof Light Abest" found one result.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+Shenzhen Abest Lighting Co., Ltd.
+China (Mainland)
+Certificate of Conformity EMC
+Fixed Luminaire
+A2001-600-20W A2001-600-30W A2001-90...
+50327576
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

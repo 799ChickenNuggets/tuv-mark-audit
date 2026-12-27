@@ -1,0 +1,36 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  4e37b0344eec2570b3339142a71cacf355a25f825cbcf8328062c20ccddc8b35
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. AN 50591913
+Certificate Holder
+XIAMEN INVCY ELECTRONICS
+CO., LTD.
+1F/3F-5F,BLDG 5,
+No.943-5,Tonglong 2nd Rd,
+Torch Hi-tech Industrial Zone
+(Xiang'an)Xiamen
+361000 Fujian
+China (Mainland)
+Certificate Number
+AN 50591913
+Certified Product
+Battery Charger
+Model Designation:
+IVPxxxx-yyyyaz (Invcy)
+Fulfilled Standards
+EN 60335-1:2012+A11+A13+A1+A14+A2+A15
+EN 60335-2-29:2021+A1
+EN 62233:2008
+EK1 527-12 Rev. 2
+EK1 557-13
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2023-07-13
+This certificate is no longer valid.

@@ -1,0 +1,30 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  3adb104c6f1074a09f1df3209194ea357d98b8ab1651549ee490a2d70d0c7d42
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. S 50441636
+Certificate Holder
+HANGZHOU TLE TOOLS CO., LTD.
+Linganglu No.5,
+Renhe Street, Yuhang District,
+Hangzhou
+311107 Zhejiang
+China (Mainland)
+Certificate Number
+S 50441636
+Certified Product
+Lifting Strap (Flat Woven Webbing Sling)
+Model Designation:
+TE8101-1T TE8101-2T TE8101-3T TE8101-4T TE8101-5T TE8101-6T TE8101-8T TE8101-10T
+Fulfilled Standards
+EN 1492-1+A1:2008
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2019-08-28
+This certificate is no longer valid.

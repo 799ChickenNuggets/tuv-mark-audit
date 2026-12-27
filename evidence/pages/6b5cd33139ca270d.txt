@@ -1,0 +1,128 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  6b5cd33139ca270d3a9f352b5f43216491f8dc39fa8654818e061dd46892aa14
+
+Page title
+HB4H LED UFO High Bay Light 100W to 200W
+
+Selected text in the captured page
+HB4H LED UFO High Bay Light 100W to 200W IP65 for Warehouses and Factories
+Key attributes
+Other recommendations for your business
+150W UFO LED High Bay Light, DIP-Switchable, 150 lm/W, IP65, Selectable CCT
+3-in-1 Switchable LED High Bay Light 100–300W IP65 IK08
+300W HB5 LED High Bay Light with DIP Power Selection and IP65 Protection
+100W UFO LED High Bay Light with Selectable Power, Tri-CCT and IP65 Protection
+HB5 UFO LED High Bay Light 200W IP65 IK08 for Industrial Warehouses
+IP65 IK08 UFO LED High Bay Light, 120W to 200W, 100–277V AC
+HB5 Industrial LED High Bay Light 100W to 300W with Selectable Optics and Controls
+100–200W UFO LED High Bay Light with Selectable CCT and IP65 Protection
+6500K UFO LED High Bay Light with IP65 IK08 Protection and 100–277V Input
+Dimmable UFO LED High Bay Light 100W to 150W IP65 IK08 for Industrial Spaces
+HB4H LED UFO High Bay Light — 100 W, 150 W and 200 W configurations
+Product specifications
+Parameter Specification
+Product family HB4H LED UFO high-bay light
+Model number DR-HB200DNN-8XX-BCP-DHGBX01
+Rated power configurations 100 W, 150 W or 200 W; DIP-selectable power settings are specified for each configuration
+Input supply 100–277 VAC, 50/60 Hz; 140–280 VDC listed in the product documentation
+Power factor / THD PF ≥0.97; THD <20%
+Output type Non-SELV, non-isolated
+LED source SMD2835; LUMILEDS listed in the product attributes. The detailed description also lists SAN’AN / LUMILEDS options.
+Luminous efficacy options 150 lm/W PROLine; 170 lm/W PRIMELine; 190 lm/W ULTRALine options. A separate product overview describes up to 192 lm/W; confirm the applicable configuration and test basis.
+Maximum delivered lumens at 5000 K, CRI >80 100 W: 15,000 / 17,000 / 19,000 lm; 150 W: 22,500 / 25,500 / 28,500 lm; 200 W: 30,000 / 34,000 / 38,000 lm for PRO / PRIME / ULTRA respectively.
+Color temperature Single CCT choices: 3000 K, 4000 K, 5000 K, 5700 K or 6500 K. Tri-CCT options: 3000/4000/5000 K; 3000/4500/6000 K; or 4000/5000/6000 K.
+Color rendering CRI >80 Ra standard; CRI >90 Ra option
+Beam angle 60°, 90° or 120°, optional
+UGR Attribute listing: <25. Detailed photometry also lists UGR 33.9 (cross and longitudinal, 4H/8H). Verify the optic, layout and calculation method for the project.
+Ingress / impact protection IP65 / IK08
+Housing and finish High-pressure die-cast ADC12 aluminium; powder-coated finish. Metallic black (RAL 9017) standard listing; other colors optional.
+Optical materials Lens optic; PC or aluminium reflector options. The diffuser is described as injected PC with UV-filter option.
+Power and CCT selection DIP-selectable power; documented 100% / 80% / 60% selection and model-specific wattage settings. CCT selection depends on the selected driver and product variant.
+Controls ON/OFF, 1–10 V, DALI-2 and Zigbee listed; PIR or microwave sensor, daylight threshold/harvesting and emergency options are described. Confirm compatibility by configuration.
+Mounting Loop hanging and bracket mounting listed in the system specifications; ceiling and wall mounting options also described.
+Recommended mounting height 5–15 m
+Operating conditions −30 to +60 °C; 5–85% RH, non-condensing
+Warranty 5 years; extension up to 7 years is described as available. Confirm terms in the sales contract.
+Rated service class Class I; ULOR 0 and DLOR 100% are stated in the detailed specification.
+Additional electrical data Surge protection: DM 6 kV / CM 6 kV, Criterion B; optional Type 2, 10 kV / 20 kA SPD. Flicker factor <1%; SVM <0.4; Pst <1.
+Packaging and order terms Neutral packaging or OEM/ODM packaging; minimum order quantity 1 piece; payment terms listed as L/C, T/T and Western Union.
+Lead time 5–15 business days, subject to order quantity, configuration and confirmed schedule.
+Price Negotiated
+Origin Shenzhen, China
+Certifications stated for product family CE, RoHS, LM79, LM80, TUV/GS, SAA, RCM, CB and D-Mark are listed as available. Individual certificates have product-specific scopes; see the certification section.
+Documented dimensional reference
+Power Size A Size B Size C Size D Size E
+100 W Ø280 mm Ø178 mm 88 mm 139 mm 203 mm
+150 W Ø280 mm Ø178 mm 88 mm 139 mm 203 mm
+200 W Ø280 mm Ø178 mm 88 mm 139 mm 203 mm
+Engineering details and application
+System Documented details
+Housing High-pressure die-cast ADC12 aluminium; listed aluminium alloy grades include EN AC-43000, EN AC-43100, EN AC-43400, EN AC-44100 and EN AC-47100 to UNE EN 1706.
+Thermal management Passive convection through the aluminium luminaire body; no conductive cooling fluid is described.
+Driver and maintenance Embedded, pre-wired constant-current driver; driver replacement is described. LED module is listed as non-exchangeable.
+Wiring Standard lead listed as 0.3 m, 3 × 1.0 mm²; maximum wiring options and dimming conductors are described in the detailed documentation. Verify wiring and plug requirements for the destination market.
+Installation Loop hanging or bracket mounting; installation method and fixing hardware must be suitable for the structure and fixture load.
+Environment Manufacturer documentation specifies indoor or semi-outdoor neutral environments. Confirm suitability for high salinity, ammonia, high humidity, or other severe environments before specification.
+Optical performance Beam angle, CCT, CRI, lumen package and glare performance depend on the selected configuration and installation geometry.
+Typical applications
+Installation and operating safety
+Product images and technical visuals
+Manufacturer profile
+Established 2010
+Employee count 50–100
+Business roles Manufacturer; distributor/wholesaler; exporter; seller
+Product origin Shenzhen, China
+Reported monthly supply ability 100,000 pieces
+Certifications and compliance records
+SAA Certificate — LED High Bay
+SAA Certificate of Suitability
+SAA Certificate — UFO LED High Bay
+TÜV Rheinland EMC Certificate
+TÜV Rheinland Low Voltage Certificate
+TÜV/GS Certificate
+TÜV SÜD Low Voltage Certificate
+RoHS Certificate
+ISO 9001:2015 Quality Management
+ISO 14001:2015 Environmental Management
+SAA Certificate — LED Flood Light
+IK10 Test Report
+Export fulfillment evidence and market activity
+Timeframe / period Consolidated product category and HS code Target region / market Consolidated shipment volume / profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial batch; recorded gross weight 120 kg.
+Procurement verification checklist
+Supplier Trade Data Disclaimer
+Buyer FAQ and procurement due diligence
+Procurement due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+100–200 W
+IP65
+5–15 m
+Supply capacity
+Model reference:
+DR-HB200DNN-8XX-BCP-DHGBX01. Confirm the exact suffix, wattage, driver, CCT, optic and control configuration on the purchase specification before ordering.
+Model number
+DR-HB200DNN-8XX-BCP-DHGBX01
+100 W, 150 W or 200 W; DIP-selectable power settings are specified for each configuration
+SMD2835; LUMILEDS listed in the product attributes. The detailed description also lists SAN’AN / LUMILEDS options.
+100 W: 15,000 / 17,000 / 19,000 lm; 150 W: 22,500 / 25,500 / 28,500 lm; 200 W: 30,000 / 34,000 / 38,000 lm for PRO / PRIME / ULTRA respectively.
+Attribute listing: <25. Detailed photometry also lists UGR 33.9 (cross and longitudinal, 4H/8H). Verify the optic, layout and calculation method for the project.
+IP65 / IK08
+High-pressure die-cast ADC12 aluminium; powder-coated finish. Metallic black (RAL 9017) standard listing; other colors optional.
+DIP-selectable power; documented 100% / 80% / 60% selection and model-specific wattage settings. CCT selection depends on the selected driver and product variant.
+ON/OFF, 1–10 V, DALI-2 and Zigbee listed; PIR or microwave sensor, daylight threshold/harvesting and emergency options are described. Confirm compatibility by configuration.
+Certifications stated for product family
+CE, RoHS, LM79, LM80, TUV/GS, SAA, RCM, CB and D-Mark are listed as available. Individual certificates have product-specific scopes; see the certification section.
+100 W
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+6022d3f415af1d12  19454346_s-w800xh800.jpg
+2f0e2dc1ca73843d  31180115_s-w800xh800.jpg
+141636c45201f338  31180123_s-w800xh800.jpg

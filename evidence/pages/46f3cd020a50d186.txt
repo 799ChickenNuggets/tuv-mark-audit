@@ -1,0 +1,112 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  46f3cd020a50d186ad6b645a4501fb2cc348ec3ebd46630d22de784725c67aa9
+
+Page title
+50-Tube Vacuum Solar Collector for Centralized Heating
+
+Selected text in the captured page
+50-Tube Vacuum Tube Solar Collector System with 58 × 1,800 mm Evacuated Tubes
+Key attributes
+Other recommendations for your business
+50 Tube Non-Pressure Vacuum Tube Solar Collector for Hotel Hot Water Systems
+50-Tube Vacuum Tube Solar Collector with Three-Layer Glass and SUS304 Manifold
+50 Tube 3000L Vacuum Tube Solar Collector with 316L Stainless Steel Tank
+50 Tube Evacuated Tube Solar Collector with Stainless Steel 316L Inner Tank
+5000 L Non-Pressurized Vacuum Tube Solar Water Heating System with 50 Collector Tubes
+3000 L Non-Pressurized Solar Water Heater with 100-Tube Vacuum Collector
+5000L Non-Pressurized Vacuum Tube Solar Collector with 40 to 70 Glass Tubes
+50-Tube Centralized Solar Water Heating System with 58 mm Vacuum Tubes
+Non-Pressurized Vacuum Tube Solar Collector 50 Tubes 0.05 MPa for Hot Water Systems
+50-Tube Butterfly Vacuum Tube Solar Collector with SUS304 Stainless Steel Tank
+Product Overview
+Product configuration Centralized solar water-heating system; 50-tube model designation
+Collector tubes Evacuated glass tubes with Al/N/Al-SS-CC triple-element absorber designation
+Inner tank material Stainless steel 316L in product attributes; the detailed specification separately lists food-grade SUS304. Confirm the final tank material in the approved quotation and drawings.
+Manifold Stainless steel; detailed specification also allows 0.4 mm color steel or stainless steel outer manifold
+Insulation High-pressure polyurethane foam; detailed specification states 40 mm, density 45 kg/m³
+Operating pressure Product attribute: 0.5 bar. Detailed specification: maximum pressure 0.05 MPa (0.5 bar).
+Bracket options Stainless steel 201 at 0°, 20°, 30° or 45° per product attributes; detailed specification lists a 1.5 mm galvanized-steel collector bracket. Confirm selected material and angle before manufacture.
+Origin and brand China; PASSION / OEM
+Order and supply Minimum order quantity: 1 unit; stated supply ability: 5,000 units per month
+Commercial terms Negotiable price; payment options listed as L/C, T/T and D/P. Confirm transaction terms in the purchase contract.
+Lead-time information Product attributes state 10 working days. The detailed description separately states 7 days after deposit; obtain a confirmed schedule for the specific order.
+Packaging Cartons, plywood cases or pallets; detailed description also specifies export cartons for full-container shipments
+Certification attribute CE listed; see certification records below for the exact certificate scopes and dates.
+System Design and Operation
+Operating sequence
+Project applications and configuration
+Installation and commissioning considerations
+Technical Specifications
+Parameter Published specification
+Collector model Project solar collector; model designation: 50 tubes
+Tube configuration 58 × 1,800 mm; 50-tube collector, connectable in series
+Tube material and coating 3.3 borosilicate glass with N/Al coating; product attribute also identifies Al/N/Al-SS-CC triple-element tubes
+Glass tube thickness 1.6 mm
+Vacuum tightness P ≤ 0.005 Pa
+Absorptance αs = 0.93–0.96 (AM1.5)
+Emittance εh = 0.04–0.06 at 80°C ± 5°C
+Stagnation parameter Y = 220–260 m²·°C/kW, as stated in the manufacturer specification
+Average heat-loss coefficient ULT = 0.6–0.7 W/(m²·°C), as stated in the manufacturer specification
+Absorber area 94.686 m², as stated in the manufacturer specification; confirm the area basis for the ordered configuration
+Inner tank Attribute: stainless steel 316L. Detailed specification: food-grade, 0.4 mm SUS304. Confirm material grade and thickness in order documents.
+Outer manifold 0.4 mm color steel or stainless steel
+Tank insulation 40 mm high-density polyurethane foam, 45 kg/m³
+Inlet and outlet connection Male G1 in the detailed specification
+Maximum pressure 0.05 MPa (0.5 bar)
+Collector bracket Detailed specification: 1.5 mm galvanized steel. Product attributes also list stainless steel 201 with 0°, 20°, 30° and 45° options; confirm the selected configuration.
+Welding Argon arc welding
+Fasteners Stainless-steel screws
+Temperature and circulation control Automatic circulation pump control based on collector-to-tank temperature differential; settings are project-configured.
+Product Images and Documentation
+Referenced technical document
+Manufacturer Profile
+Established 1996
+Reported employee count 100–150
+Business type Manufacturer and exporter
+Product brand PASSION / OEM
+Country of origin China
+Certifications and Scope
+CE Certificate — Solar Water Heater
+CE Certificate — Electric Water-Heating Device
+Procurement FAQ
+Buyer due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Centralized solar water-heating system; 50-tube model designation
+Stainless steel 316L in product attributes; the detailed specification separately lists food-grade SUS304. Confirm the final tank material in the approved quotation and drawings.
+High-pressure polyurethane foam; detailed specification states 40 mm, density 45 kg/m³
+Certification attribute
+CE listed; see certification records below for the exact certificate scopes and dates.
+Verify roof or ground-support capacity, attachment details, wind exposure and collector tilt before installation.
+Commission the circulation pump and differential controller against project-specific start/stop temperatures and safety settings.
+Collector model
+Project solar collector; model designation: 50 tubes
+58 × 1,800 mm; 50-tube collector, connectable in series
+ULT = 0.6–0.7 W/(m²·°C), as stated in the manufacturer specification
+Attribute: stainless steel 316L. Detailed specification: food-grade, 0.4 mm SUS304. Confirm material grade and thickness in order documents.
+40 mm high-density polyurethane foam, 45 kg/m³
+The supplied records include two CE certificates. Their stated standards, dates and scopes are shown separately below; each certificate applies only to the product scope expressly identified in that certificate.
+Certificate number:
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+AN 50313305 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+Electrically operated water-heating device, identified as an electric auxiliary heating solar water storage tank. This scope is not presented as a certification of every component or configuration of the centralized solar collector system.
+The supplied information lists SUS304 in the detailed specification and 316L in the product attributes for the inner tank. Request a configuration-specific bill of materials and material test certificates identifying the delivered grade and heat or batch traceability. Agree dimensional tolerances, weld acceptance criteria and inspection methods in the purchase specification; do not infer unlisted tolerances from the catalogue.
+Agree a pre-shipment inspection plan covering model and quantity, material documentation, dimensions, connections, weld appearance, pressure or leak tests applicable to the ordered configuration, electrical checks for supplied auxiliary heaters and controller operation. Request applicable material certificates, inspection records and third-party reports when contractually agreed. The supplied product details do not define a complete inspection protocol.
+Verify certificate validity, issuing-body details and exact product scope.
+Product specifications, performance figures and certification details are compiled from manufacturer documentation. Information is provided for reference and may not reflect subsequent revisions; buyers should independently verify product, supplier, certificate and transaction details before ordering or transferring payment. ECER and its affiliates do not endorse, certify or guarantee any supplier, product or supplier conduct, and assume no liability for the accuracy of supplier-provided information.
+30-Tube Heat Pipe Solar Collector with 58 mm by 1800 mm Evacuated Tubes
+3LSIS 24V Solar Water Pump with Screw Impeller and Integrated MPPT Controller
+USD10/UNIT
+SR609C Solar Water Heater Controller, 220 V or 110 V, 0–99°C Temperature Range
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

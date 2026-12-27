@@ -1,0 +1,15 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  c9318dcacb7e18f8f848adbd55821e97ac9a38a0729bf8a27182bf4634608623
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate Holder:
+Shun Thai Rubber Gloves Industry Public Co., Ltd.
+This certificate is no longer valid.
+
+Link text in the register page
+Certificate No. DD 60076256

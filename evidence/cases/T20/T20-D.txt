@@ -1,0 +1,48 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  21cf91577da842fe370a18d697995760246e90ed8e8c705a1ea8ac702f8e08ca
+
+Page title
+Certificate No. R 50692707
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+Sunshare Technology Co.,Ltd.
+Building A, No.2999 Jiyin Avenue,
+Jiangning District,
+Nanjing,
+211100 Jiangsu
+China (Mainland)
+Certificate Number
+R 50692707
+Order Number
+168555502
+Certified Product
+Energy Storage System (Sunshare Glory E1500)
+Model Designation:
+SR-S1K2EEU-x
+(x = Battery number/Rated Capacity/Rated Energy,
+x = 1/53Ah/1526.4Wh, 2/106Ah/3052.8Wh
+or 3/159Ah/4579.2Wh)
+Fulfilled Standards
+EN 62109-1:2010
+IEC 62109-1:2010
+EN 62109-2:2011
+IEC 62109-2:2011
+IEC 62619:2022
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2025-10-13
+Certificate Type
+TÜV-Mark Approval
+Type Approval
+The Type Approval mark of TÜV Rheinland is usually awarded for components that are not ready for use and occasionally also for finished products.
+The components are by themselves not ready for use, but intended to be incorporated into finished products.
+The tests focus on the safety of each component. The Type Approval is a voluntary test, which helps TÜV Rheinland to confirm that a product meets the relevant safety requirements.
+After type examination the manufacture of products, which have received this test mark, is regularly monitored. The certification is valid as long as the test specifications are up to date and the certificate has not been terminated, neither by the customer nor by TÜV Rheinland. The validity of the certificate expires if changes are made to the product.
+Certified products may be labelled with a test mark.
+More information can be found
+here
+Further Information

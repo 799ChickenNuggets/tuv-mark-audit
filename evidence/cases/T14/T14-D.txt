@@ -1,0 +1,30 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  d2dfa556ceba59a7582d1efa946fa8c3ee059617e6cf681da00a6a4a92003a12
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. S 50322594
+Certificate Holder
+Zhejiang Hand Brand Hoist Co., Ltd.
+No. 9 Tenglong Road
+Huangze Industrial Functional Zone
+Zhejiang
+China (Mainland)
+Certificate Number
+S 50322594
+Certified Product
+Chain Hoist (Hand Chain Block)
+Model Designation:
+SL-050A SL-100A SL-200A SL-300A SL-500A
+Fulfilled Standards
+AfPS GS 2014:01
+EN 13157:2004+A1
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2016-02-02
+This certificate is no longer valid.

@@ -1,0 +1,111 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  e23fc91d6abd8b4689f84d092e02e71f90d5b4e0887e35409000ee35c8975007
+
+Page title
+PRO 125MSV 275 L Semi-Vertical Island Chiller
+
+Selected text in the captured page
+PRO 125MSV Semi-Vertical Island Chiller 275 L with Four-Sided Glass Display
+Key attributes
+Other recommendations for your business
+Commercial Produce Display Cooler 2500 mm with 4 Glass Doors and 5 Adjustable Shelves
+NARO 150L Fan-Cooled Meat Display Chiller, 1500 mm Serve-Over Counter
+Open-Top Fresh Meat Display Chiller 1875 mm with Fan Cooling
+1700 L Four-Door Commercial Display Cooler with LED Lighting and 0 to 6°C Cooling
+Commercial Meat Display Cooler 1,100 L with Three Glass Doors and LED Lighting
+2500 mm Curved Glass Serve Over Deli Display Fridge, 0 to +6°C Fan Cooling
+IDEA 70 Open-Front Refrigerated Merchandiser Cooler, 700 mm, Automatic Defrost
+Static Cooling Seafood Serve-Over Display Counter 1875 mm with 304 Stainless Steel Interior
+IDEA 100S Semi Vertical Display Cooler 1000 mm for Grab and Go Foods
+310L Bakery Display Cooler with Secop Compressor, Adjustable Shelves and +2°C to +8°C
+Model number PRO 125MSV
+Cabinet dimensions 1,364 mm length × 934 mm depth × 1,200 mm height
+Shelf depth 591 / 841 mm
+Internal display volume 275 L
+Loading capacity 160 kg/m²
+Temperature classes 3M1, 3M2, 3H1
+Refrigerant R290
+Glass configuration Four-sided transparent glass
+Temperature control Dixell digital thermostat
+Fan motor SAIWEI EC evaporator and condenser fan motors, as stated in the product description
+Defrost water handling Automatic evaporation water tray
+Supply capacity 100 units per month
+Minimum order quantity 5 units
+Indicative lead time 25 days; confirm the production schedule and shipping terms in the purchase agreement
+Price By negotiation
+Payment terms L/C, D/P, T/T, Western Union, or ; agree the selected method contractually
+Packaging Wooden crate
+Place of origin China
+Brand KOLDBLUE
+Listed product certification CE, CB, SABER, GEMS (confirm the applicable certificate and destination-market requirements for the ordered configuration)
+Display format Semi-vertical, stepped multi-tier island showcase
+Intended application Commercial presentation and refrigerated display of packaged deli, dairy, and ready-to-eat foods
+Cooling arrangement Self-contained plug-in refrigeration system, as described
+Water management Automatic evaporation tray
+Optional accessory Low-E sliding lids
+Optional upgrade Inverter compressor
+Customization Exterior colour by arrangement
+Established 2017
+Employee range 100–150
+Business roles Manufacturer, distributor/wholesaler, and exporter
+Product focus Refrigerated and frozen commercial display cabinets
+Timeframe Product categories and HS codes Target markets Consolidated shipment profile
+2026 Q3 Refrigerated showcases and commercial display cabinets; HS 84185000, 8418500000, 8418500090 Ecuador and Peru Consolidated multi-unit consignments, including glass-front and vertical display formats with associated components.
+2026 Q3 Display chiller showcases; HS 84185000 Pakistan Project-scale shipment of multiple display chiller units, with aggregate declared net weight of approximately 8.2 metric tonnes.
+2026 Q3 Refrigerated display cabinets and spare parts; HS 8418500090, 8418999000 Ecuador Consolidated showcase shipment exceeding 5 metric tonnes, accompanied by a small spare-parts component including condenser- and valve-related items.
+2026 Q2–Q3 Commercial refrigeration equipment and display showcases; HS 84185000 series Philippines, Mexico, India, Indonesia, and other markets Recurring activity combining commercial refrigeration units with model-specific configurations.
+Supplier's popular products
+Trade Alert - Delivery new products to you
+5000000-6000000
+Model Number
+Model
+Model number
+Loading capacity
+160 kg/m²
+Supply capacity
+Listed product certification
+CE, CB, SABER, GEMS (confirm the applicable certificate and destination-market requirements for the ordered configuration)
+Custom exterior colour is available by arrangement; confirm colour reference, finish, and production approval before ordering.
+Certifications and Documented Scope
+The records below identify the certificate names, issuing bodies, standards, dates, and scopes supplied for the manufacturer. Certificate scope is shown as recorded; it should not be interpreted as universal coverage of the PRO 125MSV or every product configuration. Buyers should verify certificate validity, model applicability, and destination-market conformity with the certificate issuer and transaction documents.
+Certificate no.:
+TÜV SÜD Product Service GmbH
+EN 60335-2/A2:2006
+2018-12-10
+AE 50204847 0001
+TÜV Rheinland LGA Products GmbH
+EC Council Directive 2004/108/EC
+2018-07-18
+AE 50204847 0002
+AE 50204847 0003
+ISO 9001
+AMT-CN-171165
+ISO 9001:2008
+2017-09-20
+Project-scale shipment of multiple display chiller units, with aggregate declared net weight of approximately 8.2 metric tonnes.
+Consolidated showcase shipment exceeding 5 metric tonnes, accompanied by a small spare-parts component including condenser- and valve-related items.
+Recurring activity combining commercial refrigeration units with model-specific configurations.
+Request recent bills of lading, commercial invoices, packing lists, and product photographs for the intended model and shipment configuration.
+Confirm the contracting, manufacturing, invoice, exporter, and customs-declaration entities are consistent across transaction documents.
+Verify applicable destination-market requirements for electrical safety, EMC, energy efficiency, refrigerant, and environmental compliance.
+Confirm the ordered model’s dimensions, voltage and frequency, refrigerant, temperature range, compressor configuration, glass structure, warranty, and spare-parts arrangements in writing.
+Can the supplier provide inspection records or third-party test reports?
+Arrange pre-shipment inspection criteria and required documents before production. Buyers may request a factory inspection report, functional test results, temperature-performance records, electrical safety or EMC documentation, and applicable third-party testing. Confirm report issuer, test model, configuration, standard, and validity; the listed corporate certificates alone do not establish that every document covers this specific model.
+How should the stated 25-day delivery time be interpreted?
+What after-sales and technical support should bulk purchasers agree in advance?
+Approve the model-specific drawing, configuration, options, dimensions, electrical details, and acceptance criteria.
+Verify certificate issuer, certificate status, product scope, and destination-market applicability.
+Confirm warranty, service arrangements, spare-parts support, and responsibility for transport damage or nonconformity.
+PRIMA 1DF Upright Glass Door Freezer with 400 L Capacity and Dixell Control
+3.75 m Remote Multideck Display Fridge with 6 Heated Glass Doors
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+efea2d1ce5471c1f  22127060_s-w800xh800.jpg
+59e62ad8d75b166a  22127247_s-w800xh800.jpg
+15a362adcf291cd4  22127377_s-w800xh800.jpg
+e6e9d9dd48a18c17  22127487_s-w800xh800.jpg

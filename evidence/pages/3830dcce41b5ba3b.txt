@@ -1,0 +1,148 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  3830dcce41b5ba3bb9dde2c1837b2580cf20be85fbfedb6ed1587c7890202276
+
+Page title
+SY-DH Two-Point Electric Chain Hoist, 500 kg to 5 Ton
+
+Selected text in the captured page
+SY-DH Two-Point Electric Chain Hoist, 500 kg to 5 Ton, 3 m Lift
+Key attributes
+Other recommendations for your business
+5 Ton Electric Chain Hoist with Dual Braking, 3 m Lift and 220–440 V Supply
+Yellow Electric Double Speed Chain Hoist 0.25 to 10 Ton for Industrial Lifting
+10 Ton Electric Chain Hoist Without Trolley, FEC Chain, 3–9 m Lift, 220–440 V
+5 Ton SY-A Electric Chain Hoist with Motorized Trolley, 3 m Lift, 3-Phase Power
+1 Ton SY-A Electric Chain Hoist with Motorized Trolley, 3–9 m Lift
+JCYC SK Trolley Electric Chain Hoist 0.25 to 5 Ton with Variable Speed Option
+25 Ton Electric Chain Hoist with Trolley, 3–9 m Lift Height, 220–440 V
+SY-A Electric Chain Hoist 20 t, 25 t and 30 t Single-Speed Models
+S1 Stage Electric Chain Hoist 1 Tonne, 7.2 m/min, 220–440 V Three-Phase
+Electric Chain Hoist 0.5 to 35 Ton, 220 to 440 V, 3 m Standard Lift
+Electric Chain Hoist with Two Lifting Points
+Key Product Features
+Product Specifications
+Specification Value Specification Value
+Product Electric chain hoist with two lifting points Model number SY-DH
+Minimum rated capacity 500 kg Maximum rated capacity 5 ton
+Standard lifting height 3 m Voltage 220–690 V
+Control voltage options 24 / 36 / 48 V Brand JCYC
+Color Orange Country of origin China
+Minimum order quantity 1 piece Indicative price range US$300–US$10,000
+Supply capacity 1,000 pieces per month Delivery time 20 working days
+Packaging Plywood case Payment terms Letter of credit, telegraphic transfer, Western Union
+Listed certification attribute ISO, CE Supply type Manufacturer, distributor/wholesaler, exporter, seller
+Reference Technical Configurations
+Capacity Model Lifting speed (m/min) Motor power (kW) Motor speed (r/min) Insulation class Voltage (V) Control voltage (V)
+0.5 t 0025+0025 6.8 0.8 1,400 F 220–690 24 / 36 / 48
+1 t 005+005 6.6 1.5 1,400 F 220–690 24 / 36 / 48
+2 t 01+01 6.6 3 1,400 F 220–690 24 / 36 / 48
+3 t 015+015 5.4 3 1,400 F 220–690 24 / 36 / 48
+5 t 025+025 2.7 3 1,400 F 220–690 24 / 36 / 48
+Capacity Number of load chains Chain diameter
+0.5 t 2 × 1 6.3 mm
+1 t 2 × 1 7.1 mm
+2 t 2 × 1 10 mm
+3 t 2 × 1 10 mm
+5 t 2 × 1 11.2 mm
+Installation and Safe Operation
+Product and Application Images
+Manufacturer Profile
+Certifications and Product-Scope Records
+Manufacturer Export Fulfillment and Global Markets
+Representative Consolidated Shipment Overview
+Timeframe / period Consolidated product categories and HS codes Target region / major markets Consolidated volume / shipment profile
+2018 Q3 Hoist accessories; HS code not stated in the summarized record. Pakistan / South Asia Compact accessory-focused shipment.
+2023 Q4 Industrial lifting equipment and manual hoists; HS 842519. Russia / Eastern Europe Heavy industrial-equipment batch.
+2023 Q4 Forged or machined industrial clamp component; HS 7326191000. Kazakhstan / Central Asia Heavy component shipment associated with industrial machinery applications.
+Procurement Due-Diligence Checklist
+Buyer FAQ and Procurement Checklist
+Pre-Order Verification Checklist
+Supplier's popular products
+Trade Alert - Delivery new products to you
+Model Number
+500 kg
+3 m
+5 ton
+Capacity range
+500 kg–5 ton
+Model number
+Listed two-chain arrangement across the capacity configurations shown in the reference technical table.
+Electric chain hoist with two lifting points
+Minimum rated capacity
+Maximum rated capacity
+Voltage
+220–690 V
+Control voltage options
+24 / 36 / 48 V
+Supply capacity
+Listed certification attribute
+Price, supply capacity, delivery schedule, payment terms, and product configuration are commercial listing values. Confirm the final quotation, Incoterms, shipment schedule, electrical configuration, and certification documents in the purchase contract.
+The following model configurations and performance values are reproduced from the product description as reference data.
+Capacity
+Model
+Voltage (V)
+Control voltage (V)
+0.5 t
+1 t
+2 t
+3 t
+5 t
+Check incoming voltage, phase, frequency, protective earthing, control circuit voltage, overload protection, and local electrical requirements against the approved wiring diagram and nameplate.
+Inspect the load chain, hooks, safety latches, brakes, limit devices, fasteners, and controls before commissioning. Keep the chain correctly seated and free from twists or obstructions.
+Operate only within rated capacity; lift vertically, avoid shock loading and side pulling, and keep personnel clear of suspended loads.
+Electric chain hoist mounted on an I-beam track
+Industrial electric hoist in a workshop environment
+Heavy-duty chain hoist lifting industrial equipment
+Electric hoist control panel and motor housing detail
+The records below are displayed with their stated certificate scopes. They cover different equipment categories, models, and standards; a certificate should not be treated as applying to this SY-DH electric chain hoist unless the exact product, configuration, and certificate scope are confirmed in the relevant documentation.
+Certificate:
+TS2450041-2017
+Chongqing Municipal Quality and Technical Supervision Bureau
+2014-10-14
+Light and small lifting equipment, Class B: CD1 electric wire-rope hoists up to 16 t; MD1 up to 16 t; HC up to 32 t; explosion-proof HB wire-rope hoists (dIIbt4) up to 16 t.
+CE Certificate — QDH Series Chain Pneumatic Hoist
+2015-08-24
+EN 14492-2:2006+A1:2009; EN ISO 12100:2010
+QDH series chain pneumatic hoist.
+CE Certificate — Electric Chain Hoist
+UDEM International Certification Auditing Training Centre Industry and Trade Co. Ltd.
+2015-07-07
+Machinery Directive 2006/42/EC; Low Voltage Directive 2014/35/EU
+Electric chain hoist.
+Special Equipment Type-Test Certificate — CD1 Hoist
+TX4000-24-12-0158
+Jiangsu Special Equipment Safety Supervision Inspection Institute
+2012-11-06
+CD1 electric wire-rope hoists, 0.5–16 t and up to 16 t.
+Special Equipment Type-Test Certificate — CDi Hoist
+2012-01-05
+CDi electric wire-rope hoists up to 16 t.
+TÜV Certificate — Chain Hoist (Lever Hoist)
+AM 50265397 0001
+TÜV Rheinland LGA Products GmbH
+2013-09-17
+EC Machinery Directive 2006/42/EC
+Chain hoist (lever hoist).
+Explosion Protection Conformity Certificate
+CNEX09.0779
+2015-05-03
+HBSQ 5 t explosion-proof manual chain block.
+CE Certificate — Crane Scale
+07662086AA01
+2008-02-01
+EN 61326:1997+A3:2003
+Special Equipment Type-Test Certificate — HB Explosion-Proof Hoist
+TX4000-24-12-0157
+HB explosion-proof electric hoists from 0.5–16 t; HB16 t and below, dII BT4.
+Special Equipment Type-Test Certificate — LD Crane
+TX4000-24-12-0160
+2012-07-05
+LD electric single-girder cranes up to 16 t.
+Special Equipment Type-Test Certificate — MDi Hoist
+TX4000-24-12-0159
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+8d5647ed65c19932  20135935_s-w800xh800.jpg

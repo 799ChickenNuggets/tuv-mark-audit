@@ -1,0 +1,152 @@
+Public page extract
+Source host  www.ledsportsgroundfloodlights.com
+Source SHA-256  10af32a3b8c297d84b774bab8e678f3a0126c5e61088ed40b14756cc2bbb98c0
+
+Page title
+China DUALRAYS LIGHTING Co.,LTD. quality control
+
+Selected text in the captured page
+DUALRAYS LIGHTING Co.,LTD. Quality Control
+Your message must be between 20-3,000 characters!
+Certification
+INTERNATIONAL SAFETY SYSTEM
+ISO9001:2015 Quality Management System
+ISO14001:2015 Environment Management System
+ISO9001:2015
+2021-12-14
+2024-12-14
+2020-12-14
+2023-12-14
+ISO14001:2015
+SAA Certificate
+SAA201781
+2020-08-04
+2025-08-04
+10W F2 LED Flood Light
+SAA Approvals Pty Ltd
+20W-200W F2 LED Flood Light
+SAA202549
+2020-10-12
+2025-10-11
+250-1000W F5 LED Flood Light
+1250W F5 LED Flood Light
+SAA202175
+2020-09-07
+2025-09-06
+100-180W HB3 UFO LED High Bay
+200W HB3 UFO LED High Bay
+SAA201977
+2020-09-09
+2025-09-08
+80W HB5 UFO LED High Bay
+100-300W HB5 UFO LED High Bay
+SAA201953
+2020-08-13
+2025-08-13
+30W S4 LED Street Light
+30W-180W S4 LED Street Light
+SAA202174
+2020-09-08
+2025-09-07
+20W-60W D1 LED Triproof Light
+70W D1 LED Triproof Light
+SAA202022
+2020-10-01
+2025-09-30
+P5 LED Panel Light -3030 - 24W
+TUV/GS
+Z1A 18 06 05099 001
+2018-06-11
+2021-10-16
+TUV SUD Product Service GmBH
+TUV-LVD Certificate
+N8A 18 06 05099 003
+TUV-EMC Certificate
+2018-06-15
+2021-06-15
+AE503268430001
+2018-04-12
+TUV Rheinland LGA Products GmBH
+AE506069980001
+2018-04-08
+AE503922640001
+2018-03-05
+AE503432180001
+2018-03-12
+AE503277680001
+2018-03-24
+AE504867250001
+2018-04-02
+UL Certificate
+2015-10-23
+IK10 Test Report
+LCS180904034BS
+2018-09-10
+RoHS Certificate
+DER17121R001
+2018-03-15
+2018-09-19
+2018-06-04
+2028-06-04
+TMZC35713246D01T190918
+2019-08-28
+2029-08-27
+TMZC35718721D01T190928
+2019-09-07
+2029-09-06
+2018-05-31
+2028-05-31
+2019-10-22
+2017-09-14
+2020-09-14
+2017-05-14
+2020-05-14
+2018-12-16
+2019SR1117575
+2019-09-05
+2019SR1117940
+2019-09-02
+2019SR1117569
+2019-09-04
+2019SR1117564
+2019-09-03
+Utility Model Patents
+2019-09-18
+2029-09-18
+2020-05-12
+2030-05-12
+2021-09-07
+2031-09-07
+2020-05-05
+2030-05-04
+2020-05-26
+2030-05-25
+GR202244203204
+2022-12-19
+2025-12-19
+18240EC20049101
+2022-09-24
+2025-09-24
+18240SC20024401
+2022-09-23
+2025-09-23
+IP67 Test Report
+18290KC20123601
+2022-09-30
+IP69K Test Report
+18290KC20123701
+86-18620309436
+HB4H DIP Switchable Power and CCT UFO LED High Bay Light 150W 150LPW
+HB3 DIP Switchable Power and 3CCT UFO LED High Bay Light 100W 150LPW with Emergency function optional
+200W 190LPW 7 Years Gurantee HB4H DIP Switchable Power and 3CCT UFO LED High Bay Light 150W 150LPW with Emergency function optional
+15W IP66/IP69K 140lm/W LED Portable Work Light for Marine and Temporary Lighting
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+b377203165fed169  qd31180075-dualrays_lighting_co_ltd.jpg
+c937e53efb353ed3  qd31180098-dualrays_lighting_co_ltd.jpg
+a2b3a0661d41c166  qd31180105-dualrays_lighting_co_ltd.jpg
+0c32d170fab3f663  qd31180109-dualrays_lighting_co_ltd.jpg
+e869ecd9bc11ab73  qd31180115-dualrays_lighting_co_ltd.jpg
+df7229cb759e32a9  qd31180123-dualrays_lighting_co_ltd.jpg

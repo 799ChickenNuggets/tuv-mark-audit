@@ -1,0 +1,58 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  4816694e884424e265be9b16eeace1dbec79fc39dea72f314d01db8a9f3b6888
+
+Page title
+LED Moisture-proof Lamp, LED Tubular Light supplier - DUALRAYS LIGHTING Co.,LTD.
+
+Selected text in the captured page
+1500 Products And Services From DUALRAYS LIGHTING Co.,LTD.
+Portable Marine LED Work Light IP67 with 5-Year Warranty for Shipbuilding and Construction
+40W 1.2m TB7 LED Tubular Light, 130 lm/W for Industrial and Agricultural Use
+HB5 200W LED High Bay Light IP65 IK08 for Warehouse and Industrial Lighting
+150W UFO LED High Bay Light, DIP-Switchable, 150 lm/W, IP65, Selectable CCT
+2 ft 20 W IP65 LED Moisture-Proof Lamp with Optional 4 W Emergency Backup
+1.2 m 40 W TB7 LED Tubular Light with IP69K and IK10 Options for Harsh Environments
+D5 IP65 LED Moisture-Proof Light with Selectable CCT and DIP Power, 600–1500 mm
+3-in-1 Switchable LED High Bay Light 100–300W IP65 IK08
+Dualrays S4 180W LED Street Light, 150 lm/W, IP66 for Roadway Lighting
+600 × 1200 mm LED Sports Panel, 75 W, 11,250 lm for Indoor Courts
+MTB6 LED Marine Tubular Light, 20W to 30W, 600 to 1500 mm
+TB6 Industrial LED Tubular Light 40W 1200mm with IP69K and IK10 Options
+300W HB5 LED High Bay Light with DIP Power Selection and IP65 Protection
+30W LED Street Light S4 Series with IP66 IK10 Protection and 100–277V Input
+5 ft 60 W D5 LED Moisture-Proof Light with DIP Power and 3-CCT Selection
+600 mm 20 W IP65 LED Tubular Triproof Light for Industrial and Commercial Use
+100W UFO LED High Bay Light with Selectable Power, Tri-CCT and IP65 Protection
+15W IP69K LED Portable Work Light for Marine and Temporary Applications
+Product Categories 10 product categories
+LED Moisture-proof Lamp
+LED Tubular Light
+LED Highbay Light
+Linear Highbay Light
+Marine LED Light
+LED Street Light
+Tailored Solution
+Europe Warehouse
+Promotion Events
+LED Sport Light
+Company Images
+Portable LED work light for marine, shipbuilding, maintenance and construction environments. The supplied information lists IP67 protection and a 5-year warranty; confirm the exact model, wattage, voltage and rating before ordering.
+DUALRAYS TB7 is a 40 W, 1,200 mm LED tubular luminaire with stated 130 lm/W efficacy. Configurable CCT, DIP-switchable power, and PC or PMMA options suit agricultural and industrial environments; confirm ratings for the selected model.
+DUALRAYS D5 is a linkable LED moisture-proof luminaire with stated IP65 and IK10 ratings, DIP-switchable power, selectable three-step CCT and through-wiring options. Available in 600, 1200 and 1500 mm lengths with a stated 5-year warranty.
+The ISP5 600 × 1200 mm LED sports panel delivers 11,250 lm at 75 W for indoor courts and sports halls. Choose from multiple color temperatures, CRI >80 or >90, and ON/OFF, 1–10 V, DALI-2 or Zigbee controls. Custom configurations available.
+The TB6 40W, 1200 mm LED tubular light offers PC or PMMA construction, IP67 or IP69K options, and an IK10 PC configuration. Multiple optics, drivers and controls are available; confirm ratings for the selected model.
+HB5 300W LED high bay features a die-cast aluminium housing, IP65 and IK08 ratings, and DIP-selectable 180W, 240W or 300W output. Optional CCT selection, dimming and 30W emergency output for 3 hours; MOQ 5 pieces.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+6022d3f415af1d12  19454346_s-w800xh800.jpg
+f19dc2005e8902fc  31180057_s-w800xh800.jpg
+30aaac30a572371e  31180075_s-w800xh800.jpg
+d0f73f3013d56723  31180098_s-w800xh800.jpg
+939d06a19115480c  31180105_s-w800xh800.jpg
+9c22116ea29c4174  31180109_s-w800xh800.jpg
+2f0e2dc1ca73843d  31180115_s-w800xh800.jpg
+141636c45201f338  31180123_s-w800xh800.jpg

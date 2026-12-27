@@ -1,0 +1,31 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  bfd25936fd4c74f0ee8f85c554619d3bd76e692aed90d738022e2f80008172cb
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. S 50423320
+Certificate Holder
+Sunrise Rigging (Yancheng) Co.,Ltd
+No.38, Cao Yankou Industrial Park,
+Shanggang Town, Jianhu County,
+Yancheng City
+224700 Jiangsu
+China (Mainland)
+Certificate Number
+S 50423320
+Certified Product
+Ratchet Tie Down
+Model Designation:
+HSL1000 HSL3000 HSL5000 HSL8000 HSL10000 HSL5000ER
+Fulfilled Standards
+EN 12195-2:2000
+AfPS GS 2014:01
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2019-04-23
+This certificate is no longer valid.

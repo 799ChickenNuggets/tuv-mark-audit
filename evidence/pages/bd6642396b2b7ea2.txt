@@ -1,0 +1,139 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  bd6642396b2b7ea2da18ee94176832bca08f9f2e3a8f2092d7d71bfd07ccaa0d
+
+Page title
+HB5 UFO LED High Bay Light with 1–10 V Dimming
+
+Selected text in the captured page
+HB5 UFO LED High Bay Light 100W to 240W with 1–10 V Dimming and Optional PIR Sensor
+Key attributes
+Other recommendations for your business
+150W UFO LED High Bay Light, DIP-Switchable, 150 lm/W, IP65, Selectable CCT
+3-in-1 Switchable LED High Bay Light 100–300W IP65 IK08
+300W HB5 LED High Bay Light with DIP Power Selection and IP65 Protection
+100W UFO LED High Bay Light with Selectable Power, Tri-CCT and IP65 Protection
+HB5 UFO LED High Bay Light 200W IP65 IK08 for Industrial Warehouses
+IP65 IK08 UFO LED High Bay Light, 120W to 200W, 100–277V AC
+HB5 Industrial LED High Bay Light 100W to 300W with Selectable Optics and Controls
+100–200W UFO LED High Bay Light with Selectable CCT and IP65 Protection
+6500K UFO LED High Bay Light with IP65 IK08 Protection and 100–277V Input
+Dimmable UFO LED High Bay Light 100W to 150W IP65 IK08 for Industrial Spaces
+1–10 V Dimming UFO LED High Bay Light with Optional PIR Sensor
+Product Specifications
+Manufacturer / brand DUALRAYS LIGHTING Co.,LTD. / DUALRAYS
+Product series HB5 Series
+Available power variants 100 W, 150 W, 200 W, 240 W
+Input voltage AC 90–305 V
+Dimming and sensing 1–10 V dimming; PIR sensor is optional. The description also lists DALI and daylight-sensor options.
+LED light source SMD3030
+Material Aluminium and polycarbonate (AL+PC); specific alloy and polymer grades are not stated.
+Ingress protection IP66 in product attributes; IP65 in descriptive text. Confirm the supplied model rating.
+Impact protection IK10 is claimed in the descriptive text; confirm model-specific test documentation.
+CRI >83 Ra in the detailed specification table; FAQ text states Ra >80 for standard configuration. Confirm the selected configuration.
+Beam angle 60°, 90°, or 120°
+Surge protection 10 kA / 20 kV or 20 kA / 20 kV options; verify the selected driver configuration.
+Rated lifetime statement L80/B10 at 50,000 hours, as stated in the product description.
+Color temperature options 3000 ± 200 K, 4000 ± 200 K, 5000 ± 200 K, or 5700 ± 200 K, according to supplier FAQ.
+Place of origin Shenzhen, China
+Packaging Neutral packaging; OEM and ODM packaging stated as available.
+Price Negotiated
+Minimum order quantity 2 pieces
+Supply capability 50,000 pieces per month, as stated by the supplier.
+Delivery time 5–15 business days in product attributes. Supplier FAQ separately states 3–5 business days for samples and 10–15 business days for bulk orders; confirm lead time against order quantity and configuration.
+Payment terms Letter of credit (L/C), telegraphic transfer (T/T), Western Union
+Certification availability stated for product range CE, RoHS, LM79, LM80, TUV/GS, SAA, RCM, CB, and D-Mark are listed as available. Verify the certificate and scope for the exact model.
+Design, Features and Applications
+Reference Dimensions by Power
+Dimension 100 W 150 W 200 W 240 W
+A / diameter 350 mm 350 mm 420 mm 420 mm
+B 210 mm 210 mm 220 mm 220 mm
+Packaging Data by Model
+Model Net weight / piece Outer carton dimensions Gross weight Quantity / carton
+DR-HB100-CG2 5.7 kg 415 × 390 × 205 mm 6.5 kg 1 piece
+DR-HB150-CG2 6.5 kg 415 × 390 × 205 mm 7.6 kg 1 piece
+DR-HB200-CG2 7.2 kg 485 × 460 × 225 mm 8.4 kg 1 piece
+DR-HB240-CG2 7.5 kg 485 × 460 × 225 mm 8.6 kg 1 piece
+Manufacturer Profile
+Certifications and Company Credentials
+Export Fulfillment Evidence and Market Footprint
+Consolidated Shipment Overview
+Timeframe / period Consolidated product categories and HS codes Target region / major market Consolidated volume / shipment profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial batch; recorded gross weight 120 kg.
+Procurement Due-Diligence Checklist
+Buyer FAQ
+Pre-Order Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+HB5 Series industrial LED high bay luminaire with 1–10 V dimming, optional PIR sensing, and a stated five-year warranty. Available power configurations listed in the product documentation are 100 W, 150 W, 200 W, and 240 W.
+Input voltage
+AC 90–305 V
+IP66 in attribute data
+The detailed description also refers to IP65 and IK10. Confirm the exact protection rating and applicable test evidence for the selected model and configuration before ordering.
+100 W, 150 W, 200 W, 240 W
+1–10 V dimming; PIR sensor is optional. The description also lists DALI and daylight-sensor options.
+SMD3030
+IP66 in product attributes; IP65 in descriptive text. Confirm the supplied model rating.
+IK10 is claimed in the descriptive text; confirm model-specific test documentation.
+L80/B10 at 50,000 hours, as stated in the product description.
+Certification availability stated for product range
+CE, RoHS, LM79, LM80, TUV/GS, SAA, RCM, CB, and D-Mark are listed as available. Verify the certificate and scope for the exact model.
+No unprovided dimensional tolerances, material grades, luminous efficacy, or photometric test values are inferred here. Request configuration-specific drawings and test reports as part of procurement review.
+1–10 V dimming is identified in the product title. PIR sensing is optional; DALI and daylight-sensor control are also listed as available options in the supplier FAQ.
+Supplier-described driver features include constant-voltage or constant-current output, power factor correction availability, and surge-protection options. Confirm the driver specification for the selected SKU.
+100 W
+150 W
+200 W
+240 W
+Reference dimensions transcribed from supplier product documentation. Confirm final drawings and dimensions against the selected model before installation.
+Model
+DR-HB100-CG2
+5.7 kg
+6.5 kg
+DR-HB150-CG2
+7.6 kg
+DR-HB200-CG2
+7.2 kg
+8.4 kg
+DR-HB240-CG2
+7.5 kg
+8.6 kg
+The following records are listed in the supplier’s company documentation. Certificate scope varies by product, model, standard, and issuing body; the presence of a company record does not establish coverage of every HB5 configuration. Confirm validity, model references, and destination-market applicability against the original documents.
+TUV-EMC Certificate
+Certificate AE 50606998 0001; TÜV Rheinland; fixed UFO LED high bay luminaire scope; issued 2018-04-08.
+TUV-LVD Certificate
+Certificate AE 50486725 0001; TÜV Rheinland; fixed UFO LED high bay luminaire scope; issued 2018-04-02.
+SAA Certificate
+Certificate SAA201977; SAA Approvals Pty Ltd; UFO LED high bay light scope; issued 2020-09-09.
+Certificate SAA201977; standards listed as AS/NZS 60598.2.1:2014 including amendments 1–2 and AS/NZS 60598.1:2017 including amendment 1; UFO LED high bay light scope.
+Certificate SAA202175; lists LED High Bay model DR-HB200-CGXP, 200 W, 100–277 Vac, IP65, Class I; issued 2020-09-07. Verify correspondence with the ordered model.
+RoHS Certificate
+Certificate DER17121R001; Shenzhen DE-Testing Detection Co., Ltd.; scope stated as LED flood light; issued 2018-03-15.
+IK10 Test Report
+Report LCS180904034BS; IEC 62262:2002; enclosure impact-protection testing; issued 2018-09-10. Confirm the tested product model.
+ISO 9001:2015
+NQA certificate 130637; scope: research and development and production of LED lamps for export; issued 2021-12-14.
+ISO 14001:2015
+NQA certificate 130638; scope: research and development and production of LED lamps for export; issued 2021-12-14.
+TUV/GS
+Certificate Z1A 18 06 05099 001; TÜV SÜD; scope: fixed general-purpose luminaires (LED panel light); issued 2018-06-11.
+Certificate N8A 18 06 05099 003; TÜV SÜD; scope: fixed general-purpose luminaires (LED panel light); issued 2018-06-11.
+Certificate SAA201953; SAA Approvals Pty Ltd; scope: LED street light; issued 2020-08-13.
+UL Certificate
+Certificate 20151023-E475887; UL LLC; specified hazardous-location luminaire models DR-EXHB50-CG1, DR-EXHB80-CG1, and DR-EXHB200-CG1.
+Certificate SAA202549; SAA Approvals Pty Ltd; scope: LED flood light; issued 2020-10-12.
+Certificate SAA202174; SAA Approvals Pty Ltd; scope: non-prescribed LED tri-proof light; issued 2020-09-08.
+Certificate SAA202022; SAA Approvals Pty Ltd; scope: LED panel light; issued 2020-10-01.
+Certificate GR202244203204; issued 2022-12-19.
+Certificate AT18240EC200491; 2014/30/EU; listed model scope is D6 LED tri-proof light models; issued 2022-09-24.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+6022d3f415af1d12  19454346_s-w800xh800.jpg
+2f0e2dc1ca73843d  31180115_s-w800xh800.jpg
+141636c45201f338  31180123_s-w800xh800.jpg

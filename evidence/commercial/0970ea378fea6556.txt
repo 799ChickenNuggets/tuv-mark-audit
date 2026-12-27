@@ -1,0 +1,32 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  0970ea378fea655616b84f5897b6c084e79d90b433b5216b350617fd7cf8952a
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. S 50254291
+Certificate Holder
+Trade Con GmbH
+Haferwende 36
+28357 Bremen
+Germany
+Certificate Number
+S 50254291
+Certified Product
+Toy
+Model Designation:
+JSB-001
+Fulfilled Standards
+EN 71-3:1994+A1+AC
+EN 71-1:2011
+EN 71-2:2011
+EN 71-8:2011
+ZEK 01.4-08/11.2011
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2013-05-07
+This certificate is no longer valid.

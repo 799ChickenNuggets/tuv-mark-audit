@@ -1,0 +1,112 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  2fbe246f76438aee5e2561290ab569ff0cb05b88fabe4b869cd89ae21a2c6990
+
+Page title
+200 L Vacuum Tube Solar Water Heater | PASSION
+
+Selected text in the captured page
+200 L Non-Pressurized Vacuum Tube Solar Water Heater with Stainless Steel Bracket
+Key attributes
+Other recommendations for your business
+300 L Non-Pressurized Solar Water Heater with 304 Stainless Steel Tank
+100 L Non-Pressurized Vacuum Tube Solar Water Heater with 58 mm Evacuated Glass Tubes
+300 L Non-Pressurized Vacuum Tube Solar Water Heater with SUS304 Tank
+180L Compact Vacuum Tube Solar Water Heater with 58mm Evacuated Tubes
+300 L Non-Pressurized Vacuum Tube Solar Water Heater with SUS 304 Tank
+200 L Non-Pressurized Vacuum Tube Solar Water Heater with SUS304 Tank
+200 L Non-Pressurized Vacuum Tube Solar Water Heater with 304 Stainless Steel Tank
+150 L Non-Pressurized Vacuum Tube Solar Water Heater with 15 Evacuated Glass Tubes
+200 L Non-Pressurized Solar Water Heater with 58 × 1,800 mm Evacuated Tubes
+200 L Vacuum Tube Solar Water Heater with 304 Stainless Steel Tank and OEM Options
+Practical Vacuum Tube Solar Water Heater With Stainless Steel Bracket
+Product Specifications
+Specification Details
+Product type Compact, non-pressurized vacuum tube solar water heater
+Model / nominal capacity 200 L
+Structure Compact
+Circulation and heating Thermosiphon circulation (passive); product description also identifies an open-loop configuration
+Connection Direct plug
+Vacuum tube 20 tubes for the 200 L reference model; listed tube size: 58 × 1,800 mm
+Tube coating Cu-S/S-AL-N (manufacturer-listed designation)
+Absorber area 2.62 m² for the 200 L reference model
+Inner tank 316L stainless steel listed in product attributes. The detailed description separately specifies SUS304-2B, 0.4/0.5 mm; confirm the required material and thickness for the order.
+Bracket Stainless steel bracket listed for this product. The detailed description also references galvanized steel or aluminum-alloy frame options; confirm the selected construction.
+Working pressure 0.5 bar, as listed. Confirm allowable operating conditions and system compatibility before installation.
+Heat preservation Listed as 3 days. The detailed description specifies 50 mm polyurethane insulation; retention depends on test conditions and operating environment.
+Outer tank / insulation reference Galvanized steel, 0.4 mm, or aluminum-zinc-coated steel, 0.45 mm; polyurethane insulation, 50 mm
+Brand PASSION / OEM
+Origin China
+Certification attribute CE listed; see the certification section for certificate scope and dates
+Minimum order quantity 1 unit in product attributes; detailed description separately states 5 sets. Confirm the order-specific MOQ.
+Price Negotiable
+Payment terms L/C, T/T, D/P listed in product attributes; detailed description lists T/T and L/C. Confirm agreed terms in the sales contract.
+Delivery time 10 working days listed in product attributes; detailed description states 7 days or order-dependent. Confirm the schedule against order quantity and configuration.
+Packaging Cartons, plywood case, or pallet
+Supply capacity 5,000 units/month listed in product attributes. The detailed description separately states 500 sets/day; confirm the applicable production basis and capacity allocation.
+Trade terms FOB and CIF listed in the detailed description
+Reference Model Series
+Capacity Tube Quantity Tube Size (mm) Coating Absorber Area (m²) Suggested Users Insulation Density Insulation Thickness (mm) Frame Angle
+100 L 10 58 × 1,800 Cu-S/S-AL-N 1.19 2–3 3.8 kg/m³* 50 1–50°*
+120 L 12 58 × 1,800 Cu-S/S-AL-N 1.45 3–4 3.8 kg/m³* 50 1–50°*
+150 L 15 58 × 1,800 Cu-S/S-AL-N 1.78 4–5 3.8 kg/m³* 50 1–50°*
+180 L 18 58 × 1,800 Cu-S/S-AL-N 2.36 4–6 3.8 kg/m³* 50 1–50°*
+200 L 20 58 × 1,800 Cu-S/S-AL-N 2.62 5–6 3.8 kg/m³* 50 1–50°*
+240 L 24 58 × 1,800 Cu-S/S-AL-N 3.15 6–7 3.8 kg/m³* 50 1–50°*
+300 L 30 58 × 1,800 Cu-S/S-AL-N 3.95 7–9 3.8 kg/m³* 50 1–50°*
+360 L 36 58 × 1,800 Cu-S/S-AL-N 4.75 9–10 3.8 kg/m³* 50 1–50°*
+System Operation and Installation
+Thermosiphon operating principle
+Installation and operating considerations
+Materials, Accessories and Configuration
+Material references
+Optional devices
+Manufacturer Profile
+Certification Records
+CE — Certificate IT041448PS170410
+CE — Certificate AN 50313305 T0001
+Product Description and Technical References
+Application and circulation
+Material and finish references
+Ordering and supply references
+Warranty statement in product documentation
+Buyer FAQ
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+200 L nominal capacity
+Model / nominal capacity
+20 tubes for the 200 L reference model; listed tube size: 58 × 1,800 mm
+2.62 m² for the 200 L reference model
+316L stainless steel listed in product attributes. The detailed description separately specifies SUS304-2B, 0.4/0.5 mm; confirm the required material and thickness for the order.
+Certification attribute
+CE listed; see the certification section for certificate scope and dates
+Supply capacity
+5,000 units/month listed in product attributes. The detailed description separately states 500 sets/day; confirm the applicable production basis and capacity allocation.
+Where product attributes and descriptive text differ, the order confirmation, approved drawings, and signed technical specification should define the supplied configuration.
+Capacity
+3.8 kg/m³*
+Operating pressure, water quality, temperature limits, freeze protection, and electrical accessory requirements should be confirmed against the approved model documentation and the applicable local codes.
+Inner tank: product attributes list stainless steel 316L; detailed text lists SUS304-2B at 0.4 mm or 0.5 mm.
+The following certificate records are presented with their stated product scopes. Their inclusion does not establish that every configuration, material option, or current production batch is covered; buyers should match the certificate scope and validity to the ordered model.
+Low Voltage Directive 2014/35/EU and Electromagnetic Compatibility Directive 2014/30/EU.
+The recorded scope names solar water heaters. Confirm that the specific model and supplied electrical accessories, if any, are covered by the original certificate and supporting documentation.
+TÜV Rheinland LGA Products GmbH.
+Low Voltage Directive 2006/95/EC.
+This certificate scope refers to an electrically operated water-heating device / auxiliary-heating solar storage tank, not a blanket certification of every non-pressurized solar heater configuration. Verify the exact product identity and applicable regulatory requirements for the destination market.
+Agree inspection criteria before production, including dimensional checks against approved drawings, visual workmanship, leak or functional checks appropriate to the model, accessory completeness, and packaging condition. Buyers may request material test certificates (MTCs) or equivalent traceability documents where available. Dimensional tolerances and acceptance limits should be stated in the purchase specification rather than assumed.
+What after-sales and technical support terms should be agreed?
+What should be checked for certificates and destination-market compliance?
+Match each certificate’s stated scope, model identity, issuing body, date, and applicable directives to the exact ordered product and destination regulations. The supplied records have different scopes: one names solar water heaters, while the other identifies an electrically operated auxiliary-heating storage tank. Request current supporting documents and confirm any additional local approvals required.
+Approve the model, tank capacity, tube quantity and dimensions, absorber area, pressure rating, bracket material, inner-tank grade, thickness, and all included accessories in writing.
+Resolve conflicting MOQ, lead-time, supply-capacity, payment-term, and material references in the signed quotation and purchase contract.
+Verify certificate authenticity, issuing-body details, certificate scope, model coverage, dates, and destination-market applicability.
+Confirm installation conditions, structural loading, plumbing compatibility, freeze protection, local code requirements, and electrical safety for optional accessories.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

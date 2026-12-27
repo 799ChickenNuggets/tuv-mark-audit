@@ -1,0 +1,124 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  7991b0b0ba19dc46c42cc89f61fc341d2c45380cc0fa2aa922b03a8bdb728791
+
+Page title
+NBSL1-100 4-Pole RCCB, 100 A Type AC Protection
+
+Selected text in the captured page
+NBSL1-100 4-Pole Residual Current Circuit Breaker 100 A 30 mA Type AC 415 V
+Key attributes
+Other recommendations for your business
+BF62 Residual Current Circuit Breaker 2P 4P 6 to 63 A for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 6 kA RCCB for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 2P or 4P, 240/415 V
+4 Pole RCCB Circuit Breaker 40A 30mA for 400V Three-Phase Systems
+BF62 Double Pole RCCB 40 A 30 mA Residual Current Circuit Breaker
+BF62 RCCB Residual Current Circuit Breaker 6–63 A 10–300 mA DIN Rail
+NBSL1-100 100 A 4P Residual Current Circuit Breaker, 30–300 mA, 50/60 Hz
+BF62 40A Residual Current Circuit Breaker, 230V 1P+N, Flame-Resistant Housing
+NBSL1-100 Residual Current Circuit Breaker 100 A 230/415 V Type A or AC
+4-Pole 25A 30mA Type A RCCB Residual Current Circuit Breaker 50/60Hz
+NBSL1-100 Residual Current Circuit Breaker, 100 A, 30 mA
+Technical Specifications
+Product NBSL1-100 residual current circuit breaker (RCCB)
+Manufacturer / brand Wenzhou New Blue Sky Electrical Co.,Ltd / NBSE; OEM branding listed
+Model NBSL1-100
+Poles 4P (3P + N); neutral terminal is described as the leftmost terminal
+Rated current 100 A
+Rated residual operating current (IΔn) 30 mA product title and description; 100 mA and 300 mA listed as selectable values
+Operating type / class Electromagnetic / Type AC
+Rated voltage 415 V AC
+Rated frequency 50/60 Hz
+Standard IEC 61008-1, as listed in the product attributes
+Listed breaking capability 6,000 A
+Connection capacity Up to 25 mm² cable, as stated in the product description
+Busbar compatibility Pin-type connection combs are described as compatible; confirm terminal arrangement for the selected unit
+Product dimensions Four modules; 72 mm overall width, as stated in the product description
+Origin China
+Warranty 2 years, as listed
+Listed certification marks CE, CB, CCC, RoHS and WEEE are stated in the product attributes; refer to the certificate module for document-specific scope.
+Minimum order quantity 100 pieces
+Supply capacity 30,000 pieces per month in the attributes; a separate FAQ in the supplied description states 400,000 pieces per month. Confirm the applicable line capacity and allocation for the requested configuration.
+Indicative lead time 10–20 days in the attributes; the supplied manufacturer FAQ cites about 30 days for 30,000 pieces. Confirm the schedule against order quantity, configuration and packaging.
+Packaging Export carton; carton, color box or white box options are mentioned in the supplied manufacturer FAQ
+Payment terms L/C, T/T and Western Union are listed; the supplied manufacturer FAQ also describes a T/T arrangement with deposit and balance against copy of bill of lading. Confirm contract terms directly through the transaction process.
+Price Negotiable
+Product Description and Operating Principles
+Connection and installation reference
+Product diagrams
+Manufacturer Profile
+Certificates and Compliance Documents
+Manufacturer Export and Fulfillment Record Summary
+Consolidated shipment overview
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+4 June 2026 MCB production components and mechanical parts (HS 85389019, 73209090, 73181510, 73182310, 73182400, 39269099); corrugated paperboard packaging (HS 48191000). Vietnam Approximately 227,000 components and 892 packaging pieces.
+Buyer due-diligence checklist
+Bulk Buyer FAQ
+Procurement compliance checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+1000000-1200000
+Model Number
+10-20days
+6000A
+100 A
+Rated voltage
+415 V AC
+6,000 A
+Model
+IEC 61008-1, as listed in the product attributes
+Connection capacity
+Listed certification marks
+CE, CB, CCC, RoHS and WEEE are stated in the product attributes; refer to the certificate module for document-specific scope.
+Supply capacity
+30,000 pieces per month in the attributes; a separate FAQ in the supplied description states 400,000 pieces per month. Confirm the applicable line capacity and allocation for the requested configuration.
+Check that the nominal system voltage, frequency, rated current and selected residual operating current suit the installation.
+Use conductors up to the stated 25 mm² connection capacity and follow the current product instructions for conductor preparation and terminal tightening.
+The product description states a typical operating-voltage range of 6–415 V and describes operation under supply variation. Confirm detailed limits, test conditions and coordination requirements in the applicable product documentation.
+The documents below are presented with their listed identifiers, issuers, standards and stated scopes. Certificate coverage is specific to each document and product scope; it should not be interpreted as universal certification of every model or configuration.
+Certificate:
+HU-001389-M1
+TÜV Rheinland InterCert Kft.
+IEC 60898-1:2002 (Ed. 1) + A1 + A2, EU Group Differences
+BN60 10 kA CB testing report
+ISO 9001:2015
+1317GQ10005R1M
+AN 50285263 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+AN 50293384 0001
+RCCB BF62 CE
+AN 50282314 0001
+Circuit breaker (residual current circuit-breaker); the listed model is BF62.
+The supplied certificate list includes product-specific documents for multiple models and a quality-management certificate with a defined product scope. Confirm current validity, model correspondence, applicable standards and destination-market requirements using the original documents before purchase.
+Shipment quantities are consolidated from the provided record summary. Several source entries report weight as 0 kg; piece quantities are shown as supplied and are not converted into weight estimates.
+Confirm model, pole configuration, rated current, residual operating current, drawings and revision level on the purchase order.
+Define sample approval, first-article inspection criteria, routine test records and any third-party inspection requirements before production.
+Agree a pre-shipment inspection plan covering model identification, ratings, visual condition, dimensions, terminal arrangement, operation and applicable routine tests. Request the manufacturer’s inspection records and relevant test reports for the exact model. If material test certificates (MTCs) or third-party testing are required, define the material scope, test method, issuing party and acceptance criteria before production.
+How should warranty, after-sales and technical support be arranged?
+Review the specific certificate and report for exact model coverage, issuer, standard, validity and destination-market requirements. The supplied documents cover several product models and scopes; a certificate for another model or a quality-management system should not be treated as product certification for the NBSL1-100 without confirming the document scope.
+Verify certificate scope, test-report references, applicable standards and destination requirements.
+ABN103C 3-Pole Magnetic Molded Case Circuit Breaker 15–100 A IEC 60947-2
+BM60 20A Type C Miniature Circuit Breaker, DIN Rail Mount, 50/60 Hz
+NBSe N30-32 1P+N Miniature Circuit Breaker 32A 230V Type C
+NBSB1-63 1P 40A Miniature Circuit Breaker, 6kA AC 50/60Hz Overload Protection
+NBSM30-125 Industrial Miniature Circuit Breaker 100A 230/400V AC 6kA DIN Rail
+NBSe ABN203C Three Pole MCCB, 100–250 A, 750 V Insulation Rating
+GV2-ME32C Motor Protection Circuit Breaker 24–32 A Thermal Magnetic Trip
+BN60 Miniature Circuit Breaker 1–63 A, 10 kA, DIN Rail Mounted
+BN60 DC Miniature Circuit Breaker, 1000V, 35 mm DIN Rail, 1–4 Pole
+DZ47-63 Low Voltage Micro Circuit Breaker 1–63A, 230/400V, 35mm DIN Rail
+1P+N Miniature Circuit Breaker 230V 32A Type C, 3kA Breaking Capacity
+BM60 Type C Miniature Circuit Breaker 6kA 1P to 4P 220/415V for AC Protection
+ABN 400A Three-Pole Molded Case Circuit Breaker for Power Distribution
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+856d8acc6d380c60  24593756_s-w800xh800.jpg
+22eca76bf9426c60  24594248_s-w800xh800.jpg
+652afa0c7bff1cb9  24594455_s-w800xh800.jpg

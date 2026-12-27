@@ -1,0 +1,15 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  779600aa7cdc3385dea21d509fb56f678bf62c3b8454fdb84989baf5c314f2b0
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate Holder:
+Wuhan Huaxin Non-woven Co., Ltd.
+This certificate is no longer valid.
+
+Link text in the register page
+Certificate No. DD 60098446

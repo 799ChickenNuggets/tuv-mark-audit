@@ -2,6 +2,19 @@
 
 Read every number as a string, especially `0001` and leading-zero holder numbers. CSV is UTF-8 with a header. Times use UTC. Identifiers are local to the individual study. No entry establishes a seller's intent.
 
+## Source archive
+
+| File | One row per | What to use it for |
+|---|---|---|
+| [index.csv](../evidence/index.csv) | Source receipt | Collection, reference, source URL, capture time, source hash and path under `evidence/`. The same bytes can occur at several URLs. |
+| [manifest.csv](../evidence/manifest.csv) | Distinct captured source | Join `source_sha256` to an original receipt. `saved_sha256`, `bytes`, `format` and `note` describe the archived version. |
+| [pages.csv](../evidence/pages.csv) | Commercial page URL | Space-separated case IDs identify overlapping page sets. File paths are relative to `evidence/`. |
+| [page-links.csv](../evidence/page-links.csv) | Evidence on a page for a case | Join `page_sha256` to the page source and `document_sha256` to the manifest. The two T19 rows instead contain the reference printed on the page. |
+| [case-references.csv](../data/case-references.csv) | Reading from a commercial document or model | The printed reference, linked field, location and level of register support. Some cases involve multiple sheets. This table is separate from the historical reference set. |
+| [case-sources.csv](../data/case-sources.csv) | Principal source for a case | 80 live URLs paired with saved paths relative to the repository, both hashes, time, type and where to look. |
+| [lookups.csv](../evidence/warnings/lookups.csv) | Search and view | Normalized term and one-based positions. An empty positions field is a miss. `ref` is populated for historical and earlier authority examples. |
+| [reuse-sources.csv](../data/reuse-sources.csv) | Comparison pair | Two repository-relative file paths and their hashes. Join by `pair` to `reuse-checks.csv`. |
+
 ## Two-category review
 
 | File | One row per | What to use it for |

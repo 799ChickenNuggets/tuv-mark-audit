@@ -1,0 +1,128 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  3c096ed1b44365a10905e48d711537ccd039cecd1c6da05b459faca908daf9cb
+
+Page title
+300 L Flat Plate Solar Water Heater for Kitchen Use
+
+Selected text in the captured page
+300 L Flat Plate Solar Water Heater with 2 m² Collector for Kitchen Use
+Key attributes
+Other recommendations for your business
+Centralized Pressurized Flat Plate Solar Water Heater 3000L and 5000L Systems
+300 L Pressurized Flat Plate Solar Water Heater with Blue Titanium Collector
+200L Blue Titanium Flat Plate Solar Water Heater with 2 kW Electric Booster
+100L and 150L Flat Plate Solar Water Heater with Blue-Coated Collector
+300L Pressurized Flat Plate Solar Water Heater with 6 Bar Tank Pressure
+250 L Pressurized Flat Plate Solar Water Heater with 2 kW Electric Booster
+150L 200L Pressurized Flat Plate Solar Water Heater with Blue Titanium Collector
+Integrated Flat Plate Solar Water Heater with 100 to 300 L Stainless Steel Tank
+150L–300L Flat Plate Solar Water Heater with Copper Collector and Steel Tank
+300 L Pressurized Flat Plate Solar Water Heater with Intelligent Controller
+Kitchen-Use Flat Plate Solar Water Heater, 300 L Rooftop Pressurized System
+Product Specifications
+Parameter Specification
+Model number / capacity 300 L
+Application Kitchen hot-water use
+Operating principle Pressurized thermosiphon system
+System construction Integrated rooftop system
+Collector type Flat plate
+Collector dimensions 2,000 × 1,000 × 80 mm
+Collector gross / absorber area 2.00 m² / 1.87 m²
+Collector cover 3.2 mm low-iron tempered glass
+Cover transmittance 91% (manufacturer-stated)
+Collector insulation Glass wool, stated density 32K and thickness 40 mm
+Collector rear plate 0.40 mm galvanized steel
+Collector frame / color Aluminum alloy / champagne
+Collector seal EPDM
+Collector header pipe TP copper, Ø22 × 0.6 mm
+Collector branch pipes 7 copper pipes, TP, Ø10 × 0.5 mm
+Tank inner construction SUS304 stainless steel, 0.4 mm stated thickness
+Tank outer construction Painted galvanized steel, 0.35 mm stated thickness
+Tank insulation 50 mm high-density polyurethane foam
+Support bracket Galvanized steel, 1.5 mm stated thickness; 0°, 20°, 30° or 45° options are listed in product attributes. Description also lists 0°, 27°, 38° and 45° or customized; confirm selected angle.
+Maximum working pressure 1.0 MPa (manufacturer-stated)
+Unit weight 32 kg per collector (manufacturer-stated; confirm shipment configuration)
+Stated warranty Product attributes state 2 years; product FAQ states 5 years. Confirm the applicable written warranty before order.
+Origin China
+Brand / customization PASSION / OEM
+Packaging Cartons, plywood cases or pallets; confirm packing specification for the order.
+Supply ability 5,000 units per month (manufacturer-stated)
+Minimum order quantity 1 unit
+Price / payment terms Negotiable; L/C or T/T listed in attributes
+Lead time 10 working days stated for container orders; confirm schedule, order quantity and shipping terms.
+Heat-pipe header attribute Red copper, 14 × 70 mm (attribute listing; confirm configuration against the selected system drawing)
+Certification attribute CE listed; refer to the certificate records and scope information below.
+Flat-Plate Collector Model Reference
+Characteristic PT-2000-1 PT-2000-2 PT-2000-3 PT-2000-4
+Absorber coating Anodic oxidation Black chrome Blue coating Black chrome
+Absorber material Aluminum Aluminum Aluminum Copper and aluminum
+Welding Ultrasonic Ultrasonic Ultrasonic Ultrasonic
+Collector construction Pipe-sheet Whole sheet Whole sheet Pipe-sheet
+Absorption rate 92% ± 1% 93% ± 1% 94% ± 1% 95% ± 1%
+Reflection rate 15% ± 2% 10% ± 2% 9% ± 2% 5% ± 2%
+Header pipe TP copper, Ø22 × 0.6 mm
+Branch pipes 7 TP copper pipes, Ø10 × 0.5 mm
+Gross / absorber area 2.00 m² / 1.87 m²
+Cover / insulation 3.2 mm low-iron tempered glass / glass wool (32K × 40 mm stated)
+Maximum working pressure 1.0 MPa
+Collector weight 32 kg 32 kg 32 kg 32 kg
+Warranty listed for collector 2 years 2 years 2 years 2 years
+Operating Principle and Installation Considerations
+Project installation checks
+Product Description and Reference Image
+Materials and construction
+Thermosiphon heat transfer
+Service and ordering information
+Manufacturer Profile
+Certification Records and Scope
+CE — Solar Water Heater
+CE — Electric Auxiliary Heating
+Buyer FAQ
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Nominal tank capacity
+Model number / capacity
+SUS304 stainless steel, 0.4 mm stated thickness
+32 kg per collector (manufacturer-stated; confirm shipment configuration)
+Certification attribute
+CE listed; refer to the certificate records and scope information below.
+The source specification compares four collector variants. Values below are shown as supplied; the first model column spans two equivalent source columns where the original table used a merged cell.
+PT-2000-1
+PT-2000-2
+PT-2000-3
+PT-2000-4
+32 kg
+The following certificate records are presented with their stated standards, dates and scopes. Their scope descriptions are not interchangeable and should be checked against the exact product configuration and destination-market requirements.
+Certificate number:
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+AN 50313305 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+The certificate records have distinct stated scopes. The electrically operated auxiliary-heating certificate is not a general certificate for every solar-heater configuration. Buyers should confirm certificate validity, model coverage, technical file and applicable conformity requirements directly through formal procurement documentation.
+The product description also states ISO 9001 and CCC certification; certificate identifiers, issuing details and supporting records for those claims are not included in the certificate records displayed above.
+Define the required tank and collector materials, stated thicknesses, dimensions, connection details and acceptance tolerances in the approved specification. Request material identification or certificates where applicable, dimensional inspection records, weld or joint inspection criteria, and traceability requirements. Numerical tolerances should be mutually agreed in the order documents rather than inferred from nominal dimensions.
+Can inspection records, material certificates or third-party testing be arranged?
+Set the required inspection level and documentation before production, such as material certificates, dimensional inspection, pressure or leak-test records, functional checks, photographic evidence, and third-party inspection. Confirm the inspection provider, sampling plan, report language, costs and hold points in the order terms.
+What after-sales and technical support details should be agreed?
+Confirm the exact tank capacity, collector model, materials, pressure rating, bracket angle, connections and approved drawings.
+Request model-specific certificates and test evidence; verify certificate scope, current validity and destination-market applicability.
+30-Tube Heat Pipe Solar Collector with 58 mm by 1800 mm Evacuated Tubes
+3LSIS 24V Solar Water Pump with Screw Impeller and Integrated MPPT Controller
+USD10/UNIT
+SR609C Solar Water Heater Controller, 220 V or 110 V, 0–99°C Temperature Range
+Solar Water Heater Circulating Pump RS15/6, 10 Bar, Three-Speed Control
+USD60/UNIT
+LSPS DC Brush Solar Deep Well Pump with 20 m Cable for Clean Water
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

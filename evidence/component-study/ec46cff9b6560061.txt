@@ -1,0 +1,32 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  ec46cff9b6560061e0c2f945290cab529a4facb33d98679a78a773914794d6c0
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. AN 50434712
+Certificate Holder
+Yueqing Fubang Industrial Co., Ltd
+East Huayuan Road
+Hebei Village Panshi Town
+Yueqing City
+325602 Zhejiang
+China (Mainland)
+Certificate Number
+AN 50434712
+Certified Product
+Control Unit (Pressure Control for Air Compressor)
+Model Designation:
+FB-301 FB-301-A-1H FB-301-A-4H
+(FBANG)
+Fulfilled Standards
+EN 60730-2-6:2016
+EN 60730-1:2016
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2019-05-09
+This certificate is no longer valid.

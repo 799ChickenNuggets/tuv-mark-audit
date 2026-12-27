@@ -1,0 +1,116 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  43b1459eb699c1f3538c9c740a63767e607301b3451b84f919a5ac4131f0a986
+
+Page title
+Pressurized Heat Pipe Solar Water Heater 150L to 300L
+
+Selected text in the captured page
+Pressurized Heat Pipe Solar Water Heater 150L 200L 300L with SUS304 Tank
+Key attributes
+Other recommendations for your business
+Integrated Heat Pipe Solar Water Heater 150–300 L with Stainless Steel Tank
+Pressurized Heat Pipe Solar Water Heater 100–300 L with 0.6 MPa Working Pressure
+300 L Pressurized Heat Pipe Solar Water Heater with 0.6 MPa Working Pressure
+300 L Pressurized Heat Pipe Solar Water Heater with 0.6 MPa Maximum Working Pressure
+200 L Heat Pipe Solar Water Heater with 6 Bar High-Pressure Tank
+200 L Pressurized Heat Pipe Solar Water Heater with SUS304 Tank, 6 Bar
+200 L Pressurized Heat Pipe Solar Water Heater with 20 Borosilicate Vacuum Tubes
+200 L Pressurized Heat Pipe Solar Water Heater with Stainless Steel Tank and Electric Backup
+200 L Pressurized Heat Pipe Solar Water Heater with SUS304 Stainless Steel Tank
+250L Rooftop Heat Pipe Solar Water Heater with 6 Bar Pressurized Tank
+304 Stainless Steel Solar Water Heater
+Key Product Specifications
+Parameter Stated specification
+Model / capacity 300 L / 200 L / 150 L; model series also lists PT-H-10, PT-H-15, PT-H-18, PT-H-20, PT-H-24, PT-H-25, and PT-H-30.
+Operating principle Pressurized solar water heating with heat-pipe transfer
+Inner tank Food-grade SUS304-2B stainless steel, stated thickness 1.2 mm; SUS304 2B or SUS316L options appear in the model reference table.
+Outer tank Product attributes list Stainless Steel 304 BA. Detailed description also lists 0.4 mm color steel / fluorocarbon steel; model series offers additional materials. Confirm the selected construction in the purchase specification.
+Insulation 55 mm high-density polyurethane foam; stated density 45 kg/m³
+Maximum stated pressure 0.6 MPa (6 bar); system configuration and component pressure ratings must be verified before installation.
+Collector tubes 3.3 borosilicate glass, 58 mm diameter × 1,800 mm length, with selective N/Al coating
+Heat pipes Red copper TU1 with working fluid stated as water; condenser Ø14 × 70 mm; transfer power ≥150 W per heat pipe stated in the reference table.
+Tube count Varies by model: 10, 15, 18, 20, 24, 25, or 30 tubes in the PT-H series.
+Absorber area 2.125 m² stated for the described 300 L configuration; the series reference gives model-specific aperture and absorption areas.
+Connections Male G 1/2 and G 3/4 stated; confirm connection arrangement for the selected configuration.
+Support frame 1.5 mm galvanized steel stated in the product description; series options include coated galvanized steel, aluminum alloy, and stainless steel, with 0°, 20°, 30°, or 45° angles.
+Tank ports and fittings Tank structure described with five openings for air vent, water inlet/outlet, electric heater, and magnesium rod.
+Supply ability 5,000 units per month stated
+Minimum order quantity 1 unit
+Price and payment Negotiable; L/C and T/T listed. Detailed remarks additionally list Western Union.
+Lead time Product attributes state 10 working days; remarks state 7–15 working days after payment. Confirm schedule against model, quantity, and order terms.
+Packaging Cartons, plywood cases, or pallets; export packing configuration to be agreed for the shipment.
+Brand / origin PASSION / OEM; China
+Reference Model Series
+Model Tubes Tank Contour aperture Aperture area Absorption area Inner tank reference Outer tank reference
+PT-H-10 10 100 L 1.23 m² 0.95 m² 0.82 m² SUS304 2B / SUS316L Colored steel / SUS201 / SUS304 2B / SUS316L
+PT-H-15 15 150 L 1.84 m² 1.42 m² 1.22 m²
+PT-H-18 18 180 L 2.22 m² 1.70 m² 1.46 m²
+PT-H-20 20 200 L 2.47 m² 1.89 m² 1.62 m²
+PT-H-24 24 240 L 2.96 m² 2.27 m² 1.96 m²
+PT-H-25 25 250 L 3.08 m² 2.36 m² 2.04 m²
+PT-H-30 30 300 L 3.70 m² 2.83 m² 2.43 m²
+Series-wide reference details
+Insulation High-density polyurethane foam
+Evacuated tube Ø58 × 1,800 mm; 3.3 borosilicate glass; stated vacuum degree P ≤ 5 × 10⁻³ Pa
+Heat-pipe condenser Ø14 × 70 mm; 0.5 mm thickness; red copper TU1 and water stated; transfer power ≥150 W; heat-pipe working and welding pressure stated as 4 MPa.
+Working pressure 0.6 MPa stated for the solar water heater; do not treat the heat-pipe component rating as the complete system rating.
+Daily heat gain 8.5 MJ/m² stated; test conditions and method should be confirmed for comparative evaluation.
+Optional accessories Temperature/pressure valve, electric heater, and magnesium rod
+OEM service Product and package logo printing stated as available for 20 ft, 40 ft, and 40 ft high-cube container orders.
+Design Features and Operating Characteristics
+Published collector and thermal parameters
+Glass composition 3.3 borosilicate glass
+Glass wall thickness 1.6 mm stated
+Vacuum tightness P ≤ 0.005 Pa stated in description
+Solar absorptance αs = 0.93–0.96 (AM1.5) stated
+Emittance εh = 0.04–0.06 at 80°C ± 5°C stated
+Stagnation parameter Y = 220–260 m²·°C/kW stated as “idle sunning property”; confirm definition, units, and test method.
+Average heat-loss coefficient ULT = 0.6–0.7 W/(m²·°C) stated
+Welding Argon arc welding stated
+Fasteners Stainless steel screws stated
+Configuration, Accessories, and Installation Considerations
+Accessories and options
+Item Published description
+Electric auxiliary heater 1,500–2,000 W, 220–230 V stated; confirm local electrical compatibility and supply.
+Controller SR609 controller stated, particularly for integrated pressurized type.
+Pressure/temperature valve WAY-20, 0.7 MPa stated; ensure the selected valve is compatible with the approved system pressure and applicable code.
+Magnesium rod 20 mm diameter × 230 mm length with copper connector stated.
+Other fittings Temperature sensor, air vent valve, vacuum valve, and check valve listed.
+Installation and commissioning checks
+Product Images
+Manufacturer Profile
+Certification Records
+Commercial and Delivery Reference
+Price Negotiable
+Payment terms L/C and T/T listed in product attributes; T/T, L/C, and Western Union listed in detailed remarks. Confirm the mutually agreed payment method in the contract.
+Lead time 10 working days in product attributes; 7–15 working days after payment in remarks. Final timing depends on model, quantity, configuration, and order confirmation.
+Packaging Cartons, plywood cases, or pallets
+Trade terms FOB, CFR, and CIF listed; agree the Incoterm, named place or port, and applicable Incoterms edition in the purchase contract.
+Warranty stated 5 years for the full system, 15 years for vacuum tubes, and 1 year for accessories. Confirm coverage, exclusions, start date, remedy, and claim process in the sales contract.
+OEM marking Logo printing on products and packaging stated as available for 20 ft, 40 ft, and 40 ft high-cube container orders.
+Manufacturer Export Records
+Buyer FAQ and Procurement Checklist
+Procurement due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Storage capacity
+0.6 MPa stated maximum; verify the approved system rating and safety-device settings
+Model / capacity
+300 L / 200 L / 150 L; model series also lists PT-H-10, PT-H-15, PT-H-18, PT-H-20, PT-H-24, PT-H-25, and PT-H-30.
+Food-grade SUS304-2B stainless steel, stated thickness 1.2 mm; SUS304 2B or SUS316L options appear in the model reference table.
+Product attributes list Stainless Steel 304 BA. Detailed description also lists 0.4 mm color steel / fluorocarbon steel; model series offers additional materials. Confirm the selected construction in the purchase specification.
+55 mm high-density polyurethane foam; stated density 45 kg/m³
+Red copper TU1 with working fluid stated as water; condenser Ø14 × 70 mm; transfer power ≥150 W per heat pipe stated in the reference table.
+Varies by model: 10, 15, 18, 20, 24, 25, or 30 tubes in the PT-H series.
+2.125 m² stated for the described 300 L configuration; the series reference gives model-specific aperture and absorption areas.
+Product attributes state 10 working days; remarks state 7–15 working days after payment. Confirm schedule against model, quantity, and order terms.
+The following comparison reproduces the model and capacity relationships stated in the product specification. Confirm final model mapping and all materials before order release.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

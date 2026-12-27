@@ -1,0 +1,79 @@
+Public page extract
+Source host  www.difvan.com
+Source SHA-256  3ad149aed1409832be1a4905ca6ebde3c6fae50340601cc926fa6ba89746cdb0
+
+Page title
+Cable Tie Certifications & Test Reports: What to Ask Suppliers | DIFVAN
+
+Selected text in the captured page
+Quick Checklist: Which Documents to Ask For
+Document What it proves Typically needed for How to verify
+UL 62275 certificate (Listed or Recognized) The tie meets the North American cable tie safety standard Electrical installations in the US and Canada Search the file number in UL Product iQ
+IEC / EN 62275 test report or third-party certificate The tie meets the international cable tie standard EU and international projects Check the certificate number with the issuing body
+UL 94 flammability rating How the material behaves when it burns (V-2, V-0) Fire-sensitive specifications Rating stated on the UL file or material card
+RoHS test report Restricted substances are below EU limits EU and many other markets Lab report number, checked with the lab
+REACH SVHC declaration Substances of very high concern are declared EU Date and SVHC list version
+ISO 9001 (and 14001 / 45001) The factory runs a certified management system Supplier approval and distributor onboarding Certification body or national register
+Datasheet and tensile test results Dimensions and minimum loop tensile strength per size Every order Compare with your own sample test
+Product Certificates vs Management-System Certificates
+UL Listed vs UL Recognized: Know Which One You Are Getting
+Test Report vs Declaration: RoHS and REACH
+Flammability: UL 94 V-2 vs V-0
+How to Verify Any Certificate in 5 Minutes
+Red Flags in Supplier Documents
+What DIFVAN Provides With Your Order
+Document Reference
+UL Recognized Component, UL 62275 Edition 2 File E225194
+TÜV Rheinland R50557065
+SGS RoHS test report (EU 2015/863) NGBPC24007626501, Pass
+ISO 9001:2015 29024Q12400-07R0S, scope: production of nylon cable ties
+ISO 14001 and ISO 45001 Scope: production of nylon zip ties
+REACH Declared per shipment
+Frequently Asked Questions
+What certifications should cable ties have?
+What is the difference between UL Listed and UL Recognized cable ties?
+Is a RoHS declaration enough?
+How do I check if a UL certificate is real?
+Does ISO 9001 mean the product is certified?
+Get Your Documents With Your Quote
+Related guides
+About The Author
+Mark
+Send Your Inquiry Now
+before ordering in bulk, request the following from your supplier: a product safety certificate for the tie (UL 62275 or an IEC 62275 test report), the flammability rating, a RoHS test report, a REACH declaration and an ISO 9001 certificate. Then check each number yourself. A genuine certificate can be checked in a public register in a matter of minutes. A fake or borrowed one typically can’t. This guide explains what each document demonstrates, which documents your market needs, and how to tell a strong document from a weak one.
+UL 62275 certificate (Listed or Recognized)
+The tie meets the North American cable tie safety standard
+IEC / EN 62275 test report or third-party certificate
+Check the certificate number with the issuing body
+RoHS test report
+REACH SVHC declaration
+ISO 9001 (and 14001 / 45001)
+Supplier approval and distributor onboarding
+Certification body or national register
+An ISO 9001 certificate is a statement of how a factory deals with quality. It doesn’t tell you what the cable tie is made from, or how strong it is. Product certificates and test reports do that. Always read the scope line of an ISO certificate. It specifies what the certified operation produces. If the scope is nylon cable ties, the certificate does not cover the cable glands, lugs or other products sold by the same company.
+UL 62275 is the North American safety standard for cable ties used in electrical installations. Products evaluated to it are marked in one of two ways, and the two are not interchangeable.
+Verify which edition of UL 62275 the certificate applies to, and verify that the product designations you are purchasing are listed in the certificate or its addendum. A certificate is for particular products, not for everything a factory produces. To be clear about our own ties: DIFVAN nylon cable ties are
+Do these checks on every certificate before approving a supplier. They take minutes and catch most issues.
+UL Product iQ for UL, the lab’s report check for test reports, and the certification body or
+for Chinese ISO certificates.
+the certificate covers the product you are buying.
+the certificate is valid and the test report is recent.
+the sizes on your order are covered by the report or the certificate addendum.
+The certificate is issued to a different company than the one quoting you.
+The certificate has expired, or the test report is several years old.
+A logo with no certificate or file number.
+Need documents for a tender or supplier approval?
+certificate page
+Request the certificate pack →
+TÜV Rheinland
+R50557065
+SGS RoHS test report (EU 2015/863)
+NGBPC24007626501, Pass
+ISO 9001:2015
+29024Q12400-07R0S, scope: production of nylon cable ties
+ISO 14001 and ISO 45001
+Most buyers ask for a product safety certificate (UL 62275 for North America, or an IEC 62275 test report elsewhere), a UL 94 flammability rating, a RoHS test report, a REACH declaration and ISO 9001 for the factory. Which ones you need depends on your market and project specification.
+For RoHS, a third-party lab test report is stronger than a declaration, because it includes details of the lab, sample, method and result. Many buyers accept a declaration for REACH, as long as it is up to date.
+Look up the file number in UL Product iQ. The company name, address and product category in the register should match the certificate and the supplier you are buying from.
+No. ISO 9001 certifies the factory’s quality management system, not the product. You still need product certificates and test reports for the ties themselves.
+quotation and the certificates and test reports your project needs.

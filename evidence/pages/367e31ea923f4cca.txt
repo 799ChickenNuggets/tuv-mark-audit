@@ -1,0 +1,129 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  367e31ea923f4cca0e240c5f232e8064ba9916a959609b0403d43a9f4409e18c
+
+Page title
+Non-Pressurized Evacuated Tube Solar Collector System
+
+Selected text in the captured page
+Non-Pressurized Evacuated Tube Solar Collector with 200 Tubes and 2000 L System Configuration
+Key attributes
+Other recommendations for your business
+50 Tube Non-Pressure Vacuum Tube Solar Collector for Hotel Hot Water Systems
+50-Tube Vacuum Tube Solar Collector with Three-Layer Glass and SUS304 Manifold
+50 Tube 3000L Vacuum Tube Solar Collector with 316L Stainless Steel Tank
+50 Tube Evacuated Tube Solar Collector with Stainless Steel 316L Inner Tank
+5000 L Non-Pressurized Vacuum Tube Solar Water Heating System with 50 Collector Tubes
+3000 L Non-Pressurized Solar Water Heater with 100-Tube Vacuum Collector
+5000L Non-Pressurized Vacuum Tube Solar Collector with 40 to 70 Glass Tubes
+50-Tube Centralized Solar Water Heating System with 58 mm Vacuum Tubes
+Non-Pressurized Vacuum Tube Solar Collector 50 Tubes 0.05 MPa for Hot Water Systems
+50-Tube Butterfly Vacuum Tube Solar Collector with SUS304 Stainless Steel Tank
+2000 L, 200-Tube Evacuated Tube Solar Collector
+Product and Commercial Specifications
+Parameter Specification
+Product type Evacuated-tube solar thermal collector; non-pressure configuration
+Title configuration 2000 L system; 200 tubes
+Listed model number 50Tubes
+Project capacity attribute 1000 L
+Vacuum tube options Diameter 47 mm × 1500 mm or 58 mm × 1800 mm
+Tube-count options in technical data 40, 50, 60, or 70 tubes per listed collector model
+Manifold Double-side opening configuration; rectangular or round shapes referenced in technical data
+Manifold inner material SUS304-2B stainless steel; SUS316 is also listed as a manifold tank option in technical data
+Manifold outer shell Color steel or stainless steel; technical data also references gray-painted color steel
+Evacuated tube construction Double-layer borosilicate 3.3 glass with high vacuum
+Absorber coating Single-target AL/AL-ALN(H) or three-target Cu/SS-ALN
+Frame / bracket Galvanized steel with powder coating is described; shaped aluminum-alloy bracket is also listed in technical data. Confirm the selected material and configuration.
+Insulation Polyurethane foam; technical data specifies high-density polyurethane foam, 40 mm thickness
+Collector angle 5°–90°
+Connection 1-inch male thread; larger size stated as available
+Hail resistance 25 mm diameter, as stated in the supplied product information
+Heat preservation 72 hours, as stated in the supplied product information; operating and test conditions are not specified
+Listed application Pool
+Brand PASSION / OEM
+Place of origin China
+Accessories Vacuum tubes; technical data also lists anti-aging silicone seals, dust-proof seals, and stainless-steel screws
+Minimum order quantity 1 unit
+Supply ability 5,000 units per month
+Packaging Cartons, plywood case, or pallet in the product attributes; detailed description specifies export-grade corrugated cartons
+Payment terms L/C, T/T, D/P
+Price Negotiable
+Reference Model Series
+Model Tube size Tube quantity Aperture area (m²) 20GP (sets) 40GP (sets) 40HQ (sets)
+PT-5818CA-40 Ø58 × 1800 mm 40 3.77 42 88 107
+PT-5818CA-50 Ø58 × 1800 mm 50 4.71 34 70 86
+PT-5818CA-60 Ø58 × 1800 mm 60 5.66 28 58 71
+Materials and Construction
+Assembly Supplied technical description
+Vacuum tubes Double-layer borosilicate 3.3 glass with high vacuum; Ø47 × 1500 mm and Ø58 × 1800 mm sizes referenced
+Tube coating Single-target AL/AL-ALN(H) or three-target Cu/SS-ALN
+Manifold tank Food-grade SUS304-2B or SUS316 stainless steel listed
+Manifold shell Gray-painted color steel listed; product description also references color steel or SUS304 2B outer shell
+Insulation layer High-density polyurethane foam, 40 mm thickness
+Frame options Galvanized steel with powder coating in the material description; shaped aluminum-alloy structure in the technical data
+Accessories Anti-aging silicone seals, dust-proof seals, and stainless-steel screws
+Manifold geometry Rectangular or round; product description also identifies round, quadrilateral, and octagonal design choices
+Working Principle
+System Design and Installation Considerations
+Product Description
+Packaging and Shipping
+Product Images
+Product Catalogue
+Manufacturer Overview
+Certification Records and Scope
+CE Certificate — Solar Water Heater
+CE Certificate — Electric Auxiliary Heating Solar Water Storage Tank
+Bulk Buyer FAQ
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Listed model number
+Project capacity attribute
+Tube-count options in technical data
+40, 50, 60, or 70 tubes per listed collector model
+Double-side opening configuration; rectangular or round shapes referenced in technical data
+SUS304-2B stainless steel; SUS316 is also listed as a manifold tank option in technical data
+Color steel or stainless steel; technical data also references gray-painted color steel
+Galvanized steel with powder coating is described; shaped aluminum-alloy bracket is also listed in technical data. Confirm the selected material and configuration.
+Polyurethane foam; technical data specifies high-density polyurethane foam, 40 mm thickness
+Vacuum tubes; technical data also lists anti-aging silicone seals, dust-proof seals, and stainless-steel screws
+Values above reproduce and organize the supplied product information. Material, frame, model, capacity, packaging, and lead-time variants should be selected and documented in the order specification.
+Model
+PT-5818CA-40
+PT-5818CA-50
+PT-5818CA-60
+Supplied technical description
+Food-grade SUS304-2B or SUS316 stainless steel listed
+Gray-painted color steel listed; product description also references color steel or SUS304 2B outer shell
+Galvanized steel with powder coating in the material description; shaped aluminum-alloy structure in the technical data
+Collectors may be combined for different project capacities; the product description gives examples from 1,000 L to larger installations. Final capacity and collector count require project-level sizing.
+The following certificate details and images are presented with their stated product scopes. Their scope should not be interpreted as applying to every product or configuration offered by the manufacturer.
+Certificate number:
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+The stated scope is solar water heaters; confirm applicability to the specific product model and configuration being procured.
+AN 50313305 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+This certificate’s stated scope is the electrically operated water-heating device described above. It is not presented as certification of the evacuated-tube collector itself.
+Can inspection records, material certificates, or third-party test reports be requested?
+What after-sales and technical support arrangements should be agreed?
+Resolve the 200-tube / 2000 L title against the listed 50-tube model, 1000 L project attribute, and technical model-series data.
+Confirm applicable certificate scope for the exact product and any included electrically operated auxiliary heating equipment.
+30-Tube Heat Pipe Solar Collector with 58 mm by 1800 mm Evacuated Tubes
+3LSIS 24V Solar Water Pump with Screw Impeller and Integrated MPPT Controller
+USD10/UNIT
+SR609C Solar Water Heater Controller, 220 V or 110 V, 0–99°C Temperature Range
+Solar Water Heater Circulating Pump RS15/6, 10 Bar, Three-Speed Control
+USD60/UNIT
+LSPS DC Brush Solar Deep Well Pump with 20 m Cable for Clean Water
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

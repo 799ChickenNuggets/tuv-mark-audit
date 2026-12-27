@@ -1,0 +1,31 @@
+Public page extract
+Source host  multilineaperu.com
+Source SHA-256  bc434a8e0b20538cbb519eeeff7d55d171172d7e1a53b21520886ba998cb2955
+
+Page title
+Multilinea | 1092 - ESCALERA ALUMINIO MULTIUSOS + PLATAFORMA 16 PASOS 150KG AM150-16IA+ PASOS AMERICAN BULL
+
+Selected text in the captured page
+eslingas, cadenas y cables
+eslingas
+boa 6x19 a/a
+cobra 6x19 a/f
+galvanizado 6x19 a/c
+cascabel 6x36 a/a
+superflex 6x36 a/f
+especiales (eslinga cadena cable)
+para eslinga 5:1
+para eslinga 7:1
+ESCALERA ALUMINIO MULTIUSOS + PLATAFORMA 12 PASOS 150KG AM150-12IA+ PASOS AMERICAN BULL
+ESCALERA ALUMINIO MULTIUSOS 16 PASOS 150KG AM150-16IA AMERICAN BULL
+ALUMINIO ESCALERA MULTIPROPOSITO GAM12-IA+ PASOS GORILLAZ 150KG
+ALUMINIO ESCALERA MULTIPROPOSITO GAM16-IA+ PASOS GORILLAZ 150KG
+Certificaciones
+Lunes a viernes: 9:00 a.m. a 12:30 p.m.
+Sábados: 9:00 a.m. a 12:30 p.m.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+f1b744800e1654d7  FT-BULL-ESCALERA-ALUMINIO-MULTIUSOS-150KG.pdf
+1ce2d2f2f843f146  certificado-escalera-bull-aluminio.pdf

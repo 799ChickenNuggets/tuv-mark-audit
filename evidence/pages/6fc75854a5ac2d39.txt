@@ -1,0 +1,111 @@
+Public page extract
+Source host  www.difvan.com
+Source SHA-256  6fc75854a5ac2d39b48f97a1418184a2cb9e3b9ae5af7654afc38308b29d0c25
+
+Page title
+Colored Zip Ties, Coloured Cable Ties and Tie Wraps | DIFVAN
+
+Selected text in the captured page
+Colored Zip Ties and Coloured Cable Ties, Direct from the Factory
+Colored Zip Ties in Every Color You Need
+Blue Cable Ties
+Red Cable Ties
+Green Cable Ties
+Yellow Cable Ties
+Orange Cable Ties
+Purple Cable Ties
+Brown Cable Ties
+Gray and Silver Cable Ties
+Pink Cable Ties
+Natural White and Black Cable Ties
+Gold Cable Ties
+Fluorescent (Neon) Cable Ties
+Mixed-Colour and Multi Colored Zip Tie Packs
+Types of Colored Cable Ties
+Standard Nylon 66 Colored Ties
+Releasable Trigger Colored Ties
+Heavy Duty Colored Zip Ties
+UV-Resistant Colored Ties for Outdoor Use
+Colored Cable Tie Sizes, Specifications and Tensile Strength
+Size and Strength Chart
+Width (mm) Lengths available (mm) Min. loop tensile (lbs / kg)
+2.5 60, 80, 100, 120, 150, 160, 200 18 / 8
+3.6 140, 150, 200, 250, 280, 300, 370 40 / 18
+4.8 120, 160, 180, 200, 250, 280, 300, 350, 380, 400, 430, 450, 500 50 / 22
+7.2 150, 200, 250, 300, 350, 380, 400, 450, 500, 550 120 / 55
+9.0 400, 450, 500, 550, 600, 650, 700, 750, 800 175 / 80
+9.0 900, 1000, 1100, 1200 200 / 90
+12.0 650, 900 250 / 114
+Pack Sizes and Product Codes
+Material and Chemical Resistance
+Material Working temperature Key feature
+Nylon 66 (PA66) -40°C to +85°C UL94 V-2, takes color cleanly
+UV-resistant nylon 66 -40°C to +85°C Stabilized for direct sunlight
+Heat stabilized nylon 66 Up to +120°C For engine bays and hot panels
+Polypropylene (PP) Lower than nylon Resists moisture and many chemicals
+Why Color-Code Cable Ties?
+Faster Identification
+Better Organization
+Improved Safety
+What Each Cable Tie Color Is Commonly Used For
+Color Common use
+Red Fire systems, high voltage, L1 phase
+Black General wiring, L2 phase
+Blue Data and control cabling, L3 phase
+Green Earth and ground
+Yellow Caution and temporary work
+White Write-on labels and signage
+Performance Advantages of Our Coloured Cable Ties
+Applications of Colored Zip Ties
+Electrical and Data Cabling
+Gardening
+Crafting and Event Planning
+Outdoor Activities
+How to Choose the Right Colored Cable Ties
+Size
+Material
+Application
+Color
+Installation Notes
+Custom Colors and Pantone Matching
+Packaging and Bulk Supply
+Packaging Options
+Request a Packaging Sample
+Our Certifications & Quality Standards
+Pricing, MOQ and Quotes
+Shipping, Delivery and Returns
+Product Videos and Catalogue Downloads
+DIFVAN Cable Tie Factory Video
+DIFVAN Product Catalogue (PDF)
+Inside Our Cable Tie Factory
+Colored Zip Ties FAQ
+Get a Quote for Colored Cable Ties
+Send Your Inquiry Now
+Download Catalogue
+Blue is the usual choice for data, control and low-voltage cabling. See sizes on our
+Red marks fire systems, high-voltage lines and anything that needs attention first. It is the first color most crews reach for when a line must not be touched.
+Orange stands out on dark backgrounds and is popular for safety marking and event fencing.
+Wide 7.2 mm to 12 mm straps hold 120 to 250 lbs, for hoses, pipes and fencing. Every size is in the chart below.
+Nylon 66 (PA66)
+UL94 V-2, takes color cleanly
+Bright colors flag high-voltage, fire and critical lines, so they are not cut or moved by mistake. Red ties are the usual pick for this job.
+are the usual pick for safety marking.
+Fire systems, high voltage, L1 phase
+Colorful zip ties are used for models, school projects, cosplay, decorations, banners and event fencing.
+We mold a color-matched sample for your approval, and bulk production starts only after you confirm the tone. Custom colors are made within our US$5,000 minimum order. To add a logo or serial numbers as well, see
+DIFVAN zip ties are manufactured under an ISO 9001:2015-certified quality management system and independently tested by third-party laboratories. Our nylon cable ties are UL Recognized Components under file E225194 (UL 62275), hold a TÜV Rheinland Constructional Data Form, and are RoHS-verified through SGS testing — ensuring reliable performance for electrical, industrial, automotive, and infrastructure applications worldwide. See every certificate number and scan on our
+certificate page
+View All Certificates
+Watch our cable ties in production, then download the catalogue with every tie size, material and color.
+Quick answers on colors, outdoor use, mixing and certificates.
+We work under ISO 9001, our nylon ties are a UL Recognized Component (file E225194), and they meet RoHS and REACH. See our
+quality certificates
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+58ba3347c699aaed  REACH-Declaration-compressed-768x990.webp
+45d5db69da74e9fb  REACH-Declaration-compressed.webp
+021a925af1e3ab2c  SGS-RoHS-Test-Report.png
+a5fd913b63679da0  difvan-ul-certificate-compressed.webp
+af0e98477d1cf35e  iso-9001-compressed.webp

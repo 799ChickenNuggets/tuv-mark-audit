@@ -1,0 +1,47 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  73e84ed2278f0f7a70be5eb8849de403655ba0b11ca84dbb1ca3322df729e3b8
+
+Page title
+Product attestations matching "Electric Auxiliary Heating Solar Water Storage Tank"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "Electric Auxiliary Heating Solar Water Storage Tank" found 7 results.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+Jiangsu Sunrain Solar Energy Co., Ltd.
+China (Mainland)
+Certificate of Conformity EMC
+Water Heater
+SST-*N SST-*D SST-*S * = 100, 150, 2...
+50298446
+SIDITE ENERGY CO.,LTD.
+Certificate of Conf. Low Voltage D.
+Water Heating Device (elect. operated)
+SP-H-x SD-T-x SD-G-x
+50313303
+SST-100N SST-100S SST-100D SST-150N ...
+50352826
+50355935
+Jiangsu Micoe Solar Energy Co.,Ltd
+SZ-100N SZ-100S SZ-100D SZ-150N SZ-1...
+50368613
+SZ-*N SZ-*D SZ-*S * = 100, 150, 200,...
+50369428
+CB Certificate Japan
+TS350DE-I TS350SE-I TS260DE-I TS260SE-I
+JPTUV-057001
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

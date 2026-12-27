@@ -1,0 +1,31 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  b1d2e4a1acb4a0f63a66aafb7f0ad86c3600ec8f3e6ab8b7307318266acf86c8
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. R 50570220
+Certificate Holder
+Apex Solar Energy Technology GmbH
+Reisholzer Werftstr. 76
+40589 Düsseldorf
+Germany
+Certificate Number
+R 50570220
+Certified Product
+PV-Inverter (Grid-connected PV Inverter)
+Model Designation:
+APEX-P3-12K APEX-P3-15K
+Fulfilled Standards
+IEC 62109-1:2010
+IEC 62109-2:2011
+EN 62109-1:2010
+EN 62109-2:2011
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2023-01-16
+This certificate is no longer valid.

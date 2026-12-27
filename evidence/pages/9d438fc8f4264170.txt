@@ -1,0 +1,129 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  9d438fc8f42641700e9e266ac428df56925dc7f03d1b2b8a8a76cb7426d279a6
+
+Page title
+300 L Flat Plate Solar Water Heater | PASSION
+
+Selected text in the captured page
+300 L Flat Plate Solar Water Heater with Black Chrome Collector and Thermosiphon System
+Key attributes
+Other recommendations for your business
+Centralized Pressurized Flat Plate Solar Water Heater 3000L and 5000L Systems
+300 L Pressurized Flat Plate Solar Water Heater with Blue Titanium Collector
+200L Blue Titanium Flat Plate Solar Water Heater with 2 kW Electric Booster
+100L and 150L Flat Plate Solar Water Heater with Blue-Coated Collector
+300L Pressurized Flat Plate Solar Water Heater with 6 Bar Tank Pressure
+250 L Pressurized Flat Plate Solar Water Heater with 2 kW Electric Booster
+150L 200L Pressurized Flat Plate Solar Water Heater with Blue Titanium Collector
+Integrated Flat Plate Solar Water Heater with 100 to 300 L Stainless Steel Tank
+150L–300L Flat Plate Solar Water Heater with Copper Collector and Steel Tank
+300 L Flat Plate Solar Water Heater with 2 m² Collector for Kitchen Use
+300 L Thermal Flat-Plate Solar Water Heating System
+Commercial and Product Specifications
+Parameter Specification
+Model 300 L
+Nominal capacity 300 L
+Collector type Flat plate
+Collector absorber Black chrome; detailed description also specifies a copper absorber
+Inner tank Stainless steel listed in product attributes; SUS 304 / 2B, Ø550 mm stated in the detailed description
+Outer tank Stainless steel listed in product attributes; color steel stated in the tank description
+Insulation 55 mm high-pressure polyurethane foam in product attributes; polyurethane also specified in the detailed description
+Bracket Stainless steel 304; listed angle options: 0°, 20°, 30°, or 45°
+Working pressure 6 bar in product attributes; detailed description lists 10 bar for the system/tank and 0.6 MPa for a tank configuration. Confirm the applicable component rating and operating limit for the ordered configuration.
+Minimum order quantity 1 unit
+Indicative supply ability 5,000 units per month
+Indicative delivery time 10 working days; the detailed description states this is usually after receipt of deposit or original L/C. Confirm schedule and shipment terms in the contract.
+Price Negotiable
+Payment terms L/C or T/T
+Packaging Cartons, plywood cases, or pallets; detailed description distinguishes wooden cases for LCL and export cartons for FCL
+Origin China
+Brand PASSION or OEM
+Certification attribute CE listed; certificate scopes are specified in the certification section below
+System Design and Technical Reference
+Tank and System Details
+Item Published specification
+Inner tank detail SUS 304 / 2B, Ø550 mm
+Insulation material Polyurethane; 55 mm high-pressure polyurethane foam stated in product attributes
+Tank outlet/inlet G 3/4 in
+Tank pressure references Maximum operating pressure of 10 bar in the tank narrative; 0.6 MPa in a tabulated tank configuration
+Circulation type Pressurized open loop in the tabulated configuration
+Auxiliary electric booster 1.5 kW in the tabulated configuration
+Mounting rack Galvanized steel in the detailed table; product attributes list a stainless-steel 304 bracket
+Bracket arrangement Flat-roof or sloping-roof arrangement in the detailed table
+Circulation piping Stainless-steel corrugated pipe
+Controller Intelligent controller
+Overall system weight 125 kg empty; 275 kg filled, as listed in the detailed table
+Collector Data
+Parameter Published specification
+Model reference PT-F-BT
+Dimensions 2,000 × 1,000 × 95 mm in the collector table; 2,000 × 1,000 × 82.5 mm or 1,500 × 1,000 × 82.5 mm in the collector narrative
+Area 2 m² in the collector table; 2 m² or 1.5 m² in the narrative
+Absorber construction Black-chrome coating and all-copper absorber in the table; selective black anodized absorber also stated in the narrative
+Absorption / absorptivity 95% in the table; 97% in the narrative
+Emittance / emissivity ≤11% in the table; 20% in the narrative
+Maximum temperature 200°C stated in the collector narrative
+Working pressure 10 bar stated for the collector
+Recommended mounting angle 10°–90° stated in the collector narrative
+Connections Manifold 22 mm OD; risers 10 mm OD; plumbing connections 22 mm
+Frame Anodized aluminum, described as corrosion resistant
+Collector insulation Glass wool
+Cover glazing Solar-tempered textured glass; light transmission ≥89%
+Installation Suitable for pitched and flat roofs, subject to site and mounting assessment
+Warranty stated 10-year limited warranty for the flat-plate collector
+Accessories and Logistics References
+Component Published description
+Leakage-protection plug 10 A, 3 m; plug type selected for destination country
+One-way valve Copper, 1 in
+Temperature/pressure valve Copper, G 3/4 in, 99°C, 0.6 MPa
+Three-way fittings Two pieces; SUS 304, G 3/4 in, female
+Copper block bars Two pieces; copper, Ø22 mm
+Container loading reference 20 ft: 36 sets (flat roof) or 30 sets (sloping roof). 40 ft: 72 sets (flat roof) or 60 sets (sloping roof).
+Product Image
+Manufacturer Profile
+Certification Records and Scope
+CE Certificate — Solar Water Heater
+CE Certificate — Electric Auxiliary Heating Storage Tank
+Bulk Procurement FAQ
+Buyer Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Nominal capacity: 300 L
+Certification listed: CE
+Model
+Nominal capacity
+Certification attribute
+CE listed; certificate scopes are specified in the certification section below
+1.5 kW in the tabulated configuration
+125 kg empty; 275 kg filled, as listed in the detailed table
+Model reference
+10-year limited warranty for the flat-plate collector
+10 A, 3 m; plug type selected for destination country
+Certification references below are displayed with their stated product scopes. They should not be interpreted as applying to every product or configuration offered by the manufacturer. Buyers should verify certificate validity, product identity, and applicable destination-market requirements before procurement.
+Certificate number:
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+AN 50313305 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+Request the approved bill of materials, material grades, component drawings, and agreed dimensional tolerances. The product information references SUS 304 / 2B and other material descriptions; reconcile these against the ordered configuration. For stainless-steel components, buyers may specify material test certificates and incoming inspection criteria in the purchase contract.
+Can inspection records, material certificates, or third-party tests be requested?
+Define the inspection plan before order confirmation. Buyers can request available material certificates, dimensional inspection records, pressure-test evidence, electrical safety documentation, and applicable test reports. Where independent inspection is required, agree on the inspection agency, sampling plan, acceptance criteria, timing, and report format in writing.
+What technical support and commissioning information should be obtained?
+Review the certificates against the exact model, supplied electrical components, manufacturer identity, applicable directives, and destination-country requirements. The two displayed records have different stated scopes; neither should be assumed to cover every system component or configuration without documentary confirmation.
+Approve a configuration-specific specification covering tank capacity and material, collector dimensions, absorber construction, bracket material, pressure ratings, and accessories.
+Resolve the published differences in system capacity, outer-tank material, mounting-rack material, collector dimensions, absorption figures, and pressure limits in the purchase documents.
+Verify certificate identifiers, issuing bodies, stated scopes, product-model coverage, and current destination-market compliance requirements.
+30-Tube Heat Pipe Solar Collector with 58 mm by 1800 mm Evacuated Tubes
+3LSIS 24V Solar Water Pump with Screw Impeller and Integrated MPPT Controller
+USD10/UNIT
+SR609C Solar Water Heater Controller, 220 V or 110 V, 0–99°C Temperature Range
+Solar Water Heater Circulating Pump RS15/6, 10 Bar, Three-Speed Control
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

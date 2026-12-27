@@ -1,0 +1,132 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  02beef55a48007facee5e5024979c65f70bd65f23bda66c59c06c0883bf823c0
+
+Page title
+Open Loop Evacuated Tube Solar Water Collector
+
+Selected text in the captured page
+Open Loop Evacuated Tube Solar Collector with 100 Tubes and SUS304 Tank
+Key attributes
+Other recommendations for your business
+50 Tube Non-Pressure Vacuum Tube Solar Collector for Hotel Hot Water Systems
+50-Tube Vacuum Tube Solar Collector with Three-Layer Glass and SUS304 Manifold
+50 Tube 3000L Vacuum Tube Solar Collector with 316L Stainless Steel Tank
+50 Tube Evacuated Tube Solar Collector with Stainless Steel 316L Inner Tank
+5000 L Non-Pressurized Vacuum Tube Solar Water Heating System with 50 Collector Tubes
+3000 L Non-Pressurized Solar Water Heater with 100-Tube Vacuum Collector
+5000L Non-Pressurized Vacuum Tube Solar Collector with 40 to 70 Glass Tubes
+50-Tube Centralized Solar Water Heating System with 58 mm Vacuum Tubes
+Non-Pressurized Vacuum Tube Solar Collector 50 Tubes 0.05 MPa for Hot Water Systems
+50-Tube Butterfly Vacuum Tube Solar Collector with SUS304 Stainless Steel Tank
+Open-Loop Evacuated-Tube Solar Collector for Solar Water Heating
+Product Specifications
+Attribute Manufacturer-listed specification
+Product type Open-loop evacuated-tube solar collector for solar water heating
+Circulation type Open loop
+Model / configuration 100 Tubes; PASSION/OEM brand options
+Reference models in technical table PT-NC-50 and PT-NC-60
+Evacuated tube Glass tubular vacuum tube; high-borosilicate glass 3.3
+Inner tank SUS304 stainless steel
+Outer tank Stainless steel
+Bracket Stainless steel 304
+Insulation High-pressure polyurethane foam
+Application Large heating projects, including commercial and public-building hot-water applications
+Origin China
+Certification attribute CE listed; refer to the certificate records and their stated scopes below
+Minimum order quantity 1 unit
+Supply ability 5,000 units per month
+Price Negotiable
+Payment terms L/C, T/T, D/P
+Listed delivery time 10 working days; confirm order-specific schedule before purchase
+Packaging attribute Cartons, plywood cases or pallets
+Reference Model Series
+Parameter PT-NC-50 PT-NC-60
+Tube quantity (pcs) 50 60
+Tube spacing (mm) 75 75
+Tube diameter × length (mm) Ø58 × 1,800 Ø58 × 1,800
+Tube material High-borosilicate glass 3.3 High-borosilicate glass 3.3
+Tube inner / outer wall thickness (mm) 1.6 / 1.8 1.6 / 1.8
+Manifold material / wall thickness (mm) SUS304 / 0.50 SUS304 / 0.50
+Joint port specification 1 in 1 in
+Thermal insulation / thickness (mm) Polyurethane foam / 40 Polyurethane foam / 40
+Collector rated pressure (MPa) 0.003 0.003
+Collector volume (L) 145 175
+Absorber area (m²) 4.8 5.8
+Total collector area (m²) 7.72 8.24
+Recommended flow (L/min) 5.76 6.96
+Intercept efficiency, η₀ 0.62 0.62
+Heat-loss coefficient, a 3.0 3.0
+Collector net weight (kg) 12.5 129.5
+Installation angle 15° 15°
+Horizontal installation dimension a (mm) 2,060 2,435
+Horizontal installation dimension b (mm) 1,974 2,349
+Horizontal installation dimension c (mm) 1,860 2,335
+Horizontal installation dimension d (mm) 2,023 2,360
+Horizontal installation dimension e (mm) 2,200 2,550
+Horizontal installation dimension f (mm) 770 860
+Horizontal installation dimension G (mm) 3,715 3,715
+Horizontal installation dimension H (mm) 3,560 3,560
+Horizontal installation dimension H/2 (mm) 1,780 1,780
+Construction, Operating Principle and Application
+Main components
+Design characteristics
+Installation and operating considerations
+Maintenance guidance
+Packaging, Delivery, Payment and Warranty
+Item Listed information
+Packaging options Cartons, plywood cases or pallets; the detailed description also specifies export cartons for full-container shipments.
+Delivery schedule Product attributes list 10 working days. Detailed description states 7 days after receipt of deposit. Confirm the applicable lead time, production start point and shipping terms in the order confirmation.
+Manufacturer Profile
+Certification Records and Scope
+Bulk Buyer FAQ
+Procurement Due-Diligence Checklist
+Supplier Trade Data
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Listed model
+Inner tank: SUS304 stainless steel; outer tank: stainless steel
+Indicative supply capacity
+Model / configuration
+Reference models in technical table
+SUS304 stainless steel
+Certification attribute
+CE listed; refer to the certificate records and their stated scopes below
+SUS304 / 0.50
+The manufacturer describes the inner tank as food-grade SUS304 stainless steel, selected for corrosion resistance.
+The non-pressurized design is intended for natural-circulation systems and is specified at a collector rated pressure of 0.003 MPa in the reference models.
+Design the supporting structure for the installed collector, tank, fluid load and locally applicable wind and weather loads. Verify roof structure capacity and anchorage before installation.
+Follow the applicable model drawing for collector orientation, 15° reference installation angle and service clearances; confirm site-specific inclination and dimensions with the final configuration.
+The records below identify the certificate scopes as stated in the supplied documentation. Scope must be checked against the exact product, configuration, applicable market requirements and current certificate status.
+Certificate:
+Certificate number:
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+AN 50313305 T0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+The certificates have different stated scopes; the electrically operated auxiliary-heating tank certificate should not be read as applying automatically to this evacuated-tube collector. Verify certificate validity, product identification and market applicability directly against the relevant documentation before procurement.
+Can the supplier provide material certificates or third-party test reports?
+Define required documentation in the order, such as material certificates for stainless steel, dimensional inspection records, functional checks, applicable electrical documentation for auxiliary equipment, and independent laboratory testing where required. Identify the testing standard, sample selection, report issuer and acceptance criteria before manufacture.
+What commissioning and technical support should be agreed?
+Confirm exact model, tube quantity, materials, dimensions, ratings, accessories and approved drawings.
+Verify certificate scope and applicability for the specific product and destination market.
+Document packaging, freight terms, insurance, delivery milestones, payment conditions and remedies for delay or nonconformance.
+Clarify warranty coverage, spare parts, technical support, installation responsibilities and dispute process in the contract.
+30-Tube Heat Pipe Solar Collector with 58 mm by 1800 mm Evacuated Tubes
+3LSIS 24V Solar Water Pump with Screw Impeller and Integrated MPPT Controller
+USD10/UNIT
+SR609C Solar Water Heater Controller, 220 V or 110 V, 0–99°C Temperature Range
+Solar Water Heater Circulating Pump RS15/6, 10 Bar, Three-Speed Control
+USD60/UNIT
+LSPS DC Brush Solar Deep Well Pump with 20 m Cable for Clean Water
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

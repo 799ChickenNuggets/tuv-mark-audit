@@ -1,0 +1,122 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  8dec2331deabf8d6a3ffc6a0d605f2f76d56e4841a976d2d3a09c0efecf4a9dd
+
+Page title
+300 L Heat Pipe Solar Water Heater for Rooftops
+
+Selected text in the captured page
+300 L Pressurized Heat Pipe Solar Water Heater with Evacuated Tubes for Rooftops
+Key attributes
+Other recommendations for your business
+Integrated Heat Pipe Solar Water Heater 150–300 L with Stainless Steel Tank
+Pressurized Heat Pipe Solar Water Heater 100–300 L with 0.6 MPa Working Pressure
+300 L Pressurized Heat Pipe Solar Water Heater with 0.6 MPa Working Pressure
+300 L Pressurized Heat Pipe Solar Water Heater with 0.6 MPa Maximum Working Pressure
+200 L Heat Pipe Solar Water Heater with 6 Bar High-Pressure Tank
+200 L Pressurized Heat Pipe Solar Water Heater with SUS304 Tank, 6 Bar
+200 L Pressurized Heat Pipe Solar Water Heater with 20 Borosilicate Vacuum Tubes
+200 L Pressurized Heat Pipe Solar Water Heater with Stainless Steel Tank and Electric Backup
+200 L Pressurized Heat Pipe Solar Water Heater with SUS304 Stainless Steel Tank
+250L Rooftop Heat Pipe Solar Water Heater with 6 Bar Pressurized Tank
+Rooftop Pressurized Solar Water Heater, 300 L Compact Heat-Pipe System
+Product Specifications
+Parameter Specification
+Product type Integrated pressurized solar water heater with heat-pipe collector
+Model / capacity 300 L / 200 L listed; reference series includes 100, 150, 180, 200, 240, 250, and 300 L
+Principle and structure Pressurized, integrated construction
+Collector Heat pipe; reference 300 L configuration: 30 evacuated tubes, 58 × 1,800 mm
+Absorber area 2.125 m² stated for the described 300 L configuration; reference table lists 2.43 m² for PT-H-30
+Inner tank Food-grade stainless steel, 1.2 mm stated; SUS304-2B described, with SUS304 / SUS316L options in the reference series
+Outer tank Attribute listing: Stainless Steel 304 BA. Description also gives 0.4 mm color steel / fluorocarbon steel; reference series includes color steel and stainless-steel options
+Insulation 55 mm high-density polyurethane foam; density stated as 45 kg/m³
+Maximum operating pressure 0.6 MPa (6 bar) stated for the system
+Solar glass tube 3.3 borosilicate glass with selective N/Al coating; 1.6 mm wall thickness stated
+Vacuum level P ≤ 0.005 Pa stated in the description; reference table gives P ≤ 5 × 10⁻³ (unit to be confirmed)
+Optical and thermal values Absorptance 0.93–0.96 (AM1.5); emittance 0.04–0.06 at 80°C ± 5°C; average heat-loss coefficient 0.6–0.7 W/(m²·°C)
+Heat-pipe material and output Red copper TU1 with working fluid stated as water; transfer power ≥150 W in reference specifications
+Connections Male G 1/2 and G 3/4 ports stated
+Mounting bracket Galvanized steel, 1.5 mm stated; reference options include galvanized coated steel, aluminum alloy, and stainless steel; angles 0°, 20°, 30°, and 45°
+Supply capacity 5,000 units per month stated
+Minimum order quantity 1 unit stated
+Indicative lead time 10 working days in attributes; detailed remarks state 7–15 working days after payment receipt. Confirm against order quantity and configuration.
+Payment and trade terms L/C or T/T in attributes; detailed remarks also list Western Union. FOB, CFR, and CIF stated as trade terms.
+Packaging Cartons, plywood case, or pallet
+Branding PASSION / OEM; logo application to product and packaging is stated for 20 ft, 40 ft, and 40 ft HQ orders
+Warranty stated 5 years for the full system, 15 years for vacuum tubes, and 1 year for accessories; confirm coverage and conditions in the sales contract.
+Reference Model Series
+Model Tank Tube qty. Contour area Aperture area Absorber area Mounting angle options
+PT-H-10 100 L 10 1.23 m² 0.95 m² 0.82 m² 0°, 20°, 30°, 45°
+PT-H-15 150 L 15 1.84 m² 1.42 m² 1.22 m² 0°, 20°, 30°, 45°
+PT-H-18 180 L 18 2.22 m² 1.70 m² 1.46 m² 0°, 20°, 30°, 45°
+PT-H-20 200 L 20 2.47 m² 1.89 m² 1.62 m² 0°, 20°, 30°, 45°
+PT-H-24 240 L 24 2.96 m² 2.27 m² 1.96 m² 0°, 20°, 30°, 45°
+PT-H-25 250 L 25 3.08 m² 2.36 m² 2.04 m² 0°, 20°, 30°, 45°
+PT-H-30 300 L 30 3.70 m² 2.83 m² 2.43 m² 0°, 20°, 30°, 45°
+Shared Reference Construction and Options
+Item Reference information
+Inner tank SUS304 2B / SUS316L
+Outer tank Colored steel (silver / white), SUS201, SUS304 2B, or SUS316L
+Insulation layer High-density polyurethane foam
+Dustproof rubber EPDM
+Daily heat gain 8.5 MJ/m², as stated in the reference table
+Three-target vacuum tube Ø58 × 1,800 mm; high-borosilicate 3.3 glass; selective SS-AL-Nx/Cu coating stated
+Heat pipe Condenser Ø14 × 70 mm; 0.5 mm thickness; TU1 red copper; transfer power ≥150 W; 4 MPa working and welding pressures stated for the heat pipe component
+Bracket options Plastic-coated galvanized steel, aluminum alloy, SUS201, SUS304 2B, or SUS316L
+Optional accessories Temperature/pressure valve, electric heater, and magnesium anode rod
+System Features and Operating Considerations
+Listed Accessories
+Accessory Listed configuration
+Electric auxiliary heater 1,500–2,000 W; 220–230 V
+Intelligent controller SR609; described for integrated pressurized type
+Pressure and temperature valve WAY-20; 0.7 MPa stated
+Magnesium anode rod 20 mm diameter × 230 mm length; copper connector
+Other listed components Temperature sensor, air vent valve, vacuum valve, and check valve
+Installation and Commissioning Guidance
+Product Images and Videos
+Manufacturer Profile
+Certification Records
+Buyer FAQ
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Nominal capacity
+SUS304 / SUS316 stainless steel options
+Commercial and engineering parameters consolidated from the supplied product attributes and technical description. Where configurations differ, the applicable model or option should be confirmed before production.
+Model / capacity
+Food-grade stainless steel, 1.2 mm stated; SUS304-2B described, with SUS304 / SUS316L options in the reference series
+55 mm high-density polyurethane foam; density stated as 45 kg/m³
+Absorptance 0.93–0.96 (AM1.5); emittance 0.04–0.06 at 80°C ± 5°C; average heat-loss coefficient 0.6–0.7 W/(m²·°C)
+Red copper TU1 with working fluid stated as water; transfer power ≥150 W in reference specifications
+Supply capacity
+Values below reproduce the supplied comparison series. Confirm the selected model configuration and applicable dimensions or performance data with the approved technical specification.
+Model
+SUS304 2B / SUS316L
+Colored steel (silver / white), SUS201, SUS304 2B, or SUS316L
+Condenser Ø14 × 70 mm; 0.5 mm thickness; TU1 red copper; transfer power ≥150 W; 4 MPa working and welding pressures stated for the heat pipe component
+Plastic-coated galvanized steel, aluminum alloy, SUS201, SUS304 2B, or SUS316L
+1,500–2,000 W; 220–230 V
+SR609; described for integrated pressurized type
+Verify roof structural capacity, wind exposure, access, drainage, and the selected mounting angle before installation.
+Where an electric heater is supplied, verify voltage, protective earthing, overcurrent protection, and electrical installation requirements before energizing.
+Fill, vent, and commission the system using the supplier's model-specific instructions. Do not operate a dry electric heater.
+The following certificates are presented with their recorded issuing body, standard, date, and stated scope. Their applicability should be assessed against the exact model, configuration, market, and current regulatory requirements.
+CE Certificate — Solar Water Heater
+Certificate number:
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+The stated scope identifies a solar water heater. Confirm the certificate's current validity and whether the offered model and configuration are covered.
+CE Certificate — Electric Auxiliary Heating Storage Tank
+AN 50313305 T0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+This certificate scope refers to an electrically operated water-heating device and auxiliary-heating storage tank. It should not be interpreted as blanket certification of every system component or model.
+The supplied information lists SUS304, SUS316, SUS316L, and other configuration-dependent materials, and describes a 1.2 mm inner tank for one configuration. The provided data does not define fabrication tolerances. Specify the exact grade, thickness, applicable material standard, critical dimensions, weld acceptance criteria, and inspection method in the purchase specification; request material test certificates where required.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

@@ -1,0 +1,63 @@
+Public page extract
+Source host  denuorigging.com
+Source SHA-256  eeb2a5e7e9720da3c965d2c84466af53d4ad1a74423165d7c91eb005a3902fdc
+
+Page title
+About – Denuo
+
+Selected text in the captured page
+Safety Through Vertical Integration
+Engineered for the Extremes
+Our Legacy & History
+Foundation
+Global Expansion
+Capacity Scaling
+DENUO Rebrand
+The Art of Vertical Integration
+Weaving
+Dyeing & Heat Setting
+Precision Sewing
+Final Packaging
+Scientific Precision & Safety
+Pushed to the Breaking Point
+Certified Excellence
+ISO 9001
+CE Marked
+LEEA Member
+ISO 14001
+Honor Certificates
+CE Certificate
+ISO 9001:2015
+TUV GS Certificate
+Ready to elevate your operations?
+Safety Through
+DENUO controls every strand of safety. From raw yarn processing to the final load test, our integrated manufacturing ecosystem ensures uncompromised quality for critical lifting operations.
+Over a decade of innovation, global expansion, and an unwavering dedication to lifting safety standards.
+Expanded to a 150,000 square meter production facility, integrating complete lines for round slings and lashing straps.
+Unified under the DENUO brand to emphasize safety engineering, introducing our max 150-ton tensile testing machine.
+From yarn to finished product, we control every step to ensure maximum safety and performance.
+Rigorous final inspection followed by secure packaging, ensuring every sling arrives ready for immediate, safe deployment.
+The Safety Story
+Safety isn't just a promise; it's a measurable science at DENUO. Our quality control goes beyond standard checks, utilizing advanced chemical and physical testing to guarantee performance in harsh environments.
+REACH compliance & AZO-free chemical analysis to ensure material safety.
+150-ton Servo-Hydraulic Tensile Tester validation for ultimate breaking strength.
+150-Ton Servo-Hydraulic Tensile Test Bed
+capable of proof-loading our heaviest industrial slings to ensure absolute safety factor compliance.
+150T
+Max Load Capacity
+Safety Factor Standard
+Our commitment to quality is validated by leading international bodies. We hold ourselves to the highest standards of manufacturing and safety.
+European Conformity
+Round Sling
+Webbing Sling
+Explore our full catalog of lifting solutions or download our complete Quality Manual to see the specifications in detail.
+Download Quality Manual
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+928fb2a6a835e451  certi-img-ce-of-round-sling.png
+e9a867ebffb26b2a  certi-img-ce-of-webbing-sling.png
+5673789d02cf7188  certi-img-tuv-gs-of-ratchet-tie-down.png
+a24dd36907ca29ff  certi-img-tuv-gs-of-round-sling.png
+e64a399dea489d4e  certi-img-tuv-gs-of-webbing-sling.png

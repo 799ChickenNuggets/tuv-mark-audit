@@ -1,0 +1,19 @@
+Public page extract
+Source host  fuji-solar.com
+Source SHA-256  08e1ba9c6ad35d326bca260ab5dbe1457bd9c7ba94da036b27031b6ee2d33f45
+
+Page title
+Three Phase String Inverter – Fuji solar
+
+Selected text in the captured page
+Archives
+Categories
+FU-SUN 70/75/80/90/100/110K-G03 | 70-110KW | Three Phase | 6 MPPT
+FU-SUN- 30 / 33 / 35 / 40 / 50 / 60 K-G03 | 30-60KW | Three Phase | 4 MPPT
+FU-SUN- 30 / 33 / 36 K-G04 | 30-36KW | Three Phase | 2 MPPT
+FU-SUN-120/125/130/135/136-G01P3-EU-AM8 | 120-136kW | Three Phase | 8 MPPT
+FU-SUN-15/17K-G03 | 15-17KW | Three Phase | 2 MPPT
+FU-SUN-18/20/25K-G04 | 18-25KW | Three Phase | 2 MPPT
+FU-SUN-4/5/6/7/8/10/12K-G05 | 4-12KW | Three Phase | 2 MPPT
+FU-SUN-4/5/6/7/8/10/12K-G05-P| 4-12KW | Three Phase | 2 MPPT
+FU-SUN-60/70/75/80K-G | 60-80KW | Three Phase | 4 MPPT

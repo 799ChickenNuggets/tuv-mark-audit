@@ -1,0 +1,150 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  920b5d652527ea512b14bde1bd5a2bee0af86826ddb88fba6d4e83131452d37c
+
+Page title
+BF62 40A Residual Current Circuit Breaker | NBSE
+
+Selected text in the captured page
+BF62 40A Residual Current Circuit Breaker, 230V 1P+N, Flame-Resistant Housing
+Key attributes
+Other recommendations for your business
+BF62 Residual Current Circuit Breaker 2P 4P 6 to 63 A for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 6 kA RCCB for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 2P or 4P, 240/415 V
+4 Pole RCCB Circuit Breaker 40A 30mA for 400V Three-Phase Systems
+BF62 Double Pole RCCB 40 A 30 mA Residual Current Circuit Breaker
+BF62 RCCB Residual Current Circuit Breaker 6–63 A 10–300 mA DIN Rail
+NBSL1-100 100 A 4P Residual Current Circuit Breaker, 30–300 mA, 50/60 Hz
+NBSL1-100 Residual Current Circuit Breaker 100 A 230/415 V Type A or AC
+4-Pole 25A 30mA Type A RCCB Residual Current Circuit Breaker 50/60Hz
+4-Pole 25A Type A Residual Current Circuit Breaker, 30mA, NBSL1-100
+40 A Flame-Resistant Plastic-Shell Residual Current Circuit Breaker
+Technical Specifications
+Parameter Specification
+Model BF62
+Product type Residual current circuit breaker (RCCB)
+Rated operating voltage (Ue) 230 V (1P+N) / 400 V (3P+N)
+Rated current (In) 6 A, 16 A, 25 A, 32 A, 40 A, 50 A, 63 A
+Poles 1P+N and 3P+N in the technical description; product attribute options list 2P and 4P
+Rated frequency 50/60 Hz
+Rated residual current (IΔn) 10 mA, 30 mA, 100 mA, 300 mA
+Tripping type Electronic or electromagnetic, subject to configuration
+Residual-current characteristic Type A, AC, or S, subject to configuration
+Rated insulation voltage (Ui) 500 V
+Rated residual switching-on and breaking capacity (IΔm) 800 A
+Rated residual short-circuit current limit (IΔc) 6,000 A
+Rated short-circuit current limit (Inc) 6,000 A
+Rated switching-on and breaking capacity (Im) 800 A
+Residual-current tripping time Less than 0.1 s
+Rated impulse withstand voltage (Uimp) 6 kV
+Mechanical/electrical life stated More than 4,000 operations
+Breaking capability in product attributes 6 kA
+Standard IEC 61008-1; technical description also lists GB 16916
+Certification stated in product attributes CE, CB
+Origin China
+Warranty 2 years
+Operating Environment and Installation
+Parameter Stated condition
+Ambient temperature -5°C to +40°C; the source also specifies an average over 24 hours, with the limit text incomplete
+Humidity At 40°C: up to 50% relative humidity; at 20°C: up to 90%. Condensation associated with humidity changes is considered in the stated conditions.
+Magnetic field No more than five times the geomagnetic field
+Pollution degree 2
+Maximum altitude 2,000 m
+Installation category III
+Mounting TH35-7.5 DIN rail; installation-face inclination stated as no more than 5° from vertical
+Conductor connection 1.5–25 mm²
+Copper terminal size 25 mm²
+Tightening torque 3.5 N·m
+Incoming supply Upper or lower incoming for ELM type; upper incoming only for ELE type, as stated
+Installation environment Install where there is no significant impact or vibration
+Product Description and Operating Principle
+Operation Principle Diagram
+Working Principle Diagram
+Features Listed in Product Documentation
+Ordering and Supply Details
+Commercial field Product information
+Brand NBSE / OEM
+Minimum order quantity 100 pcs
+Supply ability 30,000 pcs per month listed in product attributes
+Delivery time 10–20 days listed in product attributes; confirm against order quantity, configuration, and production schedule
+Packaging Export carton; carton, color box, or white box options are described in manufacturer documentation
+Price Negotiable
+Payment terms L/C, T/T, Western Union listed in product attributes; agree terms in the sales contract
+OEM/ODM Available
+Shipping options Sea, air, and international courier services are described by the manufacturer
+Manufacturer Profile
+Certification and Test Documentation
+Manufacturer Export and Fulfillment Experience
+Consolidated Shipment Overview
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+2026-06-04 MCB production components and mechanical parts (85389019, 73209090, 73181510, 73182310, 73182400, 39269099); corrugated paperboard packaging (48191000). Vietnam Approximately 227,000 component pieces and 892 packaging pieces.
+Buyer Due-Diligence Checklist
+Buyer FAQ
+Procurement Due-Diligence Checklist
+Supplier's popular products
+Trade Alert - Delivery new products to you
+1000000-1200000
+Model Number
+10-20days
+Model
+BF62
+6 A–63 A, including 40 A
+IEC 61008-1
+Rated operating voltage (Ue)
+230 V (1P+N) / 400 V (3P+N)
+6 A, 16 A, 25 A, 32 A, 40 A, 50 A, 63 A
+1P+N and 3P+N in the technical description; product attribute options list 2P and 4P
+Rated insulation voltage (Ui)
+500 V
+Rated residual switching-on and breaking capacity (IΔm)
+800 A
+6,000 A
+Rated switching-on and breaking capacity (Im)
+Rated impulse withstand voltage (Uimp)
+IEC 61008-1; technical description also lists GB 16916
+Certification stated in product attributes
+2,000 m
+TH35-7.5 DIN rail; installation-face inclination stated as no more than 5° from vertical
+Line-voltage-independent operation is described for the stated RCCB configuration.
+The records below identify the certificate or report scope stated in the supplied documentation. These records are not a blanket certification claim for every BF62 configuration. Buyers should match the specific model, rating, and applicable standard to the original document and current conformity requirements.
+Certificate number: HU-001389-M1
+Issuer: TÜV Rheinland InterCert Kft.
+Standard: IEC 60898-1:2002 (Ed. 1) + A1 + A2, EU group differences
+Issue date: 2016-01-25
+BN60 10 kA CB testing report
+ISO 9001:2015
+Certificate number: 1317GQ10005R1M
+Standard: ISO 9001:2015
+Issue date: 2017-12-01
+Stated scope: Design, development, production, and service of miniature circuit breakers, earth-leakage circuit breakers, and molded-case circuit breakers within the qualification certificate scope.
+Certificate number: AN 50285263 0001
+Issuer: TÜV Rheinland LGA Products GmbH
+Standard: Low Voltage Directive 2006/95/EC
+Issue date: 2015-04-16
+Certificate number: AN 50293384 0001
+Issue date: 2015-04-01
+RCCB BF62 CE
+Certificate number: AN 50282314 0001
+Issue date: 2015-05-15
+2026-05-05 to 2026-05-06
+2026-06-04
+2026-06-23
+2026-07-08
+Confirm BF62 part number, rated current, pole arrangement, residual-current setting, tripping characteristic, and approved drawings.
+Agree sample approval or first-article inspection criteria before bulk production.
+Can inspection records or independent test reports be requested?
+Agree the inspection plan, routine electrical tests, sampling level, record format, and release criteria before production. Buyers may specify first-article approval or third-party testing in the contract. Request reports that identify the tested model and configuration, test method, date, and issuing organization. Material test certificates should be requested where relevant to the agreed material specification.
+What after-sales and technical support should be agreed?
+Confirm applicable product safety and conformity requirements for the destination market.
+Review certificate issuer, certificate number, product scope, validity status, and model applicability against original records.
+Confirm production capacity allocation, delivery milestones, shipping documents, and customs classification.
+ABN103C 3-Pole Magnetic Molded Case Circuit Breaker 15–100 A IEC 60947-2
+BM60 20A Type C Miniature Circuit Breaker, DIN Rail Mount, 50/60 Hz
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+856d8acc6d380c60  24593756_s-w800xh800.jpg
+22eca76bf9426c60  24594248_s-w800xh800.jpg
+652afa0c7bff1cb9  24594455_s-w800xh800.jpg

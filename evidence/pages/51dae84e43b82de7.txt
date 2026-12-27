@@ -1,0 +1,145 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  51dae84e43b82de77670d08a68beac14279f12f88488f0b81feeac007a9a8869
+
+Page title
+50W Modular LED Flood Light | DUALRAYS DR-FL050-CGXX
+
+Selected text in the captured page
+DUALRAYS 50W Modular LED Flood Light with 120–125 lm/W Efficacy
+Key attributes
+Other recommendations for your business
+2 ft 20 W IP65 LED Moisture-Proof Lamp with Optional 4 W Emergency Backup
+D5 IP65 LED Moisture-Proof Light with Selectable CCT and DIP Power, 600–1500 mm
+5 ft 60 W D5 LED Moisture-Proof Light with DIP Power and 3-CCT Selection
+150W LED Outdoor Flood Light, 22,500 lm, IP66, 5-Year Warranty
+900W LED Sports Ground Floodlight with Meanwell Driver for Stadiums and Arenas
+1000W Modular LED Sports Floodlight IP65 for Stadiums and Sports Grounds
+600W LED Basketball Court Floodlight, 96,000 lm, IP65, Meanwell ELG/HLG Driver
+300 W LED Sports Ground Floodlight IP66 with Dimming and Selectable Optics
+200W LED Stadium Floodlight with 25,000 lm Output for Sports Grounds
+600W IP65 LED Sports Ground Floodlight, Aluminum and PC, 96,000 lm Output
+DUALRAYS 50W F4 Series High-Efficiency LED Modular Flood Light
+Key Product Specifications
+Parameter Specification
+Brand / model DUALRAYS / DR-FL050-CGXX
+Rated power 50 W
+Luminous flux 6,500 lm ±5% in the detailed series table
+System efficacy 120–125 lm/W
+LED source SMD3030
+Input voltage AC 200–240 V, 50/60 Hz; AC 100–277 V, 50/60 Hz optional
+Ingress protection IP65 in the supplied product attributes and series specification table; product title states IP66. Confirm exact model/configuration rating.
+Color temperature 5,000 K standard; 3,000 K, 4,000 K, 5,700 K, and 6,500 K optional
+Color rendering / consistency CRI >70 standard; >80 optional; SDCM <5
+Power quality Power factor >0.95; THD <10%
+Surge protection 6–10 kV integrated in driver; external 20 kV Mean Well SPD optional
+Driver Sosen standard options; Mean Well ELG/HLG optional
+Controls / dimming 1–10 V, DALI, PWM, or Zigbee optional; microwave motion sensor optional
+Construction Aluminum housing with toughened glass; black RAL 9017 standard, white RAL 9016 optional
+Service life stated 62,000 hours at Ta = 30°C, L70
+Operating temperature −40°C to +50°C (−40°F to 122°F)
+Storage temperature −40°C to +65°C (−40°F to 149°F)
+Switching cycles 100,000 cycles
+Protection class Class I
+Warranty 5 years, as stated in the product attributes
+Origin Shenzhen, China
+Minimum order quantity 1 piece
+Supply capacity 50,000 pieces per month, as stated by the supplier
+Price / payment Price negotiated; L/C, T/T, or Western Union
+Lead time 5–15 business days, stated; confirm order-specific schedule
+Packaging Neutral packaging; OEM and ODM packaging available
+Listed certification availability CE, RoHS, LM-79, LM-80, TUV/GS, SAA, RCM, CB, and D-Mark are listed as available; verify certificates and exact model scope.
+Series Configuration Reference
+Parameter 50 W 100 W 150 W 200 W 300 W
+Model DR-FL050-CGXX DR-FL100-CGXX DR-FL150-CGXX DR-FL200-CGXX DR-FL300-CGXX
+System efficacy 120–125 lm/W (series value)
+Lumen output 6,500 ±5% 12,500 ±5% 18,750 ±5% 25,000 ±5% 37,500 ±5%
+Dimensions A × B × C 389 × 297 × 57 mm 389 × 297 × 57 mm 437 × 346 × 57 mm 493 × 379 × 57 mm 582 × 444 × 60 mm
+50 W model packing reference
+Packing parameter DR-FL050-CGXX
+Net weight 3.6 kg
+Gross weight 4.5 kg
+Outer carton 355 × 350 × 165 mm
+Quantity per carton 1 piece
+Options and Typical Applications
+Selectable options
+Applications described by the supplier
+Installation and Operating Considerations
+Manufacturer Profile
+Certification and Compliance Records
+Manufacturer Export Activity
+Timeframe Consolidated product categories and HS codes Target region / market Consolidated volume / shipment profile
+August 2025 Metal LED electric luminaires · HS 940549900000 Panama One documented commercial batch; recorded gross weight 120 kg.
+Buyer verification checklist
+Bulk Procurement FAQ
+Purchasing due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+SMD2835
+50 W rated power
+Model DR-FL050-CGXX
+Brand / model
+DUALRAYS / DR-FL050-CGXX
+50 W
+SMD3030
+Input voltage
+AC 200–240 V, 50/60 Hz; AC 100–277 V, 50/60 Hz optional
+IP65 in the supplied product attributes and series specification table; product title states IP66. Confirm exact model/configuration rating.
+Attribute listing: 15°, 30°, 45°, 60°, 90°, 30° × 70°, 80° × 140°, 60° × 130°. Detailed description additionally lists symmetrical 30°/60°/90°/120° and asymmetric Type II/III/IV optics. Confirm optic availability for the selected model.
+1–10 V, DALI, PWM, or Zigbee optional; microwave motion sensor optional
+Supply capacity
+Listed certification availability
+CE, RoHS, LM-79, LM-80, TUV/GS, SAA, RCM, CB, and D-Mark are listed as available; verify certificates and exact model scope.
+The detailed description presents a 50–300 W family. Values below reproduce the supplied model-family table; they are reference-series data, not a substitute for the selected model’s approved datasheet.
+100 W
+150 W
+200 W
+300 W
+Model
+DR-FL050-CGXX
+DR-FL100-CGXX
+DR-FL150-CGXX
+DR-FL200-CGXX
+DR-FL300-CGXX
+3.6 kg
+4.5 kg
+Dimming and controls: 1–10 V, DALI, PWM, or Zigbee.
+Optics: symmetrical 30°, 60°, 90°, or 120°; asymmetric Type II, III, or IV, subject to model availability.
+Have a qualified electrical professional verify supply voltage, grounding, circuit protection, driver selection, and local installation requirements before energizing the luminaire.
+Use a mechanically suitable mounting surface and fasteners selected for the fixture load, mounting orientation, wind exposure, and site conditions. Confirm the fixture’s actual mass and mounting details from the model-specific drawing.
+Ingress-protection and environmental performance depend on the exact product configuration and correct installation. Confirm IP65 versus the IP66 claim in the title using the applicable model documentation.
+Mounting hardware specifications, photometric files, and installation drawings should be matched to the selected model and site design before installation.
+The records below are associated with the manufacturer’s supplied certification portfolio. Certificate scope is product-specific: several records identify LED panel lights, street lights, high-bay lights, tri-proof lights, or other luminaire types, and therefore do not by themselves establish certification of the DR-FL050-CGXX floodlight. Request and verify the applicable certificate, model schedule, validity, and test documentation for the exact ordered configuration.
+TUV-EMC Certificate
+TÜV Rheinland LGA Products GmbH · Certificate AE 50343218 0001 · Directive 2014/30/EU · Scope: LED flood light.
+TUV-LVD Certificate
+TÜV Rheinland LGA Products GmbH · Certificate AE 50392264 0001 · Low Voltage Directive 2014/35/EU · Scope: LED flood light.
+RoHS Certificate
+Shenzhen DE-Testing Detection Co., Ltd. · DER17121R001 · Scope: LED flood light; IEC 62321 test methods listed.
+IK10 Test Report
+Shenzhen Southern LCS Compliance Testing Laboratory Ltd. · LCS180904034BS · IEC 62262:2002.
+ISO 9001:2015
+NQA · Certificate 130637 · Scope: R&D and production of LED lamps for export.
+ISO 14001:2015
+NQA · Certificate 130638 · Scope: R&D and production of LED lamps for export.
+SAA Certificate — LED Flood Light
+SAA Approvals Pty Ltd · SAA201781 · AS/NZS 60598.2.5:2018 and AS/NZS 60598.1:2017, as listed.
+SAA Certificate — LED Street Light
+SAA Approvals Pty Ltd · SAA201953 · Street-light scope; not evidence of floodlight model coverage.
+Certificate GR202244203204 · Issued 2022-12-19.
+120 kg
+One documented commercial batch; recorded gross weight 120 kg.
+Request the relevant bill of lading, customs declaration, commercial invoice, packing list, and shipment photographs during formal due diligence.
+Confirm the specific Panama delivery experience, product model, configuration, destination requirements, and current shipping route for the proposed order.
+Validate electrical safety, EMC, restricted-substance, and energy-performance documentation for the exact luminaire model and destination market.
+Which inspection documents and test reports should buyers request?
+Request the current datasheet, wiring and installation instructions, photometric report, and certificates or test reports applicable to the exact model. Where required, define third-party inspection, sampling, test methods, and acceptance criteria before production. Material test certificates are applicable where relevant materials and contract requirements call for them.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+939d06a19115480c  31180105_s-w800xh800.jpg
+9c22116ea29c4174  31180109_s-w800xh800.jpg

@@ -1,0 +1,15 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  5167dca10efce202cf79160971360ca3b22e00f5d22107cf2e6699a87ad41f70
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate Holder:
+Shenzhen Dongdixin Technology Co., Ltd.
+This certificate is no longer valid.
+
+Link text in the register page
+Certificate No. HD 60147882

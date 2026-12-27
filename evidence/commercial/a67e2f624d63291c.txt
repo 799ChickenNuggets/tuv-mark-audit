@@ -1,0 +1,31 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  a67e2f624d63291c34e506e4bcd6af36b6f6c28c9b95e121902dca9013050c08
+
+Page title
+Product attestations matching "S 50253832 0001"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "S 50253832 0001" found one result.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+Black & Decker (Suzhou) Co., Ltd.
+China (Mainland)
+Certificate of Conformity (Module A)
+Hand Held Vibration Sander
+KA160 KA161 KA165GT
+50253832
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

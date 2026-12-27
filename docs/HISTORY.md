@@ -2,6 +2,8 @@
 
 **[31 cases with a reported original](COMPARISONS.md)** sit within 124 additional groups identified by regulators in Spain and Romania. They are historical examples. They do not count toward the [commercial screen](SCREENING.md) and do not establish how often fraud occurs.
 
+[Saved notices and scans for all 124 groups](../evidence/history.md) · [Searchable warning rows](../evidence/warnings/README.md)
+
 ## Four examples you can inspect
 
 ### H057 · Face masks added to a medical certificate
@@ -35,11 +37,12 @@ This independently located comparison is separate from the 31 cases where a regu
 
 ### Check the five source files
 
-The [source receipts](../data/example-copies.csv) record page numbers, local names and hashes. The first command downloads the five third-party files and checks each SHA-256 before saving. Choose a directory outside the repository. The second command rechecks existing files offline. Add `--case H057` or `--case H095` for just one example.
+The [source receipts](../data/example-copies.csv) record page numbers, filenames and hashes. The first command checks the five [archived files](../evidence/examples) offline. The optional second command fetches fresh copies into a different folder and checks each SHA-256 before saving. Add `--case H057` or `--case H095` to check one example.
 
 ```sh
+python3 tools/check_copies.py --files evidence/examples
+# Optional live comparison
 python3 tools/check_copies.py --fetch ../comparison-files
-python3 tools/check_copies.py --files ../comparison-files
 ```
 
 The script checks file identity. The field readings are manual. If a link changes, a mismatch requires a fresh inspection.
@@ -55,7 +58,7 @@ The [Spanish regulator’s attachment](https://alertasps.aemps.es/alertasps/docu
 The optional verifier uses pypdf and pypdfium2. It was tested with versions 6.21.4 and 5.13.0.
 
 ```sh
-python3 tools/check_h036.py /path/to/h036.pdf
+python3 tools/check_h036.py evidence/examples/H036.pdf
 ```
 
 ## What the archive contains
@@ -94,9 +97,10 @@ The six saved issuer views were parsed with the same code used for N1–N5 and K
 
 [Browse all 34 misses](WARNING-SEARCH.md). Three notices expressly mention issuer confirmation. The separate register checks distinguish full references from base records and unrelated prefixes. No missing key establishes that a case was new to TÜV.
 
-Run the metadata checks from the repository root.
+Run the archive and metadata checks from the repository root.
 
 ```sh
+python3 tools/check_evidence.py
 python3 tools/check_history.py
 python3 tools/comparisons.py --check
 ```

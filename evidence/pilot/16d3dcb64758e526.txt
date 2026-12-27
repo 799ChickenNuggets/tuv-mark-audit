@@ -1,0 +1,49 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  16d3dcb64758e5266ae4f2f6b9d9a0e1203d3932bd7918e90c8e0f1209fa4d2a
+
+Page title
+Certificate No. S 50680779
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+Zhejiang Youmay Industry Co., Ltd.
+Hardware Machine Industrial Area
+Wuyi
+Zhejiang
+China (Mainland)
+Certificate Number
+S 50680779
+Order Number
+326101265
+Certified Product
+Ladder
+Model Designation:
+AF0102A AF0103A AF0104A AF0105A
+AF0106A AF0107A AF0108A
+AF0302D AF0303D AF0304D AF0305D
+AF0306D AF0307D AF0308D
+Fulfilled Standards
+AfPS GS 2019:01 PAK
+EK5/AK1 17-02.4:2021
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2025-06-09
+Certificate Type
+GS-Mark Approval
+Tested safety
+The German GS mark is a voluntary safety mark. It is not a universal quality seal, but is meant to ensure that the technical requirements for the safety of a product are met and will be monitored by an independent testing company such as TÜV Rheinland. All legal requirements for the product regarding human health and safety of are covered by the tests. Very different tests may be necessary, depending on the product.
+The manufacturer must arrange for the product to receive a so-called "type test" by an evaluation body such as TÜV Rheinland. TÜV Rheinland carries out the required tests in recognised laboratories worldwide.
+TÜV Rheinland performs checks to maintain the certification. Tests are carried out to ascertain whether the manufactured product still conforms to the tested type or whether changes have been made. Such inspections, which usually take place on an annual basis, also include a control of the quality system as well as the final examination. The aim is to determine whether mass production can ensure the safety requirements for the product.
+The award of the GS mark is governed by the Product Safety Act and limited to a maximum of five years. It expires automatically if there is any change to the tested product.
+Certified products may be labelled with the GS mark.
+More information can be found
+here
+Further Information
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+16646cdd867454d9  Certipedia_Picture.jpg

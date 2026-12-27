@@ -1,0 +1,104 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  00ae31bbe4055e52fddcd049f4eb3255927ca9f1c1172f6d7b07273079d1a333
+
+Page title
+200 L Vacuum Tube Solar Water Heater | PASSION
+
+Selected text in the captured page
+200 L Vacuum Tube Solar Water Heater with 20 Tubes and Thermosiphon System
+Key attributes
+Other recommendations for your business
+300 L Non-Pressurized Solar Water Heater with 304 Stainless Steel Tank
+100 L Non-Pressurized Vacuum Tube Solar Water Heater with 58 mm Evacuated Glass Tubes
+300 L Non-Pressurized Vacuum Tube Solar Water Heater with SUS304 Tank
+180L Compact Vacuum Tube Solar Water Heater with 58mm Evacuated Tubes
+300 L Non-Pressurized Vacuum Tube Solar Water Heater with SUS 304 Tank
+200 L Non-Pressurized Vacuum Tube Solar Water Heater with SUS304 Tank
+200 L Non-Pressurized Vacuum Tube Solar Water Heater with 304 Stainless Steel Tank
+150 L Non-Pressurized Vacuum Tube Solar Water Heater with 15 Evacuated Glass Tubes
+200 L Non-Pressurized Solar Water Heater with 58 × 1,800 mm Evacuated Tubes
+200 L Vacuum Tube Solar Water Heater with 304 Stainless Steel Tank and OEM Options
+Compact Direct Vacuum Tube Solar Water Heater — 200 L
+Product identity
+Product type Compact, direct, non-pressurized solar water heater
+Model / capacity 200 L
+Structure Integrated tank and vacuum tubes; thermosiphon circulation
+Brand PASSION / OEM
+Origin China
+Price Negotiable; FOB and CIF terms are stated in product documentation
+Procurement snapshot
+Minimum order quantity 1 unit in product attributes; 5 sets in detailed description. Confirm the applicable order configuration.
+Stated supply capacity 5,000 units/month in product attributes; 500 sets/day in detailed description. Confirm the current capacity basis and allocation.
+Stated delivery time 10 working days in product attributes; 7 days / order-dependent in detailed description. Confirm schedule against quantity and destination.
+Payment terms L/C, T/T, D/P in attributes; T/T and L/C in detailed description
+Packaging Cartons, plywood cases, or pallets; agree packing specification before order
+Heat preservation Listed as 3 days; performance conditions and test method should be agreed for the selected configuration.
+Technical Specifications
+Parameter Listed specification Procurement / engineering note
+System type Non-pressurized, direct thermosiphon Verify site plumbing and static head limits with the supplier; this is not specified as a pressurized tank.
+Collector tube Evacuated glass tube; 58 × 1,800 mm listed for the capacity series Detailed description also lists AL-N/AL tubes in 47 × 1,500 mm and 58 × 1,800 mm formats. Confirm coating and selected tube dimensions.
+200 L tube count 20 tubes Series table associates 20 tubes with 200 L nominal water capacity.
+Inner tank Product attributes: Stainless Steel 316L; detailed description: coated enamel These are materially different constructions. Confirm the actual tank material, wetted-surface specification, and approved drawing before purchase.
+Outer tank Colored / painted steel; detailed description states 0.4 mm thickness Finish color is stated as customer-selectable. Confirm coating system and corrosion requirements for the destination environment.
+Insulation 55 mm polyurethane foam Thermal retention depends on ambient conditions, installation, and usage.
+Support frame 1.2 mm galvanized steel with rust-proof treatment Bracket tilt options listed as 0°, 20°, 30°, or 45°. Confirm the selected angle, mounting surface, and wind-load suitability.
+Glass thickness 1.6 mm, as stated in detailed description Confirm the glass specification and applicable inspection criteria for the ordered tube assembly.
+Tank operating pressure Non-pressurized type No operating-pressure rating is supplied; do not treat the unit as a pressure vessel.
+Accessories Stainless-steel bolts and nuts, waterproof silicone rubber, dust-proof rubber seals, plastic pipe holder, ventilating cap Verify accessory quantities and material details on the purchase order.
+Optional devices Auxiliary feed tank, electric heater, intelligent controller Optional devices are not included in the base configuration unless stated in the quotation.
+Warranty stated 6 years for integrated system exchange; 15 years for vacuum-tube compensation for original quality problems Confirm exclusions, claim evidence, remedy, start date, and destination-market applicability in the sales contract.
+Capacity and Container-Loading Reference
+Tube quantity Tube size Water capacity Indicative users Units per 20GP / 40HQ
+10 58 × 1,800 mm 100 L 1–2 people 68 / 165
+15 58 × 1,800 mm 150 L 2–3 people 53 / 128
+20 58 × 1,800 mm 200 L 3–4 people 40 / 97
+24 58 × 1,800 mm 240 L 4–5 people 34 / 82
+30 58 × 1,800 mm 300 L 5–6 people 28 / 68
+36 58 × 1,800 mm 360 L 6–7 people 24 / 57
+42 58 × 1,800 mm 420 L 7–8 people 20 / 50
+Operating Principle and Installation Considerations
+Thermosiphon circulation
+Installation and commissioning checks
+Product Detail Image
+Manufacturer Profile
+Certification Records and Scope
+CE — ISET S.R.L.
+CE — TÜV Rheinland LGA Products GmbH
+Bulk-Buyer FAQ
+Procurement Due-Diligence Checklist
+Before order confirmation
+Before shipment and payment release
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Model / capacity
+Stated supply capacity
+5,000 units/month in product attributes; 500 sets/day in detailed description. Confirm the current capacity basis and allocation.
+Evacuated glass tube; 58 × 1,800 mm listed for the capacity series
+Series table associates 20 tubes with 200 L nominal water capacity.
+No tensile strength, dimensional tolerance, thermal efficiency, stagnation temperature, or standardized heat-loss test value is specified in the supplied product documentation. Such values should be established through an agreed drawing, inspection plan, and applicable test report rather than inferred.
+Water capacity
+The detailed description separately lists capacities of 100, 150, 200, 250, and 300 L. Confirm available model sizes and the final tube-count-to-capacity configuration in the order specification.
+Use the optional electric heater or controller only when selected and installed in accordance with applicable electrical and local safety requirements.
+The records below are presented with their stated product scope and issue details. Confirm the certificate’s current validity, model applicability, and destination-market requirements against the original documents before procurement.
+Certificate number:
+IT041448PS170410
+Low Voltage Directive 2014/35/EU and Electromagnetic Compatibility Directive 2014/30/EU
+The stated scope identifies solar water heaters. Match the certificate and applicable model documentation to the specific ordered configuration.
+AN 50313305 T0001
+Low Voltage Directive 2006/95/EC
+This certificate scope refers to an electrically operated water-heating device / auxiliary heater, not universally to every non-pressurized solar-heater configuration.
+The product attributes state an MOQ of 1 unit, while the detailed description states a minimum order of 5 sets. Confirm the applicable MOQ for the selected capacity, options, packaging, and destination in the pro forma invoice.
+Request an approved bill of materials, dimensional drawing with tolerances, material grade declarations, and incoming/final inspection criteria. Where applicable to the confirmed material and order, agree mill test certificates (MTCs) or equivalent traceability records. The supplied listing does not state dimensional tolerances or mechanical-property test values.
+Which inspection and test reports are appropriate before shipment?
+Agree a pre-shipment inspection covering model and capacity, tube count and condition, tank and frame materials, workmanship, accessories, packaging, and nameplate or marking requirements. Request available test reports and certificate copies relevant to the exact configuration. If independent testing is required, specify the inspection agency, sampling plan, acceptance criteria, and cost allocation in the contract.
+What after-sales and technical support terms should buyers clarify?
+An assistant feed tank, electric heater, and intelligent controller are listed as optional devices. Confirm whether each is included, its electrical and control specifications, compatibility with the ordered unit, and any separate certification or installation requirements.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

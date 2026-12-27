@@ -1,0 +1,30 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  070ff4b4e8d1bdc7b608beb2d8f9a479c906aa9270df01a994f8c64377acdb14
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. S 50418948
+Certificate Holder
+Zhejiang Zhaoxin Special Fiber
+Technology Co., Ltd.
+999 Touba Rd., Tangpu Ind. Zone,
+Anji County, Huzhou City,
+Zhejiang
+China (Mainland)
+Certificate Number
+S 50418948
+Certified Product
+Lifting Strap (Flat Woven Webbing Sling)
+Model Designation:
+ZXSL1 ZXSL2 ZXSL3 ZXSL4 ZXSL5 ZXSL6 ZXSL8 ZXSL10
+Fulfilled Standards
+EN 1492-1+A1:2008
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2019-01-31
+This certificate is no longer valid.

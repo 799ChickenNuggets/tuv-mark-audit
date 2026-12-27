@@ -1,0 +1,46 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  12ec8124b1fbb53f88dec2c61450fb400a763b2de4484db839f4d1023af78505
+
+Page title
+Certificate No. AK 50402529
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Previous page
+01
+02
+Next page
+Certificate Holder
+Ningbo Richen Electrical Appliance
+Co., Ltd.
+No.19 Yongdinghe Road,
+Xiapu, Beilun
+Ningbo
+315807 Zhejiang
+China (Mainland)
+Certificate Number
+AK 50402529
+Order Number
+154286807
+Certified Product
+Radio Equipment (Electric heater; Remote controller)
+Model Designation:
+EF119B EF158B EF159P EF159L EF160B
+RSC15B
+Fulfilled Standards
+EN 300220-2 V 3.1.1:2017
+EN 55014-1:2006+A1+A2
+EN 301489-1 V 2.1.1:2017
+EN 301489-3 V 2.1.1:2017
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2018-03-29
+Certificate Type
+Certificate of Conformity
+The certificate of conformity (CoC) refers to the product specified in the certificate. The certificate demonstrates that a product sample was tested and evaluated at a specific time, and found to be in conformity with the assessment requirements specified in the certificate.
+A CoC is relevant to importers and exporters to prove that products comply with local regulations.
+This certificate does not imply an assessment of the product’s production and does not permit the use of a TÜV Rheinland test mark.
+Further Information

@@ -1,0 +1,53 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  f993a469c3f4dc72a0ee49cc155ce0718f56a875cc66b3d14dc1979a20a7ac7b
+
+Page title
+Product attestations matching "Sunshare Technology"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "Sunshare Technology" found 14 results.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+Sunshare Technology Co.,Ltd.
+China (Mainland)
+TÜV-Mark Approval
+PV-Inverter
+SR-C800EUT
+1111303098
+Energy Storage System
+SR-S1K2EEU-x (x = Battery number/Rat...
+1111306350
+SR-C1K2EU
+1111309452
+Certificate of Conf. Low Voltage D.
+50682583
+Certificate of Conformity EMC
+50682685
+Grid Code Certificate
+50683418
+SR-S1K2EEU-x (x=Battery number/Rated...
+50689876
+50692708
+Sunshare Glory E1500
+50693012
+50698219
+50699653
+50702667
+Certificate of Conformity
+50710776
+50711291
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

@@ -1,0 +1,15 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  1b198d5e9b38bd095f1ea626d0228a771de9f800aa21fa0593c7774b092f2e2b
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate Holder:
+Hubei Kangning Protective Products Co., Ltd.
+This certificate is no longer valid.
+
+Link text in the register page
+Certificate No. DD 60131859 0001

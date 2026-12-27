@@ -1,0 +1,41 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  29213452cc1443b9484ac4701caa7385e40b7fc18f20cae445e6e80ba9f3c14f
+
+Page title
+Certificate No. AN 50350489
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+Zhongshan Topson Electrical
+Appliances Co., Ltd.
+No.6, Jinsan Road West, Sanjiao Town,
+Zhongshan,
+Guangdong
+China (Mainland)
+Certificate Number
+AN 50350489
+Order Number
+174052033
+Certified Product
+Fan (Mist fan)
+Model Designation:
+TSP40-EA TSP40-EB TSP40-EC TSP40-ED
+Fulfilled Standards
+EN 62233:2008
+EN 60335-2-98:2003+A1+A2
+EN 60335-2-80:2003+A1+A2
+EN 60335-1:2012+A11
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2016-07-07
+Certificate Type
+Certificate of Conf. Low Voltage D.
+CoC (Certificate of Conformity)
+The certificate of conformity (CoC) refers to the product specified in the certificate. The certificate demonstrates that a product sample was tested and evaluated at a specific time, and found to be in conformity with the assessment requirements specified in the certificate.
+A CoC is relevant to importers and exporters to prove that products comply with local regulations.
+This certificate does not imply an assessment of the product’s production and does not permit the use of a TÜV Rheinland test mark.
+The holder of the certificate is authorized to use this certificate in connection in with the EC declaration of conformity unless the product is altered.
+Further Information

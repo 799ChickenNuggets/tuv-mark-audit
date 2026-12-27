@@ -1,0 +1,15 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  8d9a366932398161f0d68c631ff64ae8dc25b6c0c4eed01a725e7c0ecca7449b
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate Holder:
+Suzhou Victor Medical Equipment Co., Ltd.
+This certificate is no longer valid.
+
+Link text in the register page
+Certificate No. DD 60111840

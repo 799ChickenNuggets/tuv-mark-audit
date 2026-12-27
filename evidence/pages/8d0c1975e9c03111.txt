@@ -1,0 +1,92 @@
+Public page extract
+Source host  www.difvan.com
+Source SHA-256  8d0c1975e9c03111a2f603a3693a2ad3c9efecd3cc7a6d2659be3f557ff82bb8
+
+Page title
+Cable Accessories Supplier & Wiring Accessories Manufacturer
+
+Selected text in the captured page
+Our Cable & Wiring Accessories Range
+Cable Ties
+Cable Lugs
+Cable Glands
+Wire Terminals & Connectors
+Terminal Blocks
+Heat Shrink Tubing
+Heat Shrink Connectors
+Cable Clips & Clamps
+Tie Mounts & Wire Duct
+Cable Markers
+Crimping Tools
+Solar Connectors
+Low-Voltage Cable Accessories for Electrical Installation
+Electrical Wiring Accessories Specifications at a Glance
+Product Materials Main Types Key Specification
+Cable ties Nylon 66 (PA66), SS304 / SS316 Standard, heavy duty, UV, releasable, stainless -40°C to +85°C (nylon), UL 94V-2
+Cable lugs 99.9% copper, tinned copper, aluminium, bimetallic Crimp, compression, tubular, 90° Up to 1000 mm² conductors
+Cable glands Nylon PA66, nickel-plated brass, stainless steel Metric (M), PG, NPT, armored, EMC IP68 sealing
+Wire terminals Copper / brass with PVC or nylon insulation Ring, spade, pin, butt, disconnects Color-coded by wire gauge (AWG)
+Heat shrink tubing Polyolefin, PVC Single-wall, dual-wall adhesive-lined 2:1 and 3:1 shrink ratio
+Cable clips & mounts Nylon, PE, steel Round, flat, R-type, adhesive, screw mount Sized to cable outer diameter
+How to Choose the Right Cable Accessories
+Cable Accessories vs Wiring Devices
+One Wiring Accessories Supplier for Your Whole Order
+Where Our Cable Accessories Are Used
+Power Distribution & Panels
+Solar & Renewable Energy
+Construction & Building
+Marine & Industrial
+Wholesale & OEM Cable Accessories
+Wiring accessories under your own brand
+Why Distributors Choose Us as Their Cable Accessories Supplier
+Factory Direct
+Free Samples
+Private Label
+Export Packing
+Our Wiring Accessories Factory in Yueqing, China
+Quality Checks in Production
+Packing Options & Certificates
+Packing Options
+Certificates by Product
+Cable Accessories Supplier FAQs
+Company Information & Downloads
+Get a Quote from Our Cable Accessories Team
+Send Your Inquiry Now
+Low-voltage accessories
+Nylon PA66 · brass · stainless · IP68
+MC4 type · 1000 V / 1500 V · branch
+A quick overview of the main cable accessories we supply. Full size charts and technical data are on each product page.
+Nylon 66 (PA66), SS304 / SS316
+-40°C to +85°C (nylon), UL 94V-2
+Nylon PA66, nickel-plated brass, stainless steel
+IP68 sealing
+1000 V and 1500 V DC versions
+Outdoors, choose UV resistant cable ties and IP68 cable glands. For salt spray and high heat, choose stainless steel.
+Utility-grade joints and terminations for medium and high-voltage cable. Not part of our range.
+Solar connectors, UV resistant cable ties and IP68 cable glands for PV arrays and inverters.
+PACKING & CERTIFICATES
+We list each certificate with the products it actually covers:
+ISO 9001:2015, UL Recognized Component (UL 62275), TÜV Rheinland, SGS RoHS
+CE (EMC Directive), metric, PG and NPT models
+CE (Low Voltage + EMC Directives)
+See the full scope and certificate numbers on our
+certificates page
+View All Certificates
+Quick answers on our range, ordering and certificates.
+Do you make medium or high-voltage cable joints?
+No. Our cable accessories are low-voltage parts for electrical installation, panels and wire harness. We do not make MV/HV joints, terminations, switches or sockets.
+Which certificates do your products have?
+Nylon cable ties: ISO 9001:2015, UL 62275 (Recognized Component), TÜV and SGS RoHS. Cable glands and terminal blocks carry CE. Details are on our
+Download Catalogue
+Learn more about us before you order, or download the full catalog.
+Download Our Catalog
+Certificates
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+58ba3347c699aaed  REACH-Declaration-compressed-768x990.webp
+45d5db69da74e9fb  REACH-Declaration-compressed.webp
+021a925af1e3ab2c  SGS-RoHS-Test-Report.png
+a5fd913b63679da0  difvan-ul-certificate-compressed.webp
+af0e98477d1cf35e  iso-9001-compressed.webp

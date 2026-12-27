@@ -1,0 +1,44 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  53c70401ec4bc0f3e246a35527728dc1b0defbb5ed2d740bb7c646695925fb0d
+
+Page title
+Certificate No. AM 50683742
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+QINGDAO EVERUN MACHINERY
+CO., LTD
+NO. 101 SHENZHEN ROAD
+QINGDAO
+Shandong
+China (Mainland)
+Certificate Number
+AM 50683742
+Order Number
+178219170
+Certified Product
+Wheel Loader
+Model Designation:
+ER08E
+ER08EH
+Mtech 1.5E
+Fulfilled Standards
+EN ISO 12100:2010
+EN 474-1:2022
+EN 474-3:2022
+EN 474-3:2022/AC
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2025-06-30
+Certificate Type
+Certificate of Conformity (Module A)
+CoC (Certificate of Conformity)
+Certificate of Conformity
+The certificate of conformity (CoC) refers to the product specified in the certificate. The certificate demonstrates that a product sample was tested and evaluated at a specific time, and found to be in conformity with the assessment requirements specified in the certificate.
+A CoC is relevant to importers and exporters to prove that products comply with local regulations.
+This certificate does not imply an assessment of the product’s production and does not permit the use of a TÜV Rheinland test mark.
+The holder of the certificate is authorized to use this certificate in connection in with the EC declaration of conformity unless the product is altered.
+Further Information

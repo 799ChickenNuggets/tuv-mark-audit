@@ -1,0 +1,132 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  86fad071503670c22a600fcc124a343cf21619f7118509b5b066757b18c317eb
+
+Page title
+300 L Split Solar Water Heater with Flat Plate Collector
+
+Selected text in the captured page
+300 L Split Solar Water Heater with Flat Plate Collector and SUS304 Tank
+Key attributes
+Other recommendations for your business
+500 L Split Solar Water Heater with Copper Coil and 6 Bar Working Pressure
+500 L Split Pressure Solar Water Heater with Flat Plate Collector and Two Copper Coils
+Split Pressurized Flat Plate Solar Water Heater, 100–1,500 L Capacity
+250 L Split Solar Water Heater with Flat Plate Collector and 304 or 316 Steel Tank
+Split Pressurized Solar Water Heater with Flat Plate Collector, 1,000–3,000 L
+250 L Split Solar Water Heater with Copper Flat Plate Collector
+Split Pressurized Solar Water Heater with Flat Plate Collector 100L to 2000L
+200L Pressurized Split Solar Water Heater with 20-Tube Heat Pipe Collector
+300 L SUS304 Split Solar Water Heater with Pressurized Flat Plate Collector
+250 L Split Pressurized Solar Water Heater with Flat Plate Collectors and SUS304 Tank
+Split Solar Water Heater — 300 L
+Product Attributes
+Attribute Specification
+Model / capacity 300 L
+Structure Split system
+Collector type Flat plate
+Collector absorber material Red copper, as stated in product attributes
+Collector coating Black chrome, as stated in product attributes
+Inner tank Stainless steel 304
+Outer tank Painted steel
+Bracket Aluminium alloy
+Origin China
+Certification field CE; see the certificate records and their stated scopes below
+Minimum order quantity 1 unit
+Supply ability 5,000 units per month
+Delivery time 10 working days, subject to order confirmation
+Packaging stated in attributes Cartons, plywood case or pallet
+Payment terms L/C, T/T
+Price Negotiable
+Detailed Technical Specifications
+Assembly Parameter Documented specification
+Water tank Inner tank Stainless steel SUS304 2B; thickness 1.5 mm
+Water tank Outer tank Galvanized steel; thickness 0.6 mm. Product attributes separately identify the outer tank as painted steel.
+Water tank Diameter 370 mm / 480 mm
+Water tank Insulation Polyurethane; thickness 55 mm
+Water tank Copper connection 1/2 in
+Water tank Water connection 3/4 in
+Water tank Electric auxiliary heater 1,500 W; listed twice in the supplied specification
+Water tank Magnesium bar 1 unit
+Water tank P/T valve 1 unit
+Heat exchanger Copper coil Quantity stated as 2
+Heat exchanger Coil length 30 m × 2
+Heat exchanger Diameter and wall thickness 12 mm diameter; 1.0 mm thickness
+Working station Intelligent controller 1 unit
+Working station Expansion vessel 1 unit
+Working station Circulation pump 1 unit
+Bracket Material Aluminium stated in product attributes; detailed specification states “aluminum steel”; thickness 1.5 mm. Confirm exact alloy and material designation against the purchase specification.
+Bracket Angle Other; confirm installation angle for the project.
+Flat-plate collector Dimensions 2,000 × 1,000 × 80 mm
+Flat-plate collector Absorber area 1.84 m²
+Flat-plate collector Absorber coating Blue selective coating in detailed specifications; black chrome in product attributes. Confirm the ordered configuration.
+Flat-plate collector Insulation Fiberglass
+Flat-plate collector Absorptance 93% (as stated)
+Flat-plate collector Emittance 6% (as stated)
+Flat-plate collector Sealing EPDM sealing strip
+Flat-plate collector Header tubes Copper, Ø22 × 0.6 mm; quantity 2
+Flat-plate collector Flow tubes Copper, Ø10 × 0.5 mm; quantity 7
+Flat-plate collector Cover glass Textured tempered glass; thickness 4 mm
+Flat-plate collector Back sheet Galvanized steel; thickness 0.4 mm
+Packaging Sample order Wooden box
+Packaging Bulk order Export carton with foam protection
+Warranty Stated period 6 years; confirm coverage, exclusions and commencement terms in the sales contract.
+System Design and Operating Principle
+Temperature-difference control sequence
+Installation and commissioning considerations
+Product Description
+System components
+Functional characteristics
+Manufacturer-stated product and service information
+Catalogue reference
+Manufacturer Profile
+Certification Records
+Record Certificate number and issuer Standard and issue date Stated scope Certificate image
+CE IT041448PS170410 ISET S.R.L. Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU 10 April 2017 Solar water heater
+CE AN 50313305 0001 TÜV Rheinland LGA Products GmbH Low Voltage Directive 2006/95/EC 6 August 2015 Electrically operated water-heating device; electric auxiliary heating for a solar water storage tank
+Buyer FAQ and Procurement Checklist
+Due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+300 L nominal capacity; stainless-steel inner tank; flat-plate collector; split structure.
+Minimum order quantity: 1 unit. Stated supply capacity: 5,000 units per month. Stated delivery time: 10 working days; confirm schedule against order configuration and destination.
+Model / capacity
+Certification field
+CE; see the certificate records and their stated scopes below
+Stainless steel SUS304 2B; thickness 1.5 mm
+1,500 W; listed twice in the supplied specification
+30 m × 2
+Before operation, inspect connections and seals, fill and purge the circuit, verify pump direction and controller sensor readings, and check the pressure/temperature safety device.
+The following certificate records are presented with their stated issuer, standard, date and product scope. Certificate scope is specific to each record and should not be interpreted as blanket certification of every product or configuration.
+Certificate number and issuer
+Certificate image
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+AN 50313305 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+The 2017 certificate states a solar water heater scope and references the listed EU directives. The 2015 certificate scope is limited to the stated electrically operated water-heating device and auxiliary heating for a solar storage tank. Buyers should verify certificate validity, product-model coverage and applicable market requirements against the original documents for the exact ordered configuration.
+Which inspection records and test reports can be requested?
+Agree the inspection plan and acceptance criteria before order placement. Buyers may request material certificates where available, dimensional inspection results, tank and hydraulic leak/pressure-test records, electrical safety checks for the auxiliary heater, controller and pump functional checks, and applicable third-party inspection reports. Confirm report format, sampling level, test conditions and model coverage; do not assume a test or report is included unless agreed in writing.
+What technical information is needed for installation and commissioning?
+Approve the final model, bill of materials, coating, tank construction, dimensions, drawings and product revision.
+Check certificate issuer, number, validity, standards and scope against the exact product configuration and destination-market rules.
+Confirm production capacity allocation, delivery milestones, Incoterms, shipment documents and destination-specific logistics.
+Record warranty coverage, technical documentation, after-sales responsibilities and dispute-resolution terms in the contract.
+30-Tube Heat Pipe Solar Collector with 58 mm by 1800 mm Evacuated Tubes
+3LSIS 24V Solar Water Pump with Screw Impeller and Integrated MPPT Controller
+USD10/UNIT
+SR609C Solar Water Heater Controller, 220 V or 110 V, 0–99°C Temperature Range
+Solar Water Heater Circulating Pump RS15/6, 10 Bar, Three-Speed Control
+USD60/UNIT
+LSPS DC Brush Solar Deep Well Pump with 20 m Cable for Clean Water
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

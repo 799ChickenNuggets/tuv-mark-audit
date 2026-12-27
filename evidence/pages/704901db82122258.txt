@@ -1,0 +1,22 @@
+Public page extract
+Source host  www.hepsa.mx
+Source SHA-256  704901db82122258c51f1440be7c898457cc7a5b54a857f2f203b77094f30568
+
+Page title
+ME-1130 ESLINGA OJO A OJO POLIÉSTER AMARILLO 3"X6M 2 CAPAS 3T WESTON
+
+Selected text in the captured page
+Product Pdf
+Preguntas
+ME-1130
+ESLINGA
+3 TONELADAS
+Certificado de calidad :
+Basado en 0 opiniones.
+1.00kg
+Capacidad: 3 toneladas
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+e45f6071eec548be  65a61bd07e2a58641750b6748cfa77ee-CTEslingaOjoAOjoC.pdf

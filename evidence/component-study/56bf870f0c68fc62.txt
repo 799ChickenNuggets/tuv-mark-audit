@@ -1,0 +1,33 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  56bf870f0c68fc623c9976209c90402c686f8e117bb9b7e6eb8a0ae4169fcd48
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. S 50489196
+Certificate Holder
+SHENZHEN BOYAXUAN TECHNOLOGY
+DEVELOPMENT CO., LTD.
+3/F, 1st Building,
+Xing Wei (Feng Huang)
+Third Industrial Area, Fuyong Street,
+Shenzhen
+518100 Guangdong
+China (Mainland)
+Certificate Number
+S 50489196
+Certified Product
+Power Supply (AC/DC ADAPTER)
+Model Designation:
+BYX2-XXXYYYYE, BYX3-XXXYYYYZ (BOYAXUAN)
+Fulfilled Standards
+EN 61558-2-16:2009+A1
+EN IEC 61558-1:2019
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2021-01-25
+This certificate is no longer valid.

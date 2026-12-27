@@ -1,0 +1,125 @@
+Public page extract
+Source host  cabletiesmanufacturer.com
+Source SHA-256  d9a8d8a323a595b4e017895e48eace87dbc91d5a99e693fba716ddbb7310eb06
+
+Page title
+Cable Tie Manufacturer in China | Shangbo Plastics
+
+Selected text in the captured page
+Nylon, Stainless Steel and Custom Cable Ties from One Supplier
+Nylon Cable Ties
+Metal Detectable Ties
+Heavy-Duty Ties
+Mounts & Accessories
+Stainless Steel Cable Ties
+Reusable Cable Ties
+Cable Tie Tools
+Cable ties engineered for different environments
+Cable Ties for Food Production Lines
+UV Resistant Cable Ties
+Low Temperature Cable Ties
+Releasable Ties for Maintenance Work
+Custom Colour Cable Ties
+Nylon Cable Tie Sizes by Width
+2.5 mm
+3.6 mm
+4.8 mm
+7.6 mm
+9.0 mm
+Popular cable tie sizes
+Size (length × width) Inches Tensile strength Max bundle diameter
+100 × 2.5 mm 4″ 18 lbs 22 mm (0.9″)
+150 × 3.6 mm 6″ 42 lbs 35 mm (1.4″)
+200 × 4.8 mm 8″ 50 lbs 53 mm (2.1″)
+300 × 4.8 mm 12″ 50 lbs 86 mm (3.4″)
+380 × 7.6 mm 15″ 130 lbs 102 mm (4″)
+450 × 7.6 mm 18″ 130 lbs 130 mm (5.1″)
+760 × 9.0 mm 30″ 175 lbs 225 mm (8.9″)
+1,020 × 12.4 mm 40″ 250 lbs 295 mm (11.6″)
+Cable Ties and Zip Ties for Every Industry
+Electrical Installation
+Telecom & Data
+Food Processing
+Distribution
+Why Choose Shangbo Plastics
+100% virgin PA66
+Our own factory, 40 machines
+Tested to IEC 62275
+Batch traceability
+Mixed orders from US$5,000
+Private-label packaging
+Inside Our Cable Tie Factory in Bozhou, China
+Quality Control Inside Our Cable Tie Factory
+Raw Materials
+Injection Molding
+Quality Inspection
+Precision Instrument Testing & Laboratory Verification
+Custom Packaging
+Finished Goods Shipment
+In-House Moulds and Test Lab at Our Cable Tie Factory
+Hot-runner moulds made in-house
+40 injection machines with robotic arms
+Test instruments in our own lab
+The same material quality in every cable tie order
+Certified Cable Tie Quality for International Buyers
+Packaging for wholesalers, importers and retail programs
+Your brand on every bag
+Barcodes and carton marks
+Pack sizes to your price list
+Cartons sorted for mixed orders
+Proven supply experience for demanding applications
+Sweden Food Production Supply
+Russian Wholesale Distributor
+UAE Data Centre Supply
+US Brand Custom Cable Ties
+Trusted by distributors and importers worldwide
+Send your size list, quantity and packaging request
+Common questions before sending an RFQ
+Still have a question?
+Cable Tie Guides & Insights
+UL 181 and Duct Ties: What the UL 181B Rating Means
+Cable Lacing vs Cable Ties: Which One to Use for Network and Aircraft Wiring
+Cable Tie HSN Code: Duty, GST and Import Steps for India
+Can Zip Ties Withstand Heat? Temperature Limits by Material
+PA66 cable ties for electrical, telecom, construction and general fastening applications.
+UV-stabilised PA66 for sunlight exposure
+Our standard PA66 range covers 95 sizes, from 2.5 mm mini ties to 12.4 mm straps. Pick the width by the load, then the length by the bundle diameter.
+18 lbs
+42 lbs
+50 lbs
+130 lbs
+175 lbs
+250 lbs
+Standard ties are moulded from virgin PA66 supplied by INVISTA, not from recycled material.
+Loop tensile strength is tested in our in-house lab, backed by a TÜV certificate.
+Download Catalogue (PDF)
+Real photos from our production base: the factory building, the injection moulding hall, the PA66 raw material store and the finished goods warehouse behind every export order.
+Daily Production Capacity
+Our commitment to quality is demonstrated through comprehensive testing and international certifications, ensuring every cable tie meets the highest performance standards.
+Download test report
+Made with genuine imported INVISTA nylon 66 (UL 94 V-2 rated) for superior performance and safety.
+Flame retardancy testing (UL 94 V-2 rated material); tensile strength & impact resistance (universal testing machines).
+Final quality approval → secure packaging → on-time global delivery.
+Virgin PA66
+Our standard nylon cable ties are moulded from 100% virgin PA66 resin supplied by INVISTA. A certificate of analysis or material declaration is available on request.
+Material compliance is checked by an independent lab. The SGS RoHS test report is available for supplier approval, import and audit files.
+Ties are made from UL 94 V-2 rated material and certified by TÜV to IEC 62275, the international standard for cable ties.
+A cable tie is only as reliable as the resin it is moulded from. That is why our standard ties use 100% virgin PA66, and why each batch is recorded from raw material to carton label.
+Retained samples are kept from production, so if a question comes up later we can compare your delivery against the original batch. Certificates and test reports are ready for your supplier approval file.
+View Certificates & Test Reports
+Certifications
+Our cable ties are backed by recognised certifications and test reports — supporting your supplier approval, import and audit requirements.
+ISO 9001
+TÜV IEC 62275
+TÜV EN IEC 62275 Report
+Do you provide compliance documents and test reports?
+Yes. We provide RoHS, REACH, SGS and material compliance documentation on request, plus ISO 9001 and CE references — supporting your supplier approval and import requirements.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+f4d767858d8c0579  shangbo-iso-certificates.pdf
+a24a6bae2b793efb  shangbo-sgs-rohs-iec62321-test-report.pdf
+e2c1396801a6ba65  shangbo-tuv-en-iec-62275-test-report.pdf
+f6f91c09532b9597  shangbo-tuv-iec-62275-certificate.pdf
+e46c771bd94bc452  shangbo-uv-resistant-certificate.pdf

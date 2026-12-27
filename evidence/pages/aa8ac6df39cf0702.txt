@@ -1,0 +1,124 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  aa8ac6df39cf07020d5c920824e5d1bccfa79d8b36853346eda65edd556ed649
+
+Page title
+Pressurized Heat Pipe Solar Water Heater 300 L
+
+Selected text in the captured page
+Pressurized Heat Pipe Solar Water Heater 300 L with 304 Stainless Steel Tank
+Key attributes
+Other recommendations for your business
+Integrated Heat Pipe Solar Water Heater 150–300 L with Stainless Steel Tank
+Pressurized Heat Pipe Solar Water Heater 100–300 L with 0.6 MPa Working Pressure
+300 L Pressurized Heat Pipe Solar Water Heater with 0.6 MPa Working Pressure
+300 L Pressurized Heat Pipe Solar Water Heater with 0.6 MPa Maximum Working Pressure
+200 L Heat Pipe Solar Water Heater with 6 Bar High-Pressure Tank
+200 L Pressurized Heat Pipe Solar Water Heater with SUS304 Tank, 6 Bar
+200 L Pressurized Heat Pipe Solar Water Heater with 20 Borosilicate Vacuum Tubes
+200 L Pressurized Heat Pipe Solar Water Heater with Stainless Steel Tank and Electric Backup
+200 L Pressurized Heat Pipe Solar Water Heater with SUS304 Stainless Steel Tank
+250L Rooftop Heat Pipe Solar Water Heater with 6 Bar Pressurized Tank
+Product Overview
+Key Specifications
+Parameter Specification
+Model / capacity 300 L / 200 L; reference series includes 100, 150, 180, 200, 240, 250 and 300 L
+System principle Pressurized, integrated solar water heating system
+Outer tank Stainless steel 304 BA listed in product attributes; the model-series table lists colored steel, SUS201, SUS304 2B or SUS316L options
+Inner tank Stainless steel 304/316; detailed description specifies food-grade SUS304-2B, 1.2 mm thickness
+Insulation 55 mm high-density polyurethane foam; stated density 45 kg/m³
+Collector Heat pipe; 30 tubes for the 300 L configuration, 58 × 1,800 mm
+Vacuum tube glass 3.3 borosilicate glass with selective coating; stated wall thickness 1.6 mm
+Maximum working pressure 0.6 MPa (6 bar)
+Heat-pipe transfer power At least 150 W per heat pipe, as stated in the reference specification table
+Absorber area 2.125 m² stated for the described 300 L configuration; model-series areas vary
+Connections Male G 1/2 and G 3/4 connections
+Structure Integrated; tank ports accommodate air vent, water inlet and outlet, electric heater and magnesium rod
+Bracket 1.5 mm galvanized steel stated in description; reference options include coated galvanized steel, aluminum alloy and stainless steel, with 0°, 20°, 30° or 45° positions
+Brand PASSION / OEM
+Origin China
+Supply capacity 5,000 units per month, as stated by the manufacturer
+Minimum order quantity 1 unit
+Indicative production lead time 10 working days in product attributes; detailed remarks state 7–15 working days after payment. Confirm schedule against order quantity and configuration.
+Packaging Cartons, plywood cases or pallets
+Payment terms L/C, T/T; detailed remarks also list Western Union
+Trade terms FOB, CFR and CIF, as listed in product remarks
+Warranty stated 5 years for the full system, 15 years for vacuum tubes and 1 year for accessories; confirm coverage, exclusions and start date in the sales contract.
+Reference Model Series
+Model Tank capacity Tube quantity Contour / aperture / absorption area
+PT-H-10 100 L 10 1.23 / 0.95 / 0.82 m²
+PT-H-15 150 L 15 1.84 / 1.42 / 1.22 m²
+PT-H-18 180 L 18 2.22 / 1.70 / 1.46 m²
+PT-H-20 200 L 20 2.47 / 1.89 / 1.62 m²
+PT-H-24 240 L 24 2.96 / 2.27 / 1.96 m²
+PT-H-25 250 L 25 3.08 / 2.36 / 2.04 m²
+PT-H-30 300 L 30 3.70 / 2.83 / 2.43 m²
+Engineering Description
+Operating principle and system features
+Materials and construction details
+Assembly Source-stated construction details
+Inner tank Food-grade SUS304-2B stainless steel, 1.2 mm thickness; SUS316L is listed as a series option
+Outer tank Product attributes specify stainless steel 304 BA. Description and series data also list alternative outer materials, including color-coated steel and SUS201/SUS304/SUS316L variants.
+Insulating layer 55 mm high-density polyurethane foam; stated density 45 kg/m³
+Collector tube 3.3 borosilicate glass, 58 × 1,800 mm in the reference 30-tube configuration; N/Al coating is stated in the attributes description.
+Vacuum tube properties Vacuum tightness stated as P ≤ 0.005 Pa; absorption ratio stated as 0.93–0.96 (AM1.5); emission ratio stated as 0.04–0.06 at 80°C ± 5°C.
+Heat pipe Red copper TU1 with water working medium; condenser diameter × length stated as 14 × 70 mm, 0.5 mm thickness, transfer power ≥150 W, and working/welding pressure 4 MPa.
+Tank fabrication Argon arc welding; stainless-steel fastening screws
+Dust protection EPDM rubber
+Bracket 1.5 mm galvanized steel is stated in the product description; alternative materials and tilt positions are listed for the model series.
+Reported performance values Daily heat gain: 8.5 MJ/m²; idle-sunning parameter: Y = 220–260 m²·°C/k; average heat-loss coefficient: ULT = 0.6–0.7 W/(m²·°C), as transcribed from product documentation.
+Installation and commissioning considerations
+Optional Accessories
+Accessory Listed specification
+Electric heater 1,500–2,000 W, 220–230 V
+Intelligent controller SR609, identified for integrated pressurized systems
+Pressure/temperature valve WAY-20; 0.7 MPa stated
+Magnesium rod 20 mm diameter × 230 mm length, copper connector
+Other listed components Temperature sensor, air vent valve, vacuum valve and check valve
+Series-table options Temperature/pressure valve, electric heater and magnesium bar
+Product Images and Video
+Product videos
+Manufacturer Profile
+Certifications
+CE — Solar Water Heater
+CE — Electric Water Heating Device
+Ordering and Commercial Terms
+Item Listed term
+Price Negotiable
+Payment L/C or T/T; Western Union also appears in product remarks
+Delivery time 10 working days in attributes; 7–15 working days after payment in detailed remarks. Confirm the committed schedule in the purchase order.
+Trade terms FOB, CFR or CIF, as listed in product remarks
+OEM service Product and package logo application is listed as available; the source specifies free logo painting for 20 ft, 40 ft and 40 ft high-cube orders. Confirm artwork, quantity thresholds and packaging scope.
+Buyer FAQ
+Procurement due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+200 L and 300 L configurations; reference series also lists 100–300 L models
+Product naming references a 201 stainless-steel heat-pipe solar water heating system and a 304 stainless-steel outer tank. Confirm the exact tank material and configuration for the selected model before order confirmation.
+Model / capacity
+Stainless steel 304 BA listed in product attributes; the model-series table lists colored steel, SUS201, SUS304 2B or SUS316L options
+Stainless steel 304/316; detailed description specifies food-grade SUS304-2B, 1.2 mm thickness
+55 mm high-density polyurethane foam; stated density 45 kg/m³
+At least 150 W per heat pipe, as stated in the reference specification table
+2.125 m² stated for the described 300 L configuration; model-series areas vary
+Supply capacity
+The source specification describes a family of tank capacities. The table below preserves the listed model-to-capacity mapping; confirm the selected model’s final bill of materials and dimensions with the supplier.
+Model
+Tank capacity
+Food-grade SUS304-2B stainless steel, 1.2 mm thickness; SUS316L is listed as a series option
+Product attributes specify stainless steel 304 BA. Description and series data also list alternative outer materials, including color-coated steel and SUS201/SUS304/SUS316L variants.
+3.3 borosilicate glass, 58 × 1,800 mm in the reference 30-tube configuration; N/Al coating is stated in the attributes description.
+Red copper TU1 with water working medium; condenser diameter × length stated as 14 × 70 mm, 0.5 mm thickness, transfer power ≥150 W, and working/welding pressure 4 MPa.
+1.5 mm galvanized steel is stated in the product description; alternative materials and tilt positions are listed for the model series.
+Daily heat gain: 8.5 MJ/m²; idle-sunning parameter: Y = 220–260 m²·°C/k; average heat-loss coefficient: ULT = 0.6–0.7 W/(m²·°C), as transcribed from product documentation.
+1,500–2,000 W, 220–230 V
+SR609, identified for integrated pressurized systems
+Certification information is presented with the scope stated in the supplied certificate records. Confirm that the certificate version, validity status and applicable product configuration match the intended purchase and destination-market requirements.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

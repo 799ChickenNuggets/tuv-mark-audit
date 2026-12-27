@@ -1,0 +1,9 @@
+Public page extract
+Source host  www.cahayamascemerlang.com
+Source SHA-256  3676e4bd1d5a4bb08c955d8578cbe8e101b6aac6c539c7481d5592e05a746eb2
+
+Page title
+cahayamas
+
+Selected text in the captured page
+Certificate

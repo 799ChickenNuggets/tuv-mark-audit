@@ -1,0 +1,23 @@
+Public page extract
+Source host  www.hepsa.mx
+Source SHA-256  1c7febddcdf6f2d3e15a1bc780b03b7fe4a00eadbac62aa6916e8550b9c39ac6
+
+Page title
+M-01670 PINZA PARA LEVANTAR PLACAS 1T WESTON
+
+Selected text in the captured page
+Product Pdf
+Preguntas
+M-01670
+1 TONELADA
+Certificado de calidad :
+Basado en 0 opiniones.
+4.67kg
+Capacidad de levante: 1 tonelada
+Capacidad de mordaza: 0 - 20 mm
+Peso neto: 7 kg
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+452650c08667c277  7d01fd4179615d4f9d303618b5dc9283-CTPinzaParaLevantarPlacas.pdf

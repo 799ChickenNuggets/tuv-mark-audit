@@ -1,0 +1,30 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  f7e215600705fb11c136688b6a8dd663b0ddf8b3baa1d90fd49291e7e5935296
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. S1 50285262
+Certificate Holder
+Monster Inc.
+601 Gateway Blvd, Suite 900,
+South San Francisco, CA 94080
+United States
+Certificate Number
+S1 50285262
+Certified Product
+Plug (Plug-in Adaptor with Surge Protection)
+Model Designation:
+MP ME 100 DE
+Fulfilled Standards
+ZEK 01.4-08/11.2011
+DIN VDE 0620-1/03.2013
+DIN VDE 0620-2-1/03.2013
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2014-06-16
+This certificate is no longer valid.

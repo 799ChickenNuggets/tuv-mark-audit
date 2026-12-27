@@ -1,0 +1,118 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  669b70d3c3cbc77fa17cbf475f7e0ac12373ce1fe488482837d138c99eef9252
+
+Page title
+IP65 Outdoor Distribution Board | NBSe TSM Enclosure
+
+Selected text in the captured page
+NBSe TSM IP65 Outdoor Distribution Board, Two-Way Single-Phase ABS Enclosure
+Key attributes
+Other recommendations for your business
+IP65 Surface-Mount Distribution Board with Fire-Resistant ABS and PC Lid
+IP65 Surface-Mount Weatherproof Distribution Board, 4–36 Way Modular ABS Enclosure
+IP65 Flush Mount Distribution Board with Flame Retardant ABS Panel, 2 to 45 Ways
+IP65 Flush Mount Weatherproof Distribution Board 63A Fire-Resistant ABS Enclosure
+IP65 Surface Mount Distribution Board with Fire-Resistant ABS Enclosure, 4 to 36 Ways
+IP65 Weatherproof Distribution Board, Surface Mount, 90 × 140 × 60 mm ABS
+NBSe TSM-S Weatherproof Distribution Board 4 to 36 Ways, Surface Mount
+20-Way Weatherproof Distribution Board, IP65 ABS Enclosure, 450 × 230 × 80 mm
+IP65 Surface Mount Distribution Board with Fire-Resistant ABS Body and PC Lid
+Modular Outdoor Electrical Distribution Box, Portable Distribution Board
+Product Specifications
+Product name Two-way outdoor electrical distribution board box, single phase
+Product category Distribution box / plastic enclosure
+Model number TSM
+Brand NBSe
+Protection level IP65, as stated in the product attributes
+Body and cover material Fire-resistant ABS body with PC lid
+Color Gray/white in the attribute listing; a brown cover is also described in the product text. Confirm the selected finish before ordering.
+Mounting options Surface mount and flush mount are described as available
+Way options Product text states that configurations from 4 to 36 ways are available; confirm the required configuration and model code.
+Minimum order quantity 100 pcs
+Supply ability 20,000 pcs per month, as stated in the product attributes
+Indicative lead time 10–15 days, subject to order confirmation and configuration
+Packaging Export carton
+Payment terms L/C, T/T, Western Union
+Price Negotiable; confirm quotation against quantity and configuration
+Stated certification CE, as listed in the product attributes; review the applicable product documentation for the ordered configuration.
+Place of origin Zhejiang, China
+Configuration and Installation Notes
+Design and Functional Features
+Wenzhou New Blue Sky Electrical Co.,Ltd
+Certification Records
+Export and Fulfillment Profile
+Consolidated Shipment Overview
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+June 4, 2026 MCB components and mechanical parts (85389019, 73209090, 73181510, 73182310, 73182400, 39269099); corrugated paperboard packaging (48191000) Vietnam Approximately 227,000 component pieces and 892 packaging pieces
+Buyer Due-Diligence Checklist
+Supplier Trade Data Disclaimer
+Bulk Buyer FAQ
+Procurement Compliance Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+1000000-1200000
+Model Number
+10-15days
+IP65
+Model
+Confirm enclosure dimensions, mounting arrangement, circuit-breaker compatibility, cable-entry method, and the conditions covered by the stated IP65 rating against the exact order configuration before approval.
+Model number
+IP65, as stated in the product attributes
+Product text states that configurations from 4 to 36 ways are available; confirm the required configuration and model code.
+Stated certification
+Product text lists multiple way-count choices, from 4 to 36 ways; verify availability for the requested model.
+Documented Certifications and Reports
+The documents below identify their stated products, standards, and scopes. They relate to circuit breakers or the manufacturer's defined quality-management scope; they should not be interpreted as certification of the TSM distribution box unless the applicable certificate or product documentation expressly covers that model.
+Certificate number: HU-001389-M1
+Issuer: TÜV Rheinland InterCert Kft.
+Standard: IEC 60898-1:2002 (Ed. 1) + A1 + A2, EU Group Differences
+Issued: 2016-01-25
+BN60 10 kA CB testing report
+ISO 9001:2015
+Certificate number: 1317GQ10005R1M
+Standard: ISO 9001:2015
+Issued: 2017-12-01
+Scope: Design, development, production, and service of miniature circuit breakers, earth-leakage circuit breakers, and molded-case circuit breakers within the qualification certificate scope.
+Certificate number: AN 50285263 0001
+Issuer: TÜV Rheinland LGA Products GmbH
+Standard: Low Voltage Directive 2006/95/EC
+Issued: 2015-04-16
+Certificate number: AN 50293384 0001
+Issued: 2015-04-01
+RCCB BF62 CE
+Certificate number: AN 50282314 0001
+Issued: 2015-05-15
+Confirm the TSM model code, way count, mounting style, product drawings, dimensions, and breaker fit before order release.
+How should the IP65 rating be verified for the ordered enclosure?
+Can the supplier provide inspection records or third-party test reports?
+Agree the inspection plan and required records before ordering. Buyers may request material documentation where applicable, dimensional inspection results, sample or first-article checks, and independent testing for specified requirements. The listed certificates concern circuit breakers or a defined breaker quality-management scope and should not be treated as coverage for this enclosure without model-specific documentation.
+How should the stated 10–15-day lead time be applied to a bulk order?
+What technical and after-sales support should be agreed?
+Approve the exact model, drawing, materials, protection-rating evidence, color, way count, and mounting arrangement.
+Confirm applicable product regulations and required conformity documents for the destination market.
+Set acceptance criteria, sample approval, inspection stages, and documentation deliverables in writing.
+Confirm MOQ, monthly capacity allocation, lead-time milestones, payment terms, packaging, and shipping responsibilities.
+ABN103C 3-Pole Magnetic Molded Case Circuit Breaker 15–100 A IEC 60947-2
+BM60 20A Type C Miniature Circuit Breaker, DIN Rail Mount, 50/60 Hz
+NBSe N30-32 1P+N Miniature Circuit Breaker 32A 230V Type C
+NBSB1-63 1P 40A Miniature Circuit Breaker, 6kA AC 50/60Hz Overload Protection
+BF62 Residual Current Circuit Breaker 2P 4P 6 to 63 A for Electrical Protection
+NBSM30-125 Industrial Miniature Circuit Breaker 100A 230/400V AC 6kA DIN Rail
+NBSe ABN203C Three Pole MCCB, 100–250 A, 750 V Insulation Rating
+GV2-ME32C Motor Protection Circuit Breaker 24–32 A Thermal Magnetic Trip
+BN60 Miniature Circuit Breaker 1–63 A, 10 kA, DIN Rail Mounted
+BF62 Residual Current Circuit Breaker 6–63 A, 6 kA RCCB for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 2P or 4P, 240/415 V
+BN60 DC Miniature Circuit Breaker, 1000V, 35 mm DIN Rail, 1–4 Pole
+DZ47-63 Low Voltage Micro Circuit Breaker 1–63A, 230/400V, 35mm DIN Rail
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+856d8acc6d380c60  24593756_s-w800xh800.jpg
+22eca76bf9426c60  24594248_s-w800xh800.jpg
+652afa0c7bff1cb9  24594455_s-w800xh800.jpg

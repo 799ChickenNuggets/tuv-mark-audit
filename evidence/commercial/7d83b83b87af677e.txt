@@ -1,0 +1,147 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  7d83b83b87af677e9f55015999136860cce5be8622b11e081f773dfc2ebb6e0d
+
+Page title
+BM60 Miniature Circuit Breaker for AC Circuit Protection
+
+Selected text in the captured page
+BM60 Miniature Circuit Breaker 1–63 A, 1P–4P, B C D Curve, Up to 6 kA
+Key attributes
+Other recommendations for your business
+BM60 20A Type C Miniature Circuit Breaker, DIN Rail Mount, 50/60 Hz
+NBSe N30-32 1P+N Miniature Circuit Breaker 32A 230V Type C
+NBSB1-63 1P 40A Miniature Circuit Breaker, 6kA AC 50/60Hz Overload Protection
+BN60 Miniature Circuit Breaker 1–63 A, 10 kA, DIN Rail Mounted
+NB 10000 10 kA Miniature Circuit Breaker for Industrial AC Protection
+BN60 DC Miniature Circuit Breaker, 1000V, 35 mm DIN Rail, 1–4 Pole
+DZ47-63 Low Voltage Micro Circuit Breaker 1–63A, 230/400V, 35mm DIN Rail
+1P+N Miniature Circuit Breaker 230V 32A Type C, 3kA Breaking Capacity
+BM60 Type C Miniature Circuit Breaker 6kA 1P to 4P 220/415V for AC Protection
+NBSX1-63 Miniature Circuit Breaker 4-Pole 6 kA DIN Rail AC Protection
+BM60 Miniature Circuit Breaker
+Technical Specifications
+Parameter Specification
+Model BM60
+Product type Miniature circuit breaker (MCB)
+Rated current 1–63 A; detailed technical table lists 6, 10, 16, 20, 25, 32, 40, 50 and 63 A
+Rated voltage Product attributes: 230/400 V; detailed technical table: AC 240/415 V. Confirm the applicable rating for the selected configuration.
+Rated frequency 50/60 Hz
+Poles 1P, 2P, 3P or 4P; the product attribute separately identifies 1P
+Tripping curves B, C and D
+Magnetic release range B: 3–5 × In; C: 5–10 × In; D: 10–15 × In, as stated in the detailed technical data
+Breaking capacity Product attributes list 3 kA, 4.5 kA and 6 kA; detailed technical data states up to 6 kA. Confirm the selected rating.
+Standards stated IEC 60898 and GB 10963
+Housing material Thermosetting material shell, as described in the product documentation; product attribute lists plastic
+Protection degree IP20, as stated in the technical data
+Operating ambient temperature −5 °C to +40 °C, as stated in the technical data
+Electrical endurance More than 6,000 operations, as stated in the technical data
+Mechanical endurance 20,000 operations, as stated in the technical data
+Minimum order quantity 100 pcs
+Supply ability 400,000 pcs per month
+Packaging 240 pcs per carton
+Delivery time 10–20 days, as stated in product attributes; confirm schedule for the order quantity and destination
+Payment terms Western Union, L/C, T/T
+Price Negotiable
+Brand NBSe / OEM
+Origin China
+Applications Circuit protection for residential, building, commercial and industrial electrical installations
+Certifications stated in product attributes CE, CB, CCC, TÜV and RoHS; refer to the certificate section for the documented certificate names and scopes
+Release and Tripping Characteristics
+Test condition Response stated in product documentation
+Thermal release 1.13 × In: no trip within 1 hour; 1.45 × In: trip within 1 hour
+Thermal release 2.55 × In: trip in 1–60 seconds
+Curve C instantaneous behavior 5 × In: no trip within 0.1 seconds; 10 × In: trip within 0.1 seconds
+Magnetic release curves B: 3–5 × In; C: 5–10 × In; D: 10–15 × In
+Product Description and Application
+Design and Functional Features
+Selection Considerations
+Installation and Commissioning
+Packing Information
+Product Image and Technical Illustration
+Manufacturer Overview
+Certificates and Compliance Records
+RCCB CB Testing Report
+BN60 10 kA CB Testing Report
+ISO 9001:2015
+RCCB NBSL1-100 CE
+MCB NBSB1-63 CE
+RCCB BF62 CE
+Manufacturer Export and Fulfillment Profile
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+2026-06-04 MCB production components and mechanical parts (85389019, 73209090, 73181510, 73182310, 73182400, 39269099); paperboard packaging (48191000) Vietnam About 227,000 component pieces and about 892 packaging pieces.
+Bulk-Buyer Due-Diligence Checklist
+Supplier Trade Data Disclaimer
+Buyer FAQ and Procurement Checklist
+Procurement Review Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+1000000-1200000
+Model Number
+10-20days
+1–63 A
+Breaking capacity stated in detailed technical data
+Confirm the selected current rating, pole configuration, tripping curve, voltage and interrupting capacity against the final order specification.
+Model
+BM60
+1–63 A; detailed technical table lists 6, 10, 16, 20, 25, 32, 40, 50 and 63 A
+Rated voltage
+Product attributes: 230/400 V; detailed technical table: AC 240/415 V. Confirm the applicable rating for the selected configuration.
+B: 3–5 × In; C: 5–10 × In; D: 10–15 × In, as stated in the detailed technical data
+Breaking capacity
+Product attributes list 3 kA, 4.5 kA and 6 kA; detailed technical data states up to 6 kA. Confirm the selected rating.
+IEC 60898 and GB 10963
+IP20, as stated in the technical data
+−5 °C to +40 °C, as stated in the technical data
+More than 6,000 operations, as stated in the technical data
+20,000 operations, as stated in the technical data
+Certifications stated in product attributes
+CE, CB, CCC, TÜV and RoHS; refer to the certificate section for the documented certificate names and scopes
+Trip-response values are reproduced from the supplied product technical data. Obtain the applicable test report and confirm the selected curve and rated configuration before technical approval.
+Check the device label, rated current, voltage, curve, pole count and interrupting capacity against the approved circuit design.
+Reported net weight: 100 g per pole; carton net weight 23 kg and gross weight 24 kg.
+Container-loading figures in the supplied description are stated as 800 cartons for a 20-foot container and 1,600 cartons for a 40-foot container. Confirm loading plans against packing configuration and carrier requirements.
+is identified in the supplied company profile as a manufacturer and trading company established in 1993, with a workforce of 100–200 employees. The BM60 is presented within its circuit-breaker product range.
+The certificates below are displayed with their documented product or management-system scope. A certificate associated with a breaker category or a quality-management system should not be interpreted as covering every model or configuration. Buyers should verify certificate validity, model applicability and destination-market requirements against the original documents.
+Certificate number:
+HU-001389-M1
+TÜV Rheinland InterCert Kft.
+IEC 60898-1:2002 (Ed. 1) + A1 + A2, EU Group Differences
+2016-01-25
+1317GQ10005R1M
+2017-12-01
+Design, development, production and service of miniature circuit breakers, earth leakage circuit breakers and moulded case circuit breakers within the qualification certificate scope.
+AN 50285263 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+2015-04-16
+AN 50293384 0001
+2015-04-01
+AN 50282314 0001
+2015-05-15
+2026-05-05 to 2026-05-06
+2026-06-04
+2026-06-23
+2026-07-08
+Confirm the BM60 part number, rated current, pole count, tripping curve, rated voltage and interrupting capacity on the purchase specification.
+Agree sample approval and first-article inspection criteria before mass production.
+Can inspection records or third-party test reports be requested?
+Agree the inspection plan and required documentation before order placement, including product-specific routine checks, sample or first-article inspection, and any third-party testing required by the buyer or destination market. Request applicable test reports and verify that model, current rating, pole configuration and curve correspond to the ordered goods.
+What after-sales and technical support terms are stated?
+Match model and approved configuration to the purchase order and technical drawing.
+Confirm certificate scope, model applicability, standards and destination-market acceptance.
+ABN103C 3-Pole Magnetic Molded Case Circuit Breaker 15–100 A IEC 60947-2
+BF62 Residual Current Circuit Breaker 2P 4P 6 to 63 A for Electrical Protection
+NBSM30-125 Industrial Miniature Circuit Breaker 100A 230/400V AC 6kA DIN Rail
+NBSe ABN203C Three Pole MCCB, 100–250 A, 750 V Insulation Rating
+GV2-ME32C Motor Protection Circuit Breaker 24–32 A Thermal Magnetic Trip
+BF62 Residual Current Circuit Breaker 6–63 A, 6 kA RCCB for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 2P or 4P, 240/415 V
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+856d8acc6d380c60  24593756_s-w800xh800.jpg
+22eca76bf9426c60  24594248_s-w800xh800.jpg
+652afa0c7bff1cb9  24594455_s-w800xh800.jpg

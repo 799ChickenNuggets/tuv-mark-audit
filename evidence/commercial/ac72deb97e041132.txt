@@ -1,0 +1,54 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  ac72deb97e041132dde5b3f6d299698f16fefb1c85008a479be6ccdd8c547dfb
+
+Page title
+Product attestations matching "Wenzhou New Blue Sky"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "Wenzhou New Blue Sky" found 14 results.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+Wenzhou New Blue Sky Electrical Co., Ltd.
+China (Mainland)
+TÜV-Mark Approval
+Circuit Breaker
+NBSB1-63 (NBSe)
+1111255172
+Residual Current Operated circuit-breakers
+NBSL1-100
+1111263102
+Switch-disconnector
+NBSK1-125
+1111266050
+BN60 (NBSe)
+1111266135
+Certificate of Conf. Low Voltage D.
+BN60
+50218529
+BN60 NB 10000
+50236531
+50245280
+NBSB1-63
+50293384
+50546843
+Conf. Elec. Equip. (Safety) Reg. 2016
+50566020
+50569320
+50571216
+50577335
+50577463
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

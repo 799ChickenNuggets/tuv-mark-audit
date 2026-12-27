@@ -1,0 +1,138 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  5b6b5d1ce151e49ac4ccf143ad36e18f1d44855887c9979106a5648f86281d25
+
+Page title
+YJV32 4 Core Armoured Copper Power Cable 0.6/1 kV
+
+Selected text in the captured page
+YJV32 4 Core 0.6/1 kV Copper Power Cable with Full-Size Neutral and Steel Armour
+Key attributes
+Other recommendations for your business
+YJV32 0.6/1 kV Three-Core XLPE Power Cable with Steel Armour
+YFFB Flat Flexible Elevator Cable 300/500 V Silicone Copper 0.5–10 mm²
+WDZN-YJV 0.6/1kV Fire Resistant Copper Conductor Low Smoke Halogen Free XLPE Power Cable
+Copper Conductor WDZN-YJV Flame Resistant XLPE Cable 0.6/1kV For Building Industrial Power
+TRVVP-K Shielded PUR Cable for Cable Chains, 70% Braid, 300/500 V
+YJV32 4 Core 0.6/1 kV Armoured Cable with Neutral for Risers and Sub Mains
+Technical Specifications
+Parameter Specification
+Model YJV32; four-core steel wire armoured power cable
+Core arrangement 4 equal-size cores: three phases and one full-size neutral
+Conductor Bare stranded copper, Class 2; reference 50 mm² construction: 19/1.78 mm
+Conductor resistance Maximum 0.387 Ω/km at 20°C for 50 mm²; other sizes as listed in the series table
+Insulation XLPE; nominal thickness 1.0 mm for 50 mm² reference section
+Armour Fine galvanised steel wire; mechanical protection layer, with no separate metallic screen specified
+Outer sheath Black PVC; finished-diameter dimension class and sheath build stated on the works order
+Rated voltage 0.6/1 kV (Um = 1.2 kV)
+Product standard GB/T 12706.1-2020; conductor construction to GB/T 3956
+Operating temperature 90°C maximum continuous conductor temperature; 250°C maximum short-circuit conductor temperature for up to 5 seconds
+Installation temperature Minimum 0°C at laying
+Minimum bending radius 12 × overall cable diameter for the stated multi-core wire-armoured construction
+Reference current rating, 50 mm² 177 A in air or 187 A direct buried at 25°C, single circuit, three loaded cores
+Rated current conditions Ratings require correction for ambient temperature, grouping, installation method and local design requirements. The neutral is a return path and does not add to the three-loaded-core rating.
+Dimensions and mass Overall diameter and mass are specified on the works order for the ordered section and production build.
+Packaging Wooden drum, cardboard box or wooden pallet, as agreed for the order and shipment requirements
+Payment terms listed L/C, D/A, D/P and T/T, subject to contract agreement
+Additional listing attributes Certification field lists CE, VDE and “ISO 9001”; confirm certificate identity, holder, scope and applicability for the specific order.
+Four-Core Reference Model Series
+Section Conductor build XLPE thickness Max. resistance at 20°C In air Direct buried
+4 × 25 mm² 7/2.14 mm 0.9 mm 0.727 Ω/km 118 A 127 A
+4 × 35 mm² 7/2.52 mm 0.9 mm 0.524 Ω/km 145 A 155 A
+4 × 50 mm² 19/1.78 mm 1.0 mm 0.387 Ω/km 177 A 187 A
+4 × 70 mm² 19/2.14 mm 1.1 mm 0.268 Ω/km 224 A 234 A
+4 × 95 mm² 19/2.53 mm 1.1 mm 0.193 Ω/km 273 A 283 A
+Reference correction factors
+Condition Reference factor
+Ambient 40°C 0.88
+Ambient 45°C 0.83
+Two grouped circuits 0.85
+Three grouped circuits 0.75
+Four grouped circuits 0.68
+Construction, Cable Layers and Installation Context
+Applications and Installation Considerations
+Typical use cases
+Engineering checks before installation
+Configuration selection reference
+Configuration Core arrangement Selection consideration
+4-core YJV32 Four equal-size conductors; neutral same nominal section as phases For applications requiring a full-size neutral or substantial single-phase loading.
+3+1 YJV32 Three equal phase conductors plus reduced neutral Consider only where the calculated neutral duty supports the reduced neutral; a distinct configuration.
+3-core YJV32 Three phase conductors; no neutral For suitable three-phase circuits without a single-phase branch requiring a neutral.
+Standards, Inspection and Test Documentation
+Reference Referenced characteristic
+GB/T 12706.1-2020 Power-cable construction, dimensions, insulation and sheath requirements, armour, electrical performance and core identification, as specified in the product description.
+GB/T 3956 Conductor class and stranded-conductor DC resistance requirements.
+GB/T 2951.11 and GB/T 2951.12 Referenced mechanical and ageing tests for insulation and sheath materials.
+GB/T 3048.4, GB/T 3048.5 and GB/T 3048.8 Referenced conductor DC resistance, insulation resistance and AC power-frequency voltage testing.
+GB/T 18380.12 Single-cable vertical flame-spread testing; the description associates this with a flame-retardant ZR variant.
+GB/T 17650.1 and GB/T 17651.2 Halogen-acid-gas and smoke-density references associated in the description with the WDZ-YJY32 low-smoke, halogen-free variant.
+Manufacturer Profile
+F. T Cable Co., Ltd.
+Certificates and Compliance Records
+CE
+SAA
+TÜV Rheinland testing authorization
+TÜV Rheinland photovoltaic cable certificate
+HTT test certificate
+UL / CSA component record
+Manufacturer Export and Fulfillment Experience
+Consolidated shipment overview
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+12 Oct 2026 Five-conductor multiconductor copper electrical cable, 18 AWG, PVC insulation and sheath, 300/500 V; HS 8544491019 Ecuador 4,000 kg gross quantity; 308 kg recorded shipment weight in the consolidated record.
+13 Oct 2026 Silicone-insulated copper power cord in 6 AWG and 10 AWG configurations, below 1,000 V; HS 85444949 Vietnam 7,350 m recorded across the consolidated shipment batch.
+Bulk-buyer due-diligence checklist
+Supplier Trade Data Disclaimer
+Bulk Buyer FAQ
+Procurement Due-Diligence Checklist
+Technical and quality review
+Commercial and logistics review
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+Model Number
+IEC 60502-1
+Low-voltage power cable
+Rated voltage
+500 m standard; cut-to-order lengths available
+Model
+YJV32; four-core steel wire armoured power cable
+177 A in air or 187 A direct buried at 25°C, single circuit, three loaded cores
+Certification field lists CE, VDE and “ISO 9001”; confirm certificate identity, holder, scope and applicability for the specific order.
+118 A
+127 A
+145 A
+155 A
+177 A
+187 A
+224 A
+234 A
+273 A
+283 A
+4-core YJV32
+3+1 YJV32
+3-core YJV32
+Referenced conductor DC resistance, insulation resistance and AC power-frequency voltage testing.
+Halogen-acid-gas and smoke-density references associated in the description with the WDZ-YJY32 low-smoke, halogen-free variant.
+F. T Cable Co., Ltd. describes itself as an export-oriented cable manufacturer integrating research and development, customized production and international trade. Its stated portfolio includes high-voltage, photovoltaic, XLPE-insulated and overhead cables for renewable-energy projects, power-grid construction, industrial power supply and infrastructure. The company states that products are developed with reference to international standards and regional certification requirements.
+The records below are displayed with their stated scope and wording. A certificate, test authorization or report for another product, material or laboratory activity does not by itself establish certification of this YJV32 cable. Confirm certificate holder, validity, product model, manufacturing site and destination-market acceptance for the specific order.
+Certificate no.:
+UDEM International Certification Auditing Training Centre Industry and Trade Inc. Co.
+EN 50525-1:2011
+SAA-22122077-GA
+SAA Approvals Pty Ltd
+Certificate of Conformity/Approval
+Building wiring cable; product description includes 3x90 sheathed and 5V-90 sheathed XLPE power cable.
+UA 50451248-0001
+TÜV Rheinland
+ISO/IEC 17025
+Authorization to carry out testing by order and under TÜV Rheinland supervision; this describes testing authorization, not product certification.
+R 50506565
+TÜV Rheinland LGA Products GmbH
+EN 50618:2014
+H1Z2Z2-K photovoltaic cable, 1.5–35 mm², DC 1.5 kV / AC 1.0/1.0 kV; ambient −40°C to +90°C and maximum conductor temperature 120°C. This scope is for photovoltaic cable, not the YJV32 construction.
+IEC 62321-4:2013+A1:2017, IEC 62321-6:2015, IEC 62321-8:2017, IEC 62321-7-1:2015, IEC 62321-7-2:2017 and IEC 62321-3-1:2013; references RoHS Directive 2011/65/EU and amendments.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+860fc8f194044922  218217322_s-w800xh800.jpg

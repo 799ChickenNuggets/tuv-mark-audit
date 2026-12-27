@@ -1,0 +1,130 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  52edc685d33051716edff33e43cb03ed9044ff6ad99d54354ba420ee07dbbac5
+
+Page title
+2 m² Flat Plate Solar Collector for Water Heating
+
+Selected text in the captured page
+2 m² Flat Plate Solar Collector with Copper Absorber for Residential Water Heating
+Key attributes
+Other recommendations for your business
+Blue Titanium Flat Plate Solar Collector 0.6 MPa for Commercial Water Heating
+2 m² Blue Film Flat Plate Solar Collector with Black Aluminum Frame
+Blue Titanium Flat Plate Solar Collector, 2.0–3.0 m², 0.6 MPa Working Pressure
+2 m² Natural Circulation Flat Plate Solar Collector with Blue Titanium Absorber
+2 m² Flat Plate Solar Collector with Copper Tubes and 3.2 mm Tempered Glass
+2 m² Blue Titanium Flat Plate Solar Collector with Copper Pipes and Tempered Glass
+Flat Plate Solar Collector, 2.00 to 3.00 m², Blue Titanium Aluminium Absorber
+Flat Plate Solar Thermal Collector 2.00 to 3.00 m² with Copper Tubes
+Flat Plate Solar Thermal Collector with Copper Tubes, 2.0–3.0 m², 0.6 MPa
+Pressurized Flat Plate Solar Collector for Commercial Water Heating 0.6 MPa 3 m²
+Aluminum Alloy Flat Plate Solar Collector for Residential Water Heating
+Product Specifications
+Specification Listed value
+Insulation Glass wool listed in product attributes; detailed model table specifies rock wool at the back and polyurethane at the sides.
+Place of origin China
+Use Residential water heating
+Model number 2 sqm
+Certification attribute CE
+Absorber coating Blue titanium
+Header material Copper TP2
+Mounting / frame Aluminum alloy
+Seal material EPDM
+Frame color Silver listed; detailed model table lists bronze color. Confirm selected finish in the order specification.
+End-pipe dimension Ø22 × 0.6 mm
+Delivery time 10 working days listed in attributes; description gives 7–15 days after confirmation for stated trade terms.
+Packaging details Cartons / plywood case / pallet
+Reference Model Series
+Parameter PT-C01 PT-A02 PT-B02 PT-C02
+Dimensions L × W × T 2000 × 1000 × 70 mm 2000 × 1000 × 80 mm 2000 × 1000 × 90 mm 2000 × 1000 × 100 mm
+Gross area 2 m² 2 m² 2 m² 2 m²
+Efficiency area 1.82 m² 1.82 m² 1.82 m² 1.82 m²
+Gross weight 47 ± 3 kg 55 ± 3 kg 47 ± 3 kg 55 ± 3 kg
+Absorber treatment Black chrome Blue titanium Black chrome Blue titanium
+Absorber construction Fin and tube Fin and tube, ultrasonic welded Fin and tube Fin and tube
+Header / riser material T2 copper Copper TP2 T2 copper Copper TP2
+Cover One cover; 1975 × 975 mm; float glass or low-iron glass; 3.2 mm thickness; 91% transmission
+Absorber dimensions / material 1840 × 956 mm; red copper
+Header tube Ø25 × 1060 × 0.6 mm, 2 pieces
+Riser tube Ø10 × 1886 × 0.5 mm, 8 pieces
+Fill capacity, including header 1.8 L 1.8 L 1.6 L 1.8 L
+Insulation Rock wool at back; polyurethane at sides
+Insulation thickness, back / side 40 / 25 mm 50 / 30 mm 40 / 25 mm 50 / 30 mm
+Insulation conductivity ≤0.032 W/m·K at 75°C ≤0.042 W/m·K at 75°C ≤0.032 W/m·K at 75°C ≤0.032 W/m·K at 75°C
+Frame / listed color Aluminum alloy / bronze color
+Back plate 0.3 mm galvanized steel 0.3 mm galvanized steel 0.5 mm galvanized steel 0.5 mm galvanized steel
+Maximum operating temperature 180°C 200°C 180°C 200°C
+Maximum pressure (listed) 0.6 MPa 1.4 MPa 0.6 MPa 1.4 MPa
+Maximum working temperature 120°C
+Maximum working pressure 0.5 MPa 1.2 MPa 0.5 MPa 1.2 MPa
+Recommended circulation medium Water Propylene glycol and water mixture Water Propylene glycol and water mixture
+Freeze resistance, as listed ≥0°C ≥−40°C ≥0°C Not specified in source table
+Sealing gasket EPDM
+Construction, Performance and Operating Guidance
+Manufacturer Profile
+Certification Records and Scope
+Product Description
+Flat-Plate Collector Features
+Listed Features and Benefits
+Packaging, Delivery and Warranty Statements
+Product Image
+Product Videos
+Bulk Buyer FAQ
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Copper TP2, model dependent
+Model dependent; see reference model table
+Supply capacity
+Attribute values are shown as supplied. Model-specific engineering details are separated in the reference comparison below.
+Glass wool listed in product attributes; detailed model table specifies rock wool at the back and polyurethane at the sides.
+Model number
+Certification attribute
+Silver listed; detailed model table lists bronze color. Confirm selected finish in the order specification.
+The source specification lists four variants. Confirm final model code, operating limits and selected materials on the approved purchase specification.
+47 ± 3 kg
+55 ± 3 kg
+Fill capacity, including header
+≤0.032 W/m·K at 75°C
+≤0.042 W/m·K at 75°C
+Red-copper absorber with fin-and-tube construction; model-dependent black-chrome or blue-titanium surface treatment.
+Pressure limits, maximum temperatures and circulation medium vary by model; use the selected variant's approved technical documentation.
+Do not exceed the selected model's working pressure or temperature limits. Commission and pressure-test the system in accordance with the approved installation procedure and applicable local codes.
+No material tensile-strength values, dimensional tolerances or independently measured efficiency curves are stated in the supplied technical description. For engineering qualification, obtain configuration-specific drawings, material certificates and test reports as part of procurement documentation.
+The records below are presented with their stated scope. They should not be interpreted as blanket certification of every product or configuration.
+Certificate number
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+The certificate scope is stated as “Solar Water Heater.” Confirm that the selected collector model and supplied system configuration are covered by the applicable certificate documentation.
+AN 50313305 T0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+This certificate refers to an electrically operated water-heating device and auxiliary heating for a solar storage tank; it is not presented as certification of the flat-plate collector itself.
+Pressurized design; the source states operation up to 1 MPa. Refer to model-specific pressure limits in the comparison table.
+Tempered glass cover is described in the product text; the model table lists float glass or low-iron glass options.
+Nominal example size: 2000 × 1000 × 90 mm.
+The listed construction includes copper absorber components, an aluminum-alloy frame, galvanized-steel back plate, glass cover and EPDM seals. Agree the material grades, coating, dimensions, tolerances, finish and acceptance criteria in a signed specification. Request material certificates and inspection records for the production lot; the supplied description does not provide numerical dimensional tolerances.
+Can inspection and test reports be supplied?
+What technical documents should be included in the order file?
+A procurement file should identify the exact model and revision and include approved drawings, bill of materials, installation instructions, operating limits, packaging specification, inspection and test plan, certificate copies with applicable scope, warranty terms and shipment documents. Agree document language and delivery milestones before production release.
+Specify model code, absorber finish, glass option, frame color, pressure rating and circulation medium.
+Reconcile the listed MOQ, capacity, lead time, packaging and warranty terms in the signed contract.
+Verify certificate number, issuer, issue date, product scope and validity for the exact purchased configuration.
+Set inspection criteria, sampling, required material certificates and testing documentation before production.
+30-Tube Heat Pipe Solar Collector with 58 mm by 1800 mm Evacuated Tubes
+3LSIS 24V Solar Water Pump with Screw Impeller and Integrated MPPT Controller
+USD10/UNIT
+SR609C Solar Water Heater Controller, 220 V or 110 V, 0–99°C Temperature Range
+Solar Water Heater Circulating Pump RS15/6, 10 Bar, Three-Speed Control
+USD60/UNIT
+LSPS DC Brush Solar Deep Well Pump with 20 m Cable for Clean Water
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

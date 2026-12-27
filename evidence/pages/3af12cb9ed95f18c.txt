@@ -1,0 +1,141 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  3af12cb9ed95f18ca9b9e4e06ca0f67bf456736f89176416a1c526b56a075e83
+
+Page title
+UFO LED High Bay Light 100–300 W | DUALRAYS
+
+Selected text in the captured page
+Dimmable UFO LED High Bay Light 100–300 W Die-Cast Aluminum IP65 IK10
+Key attributes
+Other recommendations for your business
+150W UFO LED High Bay Light, DIP-Switchable, 150 lm/W, IP65, Selectable CCT
+3-in-1 Switchable LED High Bay Light 100–300W IP65 IK08
+300W HB5 LED High Bay Light with DIP Power Selection and IP65 Protection
+100W UFO LED High Bay Light with Selectable Power, Tri-CCT and IP65 Protection
+HB5 UFO LED High Bay Light 200W IP65 IK08 for Industrial Warehouses
+IP65 IK08 UFO LED High Bay Light, 120W to 200W, 100–277V AC
+HB5 Industrial LED High Bay Light 100W to 300W with Selectable Optics and Controls
+100–200W UFO LED High Bay Light with Selectable CCT and IP65 Protection
+6500K UFO LED High Bay Light with IP65 IK08 Protection and 100–277V Input
+Dimmable UFO LED High Bay Light 100W to 150W IP65 IK08 for Industrial Spaces
+Dimmable UFO LED High Bay Light, 100–300 W, Die-Cast Aluminum
+Key procurement specifications
+Brand DUALRAYS
+Manufacturer model DR-HB300-EGXP
+LED package SMD3030; LED brand listed as Lumileds
+Driver options Mean Well HBG, ELG or HLG; Sosen
+Input voltage and frequency AC 100–277 V, 50/60 Hz (300 W reference model)
+Luminous flux 42,000 lm ±5% (300 W reference model)
+Correlated color temperature 3000–6500 K
+Color rendering index Ra >80 (source specification also notes >70 Ra; confirm selected LED configuration)
+Color consistency SDCM <6
+Power factor >0.95
+Total harmonic distortion <10%
+Beam angles 60°, 90° or 110°
+Protection ratings IP65; IK10
+Optional sensing Pluggable motion sensor and daylight sensor
+Control options 1–10 V dimming, DALI, Zigbee wireless control and sensor-based control
+Mounting options Loop suspension, ceiling mounting, wall mounting or pipe mounting with reflector configuration
+Reflector PC reflector, with or without cover; configuration to be confirmed
+Emergency option Available as an optional configuration
+Origin Shenzhen, China
+Minimum order quantity 2 pieces
+Supply capacity 100,000 pieces per month (supplier-stated)
+Price Negotiable
+Payment terms L/C, T/T or Western Union; final terms are subject to the sales contract
+Stated delivery time 5–15 business days; confirm schedule against order quantity and configuration
+Packaging Neutral packaging; OEM and ODM packaging available
+Certifications stated for product range CE, RoHS, LM-79, LM-80, TUV/GS, SAA, RCM, CB and D-Mark available; verify certificate scope for the exact model and destination market
+Technical Description and Configuration
+Reference model performance
+Reference model DR-HB300-EG1
+System power 300 W
+Luminous flux 42,000 lm ±5%
+Rated input AC 100–277 V, 50/60 Hz
+LED source SMD3030
+CCT / CRI 3000–6500 K / Ra >80 (also listed as >70 Ra)
+Power factor / THD >0.95 / <10%
+Beam angle 60° / 90° / 110°
+Sensor options Pluggable motion sensor and daylight sensor
+Published dimensional reference
+Dimension 100 W 150 W 200 W 240 W 300 W
+A (diameter) Ø350 mm Ø350 mm Ø420 mm Ø420 mm Not specified
+B 210 mm 210 mm 220 mm 220 mm Not specified
+Available options and applications
+Manufacturer Profile
+Established 2010
+Employee range 50–100
+Business roles Manufacturer, distributor/wholesaler, exporter and seller
+Product focus represented here LED luminaires, including industrial high-bay lighting
+Certifications and Documented Credentials
+Additional credentials in the supplied record
+Credential Record details Scope note
+TÜV-EMC / TÜV-LVD Certificates issued by TÜV Rheinland in 2018 Other stated scopes include LED tri-proof and flood lights; these scopes are not interchangeable with high-bay certification.
+SAA certificates Records issued in 2020 for flood lights, street lights, tri-proof lights and panel lights Product families and standards differ; check the certificate schedule for the ordered model.
+UL certificate No. 20151023-E475887 · UL 844 and CSA C22.2 No. 137-M1981 Hazardous-location luminaires listed are DR-EXHB50-CG1, DR-EXHB80-CG1 and DR-EXHB200-CG1, not the model identified on this page.
+CE-EMC / CE-LVD Anbotek records dated 2022 Stated models and scope relate to D6 LED tri-proof lights; not represented as high-bay certification.
+IP67 / IP69K test reports Anbotek reports dated 2022 Stated scope: D6 LED tri-proof light; not evidence of these ratings for this high-bay product.
+Organizational and recognition records SSLA membership record, Shenzhen and National High-Tech Enterprise records, innovation and enterprise awards Organizational status and awards are not product conformity certificates.
+LM-79, LM-80, RCM, CB and D-Mark Listed as available in the product attributes Obtain applicable reports/certificates and confirm model, applicant, scope and validity for the destination market.
+Export Fulfillment Evidence and Market Coverage
+Timeframe Consolidated product categories and HS code Target region / market Consolidated volume / shipment profile
+August 2025 Metal LED electric luminaires · HS 940549900000 Panama, Central America One documented commercial batch; recorded gross weight 120 kg.
+Procurement due-diligence checklist
+Bulk Buyer FAQ and Procurement Checklist
+Buyer due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+IK08
+Industrial high-bay luminaire for factories and other high-ceiling environments. Configurations are listed across 100 W, 150 W, 200 W, 240 W and 300 W; motion sensing, dimming and control options depend on the selected configuration.
+100–300 W
+IP65 / IK10
+Product model listed
+DR-HB300-EGXP
+Manufacturer model
+SMD3030; LED brand listed as Lumileds
+Input voltage and frequency
+AC 100–277 V, 50/60 Hz (300 W reference model)
+42,000 lm ±5% (300 W reference model)
+IP65; IK10
+1–10 V dimming, DALI, Zigbee wireless control and sensor-based control
+Supply capacity
+Certifications stated for product range
+CE, RoHS, LM-79, LM-80, TUV/GS, SAA, RCM, CB and D-Mark available; verify certificate scope for the exact model and destination market
+Reference model
+DR-HB300-EG1
+300 W
+AC 100–277 V, 50/60 Hz
+SMD3030
+100 W
+150 W
+200 W
+240 W
+Options include Zigbee wireless control, 1–10 V dimming, DALI control, motion sensing, daylight sensing and emergency configuration.
+The records below identify certificates and credentials supplied for the manufacturer. Their scope varies by product, model, standard and date; a company credential or certificate covering another luminaire type must not be treated as certification of this high-bay model.
+Product-relevant records in the supplied list include a TÜV Rheinland EMC certificate and LVD certificate whose stated scope names a fixed luminaire (UFO LED high-bay light), plus SAA records naming UFO LED high-bay or LED high-bay products. Confirm certificate validity, model coverage, applicant/manufacturer identity and destination-market acceptance using the complete certificate and its schedules.
+TÜV Rheinland EMC Certificate
+No. AE 50606998 0001 · Issued 2018-04-08 · Scope: fixed luminaire (UFO LED high-bay light) · Directive: 2014/30/EU.
+TÜV Rheinland LVD Certificate
+No. AE 50486725 0001 · Issued 2018-04-02 · Scope: fixed luminaire (UFO LED high-bay light) · Low Voltage Directive 2014/35/EU.
+SAA Certificate of Suitability
+No. SAA201977 · Issued 2020-09-09 · Stated scope: UFO LED high-bay light.
+No. SAA201977 · Issued 2020-09-09 · Stated scope: UFO LED high-bay light · AS/NZS 60598.2.1:2014 (including amendments 1–2) and AS/NZS 60598.1:2017 (including amendment 1).
+SAA LED High-Bay Certificate
+No. SAA202175 · Issued 2020-09-07 · Scope names LED high bay model DR-HB200-CGXP, 200 W, 100–277 Vac, 50/60 Hz, IP65, Class I. This model-specific entry does not establish coverage of every wattage or model in this listing.
+No. SAA202175 · Issued 2020-09-07 · Stated scope: non-prescribed LED high bay.
+TÜV/GS Certificate
+No. Z1A 18 06 05099 001 · Issued 2018-06-11 · TÜV SÜD Product Service GmbH · Stated scope: fixed general-purpose luminaires (LED panel light). This scope is not stated as the UFO high-bay model.
+TÜV LVD Certificate
+No. N8A 18 06 05099 003 · Issued 2018-06-11 · TÜV SÜD Product Service GmbH · Stated scope: fixed general-purpose luminaires (LED panel light).
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+6022d3f415af1d12  19454346_s-w800xh800.jpg
+2f0e2dc1ca73843d  31180115_s-w800xh800.jpg
+141636c45201f338  31180123_s-w800xh800.jpg

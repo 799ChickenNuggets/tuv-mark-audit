@@ -1,0 +1,136 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  be355f6cfdf8163d8049ffcaf9a16224aa1cc626f29ed4ee5c62e051367c0abe
+
+Page title
+30W IP66 LED Street Light | Dualrays S4 Series
+
+Selected text in the captured page
+Dualrays S4 Series 30W LED Street Light with IP66 Protection and AC 95–277V Input
+Key attributes
+Other recommendations for your business
+Dualrays S4 180W LED Street Light, 150 lm/W, IP66 for Roadway Lighting
+30W LED Street Light S4 Series with IP66 IK10 Protection and 100–277V Input
+DUALRAYS S4 Series 120W LED Street Light, IP66 Adjustable Roadway Luminaire
+150W LED Street Light, IP66 Die-Cast Aluminum, 18,000–22,500 lm Output
+DUALRAYS 60W IP66 LED Street Light, 7,200–9,000 lm for Roadway Projects
+SSL5 30W All-in-One Solar LED Street Light IP66 with 160 lm/W Efficiency
+Smart LED Street Light 180W, 140 lm/W, IP66 Dimming for Roadway Lighting
+Dualrays S4 Series 120W IP66 LED Street Light with Dimming and Control Options
+DUALRAYS S4 120W LED Street Light with IP66 Protection and Adjustable Head
+120 W IP66 LED Street Light with Zigbee or DALI Dimming and Roadway Optics
+Dualrays S4 Series 30 W LED Street Light
+Technical Specifications
+Parameter Specification
+Model series S4 Series
+Rated power 30 W
+Input voltage AC 95–277 V
+Power factor 0.95
+Total harmonic distortion <10% (description specification)
+LED source SMD 5050; LUXEON listed in product attributes
+Driver Mean Well ELG/HLG or Sosen options; confirm the selected driver. Product title identifies a Mean Well configuration.
+Luminous efficacy 140 lm/W listed in attributes; product description separately states up to 150 lm/W. Confirm the rated value for the selected configuration.
+Ingress protection IP66 stated in the product description
+Surge protection SPD available; product title identifies 10 kV or 20 kV options. Confirm installed rating and test documentation.
+Beam distributions 120° × 50° or 150° × 70° options
+Light output color options Warm white 3000 ± 200 K; natural white 4000 ± 200 K; pure white 5000 ± 200 K; cool white 5700 ± 200 K
+Color rendering index >70 Ra
+Color consistency SDCM <6
+Operating temperature −40 to +55 °C
+Storage temperature −40 to +85 °C
+Service-life statements >50,000 hours and L80/B10 at 50,000 hours, as stated in the product description
+Protection class Class I
+Finish Black, RAL 9017
+Construction stated in description Die-cast aluminum housing and toughened-glass lens cover
+Adjustable lamp head Description gives ±10°/−90° for units below 90 W and ±15°/−90° for units above 90 W; confirm applicable adjustment range for this 30 W model.
+Certifications listed in product attributes CE, RoHS, TUV/GS, LM-79, LM-80. Verify document, model coverage, and destination-market applicability for the selected configuration.
+Manufacturer-stated monthly capacity 50,000 pieces/month
+Price Available on request through the ECER product listing
+Payment terms L/C, T/T, Western Union, PayPal
+Configuration and Applications
+Options identified in the product description
+Intended application settings
+Installation and commissioning considerations
+Product Images and Description
+Model description values
+Parameter Value Parameter Value
+Rated power 30 W Ingress protection IP66
+Efficiency Described as “Efficiency”; no numeric value in that table row LED driver Mean Well ELG/HLG or Sosen
+Finish Black RAL 9017 LED source SMD 5050
+Service life >50,000 hours SDCM <6
+THD <10% Protection class Class I
+Product features
+Product and application visuals
+Packaging information visual
+Shipment information visual
+Manufacturer Profile
+Certifications and Company Documents
+Export Fulfillment Records
+Timeframe Product category and HS code Target region Shipment profile
+August 2025 Metal LED electric luminaires · HS 940549900000 Panama One documented commercial batch; recorded gross weight 120 kg.
+Procurement due-diligence checks
+Bulk Procurement FAQ
+Buyer Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+USD155.68 to USD203.58
+30 W
+Input voltage
+AC 95–277 V
+IP66 (description specification)
+Model series
+IP66 stated in the product description
+>50,000 hours and L80/B10 at 50,000 hours, as stated in the product description
+Description gives ±10°/−90° for units below 90 W and ±15°/−90° for units above 90 W; confirm applicable adjustment range for this 30 W model.
+Certifications listed in product attributes
+CE, RoHS, TUV/GS, LM-79, LM-80. Verify document, model coverage, and destination-market applicability for the selected configuration.
+Manufacturer-stated monthly capacity
+Confirm the supply voltage, driver, SPD rating, optical distribution, pole interface, and earthing arrangement against the approved order specification before installation.
+Maintain the specified cable sealing and enclosure integrity to preserve the stated IP66 protection. Inspect glands, seals, and fasteners after installation.
+IP66
+Adjustable lamp-head design; the stated angle range varies by rated power and should be confirmed for the 30 W configuration.
+The description states L80/B10 at 50,000 hours.
+The records below include product certificates, test reports, management-system certificates, intellectual-property registrations, awards, and memberships. Each document applies only to the product, model, activity, or entity scope identified in its record. Several listed scopes name LED panel lights, flood lights, tri-proof lights, high-bay lights, or other products rather than this S4 street-light model. Do not treat those records as evidence of S4 model certification unless the certificate and model coverage are confirmed directly.
+TÜV/GS Certificate
+No. Z1A 18 06 05099 001 · TÜV SÜD Product Service GmbH · Issued 2018-06-11. Scope: fixed general-purpose luminaires (LED panel light). Standards: EN 60598-2-1:1989, EN 60598-2-2:2012, EN 60598-1:2015, EN 62471:2008, EN 62493:2015, AfPS GS 2014:01 PAK.
+TÜV-LVD Certificate
+No. N8A 18 06 05099 003 · TÜV SÜD Product Service GmbH · Issued 2018-06-11. Scope: fixed general-purpose luminaires (LED panel light). Standards: EN 60598-2-1:1989, EN 60598-2-2:2012, EN 60598-1:2015, EN 62471:2008, EN 62493:2015.
+Issued by BST Testing Group. Award document; it is not a product conformity certificate.
+Registration No. 017910734 · European Union Intellectual Property Office · Issued 2018-09-19 · Mark: DUALRAYS.
+Registration No. 35713246 · China National Intellectual Property Administration · Issued 2019-08-28 · Class 35 advertising and related services.
+Registration No. 35718721 · China National Intellectual Property Administration · Issued 2019-09-07 · Class 11 lighting goods, including lamps and LED lighting apparatus.
+Registration No. 5,888,379 · United States Patent and Trademark Office · Issued 2019-10-22 · Class 35 services.
+Utility Model Patent
+No. ZL 2019 2 1558890.2 · China National Intellectual Property Administration · Issued 2020-05-05 · Infrared-sensing intelligent control system.
+No. ZL 2019 2 1551169.0 · China National Intellectual Property Administration · Issued 2020-05-26 · Thyristor-dimmable constant-current power supply.
+SAA Certificate — LED Flood Light
+No. SAA201781 · SAA Approvals Pty Ltd · Issued 2020-08-04 · Standards AS/NZS 60598.2.5:2018 and AS/NZS 60598.1:2017 including Amendment 1. Scope: LED flood light.
+SAA Certificate of Suitability
+No. SAA201781 · SAA Approvals Pty Ltd · Issued 2020-08-04 · Scope: LED flood light.
+SAA Certificate — LED Street Light
+No. SAA201953 · SAA Approvals Pty Ltd · Issued 2020-08-13 · Standards AS/NZS 60598.2.3:2015 and AS/NZS 60598.1:2017 including Amendment 1. Scope: LED street light.
+No. SAA201953 · SAA Approvals Pty Ltd · Issued 2020-08-13 · Scope: LED street light.
+IK10 Test Report
+No. LCS180904034BS · Shenzhen Southern LCS Compliance Testing Laboratory Ltd. · Issued 2018-09-10 · IEC 62262:2002 impact-protection test scope.
+RoHS Certificate
+No. DER17121R001 · Shenzhen DE-Testing Detection Co., Ltd. · Issued 2018-03-15 · Scope: LED flood light. Referenced IEC 62321 test methods.
+TÜV-EMC Certificate
+No. E8A 18 06 05099 002 · TÜV SÜD Product Service GmbH · Issued 2018-06-15 · Scope: fixed general-purpose luminaires (LED panel light).
+No. AE 50327768 0001 · TÜV Rheinland LGA Products GmbH · Issued 2018-03-24 · Scope: fixed luminaire (LED tri-proof light).
+No. AN 50326843 0001 · TÜV Rheinland LGA Products GmbH · Issued 2018-04-12 · Low Voltage Directive 2014/35/EU · Scope: fixed luminaire (LED tri-proof light).
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+6022d3f415af1d12  19454346_s-w800xh800.jpg
+f19dc2005e8902fc  31180057_s-w800xh800.jpg
+30aaac30a572371e  31180075_s-w800xh800.jpg
+d0f73f3013d56723  31180098_s-w800xh800.jpg
+939d06a19115480c  31180105_s-w800xh800.jpg
+9c22116ea29c4174  31180109_s-w800xh800.jpg
+2f0e2dc1ca73843d  31180115_s-w800xh800.jpg
+141636c45201f338  31180123_s-w800xh800.jpg

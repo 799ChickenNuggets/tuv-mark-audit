@@ -1,0 +1,42 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  f02c038a999486ed972c32a9a353eda579a76457fec31f9d5757ec5a58f0bfc2
+
+Page title
+Zertifikatsnr. AK 50606998
+
+Selected text in the captured page
+Kontakt
+Gültiges Zertifikat
+Zertifikatsinhaber
+Sunsynk Ltd.
+Flat A, 3/F
+Wai Yip Industrial Building,
+171 Wai Yip Street,
+Kwun Tong Hongkong
+China
+Zertifikatsnummer
+AK 50606998
+Auftragsnummer
+244548482
+Zertifiziertes Produkt
+PV-Wechselrichter (Hybrid Inverter)
+Produktspezifikation:
+SUNSYNK-xK-SG02LP1
+(x=5, 6, 7.6, 8, 10, 12)
+Prüfgrundlage(n)
+NRS 097-2-1:2017 Ed.2.1
+Diese Standards geben den Status zum Zeitpunkt der Erstellung des Zertifikates wieder.
+Ausstellungsdatum
+2023-11-03
+Zertifikatstyp
+Allgem. Konformitätsbeschgg.
+CoC (Certificate of Conformity, dt.
+Konformitätszertifikat)
+Konformitätszertifikat
+Das Konformitätszertifikat (CoC) bezieht sich auf das Produkt, das im Zertifikat spezifiziert ist. Das Zertifikat zeigt, dass ein Produktmuster zu einem bestimmten Zeitpunkt geprüft und bewertet wurde, und dass dieses die Beurteilungskriterien, die im Zertifikat festgelegt sind, erfüllt.
+Ein CoC betrifft Importeure und Exporteure und es beweist, dass ein Produkt den örtlichen Vorschriften entspricht.
+Dieses Zertifikat beinhaltet keine Beurteilung der Herstellung des Produktes und das Anbringen eines Prüfzeichens von TÜV Rheinland ist nicht gestattet.
+Weiterführende Links
+Mehr Informationen zu Sunsynk Ltd. anfordern
+Alle Bescheinigungen für Produkte von Sunsynk Ltd.

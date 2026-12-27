@@ -1,0 +1,149 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  0d5d4077f24472db6c27558d380a8fc3fbbe7adae0f85e3cdfae26f2eefb5f3a
+
+Page title
+BF62 RCCB 2P 32A Residual Current Circuit Breaker
+
+Selected text in the captured page
+BF62 Residual Current Circuit Breaker 2P 32A 230V 6kA for AC Circuits
+Key attributes
+Other recommendations for your business
+BF62 Residual Current Circuit Breaker 2P 4P 6 to 63 A for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 6 kA RCCB for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 2P or 4P, 240/415 V
+4 Pole RCCB Circuit Breaker 40A 30mA for 400V Three-Phase Systems
+BF62 Double Pole RCCB 40 A 30 mA Residual Current Circuit Breaker
+BF62 RCCB Residual Current Circuit Breaker 6–63 A 10–300 mA DIN Rail
+NBSL1-100 100 A 4P Residual Current Circuit Breaker, 30–300 mA, 50/60 Hz
+BF62 40A Residual Current Circuit Breaker, 230V 1P+N, Flame-Resistant Housing
+NBSL1-100 Residual Current Circuit Breaker 100 A 230/415 V Type A or AC
+4-Pole 25A 30mA Type A RCCB Residual Current Circuit Breaker 50/60Hz
+Residual Current Circuit Breaker, BF62 Series
+Specification Value
+Model BF62
+Product type Residual current circuit breaker (RCCB / ELCB)
+Rated current 32 A listed; series range stated as 6–63 A
+Poles 2P listed; series configurations include 1P+N and 3P+N
+Rated voltage 230 V listed; series documentation also states 230 V (1P+N) / 400 V (3P+N)
+Breaking capacity 6 kA listed
+Leakage action current 30 mA and 100 mA listed; series documentation gives 10, 30, 100 and 300 mA options
+Rated frequency 50/60 Hz
+Tripping type Electronic or electromagnetic, depending on configuration
+Product standard IEC 61008-1 stated for the series; GB 16916 is also referenced in the product description
+Rated insulation voltage 500 V, series specification
+Rated impulse withstand voltage 6 kV, series specification
+Residual current tripping time Less than 0.1 s, series specification
+Mechanical and electrical life More than 4,000 operations, series specification
+Brand NBSE / OEM
+Origin China
+Warranty 2 years, as listed
+Minimum order quantity 100 pieces
+Supply ability 30,000 pieces per month, as listed
+Indicative lead time 10–20 days, as listed; confirm against order quantity and configuration
+Packaging Export carton; carton, color box, or white box options are described
+Payment terms L/C, T/T, Western Union, as listed
+Price Negotiable
+Certification field CE, CB, as listed; see certificate records and their stated scopes below
+Application and Operating Principle
+Series Technical and Installation Reference
+Area Series reference
+Rated residual switching and breaking capacity 800 A
+Rated residual short-circuit current limit 6,000 A
+Rated short-circuit current limit 6,000 A
+Rated switching and breaking capacity 800 A
+Operating temperature −5 °C to +40 °C; the source describes a 24-hour average limit but does not complete its value
+Humidity Up to 50% at 40 °C and up to 90% at 20 °C, as stated; condensation due to humidity changes is considered in the source description
+Altitude Up to 2,000 m
+Pollution degree 2
+Installation category III
+Magnetic field No more than five times the geomagnetic field, as stated
+Mounting TH35-7.5 DIN rail; installation-face inclination stated as no more than 5° from vertical
+Terminal conductor cross-section 1.5–25 mm²
+Terminal copper conductor size 25 mm², as stated
+Tightening torque 3.5 N·m
+Incoming wiring Upper or lower feed is stated for ELM type; upper feed only for ELE type
+Terminal connection Cable, U busbar, and TH35 DIN-rail mounting are referenced
+Product Diagrams
+Manufacturer Overview
+Wenzhou New Blue Sky Electrical Co.,Ltd
+Certificate and Test Report Records
+RCCB CB Testing Report
+BN60 10 kA CB Testing Report
+ISO 9001:2015
+RCCB NBSL1-100 CE
+MCB NBSB1-63 CE
+RCCB BF62 CE
+Manufacturer Export and Fulfillment Profile
+Recorded shipment activity
+Product-aligned shipment evidence
+Consolidated Shipment Overview
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+May 5–6, 2026 Residual-current and molded-case circuit breaker products — HS 85362012, 85362013 Vietnam Approximately 28,400 pieces; breaker-product shipment profile
+June 23, 2026 Molded case circuit breakers — HS 85362013 Vietnam Approximately 20,040 pieces
+July 8, 2026 Molded case circuit breakers — HS 85362013 Vietnam 39,960 pieces
+May 5–6, June 4, June 23, and July 8, 2026 Corrugated paperboard packaging and printing accessory — HS 48191000, 84439990 Vietnam Recurring supporting packaging and accessory shipments; quantities are consolidated from the period records
+Buyer Due-Diligence Checklist
+Supplier Trade Data Disclaimer
+Bulk Buyer FAQ
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+1000000-1200000
+Model Number
+10-20days
+Model
+BF62
+32 A listed; series range stated as 6–63 A
+Rated voltage
+230 V listed; series documentation also states 230 V (1P+N) / 400 V (3P+N)
+Breaking capacity
+IEC 61008-1 stated for the series; GB 16916 is also referenced in the product description
+Rated insulation voltage
+500 V, series specification
+Rated impulse withstand voltage
+Certification field
+CE, CB, as listed; see certificate records and their stated scopes below
+Rated residual switching and breaking capacity
+800 A
+6,000 A
+Rated switching and breaking capacity
+−5 °C to +40 °C; the source describes a 24-hour average limit but does not complete its value
+Up to 2,000 m
+TH35-7.5 DIN rail; installation-face inclination stated as no more than 5° from vertical
+Cable, U busbar, and TH35 DIN-rail mounting are referenced
+RCCB BF60 specification PDF
+Records below identify the named document, issuer, standard, date, and stated scope. A certificate or report applies only to the products and scope expressly identified in that document; the presence of a company quality-management certificate does not by itself establish product certification for every model or configuration.
+Certificate number:
+HU-001389-M1
+TÜV Rheinland InterCert Kft.
+IEC 60898-1:2002 (ed. 1) + A1 + A2, EU Group Differences
+2016-01-25
+The document title identifies an RCCB report; verify the exact model and product scope against the report before relying on it for a purchase specification.
+1317GQ10005R1M
+2017-12-01
+Design, development, production, and service of miniature circuit breaker, earth leakage circuit breaker, and molded case circuit breaker products within the scope of the qualification certificate.
+This is a quality-management-system certificate with the scope stated above; it is not, by itself, a product-specific test report.
+AN 50285263 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+2015-04-16
+AN 50293384 0001
+2015-04-01
+AN 50282314 0001
+2015-05-15
+Confirm BF62 part number, pole configuration, rated current, rated voltage, and residual operating current on the approved purchase specification.
+Request the applicable model-specific test report and inspection records; define any third-party inspection or testing scope before order placement.
+The listed minimum order quantity is 100 pieces. OEM branding is described as available. Confirm the exact model, markings, packaging, configuration, and any order-volume conditions in the quotation and approved order documents.
+Which technical details should be fixed before production?
+Can inspection records and test reports be requested?
+The manufacturer’s description states that finished products are inspected by its quality-control department before shipment. Buyers should agree the inspection plan and request the relevant batch inspection records and model-specific test reports. If material test certificates (MTCs) or third-party testing are required, define the applicable materials, tests, laboratory, sampling plan, and report format before production.
+What after-sales and technical support should buyers arrange?
+Specifications, performance metrics, certification records, and export information on this page are synthesized from manufacturer documentation, third-party databases, and customs data. Information is for reference only and is not a guarantee of absolute accuracy or timeliness. Buyers should independently verify product specifications, certificate scope and validity, supplier details, and transaction terms before placing orders or transferring payments.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+856d8acc6d380c60  24593756_s-w800xh800.jpg
+22eca76bf9426c60  24594248_s-w800xh800.jpg
+652afa0c7bff1cb9  24594455_s-w800xh800.jpg

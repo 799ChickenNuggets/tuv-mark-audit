@@ -1,0 +1,120 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  bfe19c6e77bd68a6f90ace401b589cfc712a5b210661d789c991889a2c755306
+
+Page title
+Flat Plate Solar Water Heater, Pressurized 100–300 L
+
+Selected text in the captured page
+Blue Titanium Flat Plate Solar Water Heater, Pressurized 100–300 L Storage Tank
+Key attributes
+Other recommendations for your business
+Centralized Pressurized Flat Plate Solar Water Heater 3000L and 5000L Systems
+300 L Pressurized Flat Plate Solar Water Heater with Blue Titanium Collector
+200L Blue Titanium Flat Plate Solar Water Heater with 2 kW Electric Booster
+100L and 150L Flat Plate Solar Water Heater with Blue-Coated Collector
+300L Pressurized Flat Plate Solar Water Heater with 6 Bar Tank Pressure
+250 L Pressurized Flat Plate Solar Water Heater with 2 kW Electric Booster
+150L 200L Pressurized Flat Plate Solar Water Heater with Blue Titanium Collector
+Integrated Flat Plate Solar Water Heater with 100 to 300 L Stainless Steel Tank
+150L–300L Flat Plate Solar Water Heater with Copper Collector and Steel Tank
+300 L Flat Plate Solar Water Heater with 2 m² Collector for Kitchen Use
+Blue Titanium Flat Plate Solar Water Heater
+Product Specifications
+Model and capacity options 100 L, 150 L, 200 L, 250 L, 300 L
+Operating principle Pressurized hot-water delivery; natural circulation between collector and tank
+Collector Flat plate with blue sputtered selective coating
+Absorber optical performance General specification: absorptance approximately 94%, emittance approximately 10%. Collector reference table: absorption approximately 95%, emission approximately 5%.
+Collector dimensions 2,000 × 1,000 × 80 mm (L × W × H); one collector listed
+Gross and aperture area 2.00 m² / 1.85 m²
+Collector frame Anodized aluminum alloy; reference configuration lists 2.0 mm frame thickness
+Cover glazing Tempered patterned glass or low-iron tempered patterned glass; reference configuration lists 3.2 mm patterned tempered glass with transmission above 92%
+Collector insulation 30–50 mm high-density fiberglass board; reference configuration lists 50 mm fiberglass
+Collector backing sheet 0.5 mm galvanized aluminum plate; reference configuration lists embossed aluminum
+Collector sealing EPDM sealing strip
+Absorber coating description Nickel base coating with selective black-chrome surface; blue sputtered coating is also specified in the collector reference configuration
+Riser tubes, reference configuration 8 copper tubes, 10 × 0.50 × 1,886 mm each
+Header tube, reference configuration Copper, diameter 22 mm × 0.6 mm wall × 1,060 mm
+Absorber fins, reference configuration BlueTec copper fins, 125 × 0.15 mm; 8 pieces, ultrasonically welded
+Collector fluid Potable water or other compatible heat-transfer fluid
+Collector working pressure 0.6 MPa (reference configuration)
+Pressure test values Reference collector table: 1.2 MPa for 5 minutes. General specification: maximum test pressure 1.6 MPa. Confirm the applicable model test protocol before order release.
+Collector weight Net: 35 kg; gross: 40 kg (reference configuration)
+Performance coefficients Conversion factor: 0.737; heat-transfer coefficient a1: 4.597 W/(m²·K); temperature-dependent coefficient a2: 0.003 W/(m²·K)
+Inner tank SUS304-2B stainless steel, 1.0–2.0 mm thickness
+Outer tank Color steel, 0.5 mm; stainless-steel outer shell is also listed as an option. Product attributes specify color steel.
+Tank insulation 50–60 mm foamed polyurethane
+Optional auxiliary heater 1.5–3.0 kW
+Installation angles 20°, 38°, 40°, or 45° listed; select to suit roof geometry and local installation requirements
+Bracket Aluminum-alloy support
+Place of origin China
+Packaging Cartons, plywood cases, or pallets
+Supply capacity 5,000 units per month
+Stated delivery time 10 working days; confirm against order quantity, configuration, and shipping plan
+Certification listed CE; certificate details and stated scopes are provided in the certification section
+Brand PASSION or OEM
+Commercial terms Negotiable price; payment by L/C or T/T; minimum order quantity: 1 unit
+Operating Principle and Installation Considerations
+Technical Construction and Reference Series
+Assembly or parameter Reference specification
+Collector model reference PT-150 / PT-300 are named in the source specification
+Collector dimensions and area 2,000 × 1,000 × 80 mm; gross area 2.00 m²; aperture area 1.85 m²
+Absorber construction Copper risers and headers with copper absorber fins; ultrasonic-welded fin assembly is specified
+Tank capacity range 100–300 L; reference table separately lists 150 L and 300 L configurations
+Tank inner material SUS304-2B stainless steel, 1.0–2.0 mm
+Tank outer material 0.5 mm color steel or 0.5 mm stainless steel
+Frame options Aluminum alloy or galvanized steel listed for tank/support frame components
+Collector glazing Patterned tempered glass; reference configuration specifies 3.2 mm and transmission above 92%
+Optional electrical heating 1.5–3.0 kW
+Collector pressure values Working pressure 0.6 MPa; reference test pressure 1.2 MPa for 5 minutes. General product text states a maximum test pressure of 1.6 MPa.
+Manufacturer Profile
+Certification Records
+CE — Certificate IT041448PS170410
+CE — Certificate AN 50313305 T0001
+Product Description and Images
+Working Principle
+Collector Design Features
+Collector Specification Notes
+Product Images
+Bulk Buyer FAQ
+Procurement Due-Diligence Checklist
+Supplier Trade Data
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Model and capacity options
+Reference collector table: 1.2 MPa for 5 minutes. General specification: maximum test pressure 1.6 MPa. Confirm the applicable model test protocol before order release.
+Net: 35 kg; gross: 40 kg (reference configuration)
+Conversion factor: 0.737; heat-transfer coefficient a1: 4.597 W/(m²·K); temperature-dependent coefficient a2: 0.003 W/(m²·K)
+SUS304-2B stainless steel, 1.0–2.0 mm thickness
+1.5–3.0 kW
+Supply capacity
+Certification listed
+CE; certificate details and stated scopes are provided in the certification section
+Collector model reference
+PT-150 / PT-300 are named in the source specification
+Tank capacity range
+SUS304-2B stainless steel, 1.0–2.0 mm
+The certificate records below retain their stated scopes. A certificate scope does not establish that every model or configuration on this page is covered. Buyers should match the offered model and applicable market requirements to the certificate documentation.
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU.
+TÜV Rheinland LGA Products GmbH.
+Low Voltage Directive 2006/95/EC.
+Can buyers order a custom tank capacity, branding, or configuration?
+Approve a model-specific bill of materials and drawing covering SUS304-2B tank material and thickness, outer-shell choice, collector frame, glazing, insulation, and collector dimensions. The supplied specifications do not state dimensional tolerances or a material certificate grade beyond the descriptions provided. Agree inspection limits and request relevant material test certificates where required by the purchase specification.
+What technical support and after-sales arrangements should be agreed?
+Which certification should be checked for the purchased configuration?
+Two CE records are listed with different scopes: one states solar water heater, while the TÜV Rheinland record covers an electrically operated water-heating device, specifically an electric auxiliary heater for a solar storage tank. Match the model, certificate validity, and destination-market requirements to the actual offer rather than assuming both records cover every configuration.
+Specify the model, capacity, collector dimensions, tank materials, coating, insulation, and optional electrical-heater rating in the purchase specification.
+Review certificate scopes and verify that the offered model and destination-market compliance requirements are addressed.
+Document sample approval, production milestones, delivery terms, payment milestones, warranty, spare parts, and after-sales support.
+30-Tube Heat Pipe Solar Collector with 58 mm by 1800 mm Evacuated Tubes
+3LSIS 24V Solar Water Pump with Screw Impeller and Integrated MPPT Controller
+USD10/UNIT
+SR609C Solar Water Heater Controller, 220 V or 110 V, 0–99°C Temperature Range
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

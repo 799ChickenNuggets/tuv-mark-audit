@@ -1,0 +1,39 @@
+Public page extract
+Source host  fuji-solar.com
+Source SHA-256  bb9fecf867f74283fa77681408542d86f60fffd01939a22dab81fae1151c42ef
+
+Page title
+Certificate – Fuji solar
+
+Selected text in the captured page
+Certificate
+Test report
+Verification of conformity
+Test report CN21OJTA 005
+Test report/IEC 62109-1
+Test report/IEC 62109-2
+Certificate of Conformity
+Certificate of compliance
+Test report/TI group
+Test report/CN21OJTA 006
+Test report/CN21OJTA 007
+Test report/CN21OJTA 005
+BL-DG2280480-401
+BL-DG2280480D01 BL-DG2280480D02
+FUJI_FU-SUN-15 - 3K-G05 UNBED_EN 50549-1_Typ B_ENG_U22-0494
+AN 50555990 0001
+Certificate of Conformity NO.: ENB2306160145E00301C
+Zertifikatsnummer: A3 50592877 0001
+TEST REPORT
+Einheitenzertifikat - Unit Certificate
+Prüfbericht / Verification report
+Certificate of the network and system protection
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+290792ccf2367ac4  AN-50555990-0001.pdf
+982dc00b030e8f11  CN21OJTA-005-TR-signed_extsigned.pdf
+b4cc2cee1e556d9d  CN21OJTA-005_extsigned.pdf
+6d38ea40c3d361ae  CN21OJTA-006.pdf
+80d4fa309e00ac9f  CN21OJTA-007.pdf

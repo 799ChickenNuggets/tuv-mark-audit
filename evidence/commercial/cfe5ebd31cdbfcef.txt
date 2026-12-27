@@ -1,0 +1,13 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  cfe5ebd31cdbfcef8973d7375146505d6f27ae62a1b6ca9c3ad09751db0f3384
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+This certificate is no longer valid.
+
+Link text in the register page
+Certificate No. JS 50285252

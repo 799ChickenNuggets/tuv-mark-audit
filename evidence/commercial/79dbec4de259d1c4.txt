@@ -1,0 +1,30 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  79dbec4de259d1c46f882eb5c3ce34a81a3f8a90cc0803aef2374e5fc255e7f6
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. S 50314521
+Certificate Holder
+Ninghai Jimi Machinery Co., Ltd.
+No.157, Yangjia country, Huangtan Town, Ninghai,
+Ningbo
+315608 Zhejiang
+China (Mainland)
+Certificate Number
+S 50314521
+Certified Product
+Seilzug (Jaw Winch)
+Model Designation:
+JM-800 JM-1600 JM-3200
+Fulfilled Standards
+AfPS GS 2014:01
+EN 13157:2004+A1
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2015-07-21
+This certificate is no longer valid.

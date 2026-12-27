@@ -1,0 +1,47 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  a033af1ef2b1bc71cac5537d5feae1c9a7efd506d85ddf402b0344c6c3a333ac
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. R 60141595
+Certificate Holder
+Hansgrohe SE
+Klaus-Grohe-Str. 5-9
+77761 Schiltach
+Germany
+Certificate Number
+R 60141595
+Certified Product
+Waste fittings
+Model Designation:
+Ablaufgarnituren für Sanitärausstattungsgegenstände/
+Waste fittings for sanitary appliances
+Waschtische / Wash basin
+Art.Nr./art.no: 53002, 53010, 52053, 52100, 52105, 50105000,
+Bade– und Duschwannen / Bath– and Shower trays
+Art.Nr./art.no: 60056, 60054180, 60055xxx,
+EXAFILL
+Art.Nr./art.no: 58123, 58125180, 58126180, 58127
+EXAFILL Plus
+Art.Nr./art.no: 58128
+EXAFILL S
+Art.Nr./art.no: 58113, 58115180, 58116180, 58117
+FLEXAPLUS
+Art.Nr./art.no: 58142, 58143, 58150, 58140180, 58141180,
+58185, 58186
+Starolift 52
+Art.Nr./art.no: 60060, 60052180, 60053xxx
+Raindrain
+Art.Nr./art.no: 60067, 60066
+xxx = Designvarianten / design variants
+Fulfilled Standards
+EN 274-1:2002
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2019-08-08
+This certificate is no longer valid.

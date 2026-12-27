@@ -1,0 +1,33 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  4141ca58490373ffcc8ab69ae7b718dcc927d5b472af067175ab82743911a8c1
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. AM 50484233
+Certificate Holder
+Nanjing Dahua Special Belt Knit
+Co., Ltd.
+Zhongshan Science and Technology
+Garden, Getang Town, Luhe District
+Nanjing
+210048 Jiangsu
+China (Mainland)
+Certificate Number
+AM 50484233
+Certified Product
+Lifting Strap (Flat Woven Webbing Sling)
+Model Designation:
+E7EE010 E7EE020 E7EE030 E7EE040
+E7EE050 E7EE060 E7EE080 E7EE100
+Fulfilled Standards
+EN 1492-1+A1:2008
+AfPS GS 2019:01 PAK
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2020-10-30
+This certificate is no longer valid.

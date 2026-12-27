@@ -1,0 +1,116 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  d17c2a89cb9f38e8a910c660c1b7e3fda02682c2623be48e694fbab310ebfa67
+
+Page title
+300 L Evacuated Tube Solar Water Heater for Showers
+
+Selected text in the captured page
+300 L Preheated Solar Water Heater with Evacuated Tubes and Stainless Steel Heat Exchanger
+Key attributes
+Other recommendations for your business
+200 L Balcony Wall-Mounted Solar Water Heater with Copper Coil Heat Exchanger
+150L Preheated Solar Water Heater with Copper Coil and 15 Evacuated Tubes
+200 L Pre-Heated Solar Water Heater with Copper Coil Heat Exchanger
+200 L Open Loop Solar Water Heater with Stainless Steel Tank and Aluminum Alloy Frame
+200 L Pre-Heated Solar Water Heater with Copper Coil and Evacuated Tubes
+200 L Thermosiphon Solar Water Heater with Copper Coil and Evacuated Tubes
+200 L Compact Solar Water Heater with Coil Heat Exchanger and 25 mm Hail Resistance
+150L Thermosiphon Solar Water Heater with Copper Coil Heat Exchanger
+150 L Compact Low-Pressure Solar Water Heater with 20 Evacuated Tubes
+250 L Pressurized Pre Heated Solar Water Heater with Copper Coil and 55 mm Insulation
+Product configuration Integrated, indirect thermosiphon solar water heater with internal heat exchanger
+Nominal capacity 300 L
+Application Shower hot-water supply
+Storage tank Inner tank: Stainless steel 316L; outer tank: Stainless steel 304, 2B finish
+Heat exchanger Stainless-steel coil; description also identifies copper as an available coil configuration. Confirm the selected material and specification in the order contract.
+Collector tubes Evacuated tubes; stated dimensions: Ø58 × 1,800 mm; high-borosilicate glass, grade 3.3
+Support frame Galvanized steel
+Working pressure Tank: 0.5 bar, as specified. The heat-exchanger circuit operates at the connected supply pressure according to the product description; verify allowable circuit pressure for the selected configuration before installation.
+Model / brand Model 300L; PASSION or OEM
+Origin China
+Minimum order quantity 1 unit
+Supply capability 5,000 units per month, as stated by the manufacturer
+Price Negotiable
+Lead time 10 working days, subject to order confirmation and agreed configuration
+Payment terms L/C, T/T, D/P
+Packaging Cartons, plywood cases, or pallets
+Certification stated CE; see the certification section for certificate-specific scopes
+Operating Principle and System Features
+System arrangement
+Construction and options described
+Reference Technical Data
+Component Recorded reference specification
+Coil material TP2 copper / SUS304 stainless steel, as listed in the source comparison; confirm selected material
+Coil diameter Ø12 mm / Ø20 mm
+Coil length 20 mm, 30 mm, or 35 mm shown in the source comparison; dimensional context and model mapping require confirmation
+Heat-transfer area 0.75 / 1.50 m²; 1.13 / 2.26 m²; or 1.32 / 2.64 m² shown across configurations
+Evacuated tube dimensions Ø58 × 1,800 mm
+Tube material High-borosilicate glass, grade 3.3
+Tank insulation Integral high-density polyurethane insulation is described; the source states a heat-retention period of 72–80 hours. Confirm test conditions and method for project evaluation.
+Installation and Commissioning Guidance
+Product Description
+Manufacturer-supplied system illustration
+Manufacturer Profile
+Company information
+Established 1996
+Employee range 100–150
+Business type Manufacturer and exporter
+Product brand PASSION / OEM
+Manufacturer identification
+Certification Records and Scope
+CE certificate — ISET S.R.L.
+Certificate number IT041448PS170410
+Issued by ISET S.R.L.
+Issue date 10 April 2017
+Stated standards Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+Stated scope Solar water heater
+CE certificate — TÜV Rheinland LGA Products GmbH
+Certificate number AN 50313305 0001
+Issued by TÜV Rheinland LGA Products GmbH
+Issue date 6 August 2015
+Stated standard Low Voltage Directive 2006/95/EC
+Stated scope Electrically operated water-heating device, identified as an electric auxiliary heating solar water storage tank
+Bulk Procurement FAQ
+Buyer due-diligence checklist
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Nominal capacity
+Model / brand
+Model 300L; PASSION or OEM
+Certification stated
+CE; see the certification section for certificate-specific scopes
+TP2 copper / SUS304 stainless steel, as listed in the source comparison; confirm selected material
+20 mm, 30 mm, or 35 mm shown in the source comparison; dimensional context and model mapping require confirmation
+Fit pressure-control, isolation, non-return, temperature-control, and safety devices as required by the approved system design and applicable local codes.
+Record the installed model, serial or batch identifiers, pressure-test results, settings, and commissioning date for maintenance and warranty administration.
+The following certificate records are presented with their stated issuer, standards, date, and scope. Their presence should not be interpreted as blanket certification of every product variant or of the specific 300 L configuration.
+Certificate number
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+AN 50313305 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+The first record states a solar water heater scope; the second identifies an electrically operated water-heating device, specifically an electric auxiliary heating solar water storage tank. Confirm certificate validity, applicable model identification, market requirements, and conformity documentation for the exact supplied configuration before procurement.
+Identify the exact grade and applicable material standard for each wetted and structural component in the purchase specification. Request material test certificates where agreed, approved drawings with dimensional tolerances, traceability details, and incoming or in-process inspection criteria. The listed stainless grades and tube dimensions should be verified against the selected bill of materials.
+Agree the inspection plan before production. Depending on the contract and market, request a final inspection report, leak-test and pressure-test records for the relevant circuits, electrical safety documentation for auxiliary heaters, material certificates such as EN 10204 3.1 when contractually available, and accredited third-party testing where required. Specify test methods, acceptance criteria, sampling, and report format.
+How should the stated 10-working-day lead time be confirmed?
+What after-sales and technical support should be agreed?
+Approve a model-specific datasheet, drawing, bill of materials, and accessory list.
+Validate certificates against the exact model, market, applicable directives, and current status.
+30-Tube Heat Pipe Solar Collector with 58 mm by 1800 mm Evacuated Tubes
+3LSIS 24V Solar Water Pump with Screw Impeller and Integrated MPPT Controller
+USD10/UNIT
+SR609C Solar Water Heater Controller, 220 V or 110 V, 0–99°C Temperature Range
+Solar Water Heater Circulating Pump RS15/6, 10 Bar, Three-Speed Control
+USD60/UNIT
+LSPS DC Brush Solar Deep Well Pump with 20 m Cable for Clean Water
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

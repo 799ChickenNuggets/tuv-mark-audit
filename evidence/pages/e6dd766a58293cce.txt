@@ -1,0 +1,110 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  e6dd766a58293cce9545709639f42fa84faf1f338eb8b954aca1fcb0779b815b
+
+Page title
+200 L Solar Water Heater with Copper Coil Heat Exchanger
+
+Selected text in the captured page
+200 L Pre-Heated Solar Water Heater with Copper Coil Heat Exchanger
+Key attributes
+Other recommendations for your business
+200 L Balcony Wall-Mounted Solar Water Heater with Copper Coil Heat Exchanger
+150L Preheated Solar Water Heater with Copper Coil and 15 Evacuated Tubes
+200 L Open Loop Solar Water Heater with Stainless Steel Tank and Aluminum Alloy Frame
+200 L Pre-Heated Solar Water Heater with Copper Coil and Evacuated Tubes
+200 L Thermosiphon Solar Water Heater with Copper Coil and Evacuated Tubes
+200 L Compact Solar Water Heater with Coil Heat Exchanger and 25 mm Hail Resistance
+150L Thermosiphon Solar Water Heater with Copper Coil Heat Exchanger
+150 L Compact Low-Pressure Solar Water Heater with 20 Evacuated Tubes
+250 L Pressurized Pre Heated Solar Water Heater with Copper Coil and 55 mm Insulation
+200 L Integrated Pre-Heated Solar Water Heater with Copper Coil
+Key buyer specifications
+Specification Product information
+Inner tank Stainless steel 316L listed in product attributes; detailed description also specifies food-grade SUS304-2B stainless steel, 0.4 mm thick. Confirm the required grade for the order.
+Heat exchanger Copper coil; detailed description specifies 12 mm outside diameter, 1 mm wall thickness and 40 m length.
+Evacuated glass tubes Three-layer tubes; listed dimension 58 × 1,800 mm. Detailed description specifies 30 tubes and 58 mm × 1,800 mm.
+Bracket options 0°, 30° or 45° bracket configurations, subject to order confirmation.
+Assistant tank 5 L, 8 L or 15 L options listed. A 5 L feeder tank is also specified in the detailed description.
+Storage-tank insulation Polyurethane foam; the detailed description gives 50 mm in its table and 55 mm in the narrative specification. Confirm the selected configuration.
+Maximum pressure 0.6 MPa, as stated in the product description.
+Connections Male G 1/2 and G 3/4 ports, as specified in the detailed description.
+Origin and branding China; PASSION or OEM.
+Order quantity Minimum order quantity: 1 unit.
+Supply capability 5,000 units per month, as stated by the manufacturer.
+Price and payment Price negotiable; L/C, T/T or D/P listed as payment terms.
+Lead time 10 working days, subject to confirmation of specification, order quantity and delivery arrangements.
+Packaging Cartons, plywood cases or pallets.
+Certification listing CE is listed in the product attributes. Refer to the certification section for certificate identifiers, dates and stated scopes.
+Construction, Operating Principle and Applications
+System operation
+Materials and dimensions stated in the product description
+Component or parameter Manufacturer-stated specification
+Inner tank material SUS304-2B stainless steel, 0.4 mm thick; another table describes the material as food-grade stainless steel.
+Outer tank material SUS304-2B stainless steel, 0.34 mm thick in the narrative specification; galvanized steel in the product comparison table.
+Tank diameter Inner/outer tank diameters stated as 480 mm / 380 mm. Confirm the measurement convention and configuration against the production drawing.
+Copper coil 12 mm diameter, 1 mm wall thickness and 40 m length.
+Insulation Polyurethane foam; stated thickness varies between 50 mm and 55 mm across the supplied specifications.
+Collector tubes 30 tubes, 58 mm × 1,800 mm; borosilicate glass with an absorber coating described as Al-N-Al in the narrative and AU/N/AL in the table.
+Glass-tube wall thickness 1.6 mm.
+Vacuum tightness 0.005 Pa, as stated in the product description.
+Solar absorption As = 0.93–0.96 (AM1.5), as stated in the product description.
+Emission ratio 0.04–0.06 at 80°C ± 5°C, as stated in the product description.
+Average heat-loss coefficient ULT = 0.6–0.7 W/(m²·°C), as stated in the product description.
+Idle-sunning parameter Y = 220–260 m²·°C/kW, transcribed from the supplied product table; verify the intended unit and test method with the manufacturer.
+Support and bracket Galvanized steel support stated as 2.0 mm thick in the narrative; the table lists a 1.5 mm galvanized-steel bracket.
+Joining and fasteners Argon-arc welding and stainless-steel screws are stated in the product description.
+Feeder tank 5 L galvanized steel in the detailed table; product attributes also list 5 L, 8 L and 15 L assistant-tank options.
+Applications and installation considerations
+Manufacturer Profile
+Certification Records and Scope
+CE certificate — Solar Water Heater
+Certificate number IT041448PS170410
+Issuing body ISET S.R.L.
+Stated directives Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+Issue date 10 April 2017
+Stated scope Solar Water Heater
+CE certificate — Electric Water Heating Device
+Certificate number AN 50313305 0001
+Issuing body TÜV Rheinland LGA Products GmbH
+Stated directive Low Voltage Directive 2006/95/EC
+Issue date 6 August 2015
+Stated scope Electrically operated water-heating device; electric auxiliary heating for a solar water storage tank.
+Bulk-Buyer FAQ
+Procurement due-diligence checklist
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Rated capacity
+Product model
+Stainless steel 316L listed in product attributes; detailed description also specifies food-grade SUS304-2B stainless steel, 0.4 mm thick. Confirm the required grade for the order.
+Copper coil; detailed description specifies 12 mm outside diameter, 1 mm wall thickness and 40 m length.
+Certification listing
+CE is listed in the product attributes. Refer to the certification section for certificate identifiers, dates and stated scopes.
+SUS304-2B stainless steel, 0.4 mm thick; another table describes the material as food-grade stainless steel.
+SUS304-2B stainless steel, 0.34 mm thick in the narrative specification; galvanized steel in the product comparison table.
+12 mm diameter, 1 mm wall thickness and 40 m length.
+Polyurethane foam; stated thickness varies between 50 mm and 55 mm across the supplied specifications.
+ULT = 0.6–0.7 W/(m²·°C), as stated in the product description.
+Performance values above are reproduced from the product documentation and are not represented as independently measured results. Test conditions, tolerances and acceptance criteria should be agreed in the buyer’s technical specification.
+The following certificate details are presented as supplied. Certificate scope and date are stated individually; buyers should verify current validity, product-model coverage and destination-market requirements against the original documents.
+Certificate number
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+AN 50313305 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+The certificate scopes differ. The 2017 certificate is stated for a solar water heater; the 2015 certificate is stated for an electrically operated water-heating device, specifically electric auxiliary heating for a solar water storage tank. The latter scope should not be interpreted as blanket certification of every solar heater configuration or model. Confirm the certificate holder, current status, applicable model and market requirements before procurement.
+The listed minimum order quantity is one unit. Confirm whether this applies to the requested model, OEM branding, packaging and destination. Custom materials or configurations may require a different commercial minimum or setup arrangement.
+Can the supplier provide inspection records, MTCs or third-party test reports?
+Agree required documentation before order confirmation. A buyer’s inspection plan may request material certificates (MTCs) where applicable, dimensional inspection, pressure or leak-test records, electrical documentation for auxiliary-heater configurations, and third-party testing against specified standards. Confirm report format, issuing party, sampling basis and model coverage in writing.
+Is the stated 10-working-day lead time guaranteed?
+What after-sales and technical support should buyers agree?
+Approve a model-specific bill of materials, drawing and performance specification.
+Verify certificate authenticity, validity, holder and product-model scope for the destination market.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

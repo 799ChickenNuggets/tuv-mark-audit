@@ -1,0 +1,126 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  f9bdca38eca938381e0fb2a9e0624f17c0b5b6b1fe2c7ddf6a14f1783083690f
+
+Page title
+2 m² Flat Plate Solar Collector for Water Heating
+
+Selected text in the captured page
+2 m² Flat Plate Solar Collector with Copper Heat Transfer for Water Heating
+Key attributes
+Other recommendations for your business
+Blue Titanium Flat Plate Solar Collector 0.6 MPa for Commercial Water Heating
+2 m² Blue Film Flat Plate Solar Collector with Black Aluminum Frame
+Blue Titanium Flat Plate Solar Collector, 2.0–3.0 m², 0.6 MPa Working Pressure
+2 m² Natural Circulation Flat Plate Solar Collector with Blue Titanium Absorber
+2 m² Flat Plate Solar Collector with Copper Tubes and 3.2 mm Tempered Glass
+2 m² Blue Titanium Flat Plate Solar Collector with Copper Pipes and Tempered Glass
+Flat Plate Solar Collector, 2.00 to 3.00 m², Blue Titanium Aluminium Absorber
+Flat Plate Solar Thermal Collector 2.00 to 3.00 m² with Copper Tubes
+Flat Plate Solar Thermal Collector with Copper Tubes, 2.0–3.0 m², 0.6 MPa
+Pressurized Flat Plate Solar Collector for Commercial Water Heating 0.6 MPa 3 m²
+Durable Flat Plate Solar Thermal Collector for Hotel and Swimming Pool Heating
+Product Specifications
+Product type Flat plate solar thermal collector
+Model reference 2 m²; reference models PT-AA2-8 and PT-AA2-9
+Gross area 2.0 m²
+Absorber area 1.9 m²
+Dimensions 2000 × 1060 × 82 mm or 2000 × 1060 × 95 mm, by model
+Net weight 34 kg or 36 kg, respectively, by configuration
+Absorber construction Aluminum or copper/aluminum plate; copper riser pipes; ultrasonic welding
+Absorber coating Blue titanium stated in product attributes; detailed construction also describes selective anodic oxidation
+Absorption / emittance Absorption ≥ 92% ± 2%; emittance ≤ 15% ± 2%
+Glazing Low-iron tempered textured glass; transmittance ≥ 91% ± 2%. Product description also states glazing transmits over 90% of sunlight.
+Insulation Detailed construction lists fiberglass and polyurethane foam, with 40 mm rear and 25 mm side insulation. Overview separately describes lightweight melamine foam.
+Frame and casing Anodized aluminum alloy; stated frame colors include silver, brown, and black
+Back plate and seal Embossed aluminum or galvanized steel back plate; anti-aging EPDM sealing gasket
+Header / riser pipes Copper header: Ø22 mm or Ø25 mm; copper riser: Ø10 mm
+Heat-transfer fluid Water or a propylene glycol/water mixture
+Antifreeze condition Stated protection to −40°C with a propylene glycol/water mixture; system concentration and operating conditions require project confirmation
+Working pressure 6.0 bar stated; maximum 10 bar stated
+Test pressure 1.2 MPa listed in product attributes. Confirm test method and pressure rating for the selected configuration before system design.
+Fluid capacity 1.8 L per reference model
+Stated working life More than 25 years, as stated by the supplier
+Mounting Aluminum alloy mounting; frame angle can be configured for site conditions, subject to confirmation
+Minimum order quantity 1 unit
+Price and payment Negotiable; L/C or T/T
+Stated delivery time 10 working days; final schedule depends on order quantity, configuration, and confirmed shipping terms
+Packaging Cartons, plywood cases, or pallets; sample and shipment packing to be confirmed per order
+Supply capacity 5000 units per month, as stated in the product attributes
+Origin / brand China; PASSION or OEM
+Product certification field CE stated in the product attributes; see certification records and their stated scopes below
+Reference Model Series
+Model Dimensions (L × W × H) Aperture (m²) Fluid capacity 20GP (pcs) 40GP (pcs) 40HQ (pcs) Listed configuration
+PT-AA2-8 2000 × 1060 × 82 mm 2.0 1.8 L 133 266 323 82 mm profile
+PT-AA2-9 2000 × 1060 × 95 mm 2.0 1.8 L 120 239 290 95 mm profile
+Construction and Operating Principles
+Glazing and absorber
+Heat exchanger and insulation
+Frame and mounting
+System design considerations
+Detailed Product Description
+Overview
+Product construction
+Glass
+Absorber
+Insulation
+Back sheet
+Riser and header pipes
+Aluminum rails
+Warranty, Packaging, and Shipment
+Manufacturer Profile
+Certification Records and Scope
+CE — Solar Water Heater
+CE — Electric Auxiliary Heating Solar Water Storage Tank
+Product Image
+Procurement FAQ
+Buyer Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+10-year stated warranty
+5000 units/month stated supply capacity
+Model reference
+2 m²; reference models PT-AA2-8 and PT-AA2-9
+2000 × 1060 × 82 mm or 2000 × 1060 × 95 mm, by model
+34 kg or 36 kg, respectively, by configuration
+Fluid capacity
+1.8 L per reference model
+Supply capacity
+Product certification field
+CE stated in the product attributes; see certification records and their stated scopes below
+The source specifications describe multiple material and insulation alternatives. Confirm the selected model's bill of materials, coating, glazing, pressure limits, and test documentation in the purchase contract and approved drawings.
+Model
+China origin; stated production capacity of 5000 units per month. MOQ is listed as one unit, subject to order confirmation.
+Certification records below are displayed with their stated product scope. A certificate's scope should be checked against the purchased model, configuration, applicable directives, and current certificate validity before procurement approval.
+Certificate number:
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+Solar Water Heater. This recorded scope is not stated as a blanket certification for every collector model or configuration.
+AN 50313305 T0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+Electrically operated water-heating device, identified as an electric auxiliary heating solar water storage tank. This scope is specific to the stated device and does not establish certification of the flat plate collector itself.
+The listed minimum order quantity is one unit. Confirm the accepted order quantity, model mix, sample availability, price basis, and production schedule for the specific purchase.
+Can the supplier provide inspection records, material certificates, or third-party testing?
+Request the inspection plan and available records for the ordered configuration, including material certificates where available, pressure-test procedure and results, electrical or compliance documentation where applicable, and final inspection reports. Agree in advance whether independent third-party inspection is required and who bears its cost.
+What technical information is needed before integrating collectors into a project?
+Confirm the exact model, dimensions, materials, absorber coating, insulation, glazing, frame finish, and permitted substitutions.
+Resolve pressure-rating and test-pressure definitions, and obtain model-specific test documentation.
+Verify certification documents, issuer details, validity, directives, and scope against the purchased product configuration.
+30-Tube Heat Pipe Solar Collector with 58 mm by 1800 mm Evacuated Tubes
+3LSIS 24V Solar Water Pump with Screw Impeller and Integrated MPPT Controller
+USD10/UNIT
+SR609C Solar Water Heater Controller, 220 V or 110 V, 0–99°C Temperature Range
+Solar Water Heater Circulating Pump RS15/6, 10 Bar, Three-Speed Control
+USD60/UNIT
+LSPS DC Brush Solar Deep Well Pump with 20 m Cable for Clean Water
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

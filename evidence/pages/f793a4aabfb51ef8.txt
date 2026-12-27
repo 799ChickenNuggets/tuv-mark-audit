@@ -1,0 +1,120 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  f793a4aabfb51ef8e28253f0c8217e32a84214d8f49e9778d3cafffbbac2b1b3
+
+Page title
+150W UFO LED High Bay Light with IP65 Protection
+
+Selected text in the captured page
+150W UFO LED High Bay Light, 21,000 lm, IP65, Dimmable Industrial Fixture
+Key attributes
+Other recommendations for your business
+150W UFO LED High Bay Light, DIP-Switchable, 150 lm/W, IP65, Selectable CCT
+3-in-1 Switchable LED High Bay Light 100–300W IP65 IK08
+300W HB5 LED High Bay Light with DIP Power Selection and IP65 Protection
+100W UFO LED High Bay Light with Selectable Power, Tri-CCT and IP65 Protection
+HB5 UFO LED High Bay Light 200W IP65 IK08 for Industrial Warehouses
+IP65 IK08 UFO LED High Bay Light, 120W to 200W, 100–277V AC
+HB5 Industrial LED High Bay Light 100W to 300W with Selectable Optics and Controls
+100–200W UFO LED High Bay Light with Selectable CCT and IP65 Protection
+6500K UFO LED High Bay Light with IP65 IK08 Protection and 100–277V Input
+Dimmable UFO LED High Bay Light 100W to 150W IP65 IK08 for Industrial Spaces
+Dualrays HB3 150W Eco Built-in Driver UFO High Bay
+Technical Specifications
+Product / model HB3 Eco UFO LED high bay / DR-HB150-CGXP
+Rated power 150 W
+LED quantity 224 LEDs
+Luminous flux 21,000 lm ±5%
+Luminous efficacy 140 lm/W
+Correlated color temperature 3000 K, 4000 K, 5000 K or 5700 K; stated tolerance ±200 K
+Color rendering index Ra >80
+Beam angles 60°, 90° or 120° (selectable configuration)
+Input voltage / frequency AC 100–240 V, 50/60 Hz
+Power factor >0.95
+Dimming and controls 1–10 VDC dimming; optional DALI, PIR sensor, Zigbee wireless control and daylight sensor configurations
+Integrated driver DUALRAYS-developed built-in driver
+Protection features Short-circuit, over-current, over-voltage and over-temperature protection
+Ingress / impact protection IP65; IK08 stated in product feature documentation
+Operating temperature −40°C to +55°C
+Storage temperature −40°C to +85°C
+Start time <0.1 seconds
+Lumen maintenance at 6,000 hours >95%
+Switching cycles 100,000 cycles stated before failure
+Service-life information 50,000 hours; L80/B10 at 50,000 hours stated in product documentation
+Salt-spray classification Grade A, as stated by the manufacturer
+Origin Shenzhen, China
+Reflector PC reflector, available with or without cover; pipe-mounting option stated
+Mounting options Loop hanging, ceiling mounting or wall mounting
+Packaging Neutral packaging; OEM and ODM packaging available
+Order quantity Minimum order quantity: 1 piece
+Supply capacity 50,000 pieces per month (manufacturer-stated capacity)
+Indicative lead time 5–15 business days, subject to order confirmation and configuration
+Price and payment Price negotiated; L/C, T/T and Western Union listed
+Certification availability stated for product family CE, RoHS, LM-79, LM-80, TUV/GS, SAA, RCM, CB and D-Mark listed as available. Confirm the applicable certificate, model coverage and destination-market requirements for the ordered configuration.
+Configuration, Installation and Applications
+Available options
+Installation and commissioning considerations
+Typical applications
+Manufacturer Profile
+Certifications and Compliance Evidence
+Export Fulfillment Evidence and Market Activity
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial consignment; recorded gross weight 120 kg
+Buyer due-diligence checklist
+Supplier Trade Data Disclaimer
+Bulk Procurement FAQ
+Procurement due-diligence checklist
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+A 150 W high-bay luminaire with an integrated DUALRAYS-developed driver and configurable controls, optics and mounting options for industrial and commercial interiors.
+Model
+DR-HB150-CGXP
+150 W
+IP65
+Product / model
+HB3 Eco UFO LED high bay / DR-HB150-CGXP
+Input voltage / frequency
+AC 100–240 V, 50/60 Hz
+Short-circuit, over-current, over-voltage and over-temperature protection
+IP65; IK08 stated in product feature documentation
+50,000 hours; L80/B10 at 50,000 hours stated in product documentation
+Supply capacity
+50,000 pieces per month (manufacturer-stated capacity)
+Certification availability stated for product family
+CE, RoHS, LM-79, LM-80, TUV/GS, SAA, RCM, CB and D-Mark listed as available. Confirm the applicable certificate, model coverage and destination-market requirements for the ordered configuration.
+Performance and compliance references are configuration- and certificate-scope dependent. Confirm the final model, driver, controls, optics, voltage and supporting documents in the purchase specification before order release.
+Zigbee wireless control, 1–10 V dimming and daylight sensor; DALI and PIR options are also referenced in the model documentation. Confirm compatibility and selected control protocol at quotation stage.
+Verify supply voltage, frequency, electrical protection, driver variant and control wiring against the approved product submittal before installation.
+Use a mounting method appropriate to the structural support and fixture mass; secure suspension and fasteners in accordance with applicable site safety requirements.
+IP65 describes the stated enclosure protection rating; it does not replace project-specific assessment of installation orientation, cleaning method or environmental exposure.
+Product documentation also references die-cast aluminum heat-dissipation construction, SMD3030 LEDs and a PC optical reflector. Confirm the bill of materials and selected optical assembly for the specific order.
+The records below are presented with their stated scope. Certificates for other luminaire categories, company registrations, management systems, trademarks, awards or intellectual property are not, by themselves, product approvals for model DR-HB150-CGXP.
+TUV-EMC Certificate
+Certificate AE 50606998 0001; TÜV Rheinland LGA Products GmbH; issued 2018-04-08. Scope: fixed luminaire (UFO LED high-bay light). Listed under Directive 2014/30/EU.
+TUV-LVD Certificate
+Certificate AE 50486725 0001; TÜV Rheinland LGA Products GmbH; issued 2018-04-02. Scope: fixed luminaire (UFO LED high-bay light). Listed under Low Voltage Directive 2014/35/EU.
+SAA Certificate
+Certificate SAA201977; SAA Approvals Pty Ltd; issued 2020-09-09. Scope: UFO LED high-bay light; document identified as Certificate of Suitability.
+Certificate SAA201977; SAA Approvals Pty Ltd; issued 2020-09-09. Scope: UFO LED high-bay light; standards listed as AS/NZS 60598.2.1:2014 Inc A1-2 and AS/NZS 60598.1:2017 Inc A1.
+Certificate SAA202175; SAA Approvals Pty Ltd; issued 2020-09-07. Scope identifies LED High Bay, DUALRAYS model DR-HB200-CGXP, 200 W, 100–277 Vac, IP65, Class I. This stated model scope is distinct from DR-HB150-CGXP.
+ISO 9001:2015 Management System
+Certificate 130637; NQA; issued 2021-12-14. Scope stated as research and development and production of LED lamps for export. This is a management-system scope, not a model-specific product certificate.
+ISO 14001:2015 Management System
+Certificate 130638; NQA; issued 2021-12-14. Scope stated as research and development and production of LED lamps for export. This is a management-system scope, not a model-specific product certificate.
+RoHS Certificate
+Certificate DER17121R001; Shenzhen DE-Testing Detection Co., Ltd.; issued 2018-03-15. Scope stated as LED flood light. Confirm the certificate’s model coverage for the ordered high-bay configuration.
+IK10 Test Report
+Certificate SAA201781; SAA Approvals Pty Ltd; issued 2020-08-04. Scope: LED flood light. It is displayed as company compliance evidence, not as approval for this high-bay model.
+Certificate GR202244203204; issuing body listed as the Shenzhen Science and Technology Innovation Commission; issued 2022-12-19. This is enterprise-level recognition, not product safety certification.
+TUV/GS Certificate
+Certificate Z1A 18 06 05099 001; TÜV SÜD Product Service GmbH; issued 2018-06-11. Scope: fixed general-purpose luminaires (LED panel light), under the listed EN standards. The stated scope is not this high-bay model.
+The manufacturer lists CE, RoHS, LM-79, LM-80, TUV/GS, SAA, RCM, CB and D-Mark availability for the product family. Certificate images and records shown here have differing product scopes and dates. Buyers should verify validity, exact model coverage, test configuration and destination-market acceptance against original documents before procurement.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+2f0e2dc1ca73843d  31180115_s-w800xh800.jpg
+141636c45201f338  31180123_s-w800xh800.jpg

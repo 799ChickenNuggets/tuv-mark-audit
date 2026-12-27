@@ -1,0 +1,39 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  92ca0c6bd3bb0c9000554a0e50e0ba986eed38c16c81f792a0beac57ecdf2293
+
+Page title
+Certificate No. AN 50569320
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+Wenzhou New Blue Sky Electrical
+Co., Ltd.
+Wuniu Industry Zone
+Wenzhou
+325103 Zhejiang
+China (Mainland)
+Certificate Number
+AN 50569320
+Order Number
+244461998
+Certified Product
+Residual Current Operated circuit-breakers (RCCBs)
+Model Designation:
+NBSL1-100
+Fulfilled Standards
+EN 61008-1:2012+A1+A2+A11+A12
+EN 61008-2-1:1994+A11
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2023-01-10
+Certificate Type
+Certificate of Conf. Low Voltage D.
+CoC (Certificate of Conformity)
+The certificate of conformity (CoC) refers to the product specified in the certificate. The certificate demonstrates that a product sample was tested and evaluated at a specific time, and found to be in conformity with the assessment requirements specified in the certificate.
+A CoC is relevant to importers and exporters to prove that products comply with local regulations.
+This certificate does not imply an assessment of the product’s production and does not permit the use of a TÜV Rheinland test mark.
+The holder of the certificate is authorized to use this certificate in connection in with the EC declaration of conformity unless the product is altered.
+Further Information

@@ -1,0 +1,111 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  67814f5c317fbe34f56221b8371737f5d7b0a70d6ad23cbae2a78ec9accbd1a1
+
+Page title
+300 L Pressurized Flat Plate Solar Water Heater
+
+Selected text in the captured page
+300 L Pressurized Flat Plate Solar Water Heater with Blue Titanium Collector
+Key attributes
+Other recommendations for your business
+Centralized Pressurized Flat Plate Solar Water Heater 3000L and 5000L Systems
+200L Blue Titanium Flat Plate Solar Water Heater with 2 kW Electric Booster
+100L and 150L Flat Plate Solar Water Heater with Blue-Coated Collector
+300L Pressurized Flat Plate Solar Water Heater with 6 Bar Tank Pressure
+250 L Pressurized Flat Plate Solar Water Heater with 2 kW Electric Booster
+150L 200L Pressurized Flat Plate Solar Water Heater with Blue Titanium Collector
+Integrated Flat Plate Solar Water Heater with 100 to 300 L Stainless Steel Tank
+150L–300L Flat Plate Solar Water Heater with Copper Collector and Steel Tank
+300 L Flat Plate Solar Water Heater with 2 m² Collector for Kitchen Use
+300 L Integrated Pressurized Flat-Plate Solar Water Heater
+Product Specifications
+Model / tank capacity 300 L
+System configuration Integrated, pressurized
+Collector Flat plate with blue titanium coating
+Collector dimensions 2,000 × 1,000 × 70 / 80 / 90 mm
+Collector gross area 2.00 m²
+Daylighting area 1.85 m²
+Absorbing area 1.85 m²
+Absorptance ≥92% (as stated in manufacturer documentation)
+Cover glazing Float glass, toughened glass, or low-iron ultra-clear patterned tempered glass; 4.0 mm thickness stated
+Header / pipe-port material and size Copper; Ø25 × 950 mm
+Riser pipe material and size Copper; Ø10 × 1,950 mm
+Riser count 7, 8, or 9 bars
+Absorber fin material / thickness Copper or aluminum; 0.15–0.5 mm
+Operating / test pressure 1.0 MPa / 1.6 MPa
+Collector insulation High-density fiberglass board; source states “3050 mm” thickness. Confirm the intended dimension against the approved drawing before manufacture.
+Collector back sheet 0.3 mm galvanized steel plate or 0.5 mm embossed aluminum plate
+Collector frame Anodized aluminum alloy, silver or black; 70 / 80 / 90 mm profile depth
+Bracket options Stainless steel, galvanized steel, or aluminum alloy. Product attribute identifies an aluminum frame; detailed tank description specifies a 1.5 mm galvanized steel bracket. Confirm the ordered configuration.
+Stated operating temperature range −34°C to 200°C (as presented in source; confirm the applicable component and test basis)
+Tank inner vessel SUS304-2B stainless steel, 1.5 mm; manufacturer describes it as food-grade
+Tank outer shell Color-coated steel, 0.35 mm; rust-resistant finish stated
+Tank insulation High-density polyurethane foam, 50 mm
+Thermal retention 72 hours in detailed description; product attribute states 3 days
+Collector tilt 45° stated; frame angle may be customized to site conditions
+Hail resistance 25 mm stated by manufacturer; confirm test method and acceptance criteria
+Wind-stress rating 180 km/h stated by manufacturer; confirm mounting conditions and test basis
+Bracket / origin Aluminum frame listed in attributes; China
+Packaging Cartons, plywood cases, or pallets; sample packing described as plywood cases
+Supply capacity 5,000 units per month (manufacturer-stated)
+Price / payment Negotiable; L/C or T/T listed in product attributes
+Delivery time 10 working days listed for container orders; verify the confirmed schedule against order quantity and configuration
+Branding PASSION or OEM
+Certification attribute CE listed; see certificate records and their stated scopes below
+Engineering Description
+Collector assembly
+Storage tank
+Site and installation considerations
+Product Description and Image
+Packaging and shipment preparation
+OEM service
+Manufacturer Profile
+Certification Records
+CE Certificate — Solar Water Heater
+CE Certificate — Electric Auxiliary Heating Component
+Bulk Buyer FAQ
+Procurement due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Storage capacity
+Model / tank capacity
+SUS304-2B stainless steel, 1.5 mm; manufacturer describes it as food-grade
+Supply capacity
+Certification attribute
+CE listed; see certificate records and their stated scopes below
+Verify roof or ground structural capacity, wind exposure, anchorage, hydraulic connections, pressure-relief provisions, and applicable local plumbing and electrical requirements with the project engineer.
+OEM service is described as available, including logo printing on cartons. Confirm artwork approval, branding scope, minimum production quantities, and responsibility for packaging compliance before production.
+The records below reproduce the certificate details and scopes supplied for the manufacturer. Certificate scope is product-specific and should not be interpreted as blanket coverage of every model or configuration described on this page.
+Certificate number:
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+AN 50313305 T0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+Water-heating device (electrically operated), identified as an electric auxiliary heating solar water storage tank. This scope is distinct from a general certification of every solar heater configuration.
+Can inspection records, material certificates, or third-party test reports be provided?
+Agree required documentation before order confirmation, including material test certificates where applicable, pressure-test records, dimensional inspection, certificate copies, and any independent laboratory or pre-shipment inspection reports required by the project. Define the test standard, sampling plan, witness arrangements, and report format in writing.
+What after-sales and technical support are described?
+Which technical points should be confirmed before approving production?
+Confirm the collector and tank drawings, final material schedule, support structure, operating and test pressure requirements, site-specific tilt, applicable electrical configuration, packaging specification, certificate scope, and acceptance criteria. Clarify the source's collector-insulation thickness entry (“3050 mm”) and the stated temperature and durability figures against approved technical documentation.
+Approve the model, bill of materials, drawings, tolerances, and configuration options before production.
+Verify certificate validity, issuing-body details, model applicability, and destination-market regulatory requirements.
+Record warranty coverage, technical support arrangements, spare-parts scope, and dispute procedures in the contract.
+30-Tube Heat Pipe Solar Collector with 58 mm by 1800 mm Evacuated Tubes
+3LSIS 24V Solar Water Pump with Screw Impeller and Integrated MPPT Controller
+USD10/UNIT
+SR609C Solar Water Heater Controller, 220 V or 110 V, 0–99°C Temperature Range
+Solar Water Heater Circulating Pump RS15/6, 10 Bar, Three-Speed Control
+USD60/UNIT
+LSPS DC Brush Solar Deep Well Pump with 20 m Cable for Clean Water
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

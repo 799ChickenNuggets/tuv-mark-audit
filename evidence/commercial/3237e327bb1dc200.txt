@@ -1,0 +1,53 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  3237e327bb1dc2003a9d79670e7c66078f91ccdc6d0396bbae78e1c2618bbab8
+
+Page title
+ID No. 1000000000: TÜV Rheinland LGA Products GmbH
+
+Selected text in the captured page
+Contact
+The requested ID page is also available in the following languages:
+Turkish
+Arabic
+Korean
+Urdu
+Russian
+Italian
+Hungarian
+French
+Chinese Traditional
+Chinese Simplified
+Hindi
+Japanese
+Polish
+Portuguese
+Spanish
+German
+Certified Product
+Product
+GS-Mark:
+Certificate Holder
+TÜV Rheinland LGA Products GmbH
+Test Mark Number
+1000000000
+Test mark
+Information
+Description
+GS - The Transparent Mark of Tested Safety
+Since 1 January 2016, TÜV Rheinland has been issuing test marks with individual ID numbers by default. These marks directly refer to specific information on product and testing.
+Test marks with the number 1000000000 can be found on many products which were certified before 2016. For more detailed information about these products, please use the
+search function
+. Enter the certificate number, the product name, or the manufacturer’s name.
+Consumers can easily identify safety tested products like strollers, cycling helmets or drills with the GS test mark. Only products that have undergone an independent test by a recognized testing and certification body may carry this test mark. In addition to testing the product, its packaging and instruction manual, manufacturers also submit their manufacturing sites to independent inspections.
+And: TÜV Rheinland checks whether products found in stores match the tested sample product. All tests carried out as part of the GS test mark are based on the German product safety law ("ProdSG").
+For further information on our services please check
+here
+Certificate for this Product
+Certificate GS-Mark Approval (10XXXX)
+Contact to the certificate holder
+Hersteller GmbH
+Teststraße 11
+XXXXX Teststadt
+Germany
+Further Information

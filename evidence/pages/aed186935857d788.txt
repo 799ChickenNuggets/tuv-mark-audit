@@ -1,0 +1,142 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  aed186935857d78899c204e457f000f7accc59a4fc2a0af1d2d64b39df46b617
+
+Page title
+200L Pressurized Flat Plate Solar Water Heater
+
+Selected text in the captured page
+200L Pressurized Flat Plate Solar Water Heater with Stainless Steel Inner Tank
+Key attributes
+Other recommendations for your business
+Centralized Pressurized Flat Plate Solar Water Heater 3000L and 5000L Systems
+300 L Pressurized Flat Plate Solar Water Heater with Blue Titanium Collector
+200L Blue Titanium Flat Plate Solar Water Heater with 2 kW Electric Booster
+100L and 150L Flat Plate Solar Water Heater with Blue-Coated Collector
+300L Pressurized Flat Plate Solar Water Heater with 6 Bar Tank Pressure
+250 L Pressurized Flat Plate Solar Water Heater with 2 kW Electric Booster
+150L 200L Pressurized Flat Plate Solar Water Heater with Blue Titanium Collector
+Integrated Flat Plate Solar Water Heater with 100 to 300 L Stainless Steel Tank
+150L–300L Flat Plate Solar Water Heater with Copper Collector and Steel Tank
+300 L Flat Plate Solar Water Heater with 2 m² Collector for Kitchen Use
+200L Pressurized Stainless Steel Flat Plate Solar Water Heater
+Product Specifications
+Parameter Specification
+Model / nominal capacity 200L / 200 L
+Brand PASSION / OEM
+System type Pressurized, closed-loop circulation
+Collector type Flat plate
+Inner tank Stainless steel
+Outer tank Colored steel
+Insulation 55 mm high-pressure polyurethane foam (product attribute listing)
+Use Washing
+Country of origin China
+Minimum order quantity 1 unit (listed product attribute; confirm model-specific commercial MOQ)
+Price Negotiable
+Payment terms Letter of credit (L/C), telegraphic transfer (T/T)
+Lead time 10 working days (listed product attribute; order schedule to be confirmed)
+Packaging Cartons, plywood cases or pallets; description also specifies standard full-container packaging and wooden-box packaging for samples
+Certification listed CE
+Flat-Plate Collector Reference Data
+Parameter Reference A Reference B Reference C Reference D
+Dimensions (L × W × H), mm 2050 × 1050 × 95 2015 × 1015 × 76 2000 × 1000 × 80 2000 × 1000 × 80
+Gross area, m² 2.15 2.05 2.00 2.00
+Absorber area, m² 1.963 1.82 1.82 1.82
+Number of covers 1 1 1 1
+Cover material Low-iron tempered glass Low-iron tempered glass Low-iron tempered glass Low-iron tempered glass
+Cover thickness, mm 3.2 3.2 3.2 3.2
+Cover transmission >91.7% >91.7% >91.7% >91.7%
+Weight 38 kg 41.5 kg 34 kg 34 kg
+Absorber material Aluminum board Aluminum board Aluminum board Aluminum board
+Surface treatment Sputtered blue titanium absorber (stated as imported from Germany) Sputtered blue titanium absorber (stated as imported from Germany) Sputtered blue titanium absorber (stated as imported from Germany) Black chrome
+Absorptivity 95 ± 2% 95 ± 2% 95 ± 2% 93%
+Emissivity 5 ± 2% 5 ± 2% 5 ± 2% 9–11%
+Construction type Grid type Grid type Grid type Grid type
+Header material Copper TP2 Copper TP2 Copper TP2 Copper TP2
+Header tube size 22 mm × 0.8 mm 22 mm × 0.8 mm 22 mm × 0.6 mm 22 mm × 0.6 mm
+Riser material Copper TP2 / CA1220 Copper TP2 / CA1220 Copper TP2 / CA1220 Copper TP2 / CA1220
+Riser tube size 8 mm × 0.75 mm 8 mm × 0.75 mm 8 mm × 0.6 mm 8 mm × 0.6 mm
+Collector working pressure 0.75 MPa 0.75 MPa 0.75 MPa 0.75 MPa
+Test pressure 1.2 MPa, held for 5 minutes 1.2 MPa, held for 5 minutes 1.2 MPa, held for 5 minutes 1.2 MPa, held for 5 minutes
+Maximum power at G = 1,000 W/m² 1.52 kW 1.352 kW 1.25 kW 1.05 kW
+Thermal efficiency 0.795 0.788 0.744 0.76
+Heat-loss coefficient a₁ 2.889 W/(m²·K) 3.411 W/(m²·K) 4.05 W/(m²·K) 4.05 W/(m²·K)
+Heat-loss coefficient a₂ 0.026 W/(m²·K) 0.024 W/(m²·K) 0.03 W/(m²·K) 0.03 W/(m²·K)
+Maximum stagnation temperature at 1,000 W/m² and 30°C ambient 190.6°C 188.4°C 160°C 140°C
+Insulation material / thickness Fiberglass / 50 mm Fiberglass / 30 mm Fiberglass / 30 mm Fiberglass / 30 mm
+Insulation density 48 kg/m³ for FP-GV2.15.00-A 48 kg/m³ for FP-GV2.05-01-A 36 kg/m³ for FP-GV2.0 series 36 kg/m³ for FP-GV2.0 series
+Frame Aluminum alloy Galvanized steel Aluminum alloy Aluminum alloy
+Frame color Silver or black Silver or black Silver or black Silver or black
+Back plate Aluminum plate Galvanized steel Galvanized steel Galvanized steel
+Sealing gasket EPDM EPDM EPDM EPDM
+Operation, Installation and Configuration
+Product Description
+Packaging, Lead Time and Order Planning
+Item Listed information
+Packaging options Cartons, plywood cases or pallets; standard packaging for full-container orders and wooden-box packaging for sample orders are also described.
+Published delivery estimate 10 working days in product attributes; the detailed description states shipment in 7–15 days after payment.
+Order schedule Confirm production start date, inspection window, packaging completion and dispatch date against the signed order and selected configuration.
+Commercial terms Negotiable price; L/C and T/T listed as payment terms.
+MOQ reference Product attributes list 1 unit. The FAQ in the source description states 20 sets per model for solar water heaters and collectors. Confirm the applicable MOQ for the precise product and order type.
+Manufacturer Profile
+Certification Records and Scope
+CE Certificate — Solar Water Heater
+Certificate number IT041448PS170410
+Issuing body ISET S.R.L.
+Stated directives Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+Issue date 10 April 2017
+Stated scope Solar Water Heater
+CE Certificate — Electric Auxiliary Heating Solar Water Storage Tank
+Certificate number AN 50313305 0001
+Issuing body TÜV Rheinland LGA Products GmbH
+Stated directive Low Voltage Directive 2006/95/EC
+Issue date 6 August 2015
+Stated scope Electrically operated water-heating device; electric auxiliary heating solar water storage tank
+Bulk Buyer FAQ
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Capacity
+Collector performance and construction values below include several reference collector variants. Confirm the selected collector model, tank arrangement and applicable test conditions in the order specification before purchase.
+Model / nominal capacity
+1 unit (listed product attribute; confirm model-specific commercial MOQ)
+Certification listed
+38 kg
+41.5 kg
+34 kg
+Copper TP2 / CA1220
+Maximum power at G = 1,000 W/m²
+1.52 kW
+1.352 kW
+1.25 kW
+1.05 kW
+2.889 W/(m²·K)
+3.411 W/(m²·K)
+4.05 W/(m²·K)
+0.026 W/(m²·K)
+0.024 W/(m²·K)
+0.03 W/(m²·K)
+Maximum stagnation temperature at 1,000 W/m² and 30°C ambient
+48 kg/m³ for FP-GV2.15.00-A
+48 kg/m³ for FP-GV2.05-01-A
+36 kg/m³ for FP-GV2.0 series
+Follow the manufacturer’s current instructions for flushing, filling, air removal, pressure testing, leak inspection and controller checks. Record the installed model, operating pressure and commissioning results.
+Product attributes list 1 unit. The FAQ in the source description states 20 sets per model for solar water heaters and collectors. Confirm the applicable MOQ for the precise product and order type.
+The records below are displayed with their stated scope and issuing body. Certification references should be checked against the original certificate and the exact product model offered.
+Certificate number
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+AN 50313305 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+The first record states a scope of “Solar Water Heater.” The second specifically covers an electrically operated water-heating device identified as an electric auxiliary heating solar water storage tank. Neither record should be assumed to cover every model, configuration, component or current production batch. Confirm certificate validity, applicable model identification and destination-market requirements before procurement.
+Confirm the stainless-steel grade and thickness for the inner tank, the outer-tank finish, copper tube specifications, glass thickness and collector dimensions on the approved drawing and bill of materials. Agree measurable tolerances and acceptance criteria in writing, and request material certificates or inspection records where applicable. The supplied description does not define a complete tolerance schedule.
+Can the supplier provide inspection records, material test certificates or third-party testing?
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

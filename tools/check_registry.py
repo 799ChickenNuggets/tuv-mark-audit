@@ -145,6 +145,9 @@ def build(refs, ranked):
         'TÜV Rheinland told the German health authorities that the certificates were falsified. '
         'A public search miss cannot establish that the issuer was unaware.',
         '',
+        '[Saved notices and register extracts](../evidence/history.md#no-matching-fragment) · '
+        '[Replay the warning searches](../evidence/warnings/README.md)',
+        '',
         '## Two ways to check the holder',
         '',
         f"- **H095** · The party named in the [notice]({refs['H095']['url']}) differs from the holder on "
@@ -175,7 +178,10 @@ def build(refs, ranked):
         check = '—'
         if k in ranked:
             view = ranked[k]
-            check = f"[{LEVELS[view['record_match']]}]({view['resolved_url']})"
+            label = LEVELS[view['record_match']]
+            if view['record_match'] == 'same_reference':
+                label += ' · ' + view['record_status']
+            check = f"[{label}]({view['resolved_url']})"
         name = 'SÜD' if r['issuer']=='SUD' else 'Rheinland'
         subject = r['product'].replace('|', r'\|')
         lines.append(f"| [{k}]({r['url']}) | {name} | `{r['reference']}` | {subject} | `{r['probe']}` | {check} |")
@@ -188,7 +194,9 @@ def build(refs, ranked):
         'and final addresses, capture times and SHA-256 values. Eight full-reference misses had a separate '
         'numeric query. One digits-only notice used a numeric query alone.',
         '',
-        'For a local replay, place saved responses in a flat directory and pass `--responses PATH`. The checker '
+        'The seven full matches include three records marked valid and four marked invalid on 27 December 2026. '
+        'Use `python3 tools/check_evidence.py` to verify the saved extracts. For byte checks on the original HTML, '
+        'place matching responses in a flat directory and pass `--responses PATH`. The checker '
         'requires the recorded hashes, displayed numbers or zero-result messages, and status wording. It cannot '
         'decide whether a specific image is authentic. The [warning lookup](HISTORY.md) separately covers '
         'text in six overlapping views saved on 27 December 2026. Images, split identifiers and omitted fields '

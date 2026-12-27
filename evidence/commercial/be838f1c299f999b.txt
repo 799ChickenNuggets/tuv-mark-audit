@@ -1,0 +1,140 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  be838f1c299f999bfe260114fdf5a186da62a61164eea34ed8cffde4205341ef
+
+Page title
+NBSL1-100 Residual Current Circuit Breaker | NBSE
+
+Selected text in the captured page
+NBSL1-100 Residual Current Circuit Breaker with Short Circuit Protection 6–100 A
+Key attributes
+Other recommendations for your business
+BM60 20A Type C Miniature Circuit Breaker, DIN Rail Mount, 50/60 Hz
+NBSe N30-32 1P+N Miniature Circuit Breaker 32A 230V Type C
+NBSB1-63 1P 40A Miniature Circuit Breaker, 6kA AC 50/60Hz Overload Protection
+BN60 Miniature Circuit Breaker 1–63 A, 10 kA, DIN Rail Mounted
+NB 10000 10 kA Miniature Circuit Breaker for Industrial AC Protection
+BN60 DC Miniature Circuit Breaker, 1000V, 35 mm DIN Rail, 1–4 Pole
+DZ47-63 Low Voltage Micro Circuit Breaker 1–63A, 230/400V, 35mm DIN Rail
+1P+N Miniature Circuit Breaker 230V 32A Type C, 3kA Breaking Capacity
+BM60 Type C Miniature Circuit Breaker 6kA 1P to 4P 220/415V for AC Protection
+NBSX1-63 Miniature Circuit Breaker 4-Pole 6 kA DIN Rail AC Protection
+NBSe NBSL1-100 Series Residual Current Circuit Breaker
+Technical Specifications
+Parameter Specification
+Product type Residual current circuit breaker; electronic or electromagnetic tripping configuration
+Model number NBSL1-100
+Rated operating voltage (Ue) 230 V (1P+N) / 400 V (3P+N), detailed description; product attributes also state 240 V / 415 V. Verify nameplate voltage for the ordered configuration.
+Rated current (In) 16, 25, 32, 40, 50, 63, 80, 100 A, as listed in detailed technical data; product attributes state 6–63 A. Confirm exact range and rating with the supplier.
+Rated residual operating current (IΔn) 10, 30, 100, 300 mA in detailed technical data; product attributes specify 30, 100, 300 mA
+Tripping characteristics Type A, Type AC, or Type S, as listed for available configurations
+Poles 1P+N / 3P+N in detailed technical data; 2P / 4P in product attributes
+Rated frequency 50 / 60 Hz
+Rated insulation voltage (Ui) 500 V
+Rated residual switching-on and breaking capacity (IΔm) 800 A
+Rated residual short-circuit current limit (IΔc) 6,000 A
+Rated short-circuit current limit (Inc) 6,000 A
+Rated switching-on and breaking capacity (Im) 800 A
+Maximum breaking time 0.3 s, as stated in the source technical data
+Rated impulse withstand voltage (Uimp) 6 kV
+Mechanical endurance More than 10,000 operations, as stated in the source technical data
+Standards listed IEC 61008; GB 16916. Product attributes also list IEC 61008-1.
+Operating temperature −5 °C to +40 °C; the source specifies that the 24-hour average does not exceed the stated upper limit.
+Humidity At 40 °C: no more than 50%; at 20 °C: no more than 90%. Condensation associated with humidity changes is considered in the source description.
+Altitude Up to 2,000 m
+Pollution degree 2
+Magnetic field No more than five times the geomagnetic field, as stated in the source data
+Installation category III
+Mounting TH35-7.5 DIN rail; installation-face inclination relative to vertical is stated as no more than 5°
+Terminal connection Cable or U-type busbar; conductor cross-section 1.5–25 mm²; stated copper terminal size 25 mm²
+Tightening torque 3.5 N·m
+Incoming supply Upper or lower incoming supply for ELM type; upper incoming supply only for ELE type, according to the source description
+Connection environment Install where there is no significant impact or vibration
+Origin and brand China; NBSE / OEM
+Warranty 2 years, as stated in product attributes
+Packaging Export carton
+Payment terms L/C, T/T, Western Union, as stated in product attributes
+Product Description and Operating Information
+Application
+Operation principle illustration
+Working principle illustration
+Installation and commissioning
+Manufacturer Profile
+Certification and Test Document Records
+Manufacturer Export and Fulfillment Records
+Consolidated shipment overview
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+2026-06-04 Breaker production components and mechanical parts (85389019, 73209090, 73181510, 73182310, 73182400, 39269099); paperboard packaging (48191000) Vietnam Approximately 227,000 component pieces and 892 packaging pieces.
+Buyer due-diligence checklist
+Bulk Buyer FAQ
+Procurement and Compliance Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+1000000-1200000
+Model Number
+10-20days
+Model
+6–63 A in product attributes; detailed technical data lists 16–100 A by configuration. Confirm the selected rating before order.
+6 kA / 10 kA stated in product attributes; confirm the applicable model and test basis.
+Electrical protection devices must be selected, installed, and verified by qualified personnel against the applicable system design, local regulations, and the exact nameplate and model documentation.
+Model number
+Rated operating voltage (Ue)
+230 V (1P+N) / 400 V (3P+N), detailed description; product attributes also state 240 V / 415 V. Verify nameplate voltage for the ordered configuration.
+16, 25, 32, 40, 50, 63, 80, 100 A, as listed in detailed technical data; product attributes state 6–63 A. Confirm exact range and rating with the supplier.
+10, 30, 100, 300 mA in detailed technical data; product attributes specify 30, 100, 300 mA
+1P+N / 3P+N in detailed technical data; 2P / 4P in product attributes
+Rated insulation voltage (Ui)
+500 V
+Rated residual switching-on and breaking capacity (IΔm)
+800 A
+6,000 A
+Rated switching-on and breaking capacity (Im)
+0.3 s, as stated in the source technical data
+Rated impulse withstand voltage (Uimp)
+More than 10,000 operations, as stated in the source technical data
+IEC 61008; GB 16916. Product attributes also list IEC 61008-1.
+−5 °C to +40 °C; the source specifies that the 24-hour average does not exceed the stated upper limit.
+Up to 2,000 m
+TH35-7.5 DIN rail; installation-face inclination relative to vertical is stated as no more than 5°
+The source lists reduced unwanted tripping, no monthly test requirement, accessory options, a transparent designation plate, and automatic resetting as features. Confirm availability and suitability for the selected model.
+Verify the exact model, pole configuration, rated voltage, rated current, residual-current setting, and circuit requirements before installation.
+Isolate the supply and follow applicable electrical safety procedures. Installation and commissioning should be completed by qualified personnel.
+Mount on a compatible TH35-7.5 DIN rail and use conductor sizes and terminal torque specified for the selected unit.
+Follow the model-specific wiring diagram and supply-entry requirements. The source identifies different incoming-supply arrangements for ELM and ELE types.
+Standards and certificates stated in the product description include IEC 61008, GB 16916, CE, CB, RoHS, and WEEE. Verify the documentation applicable to the exact product configuration and destination market.
+The records below identify the document scope stated for each certificate or test report. They do not establish that every document applies to the NBSL1-100 configuration. Buyers should match model, rating, standard edition, issuing body, validity, and destination-market requirements against the original documents.
+Certificate number: HU-001389-M1
+Issuer: TÜV Rheinland InterCert Kft.
+Standard: IEC 60898-1:2002 (Ed. 1) + A1 + A2, EU Group Differences
+Issued: 2016-01-25
+BN60 10 kA CB Testing Report
+ISO 9001:2015
+Certificate number: 1317GQ10005R1M
+Standard: ISO 9001:2015
+Issued: 2017-12-01
+Certificate number: AN 50285263 0001
+Issuer: TÜV Rheinland LGA Products GmbH
+Standard: Low Voltage Directive 2006/95/EC
+Issued: 2015-04-16
+Certificate number: AN 50293384 0001
+Issued: 2015-04-01
+Stated scope: Circuit breaker (miniature circuit-breaker); this is a separate model designation.
+RCCB BF62 CE
+Certificate number: AN 50282314 0001
+Issued: 2015-05-15
+Stated scope: Circuit breaker (residual current circuit-breaker); the certificate identifies the BF62 model designation.
+2026-05-05 to 2026-05-06
+2026-06-04
+2026-06-23
+2026-07-08
+Agree on sample approval or first-article inspection and define acceptance criteria before bulk production.
+Can inspection records or third-party test reports be requested?
+The manufacturer states that production steps are inspected by its quality-control department before dispatch. Buyers should agree the inspection stages, sampling plan, test criteria, report format, and any independent laboratory scope in advance. Request model-matched test reports and certificate documents; do not assume that a report for another model covers the selected NBSL1-100 configuration. Material test certificates should be specified where relevant to the agreed BOM.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+856d8acc6d380c60  24593756_s-w800xh800.jpg
+22eca76bf9426c60  24594248_s-w800xh800.jpg
+652afa0c7bff1cb9  24594455_s-w800xh800.jpg

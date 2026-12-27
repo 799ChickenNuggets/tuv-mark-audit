@@ -1,0 +1,83 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  0e6a99ab6a4fd04755372584304f737fea488c1a60844f3cd1048d2260155909
+
+Page title
+Product attestations matching "HSZ-2T"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "HSZ-2T" found 27 results.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+Hangzhou Jinchang Lifting Machinery Co., Ltd.
+China (Mainland)
+GS-Mark Approval
+Chain Hoist
+HSZ-0.5T HSZ-1T HSZ-1.5T HSZ-2T HSZ-5T
+1111230256
+Hebei Pengzhan Hoisting Equipment Manufacturing Co., Ltd
+HSZ-1T HSZ-2T HSZ-3T HSZ-5T
+1111253021
+WUXI OULITE HOISTING EQUIPMENT CO., LTD.
+HSZ-1 HSZ-1.5 HSZ-2 HSZ-3 HSZ-5
+1419067247
+Baoding Hoisting and Transportation Equipment Factory
+Certificate of Conformity (Module A)
+HSZ-0.5T HSZ-1T HSZ-2T HSZ-3T HSZ-5T
+50175447
+VITALI (HANGZHOU) MACHINERY CO., LTD.
+HSZ-1t HSZ-1.5t HSZ-2t HSZ-3t HSZ-5t...
+50265396
+Hangzhou Jentan Technology Co., LTD.
+HSZ-0.5t HSZ-1t HSZ-1.5t HSZ-2t HSZ-...
+50283111
+Chongqing Kinglong Machinery Co., Ltd.
+HSZ-0.5T HSZ-1T HSZ-2T HSZ-3T HSZ-5T...
+50299110
+NUMAN OZKARA MAK.SAN.LTD.STI
+Türkiye
+HSZ-0.5T(MAX EXTRA) HSZ-1T(MAX EXTRA...
+50300553
+Baoding Kairun Hoisting Machinery Manufacturing Co., Ltd.
+50303257
+KURAL CELIK MAKINA VE HIRDAVAT TIC.LTD.STI
+50329283
+HEBEI LIHUA HOISTING MACHINERY MANUFACTURING CO., LTD
+50359324
+JT (Jiangsu) TECHNOLOGY CO.,LTD
+50400384
+Hebei Black Lion Machinery Co., Ltd.
+50410834
+50479208
+Hebei Qingyuan Juli Crane Machinery Co., Ltd.
+50488589
+50513192
+Supply of Machinery Reg.
+50514804
+50540517
+HEBEI TIANHANG MACHINERY CO.,LTD.
+HSZ-1T HSZ-2T HSZ-3T HSZ-5T HSZ-C-1T...
+50668737
+Hebei Hengying Special Equipments Manufacturing Co., Ltd.
+HSZ-1T HSZ-2T HSZ-3T HSZ-5T HSZ-10T
+50704908
+50712411
+50720354
+50727294
+50731754
+HEBEI KUNDA HOISTING EQUIPMENT CO., LTD.
+50736835
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

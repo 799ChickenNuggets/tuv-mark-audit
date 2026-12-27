@@ -1,0 +1,56 @@
+Public page extract
+Source host  opendisplayfridge.sell.everychina.com
+Source SHA-256  c511775a8b5796e343f99a7efc6fcb2a30595ea36b81a833c9d43ebc36253a0d
+
+Page title
+ANHUI SOCOOL REFRIGERATION CO., LTD. - Quality
+
+Selected text in the captured page
+Quality
+Open Display Fridge
+Deli Display Fridge
+Multideck Display Fridge
+Upright Glass Door Freezer
+Upright Glass Door Fridge
+Supermarket Island Freezer
+Refrigerated Bakery Display Case
+Commercial Display Freezer
+Commercial Display Cooler
+Supermarket Display Fridge
+Refrigerated Display Cabinet
+Cold Storage Room
+Quality Control System
+Raw Material Quality Control
+Stable Suppliers
+Batch Testing
+Months of Verification
+Production Management
+Precision Machinery
+CFC free Cyclopentane
+Daily Inspection
+Testing Management
+Packing Management
+Surface Check
+Parts Verification
+Secure Packaging
+Trust in Every Detail
+40KG/m³ density, eco-friendly insulation.
+Every finished product will be strictly tested and checked in the testing lab on the temperature performances, electrical safety. Every unit will be tested at least 6 hours in the lab.
+Certifications
+2018-12-10
+TUV SUD
+AE502048470001
+2018-07-18
+TUV Rheinland
+AE502048470002
+AE502048470003
+ISO 9001
+AMT-CN-171165
+2017-09-20
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+5caa3306fd9722c0  anhui_socool_refrigeration_co_ltd.jpg
+79afda39143f7699  anhui_socool_refrigeration_co_ltd.jpg
+be4c582c4533262e  anhui_socool_refrigeration_co_ltd.jpg

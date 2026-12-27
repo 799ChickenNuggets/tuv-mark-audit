@@ -1,0 +1,29 @@
+Public page extract
+Source host  multilineaperu.com
+Source SHA-256  c289b4f269f686b18ac0b85365da0e94d1ac51b2d7937b05526862909b2a2077
+
+Page title
+Multilinea | 1099 - ESCALERA ALUMINIO PORTÁTIL HIGH QUALITY 4 PASOS 150KG 0.98m APHQ150-4IA AMERICAN BULL
+
+Selected text in the captured page
+eslingas, cadenas y cables
+eslingas
+boa 6x19 a/a
+cobra 6x19 a/f
+galvanizado 6x19 a/c
+cascabel 6x36 a/a
+superflex 6x36 a/f
+especiales (eslinga cadena cable)
+para eslinga 5:1
+para eslinga 7:1
+ESCALERA ALUMINIO PORTÁTIL HIGH QUALITY 3 PASOS 150KG 0.72m APHQ150-3IA AMERICAN BULL
+ESCALERA ALUMINIO PORTÁTIL HIGH QUALITY 5 PASOS 150KG 1.25m APHQ150-5IA AMERICAN BULL
+Certificaciones
+Lunes a viernes: 9:00 a.m. a 12:30 p.m.
+Sábados: 9:00 a.m. a 12:30 p.m.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+c19fc146a055cad2  FT-BULL-ESCALERA-ALUMINIO-PORTATIL-HIGH-QUALITY-150KG.pdf
+1ce2d2f2f843f146  certificado-escalera-bull-aluminio.pdf

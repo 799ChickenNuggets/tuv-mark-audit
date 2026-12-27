@@ -1,0 +1,139 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  2a0e5f34f981f19e1a404b4b87ad84c02f8453a7af0d44fe7af23f0094444be4
+
+Page title
+BF62 2 Pole Residual Current Circuit Breaker
+
+Selected text in the captured page
+BF62 2 Pole Residual Current Circuit Breaker 6–63 A, 6 kA, 50/60 Hz
+Key attributes
+Other recommendations for your business
+BF62 Residual Current Circuit Breaker 2P 4P 6 to 63 A for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 6 kA RCCB for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 2P or 4P, 240/415 V
+4 Pole RCCB Circuit Breaker 40A 30mA for 400V Three-Phase Systems
+BF62 Double Pole RCCB 40 A 30 mA Residual Current Circuit Breaker
+BF62 RCCB Residual Current Circuit Breaker 6–63 A 10–300 mA DIN Rail
+NBSL1-100 100 A 4P Residual Current Circuit Breaker, 30–300 mA, 50/60 Hz
+BF62 40A Residual Current Circuit Breaker, 230V 1P+N, Flame-Resistant Housing
+NBSL1-100 Residual Current Circuit Breaker 100 A 230/415 V Type A or AC
+4-Pole 25A 30mA Type A RCCB Residual Current Circuit Breaker 50/60Hz
+DP PVC Plastic Base Residual Current Circuit Breaker
+Technical Specifications
+Parameter Specification
+Product type Residual current circuit breaker (RCCB), DP PVC plastic base, white
+Model number BF62; detailed description also references BF01322003
+Rated operating voltage (Ue) 230 V (1P+N) / 400 V (3P+N) in the detailed description; product attributes list 240 V. Verify the rated voltage and configuration on the order specification.
+Rated current (In) 6 A, 16 A, 25 A, 32 A, 40 A, 50 A, 63 A; product attributes state 6–63 A
+Rated frequency 50/60 Hz
+Rated residual current (IΔn) 10 mA, 30 mA, 100 mA, 300 mA in the technical description; product attributes list 30 mA, 100 mA, 300 mA
+Tripping type Electronic or electromagnetic, subject to selected configuration
+Residual-current characteristic AC type and A type are listed; S type is also referenced in the technical description. Confirm availability by model variant.
+Poles Product title and attribute: 2P / DP. Technical description also lists 1P+N and 3P+N configurations; confirm the ordered variant.
+Breaking capability 6 kA in product attributes
+Rated residual short-circuit current limit (IΔc) 6,000 A
+Rated short-circuit current limit (Inc) 6,000 A
+Rated residual switching and breaking capacity (IΔm) 800 A
+Rated switching and breaking capacity (Im) 800 A
+Residual-current tripping time Less than 0.1 s
+Rated insulation voltage (Ui) 500 V
+Rated impulse withstand voltage (Uimp) 6 kV
+Mechanical/electrical life stated More than 4,000 operating cycles
+Product standard stated IEC 61008-1; GB 16916 also referenced in the detailed description
+Origin / brand China / NBSE or OEM
+Warranty 2 years, as stated in product attributes
+Packaging Export carton; carton, color box, or white box options are referenced in manufacturer-provided product information
+Supply and commercial terms Stated supply ability: 30,000 pcs/month; MOQ: 100 pcs; payment terms: L/C, T/T, Western Union; stated delivery time: 10–20 days
+Operating and Installation Conditions
+Item Stated condition or requirement
+Ambient temperature −5°C to +40°C; the supplied source notes a 24-hour average limit but its value is incomplete. Use the product’s approved datasheet for final design.
+Humidity At 40°C, relative humidity not more than 50%; at 20°C, not more than 90%. Condensation caused by humidity changes is considered in the source description.
+Altitude Up to 2,000 m
+Pollution degree 2
+Magnetic field Not more than five times the geomagnetic field
+Installation category III
+Mounting TH35-7.5 DIN rail; installation face deviation from vertical stated as no more than 5°
+Terminal connection Cable or U-type busbar; conductor range 1.5–25 mm²; stated copper terminal size 25 mm²
+Tightening torque 3.5 N·m, as stated in the supplied technical description
+Incoming supply Upper or lower incoming is stated for ELM type; upper incoming only is stated for ELE type. Confirm the exact variant before wiring.
+Installation environment Install where there is no significant impact or vibration.
+Product Description and Application
+Listed Product Functions and Features
+Operation Principle Diagram
+Working Principle Diagram
+Manufacturer Profile
+Certificates and Test Documentation
+Manufacturer Export and Fulfillment Record
+Consolidated Shipment Overview
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+2026-06-04 MCB production components and mechanical parts (85389019, 73209090, 73181510, 73182310, 73182400, 39269099); corrugated paperboard packaging (48191000) Vietnam About 227,000 component pieces and 892 packaging pieces.
+Bulk Buyer Due-Diligence Checklist
+Bulk Procurement FAQ
+Procurement Compliance Checklist
+Supplier's popular products
+Trade Alert - Delivery new products to you
+1000000-1200000
+Model Number
+10-20days
+Model
+BF62
+IEC 61008-1 stated
+Values below consolidate the supplied product attributes and technical description. Confirm the exact pole arrangement, tripping type, and nameplate ratings for the order configuration.
+Model number
+BF62; detailed description also references BF01322003
+Rated operating voltage (Ue)
+230 V (1P+N) / 400 V (3P+N) in the detailed description; product attributes list 240 V. Verify the rated voltage and configuration on the order specification.
+6 A, 16 A, 25 A, 32 A, 40 A, 50 A, 63 A; product attributes state 6–63 A
+10 mA, 30 mA, 100 mA, 300 mA in the technical description; product attributes list 30 mA, 100 mA, 300 mA
+AC type and A type are listed; S type is also referenced in the technical description. Confirm availability by model variant.
+Product title and attribute: 2P / DP. Technical description also lists 1P+N and 3P+N configurations; confirm the ordered variant.
+6,000 A
+Rated residual switching and breaking capacity (IΔm)
+800 A
+Rated switching and breaking capacity (Im)
+Rated insulation voltage (Ui)
+500 V
+Rated impulse withstand voltage (Uimp)
+IEC 61008-1; GB 16916 also referenced in the detailed description
+−5°C to +40°C; the supplied source notes a 24-hour average limit but its value is incomplete. Use the product’s approved datasheet for final design.
+Up to 2,000 m
+TH35-7.5 DIN rail; installation face deviation from vertical stated as no more than 5°
+3.5 N·m, as stated in the supplied technical description
+Current options and residual-current thresholds are available as listed in the technical data, subject to confirmation by variant.
+Automatic resetting is mentioned in the source as a possible feature; confirm whether it applies to the selected model and its installation requirements.
+Reduced unwanted tripping and system monitoring are described as design objectives; obtain model-specific test documentation for evaluation.
+The following records are shown with their stated certificate scopes. Certificate names and standards do not by themselves establish that every listed certificate applies to the BF62 product or every offered configuration. Buyers should match the certificate model, scope, validity, and applicable market requirements to the ordered goods.
+Certificate no.: HU-001389-M1
+Issuer: TÜV Rheinland InterCert Kft.
+Standard: IEC 60898-1:2002 (Ed. 1) + A1 + A2 EU Group Differences
+Issued: 2016-01-25
+BN60 10 kA CB testing report
+ISO 9001:2015
+Certificate no.: 1317GQ10005R1M
+Standard: ISO 9001:2015
+Issued: 2017-12-01
+Certificate no.: AN 50285263 0001
+Issuer: TÜV Rheinland LGA Products GmbH
+Directive: Low Voltage Directive 2006/95/EC
+Issued: 2015-04-16
+Certificate no.: AN 50293384 0001
+Issued: 2015-04-01
+RCCB BF62 CE
+Certificate no.: AN 50282314 0001
+Issued: 2015-05-15
+2026-05-05 to 2026-05-06
+2026-06-04
+2026-06-23
+2026-07-08
+Match model, pole configuration, ratings, drawings, and nameplate details to the purchase order.
+Agree on sample approval, first-article inspection, acceptance criteria, and test records before production.
+Verify certificate scope and model applicability against the actual ordered product and destination regulations.
+The manufacturer-provided description states that finished products are inspected by a quality-control department before shipment. Buyers should agree on inspection scope and request applicable routine test results, model-specific test reports, certificate copies, and an inspection record. Where required, define independent third-party inspection, sampling plan, and release criteria before production.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+856d8acc6d380c60  24593756_s-w800xh800.jpg
+22eca76bf9426c60  24594248_s-w800xh800.jpg
+652afa0c7bff1cb9  24594455_s-w800xh800.jpg

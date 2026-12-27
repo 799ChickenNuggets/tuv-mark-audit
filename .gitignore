@@ -21,3 +21,9 @@ __pycache__/
 *.jsonl
 .env
 .env.*
+
+# Reviewed source copies for the published evidence archive.
+!/evidence/**/*.pdf
+!/evidence/**/*.jpg
+!/evidence/**/*.png
+!/evidence/**/*.webp

@@ -1,0 +1,23 @@
+Public page extract
+Source host  www.hepsa.mx
+Source SHA-256  48ab04f128a7584c34bce43622bddd92ddcab8c7a950e092bb72b7e6b3c5b910
+
+Page title
+M-01140 GARRUCHA MANUAL 2T 6M LEVANTE WESTON
+
+Selected text in the captured page
+Product Pdf
+Preguntas
+M-01140
+2 TONELADAS
+Certificado de calidad :
+Basado en 0 opiniones.
+23.30kg
+Capacidad: 2 toneladas
+Capacidad de quiebre: 3 toneladas
+Peso: 18.4 kg
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+533efe45a4e544c1  ba6eb31f8e923c48bb1028b2560faa72-CTGarruchaManual2C.pdf

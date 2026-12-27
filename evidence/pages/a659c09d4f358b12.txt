@@ -1,0 +1,122 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  a659c09d4f358b124e5193b54761b04576690c042b20a225a9e0ec68dd9d1b4c
+
+Page title
+HB3 UFO LED High Bay Light for Warehouses and Factories
+
+Selected text in the captured page
+HB3 UFO LED High Bay Light 100W 150W 200W IP65 for Warehouses and Factories
+Key attributes
+Other recommendations for your business
+150W UFO LED High Bay Light, DIP-Switchable, 150 lm/W, IP65, Selectable CCT
+3-in-1 Switchable LED High Bay Light 100–300W IP65 IK08
+300W HB5 LED High Bay Light with DIP Power Selection and IP65 Protection
+100W UFO LED High Bay Light with Selectable Power, Tri-CCT and IP65 Protection
+HB5 UFO LED High Bay Light 200W IP65 IK08 for Industrial Warehouses
+IP65 IK08 UFO LED High Bay Light, 120W to 200W, 100–277V AC
+HB5 Industrial LED High Bay Light 100W to 300W with Selectable Optics and Controls
+100–200W UFO LED High Bay Light with Selectable CCT and IP65 Protection
+6500K UFO LED High Bay Light with IP65 IK08 Protection and 100–277V Input
+Dimmable UFO LED High Bay Light 100W to 150W IP65 IK08 for Industrial Spaces
+HB3 UFO LED High Bay Light — 100W, 150W and 200W
+Product Specifications
+Specification Details
+Model number DR-HB200DNN-8XX-BCP-CGBX03
+Product type HB3 UFO LED high bay luminaire
+Rated power options 100W, 150W and 200W
+Selectable power settings 100W model: 60W / 80W / 100W; 150W model: 100W / 120W / 150W; 200W model: 120W / 150W / 200W
+Input voltage and frequency 100–277VAC, 50/60Hz; 140–280VDC stated in technical description. Confirm compatibility with the intended supply. 347V is referenced in the product title but is not included in this technical input range.
+Power factor / THD PF ≥0.97; THD <20%
+LED source SMD2835; LUMILEDS listed in product attributes. Product description also identifies SAN'AN / LUMILEDS options.
+Luminous efficacy options PROLine: 150 lm/W; PRIMELine: 170 lm/W; ULTRALine: 190 lm/W. Values depend on the selected configuration.
+Maximum delivered lumens at 5000K, CRI >80 100W: 15,000 / 17,000 / 19,000 lm; 150W: 22,500 / 25,500 / 28,500 lm; 200W: 30,000 / 34,000 / 38,000 lm for PRO / PRIME / ULTRA respectively.
+Color temperature Single CCT options: 3000K, 4000K, 5000K, 5700K or 6500K. Optional selectable three-CCT sets: 3000/4000/5000K; 3000/4500/6000K; or 4000/5000/6000K.
+Optics 60°, 90° or 120° beam angle; lens optics, with PC or aluminum reflector options.
+Ingress / impact protection IP65 / IK08, as specified in the product technical description.
+Electrical protection and surge Class I; standard surge protection stated as 6kV differential mode and 6kV common mode. Optional Type 2, 10kV / 20kA surge protection is described.
+Dimming and controls ON/OFF, 1–10V, DALI-2 and Zigbee listed. Optional PIR or microwave motion sensing, daylight threshold/harvesting and emergency function.
+Housing and finish High-pressure die-cast ADC12 aluminum; powder-coated finish. Metallic black RAL 9017 standard, with other colors optional.
+Diffuser / seal Injected PC diffuser with UV-filter option; silicone foam sealing gaskets.
+Operating environment −30°C to +60°C; 5–85% RH, non-condensing, as stated in technical description.
+Mounting Loop hanging or bracket mounting. Ceiling and wall mounting are described as configuration options.
+Recommended mounting height 5–15m
+Junction temperature <80°C in product attributes.
+Anti-salt-spray grade Grade A, as stated in product attributes. Confirm the test method and exposure duration required for the project.
+Supply capacity 100,000 pieces per month, as stated by the supplier.
+Minimum order / price Minimum order: 1 piece; price: negotiated.
+Lead time / payment Listed delivery time: 5–15 business days. Payment terms listed: L/C, T/T and Western Union; confirm order-specific terms in the pro forma invoice.
+Packaging Neutral packaging; OEM and ODM packaging available.
+Origin / brand Shenzhen, China. DUALRAYS, OEM, ODM or OBM branding options are listed.
+Reference model dimensions
+Power Size A Size B Size C Size D Size E
+100W Ø250 mm Ø184 mm 119 mm 166.5 mm 197 mm
+150W Ø290 mm Ø226 mm 119 mm 166.5 mm 197 mm
+200W Ø330 mm Ø265 mm 119 mm 166.5 mm 197 mm
+Engineering Features and Applications
+Intended applications
+Installation and operating controls
+Product Description Images
+Manufacturer Profile
+Certifications and Compliance Records
+Records most directly relevant to high-bay lighting
+Record Identifier / date Issuer Recorded scope and standards
+TÜV Rheinland EMC certificate AE 50606998 0001 2018-04-08 TÜV Rheinland LGA Products GmbH Fixed luminaire (UFO LED high bay light); EMC Directive 2014/30/EU.
+TÜV Rheinland LVD certificate AE 50486725 0001 2018-04-02 TÜV Rheinland LGA Products GmbH Fixed luminaire (UFO LED high bay light); Low Voltage Directive 2014/35/EU.
+SAA certificate SAA201977 2020-09-09 SAA Approvals Pty Ltd UFO LED high bay light; certificate of suitability and AS/NZS 60598.2.1:2014 including amendments 1–2 and AS/NZS 60598.1:2017 including amendment 1.
+SAA certificate SAA202175 2020-09-07 SAA Approvals Pty Ltd LED high bay record identifies DUALLRAYS DR-HB200-CGXP, 100–277Vac, 50/60Hz, 2.4A, 200W, IP65, Class I; AS/NZS 60598.2.1:2014 including amendments 1–2 and AS/NZS 60598.1:2017 including amendment 1. Confirm exact model correspondence.
+TÜV/GS certificate Z1A 18 06 05099 001 2018-06-11 TÜV SÜD Product Service GmbH Fixed general-purpose luminaires (LED panel light); EN 60598 series, EN 62471, EN 62493 and AfPS GS 2014:01 PAK. Scope is not identified as this high-bay model.
+TÜV LVD certificate N8A 18 06 05099 003 2018-06-11 TÜV SÜD Product Service GmbH Fixed general-purpose luminaires (LED panel light); EN 60598 series, EN 62471 and EN 62493. Scope is not identified as this high-bay model.
+Additional manufacturer-held records
+Certificate image records
+Export Fulfillment Evidence and Market Activity
+Timeframe / period Consolidated product categories and HS codes Target region / market Consolidated volume / shipment profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama, Central America One documented commercial batch; 120 kg recorded gross weight.
+Buyer due-diligence checklist
+Supplier Trade Data Disclaimer
+Bulk Procurement FAQ
+Procurement due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+100 / 150 / 200W
+IP65 / IK08
+Ingress and impact ratings stated in the product technical description.
+Listed average useful lifetime at L80/B10 in the product attributes and photometry data.
+Model number
+DR-HB200DNN-8XX-BCP-CGBX03
+100W, 150W and 200W
+100W model: 60W / 80W / 100W; 150W model: 100W / 120W / 150W; 200W model: 120W / 150W / 200W
+Input voltage and frequency
+100–277VAC, 50/60Hz; 140–280VDC stated in technical description. Confirm compatibility with the intended supply. 347V is referenced in the product title but is not included in this technical input range.
+SMD2835; LUMILEDS listed in product attributes. Product description also identifies SAN'AN / LUMILEDS options.
+100W: 15,000 / 17,000 / 19,000 lm; 150W: 22,500 / 25,500 / 28,500 lm; 200W: 30,000 / 34,000 / 38,000 lm for PRO / PRIME / ULTRA respectively.
+IP65 / IK08, as specified in the product technical description.
+ON/OFF, 1–10V, DALI-2 and Zigbee listed. Optional PIR or microwave motion sensing, daylight threshold/harvesting and emergency function.
+High-pressure die-cast ADC12 aluminum; powder-coated finish. Metallic black RAL 9017 standard, with other colors optional.
+−30°C to +60°C; 5–85% RH, non-condensing, as stated in technical description.
+5–15m
+Supply capacity
+100W
+150W
+200W
+Dimensions and performance are configuration-dependent. Request the current datasheet and confirm the model code, voltage, power setting, optics, CCT, controls and certifications on the purchase specification. No unprovided material tolerances or laboratory test results are inferred here.
+DIP-selectable power and optional multi-CCT configurations can support SKU consolidation when the chosen configuration provides these features.
+Optional 1–10V, DALI-2, Zigbee, motion sensing, daylight control and emergency configurations.
+For power selection, open the relevant cover only as instructed, adjust the switch by hand without a metal tool, then refit the IP65 cover and verify its seal before re-energizing.
+Confirm driver compatibility, wiring, dimming protocol, sensor type, voltage and selected accessories before commissioning. Do not energize an open luminaire.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+6022d3f415af1d12  19454346_s-w800xh800.jpg
+f19dc2005e8902fc  31180057_s-w800xh800.jpg
+30aaac30a572371e  31180075_s-w800xh800.jpg
+d0f73f3013d56723  31180098_s-w800xh800.jpg
+939d06a19115480c  31180105_s-w800xh800.jpg
+9c22116ea29c4174  31180109_s-w800xh800.jpg
+2f0e2dc1ca73843d  31180115_s-w800xh800.jpg
+141636c45201f338  31180123_s-w800xh800.jpg

@@ -1,0 +1,144 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  d4d5c4741c2abc082b4293559f7fe6ef10cabf2a6196402ae8b3aafeb689de30
+
+Page title
+300L Flat Plate Solar Water Heater with 316 Tank
+
+Selected text in the captured page
+300L Flat Plate Solar Water Heater with Stainless Steel 316 Inner Tank
+Key attributes
+Other recommendations for your business
+Centralized Pressurized Flat Plate Solar Water Heater 3000L and 5000L Systems
+300 L Pressurized Flat Plate Solar Water Heater with Blue Titanium Collector
+200L Blue Titanium Flat Plate Solar Water Heater with 2 kW Electric Booster
+100L and 150L Flat Plate Solar Water Heater with Blue-Coated Collector
+300L Pressurized Flat Plate Solar Water Heater with 6 Bar Tank Pressure
+250 L Pressurized Flat Plate Solar Water Heater with 2 kW Electric Booster
+150L 200L Pressurized Flat Plate Solar Water Heater with Blue Titanium Collector
+Integrated Flat Plate Solar Water Heater with 100 to 300 L Stainless Steel Tank
+150L–300L Flat Plate Solar Water Heater with Copper Collector and Steel Tank
+300 L Flat Plate Solar Water Heater with 2 m² Collector for Kitchen Use
+300L Flat Plate Pressurized Solar Water Heater
+Commercial and configuration details
+Specification Listed information
+Product type Integrated flat-plate solar water heater
+Operating principle Pressurized (product attributes)
+Collector plate Blue titanium
+Collector absorber material Copper / red copper, as stated in technical data
+Tank material Stainless steel 316 inner tank
+Bracket Stainless steel 201; listed angles: 0°, 20°, 30° and 45°
+Brand PASSION / OEM
+Capacity options 100L, 150L, 200L, 250L and 300L
+Place of origin China; technical description specifies Zhejiang, China
+Packaging Cartons, plywood cases or pallets; detailed description also identifies wooden cases for LCL and export cartons for FCL
+Supply ability 5,000 units per month
+Minimum order quantity 1 unit
+Price Negotiable
+Payment terms L/C or T/T
+Listed delivery time 7 working days
+Detailed-description delivery estimate Usually 10 working days after receipt of deposit or original L/C
+Collector and system specifications
+Parameter Stated value
+Collector type Flat plate
+Collector cover Tempered textured glass
+Cover thickness 4 mm
+Cover transmittance 87%
+External dimensions 2,000 × 1,060 × 75/82/95 mm
+Aperture area 2 m²
+Absorber dimensions 1,840 × 980 × 0.15 (unit not specified in source)
+Absorber material Red copper
+Surface coating Black chrome / blue sputtered
+Construction Fin-and-tube, ultrasonic welded
+Header material Copper T2
+Header tube dimensions 1,886 mm × Ø10 mm × 0.45; 8 pieces (source notation standardized for readability)
+Absorptivity α = 0.93 ± 0.05
+Emittance ξ = 0.12 ± 0.02
+Insulation material Fiberglass insulation, black backing
+Insulation thickness 25 mm at the back
+Thermal conductivity ≤ 0.048 W/(m·K) at a test temperature of 70°C
+Bracket / frame Aluminum alloy in the collector technical description; stainless steel 201 in product attributes
+Back plate 0.3 mm galvanized steel plate
+Housing material Color-coated steel
+Sealing gasket EPDM
+Maximum operating temperature 200°C (collector technical data)
+Maximum working temperature 120°C (system technical data)
+Maximum collector pressure 1,400 kPa
+Maximum working pressure 10 bar
+Daily output volume 105–300 L; operating conditions and test method not specified
+Installation Freestanding
+Connection Direct plug
+Circulation / heating references Direct/open-loop active circulation and batch/ICS passive heating are both listed in the detailed-description table
+Heat preservation More than 72 hours (source-stated; test conditions not specified)
+Service-life reference Approximately 15 years, as stated in the product description
+Design, features and supplied product information
+Stated design features
+Manufacturer-stated commercial and service terms
+Packaging and dispatch references
+Product image
+Product catalogue
+Manufacturer overview
+Certification records and scope
+CE certificate — Solar Water Heater
+Certificate number IT041448PS170410
+Issuing body ISET S.R.L.
+Directives listed Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+Issue date 10 April 2017
+Recorded scope Solar Water Heater
+CE certificate — Electric auxiliary heating device
+Certificate number AN 50313305 T0001
+Issuing body TÜV Rheinland LGA Products GmbH
+Directive listed Low Voltage Directive 2006/95/EC
+Issue date 6 August 2015
+Recorded scope Electrically operated water-heating device; electric auxiliary heating for a solar water storage tank
+Buyer FAQ
+Procurement due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Integrated flat-plate solar hot-water system with a stainless steel 316 inner tank. The product information below distinguishes procurement attributes from technical-description entries where the supplied specifications differ.
+Listed model / capacity
+Copper / red copper, as stated in technical data
+Capacity options
+China; technical description specifies Zhejiang, China
+Technical data
+Values below are reproduced and standardized from the supplied product attributes and technical description. Blank source entries are not represented as measured values.
+≤ 0.048 W/(m·K) at a test temperature of 70°C
+Aluminum alloy in the collector technical description; stainless steel 201 in product attributes
+200°C (collector technical data)
+120°C (system technical data)
+Listed certification references include CE, ISO 9001:2008, SRCC, Solar Keymark, SGS and CCC; the separately documented certificates and their scopes are shown in the certifications section.
+The description states an approximate 15-year service life and a 6-year warranty. A separate FAQ gives different component warranty periods; obtain the applicable warranty schedule in writing.
+Logo application to the product and packaging is described as available for container orders. The description also references a free logo-design service for orders of at least one 20-foot container.
+Sample cost is payable initially; the description states that the cost may be deducted from a subsequent 20-foot container order.
+Free spare parts are described as available according to order, with examples including vacuum tubes, tube holders, dust rings, seal rings and screws. Confirm parts compatibility with this flat-plate model.
+Documented certificates
+The certificate details below reflect the supplied records. Certificate scope, directive references and issue dates are stated individually and should be checked against the certificate documents for the specific ordered configuration.
+Certificate number
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+AN 50313305 T0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+What order quantity and capacity options are listed?
+Can material certificates, inspection records or third-party test reports be supplied?
+The provided information lists technical values and two CE certificate records but does not define a routine inspection plan or MTC package. Ask the supplier to confirm available material certificates, production inspection records, pressure/leak-test evidence and any independent laboratory reports applicable to the selected model. Agree the inspection standard, sampling plan, acceptance criteria, witness points and report format before production.
+Specify model, capacity, pressurized configuration, collector area, tank materials, frame/bracket construction and all options in the purchase order.
+Resolve the listed capacity, pressure, model-number and delivery-time differences before payment or production approval.
+Request current, model-relevant certificates and verify issuing body, scope, validity, applicable directives and destination-market requirements.
+30-Tube Heat Pipe Solar Collector with 58 mm by 1800 mm Evacuated Tubes
+3LSIS 24V Solar Water Pump with Screw Impeller and Integrated MPPT Controller
+USD10/UNIT
+SR609C Solar Water Heater Controller, 220 V or 110 V, 0–99°C Temperature Range
+Solar Water Heater Circulating Pump RS15/6, 10 Bar, Three-Speed Control
+USD60/UNIT
+LSPS DC Brush Solar Deep Well Pump with 20 m Cable for Clean Water
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

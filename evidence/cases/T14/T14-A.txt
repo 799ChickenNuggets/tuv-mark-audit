@@ -1,0 +1,24 @@
+Public page extract
+Source host  www.hepsa.mx
+Source SHA-256  fa57310cfdfebfc98b2ff81f3f2656d8b6736144e351a2335888ccdb819c4dd1
+
+Page title
+M-01400 GARRUCHA CROMADA MANUAL WP 10T 6M WESTON
+
+Selected text in the captured page
+Product Pdf
+Preguntas
+M-01400
+10 TONELADAS
+Certificado de calidad :
+Basado en 0 opiniones.
+89.00kg
+Capacidad: 10 toneladas
+Capacidad de quiebre: 15 toneladas
+Peso neto: 78.5 kg
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+c2a5cd340b0ac43f  235427585a26774323fdba4db59526c6-CTGarruchaCromadaWestonPlus.pdf
+143167068e94577d  a3c44429cf112fee369050519050ae9a-FTGarruchaCromadaManual.pdf

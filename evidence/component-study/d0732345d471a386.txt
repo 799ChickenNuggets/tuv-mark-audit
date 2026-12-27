@@ -1,0 +1,41 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  d0732345d471a386a7c1366aee73bd35ca4b9599f0767f273aad4234d8cc871d
+
+Page title
+Certificate No. AN 50466139
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+Shenzhen UUGreenPower
+Co.,Ltd
+Room 301, Block 1, Farad industrial
+park, Tongguan Road, Tianliao
+community, Yutang street, Guangming
+District, Shenzhen
+China (Mainland)
+Certificate Number
+AN 50466139
+Order Number
+168139684
+Certified Product
+EV charging station (Power Module for DC EV charging)
+Model Designation:
+UR100030-SW UR100030-W
+UR75040-W UR50060-W
+Fulfilled Standards
+EN 61851-1:2011
+EN 61851-23:2014
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2020-04-27
+Certificate Type
+Certificate of Conf. Low Voltage D.
+CoC (Certificate of Conformity)
+The certificate of conformity (CoC) refers to the product specified in the certificate. The certificate demonstrates that a product sample was tested and evaluated at a specific time, and found to be in conformity with the assessment requirements specified in the certificate.
+A CoC is relevant to importers and exporters to prove that products comply with local regulations.
+This certificate does not imply an assessment of the product’s production and does not permit the use of a TÜV Rheinland test mark.
+The holder of the certificate is authorized to use this certificate in connection in with the EC declaration of conformity unless the product is altered.
+Further Information

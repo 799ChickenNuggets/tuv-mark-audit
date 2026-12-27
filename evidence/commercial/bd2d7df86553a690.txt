@@ -1,0 +1,30 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  bd2d7df86553a690c5d5561fc2de5c42613376d1323ce5109f9dbdbf870181cb
+
+Page title
+Product attestations matching "Hase Safety Gloves OSLO"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "Hase Safety Gloves OSLO" found one result.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+Hase Safety Gloves GmbH
+EU type-examination certificate PPE
+Protective Gloves for Welders
+Artikel Nr.: 100500 OSLO
+60174154
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

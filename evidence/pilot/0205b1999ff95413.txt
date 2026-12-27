@@ -1,0 +1,34 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  0205b1999ff9541366985b2885920a3bc0c56ece12ddfb4798fa06f21dea4865
+
+Page title
+Certificate No. AQ 50500815
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+Yuyao Yongzheng Electric Appliance
+Co., Ltd.
+#18 Shaobei Road,
+Yuyao
+315400 Zhejiang
+China (Mainland)
+Certificate Number
+AQ 50500815
+Order Number
+180204146
+Certified Product
+Power Supply (Switch power supply)
+Model Designation:
+YZ-S06CBxxxyyyy YZ-S12CBxxxzzzz
+Fulfilled Standards
+BS EN 61558-1:2005+A1
+BS EN 61558-2-16:2009+A1
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2021-04-13
+Certificate Type
+Conf. Elec. Equip. (Safety) Reg. 2016
+Further Information

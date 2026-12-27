@@ -1,0 +1,25 @@
+Public page extract
+Source host  www.xttongda.com
+Source SHA-256  a75be46ffd565e3f7d25844c39a27dd84b3834ccf910a64b1cca1cb51f86ee8b
+
+Page title
+About us – Xiantao Tongda Non-woven Products Co.,Ltd.
+
+Selected text in the captured page
+Alibaba medical certification store
+Tongda adheres to the principle of customer first and carefully organizes production in strict accordance with ISO1348
+E certificati
+Products with comfortable feel,safety and health,beauty and so on. Tongda's product quality in line with national standards and Europen and United States national standards.
+2004-04-12
+Certificate
+Production Quality Certification
+ISO13485
+Management System Certification
+Qualification certificate
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+614937974da780b0  bb62fb30423ef079f8a49e168a25cb93.jpg
+a622d4bbfa9ddc24  c95b54f33647cd25cad4f42741c19d13.jpg
+a1322c7e07b90cd4  eb1a8ccb2d415ae5224db58d83afb7a9.jpg

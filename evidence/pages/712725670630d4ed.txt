@@ -1,0 +1,111 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  712725670630d4ed46789525d13e766cfa01bd17adae9a4ec078e5e0e3526fa1
+
+Page title
+ROSA 150DS Refrigerated Pastry Display Case
+
+Selected text in the captured page
+1500 mm ROSA 150DS Refrigerated Pastry Display Case with Dixell Controller
+Key attributes
+Other recommendations for your business
+R290 Refrigerated Cake Display Case 410 L, 1200 × 700 × 1400 mm
+R290 Countertop Refrigerated Bakery Display Case 900 mm Wide, 120 L, +2 to +8°C
+HGG-B05 Refrigerated Bakery Display Case 1500 mm, 890 L, +2 to +8 °C
+LISA 66C Refrigerated Bakery Display Case 85 L, 660 × 530 × 730 mm
+I7 ROSA Curved Glass Cake Refrigerator Showcase, +2°C to +8°C with LED Shelves
+VERA 120TS Refrigerated Bakery Display Case, 600 L, 1200 mm, 2 to 8°C
+700L Refrigerated Bakery Display Case with Heated Glass and Stainless Steel Base
+HGG-B07 Refrigerated Cake Display Case, 1260 L, 2100 × 730 × 1370 mm
+Stainless Steel Refrigerated Bakery Display Case 814 L, 1800 mm, +2 to +8°C
+1500 mm Refrigerated Bakery Display Case with 500 L Capacity and White Marble Base
+Product Overview
+Key Product Features
+Product Specifications
+Product type Refrigerated pastry and dessert display case
+Model ROSA 150DS / ROSA 150 DS
+Brand KOLDBLUE
+Cabinet length 1500 mm
+Depth 700 mm
+Height options 1200 mm or 1400 mm; confirm selected version
+Shelf depth options 242 / 302 / 362 / 453 mm
+Loading capacity 80 kg/m²
+Temperature classes 3M0, 3M1, 3M2, 3H1
+Cooling system Ventilated forced-air cooling
+Refrigerant R290
+Compressor configuration Self-contained plug-in compressor
+Temperature controller Dixell digital thermostat
+Front glass Double-glazed anti-fog front glass
+Lighting LED lighting beneath each shelf and in the top section
+Water management Built-in self-evaporation water tray
+Base material options Stainless steel or powder-coated galvanized steel
+Optional accessory Marble base with varied colour choices
+Installation Self-contained plug-in design
+Place of origin China
+Packaging Wooden crate
+Minimum order quantity 5 units
+Supply ability 100 units per month
+Indicative lead time 25 days; confirm order-specific schedule and shipping terms
+Price By negotiation
+Payment terms L/C, D/P, T/T, Western Union or , subject to contract
+Listed certification attributes CE, CB, SABER and GEMS; verify documents and applicability for the ordered configuration and destination market
+Product Details
+Manufacturer Profile
+Certification Records
+Export Fulfillment and Global Buyer Network
+Representative Consolidated Shipment Activity
+Timeframe / Period Consolidated Product Categories and HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+2026 Q3 Display chiller showcases; HS 84185000 Pakistan Project-scale shipment comprising multiple display chiller units, with aggregate declared net weight of approximately 8.2 metric tonnes.
+2026 Q3 Refrigerated display cabinets and spare parts; HS 8418500090, 8418999000 Ecuador Consolidated showcase shipment exceeding 5 metric tonnes, accompanied by a smaller spare-parts component including condenser- and valve-related items.
+Buyer Due-Diligence Checklist
+Supplier Trade Data Disclaimer
+Bulk Procurement FAQ
+Procurement Readiness Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+5000000-6000000
+Model Number
+Model
+Loading capacity
+80 kg/m²
+Listed certification attributes
+Product dimensions, shelf depth, height, base finish, electrical rating, operating temperature and certification requirements should be stated on the confirmed order documents for the selected model.
+The records below are presented with their stated issuing bodies, standards, dates and scopes. Certification names and scope descriptions are reproduced as recorded; buyers should verify current validity and confirm that a document covers the exact product configuration and destination-market requirements.
+Certificate No. N8 08 12 68837 001
+Issuer: TÜV SÜD Product Service GmbH
+Standard: EN 60335-2/A2:2006
+Certificate No. AE 50204847 0001
+Issuer: TÜV Rheinland LGA Products GmbH
+Standard: EC Council Directive 2004/108/EC
+Certificate No. AE 50204847 0002
+Certificate No. AE 50204847 0003
+ISO 9001
+Certificate No. AMT-CN-171165
+Standard: ISO 9001:2008
+The listed CE-EMC records identify scopes for refrigerated cabinets, upright refrigerators or counter refrigerators as specified above. The ISO 9001 record describes a management-system scope for manufacture and sales of refrigeration equipment, freezers, cabinets and kitchen equipment. These records do not, by themselves, establish that every certificate applies to the ROSA 150DS or its current configuration. Confirm certificate status, product coverage and market applicability directly through the relevant documentation during procurement.
+Project-scale shipment comprising multiple display chiller units, with aggregate declared net weight of approximately 8.2 metric tonnes.
+Consolidated showcase shipment exceeding 5 metric tonnes, accompanied by a smaller spare-parts component including condenser- and valve-related items.
+Recurring market activity combining standard commercial refrigeration units and model-specific configurations.
+Request recent bills of lading, commercial invoices, packing lists and model-specific product photographs for the intended configuration.
+Confirm the destination country’s electrical, safety, refrigerant, environmental, energy-efficiency and import documentation requirements.
+Record the exact model, dimensions, refrigerant, voltage, frequency, phase, temperature range, compressor arrangement, glass construction, warranty and spare-parts terms in writing.
+The listed minimum order quantity is 5 units. Any project-specific quantity, mixed-model arrangement or exception should be agreed in the quotation and purchase contract, including the applicable price and production schedule.
+Can inspection reports, test reports or material certificates be supplied?
+Agree inspection scope and deliverables before production, such as dimensional checks, visual inspection, functional operation and electrical or refrigeration checks appropriate to the order. Request applicable test reports and material certificates where relevant, and define whether factory inspection or an independent third-party inspection is required. The certificate records listed on this page have the scopes stated in the certification module and should be checked against the ordered model.
+How should the stated 25-day lead time be interpreted?
+What technical details should buyers confirm before installation?
+Approve the model, dimensions, shelf arrangement, height, base material and optional marble colour.
+Specifications, performance information, certification records and export activity presented here are synthesized from manufacturer documentation, third-party databases and customs data. This content is for reference only and does not guarantee absolute accuracy or timeliness; buyers should independently verify product and supplier details before placing orders or transferring payments. ECER and its affiliates do not endorse, certify or guarantee any supplier, product or supplier conduct and assume no liability for the accuracy of supplier-provided information.
+PRIMA 1DF Upright Glass Door Freezer with 400 L Capacity and Dixell Control
+3.75 m Remote Multideck Display Fridge with 6 Heated Glass Doors
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+efea2d1ce5471c1f  22127060_s-w800xh800.jpg
+59e62ad8d75b166a  22127247_s-w800xh800.jpg
+15a362adcf291cd4  22127377_s-w800xh800.jpg
+e6e9d9dd48a18c17  22127487_s-w800xh800.jpg

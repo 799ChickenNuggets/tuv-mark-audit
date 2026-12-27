@@ -1,0 +1,31 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  2342b34e54f91a2abbdc95cccf56c8a2f5681bb83a6047e23e7ab7e80ddb0fdf
+
+Page title
+Product attestations matching "SPJ-HS-20-2"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "SPJ-HS-20-2" found one result.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+INTEX DEVELOPMENT COMPANY LIMITED
+Hong Kong
+Certificate of Conf. Low Voltage D.
+Whirlpool Baths
+SPJ-HS-20-1 SPJ-HS-20-2
+50313305
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

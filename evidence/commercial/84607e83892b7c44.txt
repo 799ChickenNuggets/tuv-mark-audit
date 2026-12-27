@@ -1,0 +1,150 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  84607e83892b7c44acd2ec87911fe324d16e81c8ef24b81dcaa1c2c08022b457
+
+Page title
+BF62 Residual Current Circuit Breaker | NBSE
+
+Selected text in the captured page
+BF62 Residual Current Circuit Breaker 6–63 A, 2P or 4P, 240/415 V
+Key attributes
+Other recommendations for your business
+BF62 Residual Current Circuit Breaker 2P 4P 6 to 63 A for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 6 kA RCCB for Electrical Protection
+4 Pole RCCB Circuit Breaker 40A 30mA for 400V Three-Phase Systems
+BF62 Double Pole RCCB 40 A 30 mA Residual Current Circuit Breaker
+BF62 RCCB Residual Current Circuit Breaker 6–63 A 10–300 mA DIN Rail
+NBSL1-100 100 A 4P Residual Current Circuit Breaker, 30–300 mA, 50/60 Hz
+BF62 40A Residual Current Circuit Breaker, 230V 1P+N, Flame-Resistant Housing
+NBSL1-100 Residual Current Circuit Breaker 100 A 230/415 V Type A or AC
+4-Pole 25A 30mA Type A RCCB Residual Current Circuit Breaker 50/60Hz
+4-Pole 25A Type A Residual Current Circuit Breaker, 30mA, NBSL1-100
+Bf62 Series Residual Current Breaker With Overload Protection RCD Switch
+Product Specifications
+Specification Value
+Product name Residual current circuit breaker
+Series / model BF62
+Brand NBSE / OEM
+Rated voltage 240 V / 415 V (commercial listing); confirm configuration-specific rating
+Rated current 6–63 A (commercial listing)
+Poles 2P, 4P (commercial listing)
+Breaking capability 6 kA / 10 kA (commercial listing; confirm model-specific rating)
+Leakage action current 30 mA, 100 mA, 300 mA
+Rated frequency 50/60 Hz
+Product type Residual-current; electronic or electromagnetic options listed
+Standard stated for product IEC 61008-1
+Degree of protection IP20
+Origin China
+Warranty 2 years (listed commercial term)
+Packaging Export carton; printing may be standard or customized
+Minimum order quantity 100 pieces
+Supply ability 30,000 pieces per month (product attribute listing)
+Delivery time 10–20 days (listed estimate; order-specific confirmation required)
+Payment terms L/C, T/T, Western Union (listed options; confirm contract terms)
+Price Negotiable
+Operating Function and Application
+Features described in the source material
+Product diagrams
+Technical Reference: NBSL1-100 Series
+Parameter NBSL1-100 source reference
+Rated operating voltage (Ue) 230 V (1P+N) / 400 V (3P+N)
+Rated current (In) 16, 25, 32, 40, 50, 63, 80, 100 A
+Tripping type Electronic or electromagnetic
+Characteristics Type A, AC, or S
+Poles 1P+N or 3P+N
+Rated insulation voltage (Ui) 500 V
+Rated residual current (IΔn) 10, 30, 100, 300 mA
+Rated residual making and breaking capacity (IΔm) 800 A
+Rated residual short-circuit current limit (IΔc) 6,000 A
+Rated short-circuit current limit (Inc) 6,000 A
+Rated making and breaking capacity (Im) 800 A
+Maximum breaking time (source notation IΔm) 0.3 s
+Rated impulse withstand voltage (Uimp) 6 kV
+Mechanical life More than 10,000 operations
+Standards and certificates stated IEC 61008, GB 16916; CE, CB, RoHS, WEEE
+Operating temperature −5 °C to +40 °C; the source also states a 24-hour average limit without a complete value
+Humidity At 40 °C: not exceeding 50%; at 20 °C: not exceeding 90%, with condensation from humidity changes considered
+Magnetic field No more than five times the geomagnetic field
+Pollution degree / altitude Pollution degree 2 / up to 2,000 m
+Installation category III
+Terminal connection Cable, U-type busbar, or TH35 mm DIN rail mounting reference
+Conductor cross-section 1.5–25 mm²; copper terminal size stated as 25 mm²
+Tightening torque 3.5 N·m
+Mounting orientation TH35-7.5 profile; installation face angle relative to vertical stated as no more than 5°
+Incoming wiring Upper or lower feed for ELM type; upper feed only for ELE type, per source description
+Manufacturer Profile
+Certificates and Scope
+RCCB CB Testing Report
+BN60 10 kA CB Testing Report
+ISO 9001:2015
+RCCB NBSL1-100 CE
+MCB NBSB1-63 CE
+RCCB BF62 CE
+Manufacturer Export and Fulfillment Records
+Consolidated shipment overview
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+2026-06-04 Breaker production components and mechanical parts (85389019, 73209090, 73181510, 73182310, 73182400, 39269099); paperboard packaging (48191000). Vietnam Approximately 227,000 component pieces and 892 packaging pieces.
+Buyer due-diligence checklist
+Supplier Trade Data Disclaimer
+Buyer FAQ
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+1000000-1200000
+Model Number
+10-20days
+Model and brand
+BF62 · NBSE or OEM
+6–63 A · 2P or 4P
+Series / model
+BF62
+Rated voltage
+240 V / 415 V (commercial listing); confirm configuration-specific rating
+6–63 A (commercial listing)
+6 kA / 10 kA (commercial listing; confirm model-specific rating)
+IEC 61008-1
+IP20
+The following engineering values appear in the supplied description for the NBSL1-100 series. They are presented as a separate reference and must not be assumed to apply to the BF62 model.
+Rated operating voltage (Ue)
+230 V (1P+N) / 400 V (3P+N)
+16, 25, 32, 40, 50, 63, 80, 100 A
+Rated insulation voltage (Ui)
+500 V
+Rated residual making and breaking capacity (IΔm)
+800 A
+6,000 A
+Rated making and breaking capacity (Im)
+Rated impulse withstand voltage (Uimp)
+Standards and certificates stated
+IEC 61008, GB 16916; CE, CB, RoHS, WEEE
+−5 °C to +40 °C; the source also states a 24-hour average limit without a complete value
+Pollution degree 2 / up to 2,000 m
+Cable, U-type busbar, or TH35 mm DIN rail mounting reference
+TH35-7.5 profile; installation face angle relative to vertical stated as no more than 5°
+Confirm all values against the exact model’s current datasheet, nameplate, wiring diagram, and approved installation instructions. Electrical equipment selection, installation, and testing should be carried out by qualified personnel.
+Certificate records below are displayed with their supplied title, issuer, standard, date, and stated scope. A certificate’s presence does not establish that every BF62 variant is covered. Buyers should match the certificate schedule and model identifiers to the exact product and intended market.
+Certificate no.:
+HU-001389-M1
+TÜV Rheinland InterCert Kft.
+IEC 60898-1:2002 (Ed. 1) + A1 + A2, EU Group Differences
+2016-01-25
+1317GQ10005R1M
+2017-12-01
+Design, development, production, and service of miniature circuit breakers, earth-leakage circuit breakers, and molded-case circuit breakers within the qualification certificate scope.
+AN 50285263 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+2015-04-16
+AN 50293384 0001
+2015-04-01
+AN 50282314 0001
+2015-05-15
+2026-05-05 to 2026-05-06
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+856d8acc6d380c60  24593756_s-w800xh800.jpg
+22eca76bf9426c60  24594248_s-w800xh800.jpg
+652afa0c7bff1cb9  24594455_s-w800xh800.jpg

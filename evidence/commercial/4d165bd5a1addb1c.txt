@@ -1,0 +1,140 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  4d165bd5a1addb1c0a5895a6d8e44644e8d3f97d7018c2408db6b9eea046d0e9
+
+Page title
+NBSB1 20 A Double Pole Miniature Circuit Breaker
+
+Selected text in the captured page
+NBSB1 2 Pole Miniature Circuit Breaker 20 A DIN Rail AC Protection
+Key attributes
+Other recommendations for your business
+BM60 20A Type C Miniature Circuit Breaker, DIN Rail Mount, 50/60 Hz
+NBSe N30-32 1P+N Miniature Circuit Breaker 32A 230V Type C
+NBSB1-63 1P 40A Miniature Circuit Breaker, 6kA AC 50/60Hz Overload Protection
+BN60 Miniature Circuit Breaker 1–63 A, 10 kA, DIN Rail Mounted
+NB 10000 10 kA Miniature Circuit Breaker for Industrial AC Protection
+BN60 DC Miniature Circuit Breaker, 1000V, 35 mm DIN Rail, 1–4 Pole
+DZ47-63 Low Voltage Micro Circuit Breaker 1–63A, 230/400V, 35mm DIN Rail
+1P+N Miniature Circuit Breaker 230V 32A Type C, 3kA Breaking Capacity
+BM60 Type C Miniature Circuit Breaker 6kA 1P to 4P 220/415V for AC Protection
+NBSX1-63 Miniature Circuit Breaker 4-Pole 6 kA DIN Rail AC Protection
+NBSe NBSB1 Double-Pole Miniature Circuit Breaker
+Product Specifications
+Parameter Specification
+Brand NBSe / OEM
+Model NBSB1
+Product type Miniature circuit breaker (MCB)
+Listed configuration Double pole (2P), 20 A
+Series rated-current options 1–63 A; technical table lists 6, 10, 16, 20, 25, 32, 40, 50 and 63 A
+Rated voltage Product attribute listing: 220/440 V; technical description: AC 240/415 V. Confirm the applicable rating for the ordered configuration.
+Rated frequency 50/60 Hz
+Standard stated IEC 60898; product description also references GB 10963
+Trip curves B, C and D series options
+Breaking capacity 4.5 kA and 6 kA options are stated; 6 kA is specified in the technical data. Confirm the selected version.
+Housing material PA66 stated in product attributes; thermosetting shell material stated in the description. Confirm material specification for the ordered model.
+Color Grey
+Mounting DIN rail mounting
+Application AC distribution power systems; overload and short-circuit protection, and infrequent switching under normal operating conditions
+Operating ambient temperature −5 to +40 °C, as stated in the technical data
+Protection degree IP20, as stated in the technical data
+Electrical endurance More than 6,000 operations, as stated in the technical data
+Mechanical endurance 20,000 operations, as stated in the technical data
+Minimum order quantity 100 pcs
+Supply ability 400,000 pcs per month
+Price Negotiable
+Payment terms Western Union, L/C, T/T
+Stated delivery time 10–20 days; confirm schedule against order quantity and configuration
+OEM / ODM Available, as stated in product attributes
+Packaging 240 pcs per carton, as stated in product attributes
+Origin China
+Engineering Data and Selection
+Characteristic Stated value Selection or interpretation
+Rated current (In) Series options from 1 A to 63 A Select to coordinate with conductor ampacity, load profile, and applicable installation rules.
+Trip-curve magnetic range B: 3–5 × In; C: 5–10 × In; D: 10–15 × In Confirm the actual curve designation on the selected breaker and coordinate with expected inrush current and fault-loop conditions.
+Instantaneous reference Curve C: 5 × In no trip within 0.1 s; 10 × In trip within 0.1 s Use the selected trip curve and system prospective fault current for coordination.
+Interrupting capacity 4.5 kA or 6 kA options; technical data also states 6,000 A Ensure the declared capacity meets or exceeds the prospective short-circuit current at the point of installation.
+Terminal and conductor interface Confirm from the model-specific datasheet Check conductor type, cross-section, terminal torque, and permitted connection arrangement before installation.
+Installation and operating guidance
+Product Description
+Construction and operating features
+Application
+Series technical reference
+Item Series information
+Poles 1P, 2P, 3P and 4P options
+Rated current 1, 2, 3, 4, 6, 10, 16, 20, 25, 32, 40, 50 and 63 A stated across the description and listing
+Rated voltage AC 240/415 V in the technical table; other listing voltage values are shown in the specifications section
+Trip curves B, C and D
+Breaking capacity 4.5 kA and 6 kA options stated
+Protection degree IP20
+Temperature range −5 to +40 °C
+Tropical treatment Treatment 2; relative humidity 95% at 55 °C, as stated in the supplied technical data
+Packaging and shipment configuration
+Overcurrent protection and trip-curve selection
+Curve Stated magnetic threshold Stated operating-time reference
+B 3–5 times rated current 0.04–13 seconds
+C 5–10 times rated current 0.04–5 seconds
+D 10–20 times rated current 0.04–3 seconds
+Service terms stated in product materials
+Manufacturer Profile
+Certificates and Reported Compliance Documents
+RCCB CB Testing Report
+BN60 10 kA CB Testing Report
+ISO 9001:2015
+RCCB NBSL1-100 CE Document
+MCB NBSB1-63 CE Document
+RCCB BF62 CE Document
+Manufacturer Export and Fulfillment Experience
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+5–6 May 2026 Molded case and residual-current circuit breakers; HS 85362012, 85362013 Vietnam Approximately 28,400 finished breaker pieces
+4 June 2026 MCB production components and mechanical parts; HS 85389019, 73209090, 73181510, 73182310, 73182400, 39269099 Vietnam Approximately 227,000 component pieces; packaging records add approximately 892 pieces
+May–July 2026 Corrugated paperboard packaging, HS 48191000; printing accessory, HS 84439990 Vietnam Supporting packaging and accessory shipments recorded alongside breaker-related goods
+Bulk-buyer fulfillment checks
+Bulk Buyer FAQ
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+1000000-1200000
+Model Number
+10-20days
+PA66
+Model series
+1–63 A
+Breaking capacity stated in product materials
+Model
+Double pole (2P), 20 A
+1–63 A; technical table lists 6, 10, 16, 20, 25, 32, 40, 50 and 63 A
+Rated voltage
+Product attribute listing: 220/440 V; technical description: AC 240/415 V. Confirm the applicable rating for the ordered configuration.
+IEC 60898; product description also references GB 10963
+Breaking capacity
+4.5 kA and 6 kA options are stated; 6 kA is specified in the technical data. Confirm the selected version.
+PA66 stated in product attributes; thermosetting shell material stated in the description. Confirm material specification for the ordered model.
+−5 to +40 °C, as stated in the technical data
+IP20, as stated in the technical data
+More than 6,000 operations, as stated in the technical data
+20,000 operations, as stated in the technical data
+Series options from 1 A to 63 A
+Values reproduced from the supplied series technical data. Verify against the applicable product test documentation and standard edition.
+Interrupting capacity
+4.5 kA or 6 kA options; technical data also states 6,000 A
+Ensure the declared capacity meets or exceeds the prospective short-circuit current at the point of installation.
+Confirm from the model-specific datasheet
+Confirm rated voltage, pole count, current rating, trip curve, and breaking capacity against the circuit design and product nameplate.
+Use conductors and terminal tightening values specified by the manufacturer for the exact model. Do not infer terminal torque or conductor range from the series summary.
+Series materials state a breaking-capacity option up to 6,000 A.
+1, 2, 3, 4, 6, 10, 16, 20, 25, 32, 40, 50 and 63 A stated across the description and listing
+AC 240/415 V in the technical table; other listing voltage values are shown in the specifications section
+IP20
+Treatment 2; relative humidity 95% at 55 °C, as stated in the supplied technical data
+Detailed packing information states 12 poles per box and 20 boxes per carton, with 240 poles per carton; net weight 23 kg per carton and gross weight 24 kg per carton.
+Container loading figures in the source are expressed as 192,000 poles for a 20-foot container and 384,000 poles for a 40-foot container. Confirm final packing plan and loadable quantity with the supplier for the selected configuration.
+The documents below are presented with their stated product or management-system scopes. A certificate or test report applies only to the products, models, standards, and scope identified on that document; verify the current validity and the exact ordered model against the original certificate before procurement.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+856d8acc6d380c60  24593756_s-w800xh800.jpg
+22eca76bf9426c60  24594248_s-w800xh800.jpg
+652afa0c7bff1cb9  24594455_s-w800xh800.jpg

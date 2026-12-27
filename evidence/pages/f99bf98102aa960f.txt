@@ -1,0 +1,146 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  f99bf98102aa960f8d8a77ffe8eb380861ca70c20d4bbfa7e54394b6d6963189
+
+Page title
+CD1 Electric Wire Rope Hoist for Industrial Lifting
+
+Selected text in the captured page
+CD1 Electric Wire Rope Hoist 0.25–20 t with 3–30 m Lifting Height
+Key attributes
+Other recommendations for your business
+CD1 Electric Wire Rope Hoist 1–25 Ton with Custom Lift Heights for Crane Handling
+Yellow MD1 Double-Speed Electric Wire Rope Hoist, 0.25–20 Ton Capacity
+10 Ton SH Electric Wire Rope Hoist for Overhead Bridge Cranes, Double Speed
+CD1 2 Ton Electric Wire Rope Hoist with 8 m/min Lifting Speed for Industrial Use
+PA600B Mini Electric Wire Rope Hoist, 600 kg Double Hook, 220/230 V Pendant Control
+JCYC CD1 MD1 Electric Wire Rope Hoist 0.25–50 Ton Custom Color
+CD1 Electric Wire Rope Hoist 5 Ton with 20 m/min Travel Speed for Crane Systems
+CD1 Electric Wire Rope Hoist 1 Ton, 6 m Lift for Single Girder Cranes
+500 kg CD1 MD1 Electric Wire Rope Hoist with Pendant Control and 8 m/min Lift Speed
+1 Ton CD1 MD1 Electric Wire Rope Hoist with 6 to 30 m Lift Options
+CD1 Electric Wire Rope Hoist
+Product attributes
+Model CD1
+Brand JCYC
+Lifting capacity Product-level range: 1–20 t; reference model table includes 0.25 t and 0.5 t models, with 0.25–20 t listed across its variants.
+Lifting height 3–30 m product-level range; individual reference model ranges are listed in the technical table.
+Lifting speed 8 m/min general attribute; varies by model, including 7 m/min for CD1-10 and 3.5 m/min for CD1-16 and CD1-20 in the reference table.
+Rope reeving 2/1 or 4/1
+Power supply 380 V, three-phase, 50 Hz listed as the product attribute; see configuration note above.
+Certification attribute CE & ISO stated in product attributes. Refer to the certification module for the supplied certificate names and their individual scopes.
+Minimum order quantity 1 set
+Price and payment Price: negotiable. Payment terms: T/T.
+Lead time 15–30 working days, subject to confirmed configuration and order schedule.
+Packaging and origin Standard export wooden cases; stated place of origin: China.
+Supply ability 300 sets per month, as stated in the product attributes.
+Technical Specifications
+Model Capacity (t) Lift height (m) Lift speed (m/min) Travel speed (m/min) Wire rope construction Rope diameter (mm) I-beam track type Duty Lift motor power (kW) Lift motor speed (r/min) Travel motor power (kW)
+CD1-0.25 0.25 3–9 8 20 6×19 3.6 16–22b M3 0.4 1380 0.06
+CD1-0.5 0.5 6–12 8 20 6×37+1 4.8 16–28b M3 0.8 1380 0.2
+CD1-1 1 6–30 8 20 6×37+1 7.4 16–28b M3 1.5 1380 0.2
+Application and operating notes
+Product Description and Product Images
+CD1 electric wire rope hoist with trolley or fixed mounting
+Product display, packaging and exhibition photos
+Information required for quotation and configuration
+Manufacturer Profile
+Certificates and Scope
+Manufacturing License for Special Equipment of the People’s Republic of China
+CE — QDH Series Chain Pneumatic Hoist
+CE — Electric Chain Hoist
+Special Equipment Type-Test Certificate — CD1 Hoist
+Special Equipment Type-Test Certificate — CDi Hoist
+TÜV — Chain Hoist (Lever Hoist)
+Conformity Certificate for Explosion-Protected Electrical Apparatus
+CE — Crane Scale
+Special Equipment Type-Test Certificate — HB Explosion-Proof Hoist
+Special Equipment Type-Test Certificate — LD Electric Single-Girder Crane
+Special Equipment Type-Test Certificate — MDi Hoist
+Special Equipment Type-Test Certificate — MHX Electric Hoist Gantry Crane
+CE — Suspended Platform
+Quality Certificate — Explosion-Proof Limit Switch
+Special Equipment Type-Test Certificate — HHBDB Explosion-Proof Hoist
+TÜV — Jaw Winch
+Export Fulfillment and Global Markets
+Representative consolidated shipment overview
+Timeframe / period Consolidated product categories and HS codes Target region / major markets Consolidated volume / shipment profile
+2011 Q3 Chain blocks, electric hoists, loading chains, hand winches and related lifting equipment; HS code not stated. Pakistan / South Asia Consolidated machinery consignment with multiple palletized lifting-equipment items.
+2018 Q3 Hoist accessories; HS code not stated. Pakistan / South Asia Compact accessory-oriented shipment.
+2023 Q4 Industrial lifting equipment and manual hoist products; HS 842519. Russia / Eastern Europe Heavy industrial-equipment batch.
+2023 Q4 Forged or machined industrial clamp-related component; HS 7326191000. Kazakhstan / Central Asia Heavy component shipment associated with industrial machinery applications.
+Procurement due-diligence checklist
+Supplier Trade Data Disclaimer
+Buyer FAQ and Due-Diligence Checklist
+Procurement review checklist
+Supplier's popular products
+Trade Alert - Delivery new products to you
+Model Number
+380V 3P 50HZ
+0.25–20 t
+Reference capacity range shown in model data
+3–30 m
+8 m/min
+Stated standard lifting speed; model-dependent
+Model
+Lifting capacity
+Product-level range: 1–20 t; reference model table includes 0.25 t and 0.5 t models, with 0.25–20 t listed across its variants.
+3–30 m product-level range; individual reference model ranges are listed in the technical table.
+8 m/min general attribute; varies by model, including 7 m/min for CD1-10 and 3.5 m/min for CD1-16 and CD1-20 in the reference table.
+380 V, three-phase, 50 Hz listed as the product attribute; see configuration note above.
+Certification attribute
+CE & ISO stated in product attributes. Refer to the certification module for the supplied certificate names and their individual scopes.
+Capacity (t)
+20a–32c
+25a–63c
+45a–63c
+50a–63c
+Motor power-supply values stated in the source model table:
+lifting motor, 220–440 V, 50/60 Hz, three-phase; running motor, 380 V, 50 Hz, three-phase. These are reference entries and should be matched to the selected model and destination supply.
+Available as fixed or trolley-mounted equipment. Verify beam profile, track dimensions, wheel arrangement and structural load capacity against the selected hoist configuration.
+The CD1 model is described as single-speed. The manufacturer’s product description states that it can be adapted for winch use after modification; this is a configured application rather than an assumed standard arrangement.
+Hoist equipment
+The records below are presented by certificate and stated product scope. Certificate names and scopes are not interchangeable: several documents relate to other equipment categories or components, and should not be interpreted as blanket certification of every CD1 hoist configuration. Buyers should verify current validity, issuing-body details and applicability to the ordered model.
+Certificate no.:
+TS2450041-2017
+Chongqing Municipal Bureau of Quality and Technical Supervision
+2014-10-14
+Light and small lifting equipment, Category B: CD1 and MD1 electric wire rope hoists up to and including 16 t; HC type up to and including 32 t; HB explosion-proof electric wire rope hoists (dIIbt4) up to and including 16 t.
+2015-08-24
+EN 14492-2:2006+A1:2009; EN ISO 12100:2010
+QDH series chain pneumatic hoist; this stated scope is not the CD1 electric wire rope hoist.
+UDEM International Certification Auditing Training Centre Industry and Trade Co. Ltd.
+2015-07-07
+2006/42/EC Machinery Directive; 2014/35/EU Low Voltage Directive
+Electric chain hoist; the certificate scope names a chain hoist, not the CD1 wire rope hoist.
+TX4000-24-12-0158
+Jiangsu Special Equipment Safety Supervision Inspection Institute
+2012-11-06
+CD1 electric wire rope hoists, 0.5–16 t; the stated scope also identifies CD1 models up to and including 16 t.
+2012-01-05
+CDi electric wire rope hoist models up to and including 16 t. This stated model designation is CDi, not CD1.
+AM 50265397 0001
+TÜV Rheinland LGA Products GmbH
+2013-09-17
+EC Council Directive 2006/42/EC Machinery
+Chain hoist (lever hoist); not identified as a CD1 electric wire rope hoist.
+CNEX09.0779
+2015-05-03
+Ex chain block, HBSQ, 5 t; this is not the stated scope of the CD1 hoist.
+07662086AA01
+2008-02-01
+EN 61326:1997+A3:2003
+Crane scale; not a CD1 hoist certificate.
+TX4000-24-12-0157
+HB explosion-proof electric hoists, 0.5–16 t, with stated explosion-protection designation dⅡBT4 and models up to 16 t.
+TX4000-24-12-0160
+2012-07-05
+LD electric single-girder cranes up to and including 16 t; not a standalone CD1 hoist scope.
+TX4000-24-12-0159
+2012-11-01
+MDi electric wire rope hoist models up to and including 16 t; distinct from the CD1 model designation.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+8d5647ed65c19932  20135935_s-w800xh800.jpg

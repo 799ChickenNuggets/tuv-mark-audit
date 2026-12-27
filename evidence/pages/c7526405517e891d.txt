@@ -1,0 +1,108 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  c7526405517e891d659411f55f1f341eebb282a55ac53e799e69749d18af77a3
+
+Page title
+IDEA70 Open Display Fridge with LED Shelf Lighting
+
+Selected text in the captured page
+IDEA70 Open Display Fridge, 720 mm Plug-In Cabinet with LED Shelf Lighting
+Key attributes
+Other recommendations for your business
+Commercial Refrigerated Preparation Worktable FISH 200 with R290 Static Cooling
+SMART 187 Open Display Fridge 1100L Plug-In Cabinet with Top Canopy
+KOLDBLUE GAEA Open Display Fridge with 5 Adjustable Shelves and LED Lighting
+I7 RHEA Open Display Fridge Island, 2 to 8°C, 1800 × 880 × 1500 mm
+I7 GAEA Open Display Fridge 2500 mm Remote Multideck Chiller for Supermarkets
+Semi Vertical Open Display Refrigerator 1000 mm for Chilled Retail Merchandising
+Semi Vertical Oval Island Open Display Cooler 1875 mm for Chilled Retail Merchandising
+I7 SMART 125 Open Display Chiller, 750 L, 1310 x 750 x 2000 mm
+3.75 m Open Display Fridge with Automatic Defrost and Adjustable Shelves
+SMART 187 Open Display Fridge with Four Shelves, 2 to 8°C for Fresh Produce
+Product specifications
+Specification IDEA70 detail
+Model number IDEA70
+Brand KOLDBLUE
+Cabinet dimensions (L × D × H) 720 × 645 × 1500 mm
+Cooling system Plug-in fan cooling
+Compressor and refrigerant Secop compressor; R290 refrigerant
+Shelf layout Base deck plus 3 adjustable upper shelves
+Lighting LED lighting beneath shelves and at the top
+Temperature range +2 to +10°C (model attribute listing)
+Product certification listing CE, CB, SABER, GEMS
+Minimum order quantity 1 piece
+Price Negotiable
+Supply capacity 800 units per month
+Delivery time Listed as 1 month; confirm the production and dispatch schedule for the order
+Payment terms L/C, T/T
+Packaging Plywood pallet or wooden crate
+Place of origin China
+Design and merchandising features
+IDEA series reference
+Model Dimensions (L × D × H) 40HQ loading quantity Series reference information
+IDEA 90 920 × 645 × 1500 mm 34 pieces
+IDEA 130 1320 × 645 × 1500 mm 25 pieces
+IDEA 150 1520 × 645 × 1500 mm 22 pieces
+Product photographs
+Certification records
+Timeframe / period Consolidated product categories and HS codes Target region / major markets Consolidated volume / shipment profile
+2026 Q3 Refrigeration spare parts, including valves, condensers, and baskets; HS 8418999000 Ecuador Small supporting-parts shipment accompanying commercial refrigeration equipment.
+2026 Q3 Display chiller showcases; HS 84185000 Pakistan One consolidated commercial equipment shipment reported at approximately 17 display chiller units and approximately 8.2 metric tonnes net weight.
+Procurement due-diligence checklist
+Pre-order verification checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+5000000-6000000
+Model Number
+Compact Open Display Fridge With Narrow Footprint And LED Shelf Lighting IDEA70
+Model
+IDEA70
+Temperature range listed for IDEA70
+IDEA70 detail
+Model number
++2 to +10°C (model attribute listing)
+Product certification listing
+Supply capacity
+Documented shelf loading: upper shelves up to 160 kg/m² and bottom deck up to 220 kg/m².
+The source description also lists related IDEA models. Their dimensions and loading quantities are reference-series information, not alternative IDEA70 dimensions. Confirm the model and operating configuration on the purchase order.
+Manufacturer profile and certifications
+The certificates below are displayed as manufacturer-provided certification records. Their presence does not establish that every certificate covers the IDEA70 finished unit or every configuration. Buyers should verify each certificate’s product scope, model coverage, validity, issuing-body details, and destination-market applicability against the ordered configuration.
+Certificate number: N8081268837001
+Issuing body: TUV SUD
+Certificate number: AE502048470001
+Issuing body: TUV Rheinland
+Certificate number: AE502048470002
+Certificate number: AE502048470003
+ISO 9001
+Certificate number: AMT-CN-171165
+Consolidated multi-batch activity exceeding 10 metric tonnes across display cases, vertical coolers, and open-front refrigerated cabinets.
+One consolidated commercial equipment shipment reported at approximately 17 display chiller units and approximately 8.2 metric tonnes net weight.
+Commercial refrigerated showcases and related refrigeration equipment; HS 84185000-series and HS 84189999
+Match the contractual supplier name and manufacturing address across the quotation, purchase contract, commercial invoice, packing list, certificate of origin, and transport documents.
+Confirm IDEA70 model identity, dimensions, refrigerant, compressor, voltage, frequency, temperature class, accessories, and agreed options in the purchase specification.
+Check destination-market requirements for electrical safety, EMC, refrigerant, energy efficiency, environmental controls, and product labeling.
+The listed minimum order quantity is 1 piece. Confirm the requested model, options, destination, packaging, and commercial terms in the order documentation, as these can affect the final quotation and shipment arrangement.
+How should the IDEA70 material quality and dimensional tolerances be controlled?
+Can inspection reports, test reports, or material certificates be requested?
+Specify required factory inspection records and any third-party testing before order placement. For materials or components, identify the exact parts and documents required, such as material certificates where applicable. Confirm report scope, model/configuration coverage, test methods, issuing organization, and document delivery timing.
+What should be confirmed for technical support and after-sales service?
+How should buyers verify certification coverage for their market?
+Review the certificate itself and confirm its issuing body, validity, product scope, model and configuration coverage, and destination-market recognition. The listed manufacturer certificates should not be treated as automatic evidence that every IDEA70 configuration holds every required approval.
+Confirm model, dimensions, shelf configuration, options, rated electrical supply, refrigerant, and temperature requirements.
+Approve drawings or a written technical specification and define inspection criteria and acceptance records.
+Verify certificate scope and destination requirements for the exact ordered configuration.
+Specifications, performance details, certifications, and export records presented here are synthesized from manufacturer documentation, third-party databases, and customs data. This information is for reference only and is not a guarantee of absolute accuracy or timeliness; buyers should independently verify product and supplier details before placing orders or transferring payments. ECER and its affiliates do not endorse, certify, or guarantee any supplier, product, or supplier conduct and assume no liability for the accuracy of supplier-provided information.
+PRIMA 1DF Upright Glass Door Freezer with 400 L Capacity and Dixell Control
+3.75 m Remote Multideck Display Fridge with 6 Heated Glass Doors
+8FT Open Display Fridge LFG-BP884 with +2 to +8°C Cooling and Night Curtain
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+efea2d1ce5471c1f  22127060_s-w800xh800.jpg
+59e62ad8d75b166a  22127247_s-w800xh800.jpg
+15a362adcf291cd4  22127377_s-w800xh800.jpg
+e6e9d9dd48a18c17  22127487_s-w800xh800.jpg

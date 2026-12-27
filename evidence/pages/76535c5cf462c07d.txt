@@ -1,0 +1,103 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  76535c5cf462c07d423c148b1d34c19946bcdbed48dc9445b880e6cae51e573f
+
+Page title
+2 m² Flat Plate Solar Collector for Water Heating
+
+Selected text in the captured page
+2 m² Blue Film Flat Plate Solar Collector with Aluminum Alloy Frame
+Key attributes
+Other recommendations for your business
+Blue Titanium Flat Plate Solar Collector 0.6 MPa for Commercial Water Heating
+2 m² Blue Film Flat Plate Solar Collector with Black Aluminum Frame
+Blue Titanium Flat Plate Solar Collector, 2.0–3.0 m², 0.6 MPa Working Pressure
+2 m² Natural Circulation Flat Plate Solar Collector with Blue Titanium Absorber
+2 m² Flat Plate Solar Collector with Copper Tubes and 3.2 mm Tempered Glass
+2 m² Blue Titanium Flat Plate Solar Collector with Copper Pipes and Tempered Glass
+Flat Plate Solar Collector, 2.00 to 3.00 m², Blue Titanium Aluminium Absorber
+Flat Plate Solar Thermal Collector 2.00 to 3.00 m² with Copper Tubes
+Flat Plate Solar Thermal Collector with Copper Tubes, 2.0–3.0 m², 0.6 MPa
+Pressurized Flat Plate Solar Collector for Commercial Water Heating 0.6 MPa 3 m²
+Blue-Film Absorber Flat-Plate Solar Collector
+Product / Model Flat-plate solar collector / 2 m²
+Brand PASSION / OEM
+Absorber coating Blue film
+Gross area 2 m²
+Frame Aluminum alloy; black frame color
+Weld type Laser welding (listed product attribute)
+Seal material EPDM
+Insulation Fiberglass
+Origin China
+Efficiency description High absorption; numerical collector efficiency is not specified
+Certification attribute CE (see certification scope notes below)
+Minimum order quantity 1 unit (listed product attribute); confirm order-specific terms
+Supply ability 5,000 units per month (listed product attribute)
+Indicative delivery time 10 working days (listed product attribute; confirm against order quantity and configuration)
+Packaging Cartons / plywood case / pallet
+Payment terms L/C, T/T
+Price Negotiable
+Construction, Operating Principle and Applications
+Operating principle
+Construction and configuration information
+Technical reference specifications
+Absorber surface options Vacuum-aluminum-plated blue titanium or anodized-aluminum black chrome, as described
+Absorption rate 0.93 ± 0.02 (manufacturer-stated)
+Emissivity 0.09 ± 0.05 (manufacturer-stated)
+Frame dimensions 2,000 × 1,000 × 80 mm or 2,500 × 800 × 80 mm (listed alternatives; confirm model applicability)
+Cover material Low-iron tempered glass; gyrosigma pattern is referenced in the source specification
+Cover transmittance Approximately 89% (manufacturer-stated)
+Insulation material 24K × 30 mm glass wool is specified in the detailed description; verify against the order configuration
+Maximum working pressure 0.6 MPa (manufacturer-stated; confirm test conditions and applicable circuit)
+Typical application contexts
+Ordering, Packaging and Warranty Reference
+Packaging references Export cartons, with product attributes also listing cartons, plywood cases and pallets. Agree packaging type and export protection for the shipment.
+Lead-time references 10 working days in product attributes; detailed description cites 7–10 days for container orders and 7–15 days after confirmation. Final timing depends on configuration, quantity and confirmed production schedule.
+Shipping ports Shanghai or Ningbo are stated in the detailed description.
+Warranty reference The detailed description states 10 years for original quality problems / the solar-water-heater set. Confirm the collector-specific coverage, exclusions, remedy, claim evidence and start date in the sales contract.
+Payment references Product attributes list L/C and T/T. Detailed description references a 30% T/T deposit and balance against bill of lading by T/T or L/C. Confirm agreed terms contractually.
+Manufacturer Profile
+JIAXING PASSION NEW ENERGY TECHNOLOGY CO., LTD.
+Manufacturer identification
+Certification Records and Scope
+Certificate IT041448PS170410
+Certificate AN 50313305 0001
+Product Description and Reference Image
+Bulk Procurement FAQ
+Buyer Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Product / Model
+Certification attribute
+CE (see certification scope notes below)
+Collector descriptions reference copper absorber construction and ultrasonic welding; the product attribute table separately lists laser welding. Confirm the actual material and joining process for the ordered model.
+2,000 × 1,000 × 80 mm or 2,500 × 800 × 80 mm (listed alternatives; confirm model applicability)
+Values above reproduce the stated product documentation and are not independent test results. Confirm the bill of materials, dimensional tolerances, test conditions and model-specific performance documentation in the purchase specification.
+The following CE documents are listed in the manufacturer information. Their stated scopes are shown individually; they should not be interpreted as blanket certification of every collector configuration.
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+Buyers should verify document validity, model coverage, applicable directives and current regulatory requirements against the exact product configuration and destination market before purchase.
+Can inspection records or third-party test reports be supplied?
+What after-sales and technical support should buyers agree?
+Match each certificate's stated scope and issue details to the exact model and supplied system. Confirm current applicability, electrical auxiliary-heating configuration where relevant, labeling, technical files and any additional destination-country requirements with the manufacturer and the responsible compliance professional.
+Obtain an approved model drawing and written bill of materials, including absorber construction, coating, glass, frame, insulation, seals and connections.
+Verify certificate documents against the exact product and configuration, their stated scope, validity and destination-market requirements.
+Review warranty coverage, installation responsibilities, technical documentation and after-sales service arrangements before order release.
+30-Tube Heat Pipe Solar Collector with 58 mm by 1800 mm Evacuated Tubes
+3LSIS 24V Solar Water Pump with Screw Impeller and Integrated MPPT Controller
+USD10/UNIT
+SR609C Solar Water Heater Controller, 220 V or 110 V, 0–99°C Temperature Range
+Solar Water Heater Circulating Pump RS15/6, 10 Bar, Three-Speed Control
+USD60/UNIT
+LSPS DC Brush Solar Deep Well Pump with 20 m Cable for Clean Water
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

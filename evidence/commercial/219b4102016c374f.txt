@@ -1,0 +1,32 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  219b4102016c374faa454ac9cba34bf4fa0fb81a04fd272c7904cb210e7e5f4b
+
+Page title
+Ungültiges Zertifikat
+
+Selected text in the captured page
+Kontakt
+Zertifikatsnr. S 50477665
+Zertifikatsinhaber
+Nanjing Dahua Special Belt Knit
+Co., Ltd.
+Zhongshan Science and Technology
+Garden, Getang Town, Luhe District
+Nanjing
+210048 Jiangsu
+China
+Zertifikatsnummer
+S 50477665
+Zertifiziertes Produkt
+Hebeband (Flat Woven Webbing Sling)
+Produktspezifikation:
+E7EE010 E7EE020 E7EE030 E7EE040 E7EE050 E7EE060 E7EE080 E7EE100
+Prüfgrundlage(n)
+EN 1492-1+A1:2008
+AfPS GS 2019:01 PAK
+Diese Standards geben den Status zum Zeitpunkt der Erstellung des Zertifikates wieder.
+Für mehr Standards und/oder Änderungen vergleichen Sie bitte die letzte Seite des Zertifikats.
+Ausstellungsdatum
+2020-10-23
+Dieses Zertifikat ist nicht mehr gültig.

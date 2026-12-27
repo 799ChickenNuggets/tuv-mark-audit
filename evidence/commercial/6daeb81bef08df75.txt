@@ -1,0 +1,48 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  6daeb81bef08df753776acd400f577f8654eee7fa9b2c2491eb0655259b8f762
+
+Page title
+Product attestations matching "ER08"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "ER08" found 9 results.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+QINGDAO EVERUN MACHINERY CO., LTD
+China (Mainland)
+Certificate of Conformity (Module A)
+Wheel Loader
+ER08
+50383103
+ER08E ER08EH Mtech 1.5E
+50683742
+Certificate of Conformity
+ER08 ER408+ ER408T+ Mtech3.0 ER1200 ...
+50686070
+50686135
+ER08 ER408+ ER408T+ Mtech3.0 ER16 ER...
+50696951
+EG-Konformität OUTDOOR
+ER08 Wheel Loader Category: Article ...
+60179882
+EG-Baumusterp. OUTDOOR
+ER08E, ER08EH, Mtech 1.5E Wheel Load...
+60182079
+60184153
+ER08, ER408+, ER408T+, Mtech3.0 Cate...
+60184382
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

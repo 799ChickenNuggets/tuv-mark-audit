@@ -1,0 +1,31 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  bf08df9922f7a0d3078e047b231c937e27af75f469a1733bd409b9d9ad201c68
+
+Page title
+Product attestations matching "154047722"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "154047722" found one result.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+Hangzhou Apollo Lifting Equipment Co.,Ltd.
+China (Mainland)
+Certificate of Conformity (Module A)
+Chain Hoist
+HSZ-1T HSZ-3T HSZ-5T
+50283346
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

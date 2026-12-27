@@ -1,0 +1,30 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  bd868ec2415541216e641b0ec8aa6066f89d558f581bddfddbef906a43eea9f6
+
+Page title
+Product attestations matching "100335"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "100335" found one result.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+Hase Safety Gloves GmbH
+EU type-examination certificate PPE
+Protective Gloves for Welders
+Schweißerschutzhandschuhe Artikel Nr...
+60172944
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

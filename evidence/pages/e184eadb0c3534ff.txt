@@ -1,0 +1,124 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  e184eadb0c3534ff7f508b19038c31d86588b76a287822733f674aad9670a7c4
+
+Page title
+HB5 UFO LED High Bay Light 100W to 200W
+
+Selected text in the captured page
+HB5 UFO LED High Bay Light 100W 150W 200W Die Cast Aluminium
+Key attributes
+Other recommendations for your business
+150W UFO LED High Bay Light, DIP-Switchable, 150 lm/W, IP65, Selectable CCT
+3-in-1 Switchable LED High Bay Light 100–300W IP65 IK08
+300W HB5 LED High Bay Light with DIP Power Selection and IP65 Protection
+100W UFO LED High Bay Light with Selectable Power, Tri-CCT and IP65 Protection
+HB5 UFO LED High Bay Light 200W IP65 IK08 for Industrial Warehouses
+IP65 IK08 UFO LED High Bay Light, 120W to 200W, 100–277V AC
+HB5 Industrial LED High Bay Light 100W to 300W with Selectable Optics and Controls
+100–200W UFO LED High Bay Light with Selectable CCT and IP65 Protection
+6500K UFO LED High Bay Light with IP65 IK08 Protection and 100–277V Input
+Dimmable UFO LED High Bay Light 100W to 150W IP65 IK08 for Industrial Spaces
+HB5 UFO LED High Bay Light — 100 W, 150 W and 200 W Options
+Commercial and Product Specifications
+Specification Details
+Product family HB5 round UFO LED high bay luminaire
+Model number DR-HB100DNN-8XX-BCP-DHGBX01
+Power options 100 W, 150 W and 200 W product title options; detailed series data also lists 240 W and 300 W variants
+Unit price reference USD 35.68 per piece
+Minimum order quantity 1 piece
+Supply capacity 100,000 pieces per month, as stated by the supplier
+Origin Shenzhen, China
+Rated input 100–277 VAC, 50/60 Hz; 140–280 VDC (per detailed description)
+Ingress protection IP65 in detailed product description; attribute table states IP66. Verify the ordered variant's rating.
+Impact protection IK08 stated in the detailed product description
+Material High-pressure die-cast ADC12 aluminium housing; injected polycarbonate diffuser/lens options
+Color temperature Single CCT options listed as 3000 K, 4000 K, 5000 K, 5700 K or 6500 K. Three-CCT switchable sets are also offered: 3000/4000/5000 K; 3000/4500/6000 K; or 4000/5000/6000 K.
+Color rendering CRI >80 Ra standard; >90 Ra available as an option
+Beam angles 60°, 90° and 120° listed; description also identifies 110° for a 200 W PROLine option. Confirm lens and model compatibility.
+Power selection DIP-switchable power described as 100% / 80% / 60%; detailed model ratings vary by wattage
+Controls and dimming ON/OFF, 1–10 V, DALI-2 and Zigbee listed; optional PIR or microwave/daylight sensors and emergency function
+Operating environment Detailed sections list different temperature and humidity ranges. Confirm the model-specific operating limits and installation environment before use.
+Lifetime and warranty Detailed descriptions cite L80/B10 65,000 hours and, elsewhere, lifetime figures up to 100,000 hours. Warranty stated as 5 years, extensible up to 7 years subject to agreement.
+Packaging Neutral packaging; OEM and ODM packaging available
+Lead time 7–15 business days, as stated; confirm schedule against quantity, configuration and shipping terms
+Payment terms L/C, T/T and Western Union listed in product attributes
+Applications Factory and production areas, warehouses and logistics halls, hardware stores and megastores, stadiums and sports facilities
+Power and Lumen Reference
+Nominal family PROLine maximum PRIMELine maximum ULTRALine maximum
+100 W 15,000 lm 17,000 lm 19,000 lm
+150 W 22,500 lm 25,500 lm 28,500 lm
+200 W 30,000 lm 34,000 lm 38,000 lm
+240 W 36,000 lm 40,800 lm 45,600 lm
+300 W 45,000 lm 51,000 lm 57,000 lm
+Dimensions and Carton Reference
+Power Size A Size B Size C Size D Size E
+100 W Ø250 mm Ø184 mm 125 mm 180 mm 205 mm
+150 W Ø290 mm Ø226 mm 125 mm 180 mm 205 mm
+200 W Ø330 mm Ø265 mm 125 mm 180 mm 205 mm
+240 W Ø360 mm Ø300 mm 125 mm 184 mm 205 mm
+300 W Ø360 mm Ø300 mm 125 mm 184 mm 205 mm
+Power Inner box Outer carton Qty/carton Unit N.W. Carton G.W.
+100 W 270 × 270 × 150 mm 790 × 283 × 292 mm 5 pcs 2.4 kg 14.2 kg
+150 W 310 × 310 × 150 mm 790 × 323 × 332 mm 5 pcs 2.6 kg 15.6 kg
+200 W 350 × 350 × 150 mm 790 × 363 × 372 mm 5 pcs 2.8 kg 16.9 kg
+240 W 380 × 380 × 150 mm 790 × 393 × 402 mm 5 pcs 3.1 kg 18.2 kg
+300 W 380 × 380 × 150 mm 790 × 393 × 402 mm 5 pcs 3.2 kg 18.6 kg
+Engineering Description and Configuration
+Construction and Optical System
+Electrical and Photometric Data
+Parameter Supplier-stated reference
+LED package SMD2835, 1 W package stated
+Power factor ≥0.97
+Total harmonic distortion <20%
+Surge protection 6 kV differential mode and 6 kV common mode, criterion B; optional Type 2 SPD described as 10 kV / 20 kA
+Flicker/stroboscopic data Flicker factor <1%; Pst <1; SVM <0.4, as stated
+Photobiological group RG0 stated
+Optical output ratio ULOR 0; DLOR 100%, as stated
+Recommended mounting height 5–15 m
+Electrical connection 0.3 m, 3 × 1.0 mm² cable stated; alternative wiring and plug configurations are available by order
+Protection class Class I
+Optional Configurations
+Configuration area Options described
+Driver DUALRAYS-developed driver; SOSEN or Mean Well options are also referenced.
+Power and CCT DIP-switchable power and three-CCT selections on applicable configurations.
+Beam distribution 60°, 90° and 120° options; a 200 W PROLine description references a switchable 60°/90°/110° lens.
+Controls 1–10 V, DALI-2, Zigbee, PIR motion sensing, microwave sensing, daylight threshold/harvesting, and emergency options.
+Reflector and mounting PC reflector with or without cover; pipe mounting, loop hanging or bracket mounting options are described.
+Product Visuals and Application Materials
+Installation and Use Safety
+Manufacturer Profile
+Certificates and Compliance Records
+Product and Management-System Records
+Additional Records Listed by the Supplier
+Record category Examples and identifiers Stated scope / relevance
+TUV/GS and LVD Z1A 18 06 05099 001; N8A 18 06 05099 003 TÜV SÜD records dated 2018-06-11; listed scope is fixed general-purpose luminaires (LED panel light).
+EMC and LVD records E8A 18 06 05099 002; AE 50327768 0001; AN 50326843 0001; AE 50343218 0001; AE 50392264 0001 Scopes in the records include LED panel, tri-proof and floodlight luminaires; verify exact model schedules.
+SAA certificates SAA201781, SAA201953, SAA202174, SAA202549, SAA202022 Listed scopes include LED flood lights, street lights, tri-proof lights and panel lights; these are not interchangeable with an HB5 approval.
+IP test reports IP67 report 18290KC20123601; IP69K report 18290KC20123701 Shenzhen Anbotek records dated 2022-09-30; stated scope is D6 LED tri-proof light, not the HB5 high bay.
+CE tests AT18240EC200491; AT18240SC200244 Shenzhen Anbotek records dated 2022-09-23/24; stated scope and model lists identify D6 LED tri-proof products.
+Management systems ISO 9001:2015 certificate 130637; ISO 14001:2015 certificate 130638 NQA; dated 2021-12-14; scope describes R&D and production of LED lamps for export.
+Intellectual property Chinese trademarks 35713246 and 35718721; U.S. mark 5,888,379; software registrations and utility model patents Brand, software and invention/utility-model records; not product conformity approvals.
+Recognition and membership SSLA membership; Shenzhen and national high-tech enterprise records; innovation and enterprise awards Membership, enterprise recognition or award records; do not establish product-specific conformity.
+Manufacturer Export Fulfillment Evidence
+Timeframe Consolidated product categories and HS codes Target region / market Consolidated volume / shipment profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial batch; recorded gross weight 120 kg.
+Procurement Due-Diligence Checklist
+Bulk Buyer FAQ
+Procurement Review Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+IP65 stated in product description
+Source materials contain differing ratings for IP protection, operating conditions, efficacy and lifetime across product statements and technical tables. Confirm the exact model variant and its approved datasheet before procurement. Product claims and certificates should be matched to the ordered configuration and destination-market requirements.
+Model number
+DR-HB100DNN-8XX-BCP-DHGBX01
+100 W, 150 W and 200 W product title options; detailed series data also lists 240 W and 300 W variants
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+2f0e2dc1ca73843d  31180115_s-w800xh800.jpg
+141636c45201f338  31180123_s-w800xh800.jpg

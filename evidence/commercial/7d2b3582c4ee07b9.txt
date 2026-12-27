@@ -1,0 +1,144 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  7d2b3582c4ee07b91f9dee5603c3cb09ea1be1765249dae55901b59ec608a520
+
+Page title
+BF62 RCCB Residual Current Circuit Breaker, 6–63 A
+
+Selected text in the captured page
+BF62 Residual Current Circuit Breaker 6–63 A, 6 kA RCCB for Electrical Protection
+Key attributes
+Other recommendations for your business
+BF62 Residual Current Circuit Breaker 2P 4P 6 to 63 A for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 2P or 4P, 240/415 V
+4 Pole RCCB Circuit Breaker 40A 30mA for 400V Three-Phase Systems
+BF62 Double Pole RCCB 40 A 30 mA Residual Current Circuit Breaker
+BF62 RCCB Residual Current Circuit Breaker 6–63 A 10–300 mA DIN Rail
+NBSL1-100 100 A 4P Residual Current Circuit Breaker, 30–300 mA, 50/60 Hz
+BF62 40A Residual Current Circuit Breaker, 230V 1P+N, Flame-Resistant Housing
+NBSL1-100 Residual Current Circuit Breaker 100 A 230/415 V Type A or AC
+4-Pole 25A 30mA Type A RCCB Residual Current Circuit Breaker 50/60Hz
+4-Pole 25A Type A Residual Current Circuit Breaker, 30mA, NBSL1-100
+Earth Leakage BF62 RCCB / RCD Circuit Breaker
+Technical Specifications
+Parameter Specification
+Model BF62
+Device type Residual current circuit breaker (RCCB/RCD); electromagnetic or electronic trip type options are stated in the detailed description
+Rated operating voltage (Ue) 230 V (1P+N) / 400 V (3P+N), per detailed technical data; product attributes also state 230/240/400/415 V
+Rated current (In) 6, 16, 25, 32, 40, 50 and 63 A options in detailed technical data; product attributes state 6–63 A
+Poles Attributes state 2P and 4P. Detailed source lists 1P+N and 3P+N. Confirm the required configuration and wiring diagram with the supplier.
+Rated frequency 50/60 Hz
+Rated residual operating current (IΔn) 10, 30, 100 or 300 mA in detailed technical data; listed attributes specify 30, 100 and 300 mA
+Trip characteristics Type A, AC or S options stated in the detailed source; confirm the selected characteristic when specifying the order
+Rated insulation voltage (Ui) 500 V
+Rated residual making and breaking capacity (IΔm) 800 A
+Rated residual short-circuit current limit (IΔc) 6,000 A
+Rated short-circuit current limit (Inc) 6,000 A
+Rated making and breaking capacity (Im) 800 A
+Residual current tripping time Less than 0.1 s, as stated in the detailed source
+Rated impulse withstand voltage (Uimp) 6 kV
+Electrical-mechanical endurance More than 4,000 operating cycles, as stated in the detailed source
+Standard stated for product IEC 61008-1; detailed source also lists GB 16916
+Connection conductor range 1.5–25 mm²
+Terminal copper size 25 mm²
+Tightening torque 3.5 N·m
+Mounting TH35-7.5 DIN rail; stated installation-face deviation from vertical is no more than 5°
+Operating temperature −5 °C to +40 °C; the detailed source states a 24-hour average limit but does not specify its value
+Operating humidity At 40 °C: no more than 50%; at 20 °C: no more than 90%, as stated in the detailed source
+Altitude Up to 2,000 m
+Pollution degree 2
+Installation category III
+Packaging Export carton
+Supply capability 30,000 pieces per month in product attributes; a manufacturer FAQ separately states 400,000 pieces per month across its range. Confirm BF62-specific allocation and schedule.
+Minimum order quantity 100 pieces
+Delivery time 10–20 days stated in product attributes; confirm the applicable lead time against order quantity and configuration
+Payment terms L/C, T/T or Western Union, as listed in product attributes
+Price Negotiable
+Origin China
+Operating Principle and Application
+Product diagrams
+Installation and operating conditions
+Manufacturer Overview
+Certification and Test Documentation
+Manufacturer Export and Fulfillment Profile
+Consolidated shipment overview
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+June 4, 2026 Miniature circuit breaker production components and mechanical parts (85389019, 73209090, 73181510, 73182310, 73182400, 39269099); packaging (48191000) Vietnam Approximately 227,000 component pieces and 892 packaging pieces
+Buyer due-diligence checklist
+Bulk Procurement FAQ
+Procurement compliance checklist
+Commercial and Ordering Details
+Brand NBSE/OEM
+Model number BF62
+MOQ 100 pieces
+Supply ability 30,000 pieces per month stated for the product listing
+Price basis Negotiable
+Delivery time 10–20 days stated; confirm against quantity and configuration
+Payment terms L/C, T/T or Western Union
+Warranty 2 years, as stated in product attributes
+Supplier's popular products
+Trade Alert - Delivery new products to you
+1000000-1200000
+Model Number
+10-20days
+6–63 A
+10, 30, 100 or 300 mA in detailed technical data; attribute listing specifies 30, 100 and 300 mA
+Rated voltage
+230/240 V and 400/415 V stated in attributes; detailed description lists 230 V (1P+N) / 400 V (3P+N)
+Breaking capacity
+6 kA stated in product attributes and detailed technical data
+Model
+BF62
+Rated operating voltage (Ue)
+230 V (1P+N) / 400 V (3P+N), per detailed technical data; product attributes also state 230/240/400/415 V
+6, 16, 25, 32, 40, 50 and 63 A options in detailed technical data; product attributes state 6–63 A
+10, 30, 100 or 300 mA in detailed technical data; listed attributes specify 30, 100 and 300 mA
+Rated insulation voltage (Ui)
+500 V
+Rated residual making and breaking capacity (IΔm)
+800 A
+6,000 A
+Rated making and breaking capacity (Im)
+Rated impulse withstand voltage (Uimp)
+IEC 61008-1; detailed source also lists GB 16916
+TH35-7.5 DIN rail; stated installation-face deviation from vertical is no more than 5°
+−5 °C to +40 °C; the detailed source states a 24-hour average limit but does not specify its value
+Up to 2,000 m
+30,000 pieces per month in product attributes; a manufacturer FAQ separately states 400,000 pieces per month across its range. Confirm BF62-specific allocation and schedule.
+Install on a compatible TH35-7.5 DIN rail and follow the device wiring markings and the approved installation documentation.
+The detailed source permits upper or lower incoming connections for ELM type and specifies upper incoming connection for ELE type. Confirm the exact BF62 variant before wiring.
+Documents below are displayed with their recorded titles, identifiers, issuing bodies, standards and stated scopes. Applicability is limited to the product or scope identified on each document; a document for a related breaker model or a quality-management system does not by itself establish certification of every BF62 configuration.
+Certificate no. HU-001389-M1
+Issuer: TÜV Rheinland InterCert Kft.
+Standard: IEC 60898-1:2002 (ed. 1) + A1 + A2, EU group differences
+Issued: 2016-01-25
+BN60 10 kA CB testing report
+Stated scope: Circuit-breakers for overcurrent protection. This report is identified for BN60, not as a BF62-specific certificate.
+ISO 9001:2015
+Certificate no. 1317GQ10005R1M
+Standard: ISO 9001:2015
+Issued: 2017-12-01
+Stated scope: Design, development, production and service of miniature circuit breakers, earth-leakage circuit breakers and molded-case circuit breakers within the qualification certificate scope. This is a management-system scope, not product certification.
+Certificate no. AN 50285263 0001
+Issuer: TÜV Rheinland LGA Products GmbH
+Standard: Low Voltage Directive 2006/95/EC
+Issued: 2015-04-16
+Stated scope: Residual-current circuit breaker. The document identifies NBSL1-100; confirm applicability separately for BF62.
+Certificate no. AN 50293384 0001
+Issued: 2015-04-01
+Stated scope: Miniature circuit breaker. This document identifies NBSB1-63 and is not presented as BF62 certification.
+RCCB BF62 CE
+Certificate no. AN 50282314 0001
+Issued: 2015-05-15
+Stated scope: Residual-current circuit breaker. Verify the exact model configuration and current regulatory documentation for the intended market.
+Confirm BF62 part number, pole arrangement, rated voltage, current, trip characteristic and residual-current setting against an approved drawing or datasheet.
+Define sample approval, first-article inspection criteria, acceptance limits and any required electrical test records before bulk production.
+The listed minimum order quantity is 100 pieces. Custom quantities, model mix, packaging and OEM requirements should be agreed in the order quotation and confirmed against production capacity.
+Which BF62 configuration should be specified?
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+856d8acc6d380c60  24593756_s-w800xh800.jpg
+22eca76bf9426c60  24594248_s-w800xh800.jpg
+652afa0c7bff1cb9  24594455_s-w800xh800.jpg

@@ -1,0 +1,24 @@
+Public page extract
+Source host  www.hepsa.mx
+Source SHA-256  20371394a8059601bbab0538fd3efc70e77bfc0539e14bd141c6ae953c357df5
+
+Page title
+M-01244 GARRUCHA MANUAL 10T 10M WESTON
+
+Selected text in the captured page
+Product Pdf
+Preguntas
+M-01244
+10 TONELADAS
+Certificado de calidad :
+Basado en 0 opiniones.
+124.00kg
+Capacidad: 10 toneladas
+Capacidad de quiebre: 15 toneladas
+Peso neto: 90.4 kg
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+533efe45a4e544c1  2a11ae6e80f117cb1895517547be9e3c-CTGarruchaManual2C.pdf
+f422f63e921ecab3  a50434aaf4cf2abcc587bf2c88adc6fc-FTGarruchaManual.pdf

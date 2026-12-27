@@ -1,0 +1,31 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  a3e24fc7fef84619e6f30a4c2f455b783a6893ae2a8c74e83bc8aba775922d45
+
+Page title
+Ungültiges Zertifikat
+
+Selected text in the captured page
+Kontakt
+Zertifikatsnr. S 50423320
+Zertifikatsinhaber
+Sunrise Rigging (Yancheng) Co.,Ltd
+No.38, Cao Yankou Industrial Park,
+Shanggang Town, Jianhu County,
+Yancheng City
+224700 Jiangsu
+China
+Zertifikatsnummer
+S 50423320
+Zertifiziertes Produkt
+Zurrgurt (Ratchet Tie Down)
+Produktspezifikation:
+HSL1000 HSL3000 HSL5000 HSL8000 HSL10000 HSL5000ER
+Prüfgrundlage(n)
+EN 12195-2:2000
+AfPS GS 2014:01
+Diese Standards geben den Status zum Zeitpunkt der Erstellung des Zertifikates wieder.
+Für mehr Standards und/oder Änderungen vergleichen Sie bitte die letzte Seite des Zertifikats.
+Ausstellungsdatum
+2019-04-23
+Dieses Zertifikat ist nicht mehr gültig.

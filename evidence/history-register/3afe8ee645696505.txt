@@ -1,0 +1,15 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  3afe8ee645696505f74450af730c92504cfaa78097e6e3ac894b9d0cd763474c
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate Holder:
+Xiantao Zhongtai Protective Products Co., Ltd.
+This certificate is no longer valid.
+
+Link text in the register page
+Certificate No. DD 60091096

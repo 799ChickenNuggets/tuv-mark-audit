@@ -1,0 +1,44 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  c6ff7510510e58573a6680472c97ea88b8409acf1c3b4d533a632b71448fc0c9
+
+Page title
+Certificate No. AE 50392264
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+Zhejiang Aman Lighting Co., Ltd.
+4th Floor, No.161 North Star-bridge Road Linping,
+Hangzhou,
+Zhejiang
+China (Mainland)
+Certificate Number
+AE 50392264
+Order Number
+154278946
+Certified Product
+LED-Lamp (Self-ballasted LED lamps)
+Model Designation:
+T32-F-CC clear T32-SF-CC Amber C35L-SF-LIC AMBER
+C35-SF-LIC AMBER A60-SF-CC AMBER ST64-F-CC clear
+ST64-SF-CC Amber G80-SF-CC AMBER G95-SF-CC AMBER
+G125-SF-CC AMBER
+Fulfilled Standards
+EN 61547:2009
+EN 61000-3-3:2013
+EN 61000-3-2:2014
+EN 55015:2013+A1
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2017-12-04
+Certificate Type
+Certificate of Conformity EMC
+CoC (Certificate of Conformity)
+Certificate of Conformity
+The certificate of conformity (CoC) refers to the product specified in the certificate. The certificate demonstrates that a product sample was tested and evaluated at a specific time, and found to be in conformity with the assessment requirements specified in the certificate.
+A CoC is relevant to importers and exporters to prove that products comply with local regulations.
+This certificate does not imply an assessment of the product’s production and does not permit the use of a TÜV Rheinland test mark.
+The holder of the certificate is authorized to use this certificate in connection in with the EC declaration of conformity unless the product is altered.
+Further Information

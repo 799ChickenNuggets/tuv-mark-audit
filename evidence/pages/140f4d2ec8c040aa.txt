@@ -1,0 +1,99 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  140f4d2ec8c040aaa6fb5a105a75b0b2167172bb1fdf566d28bdc93282f79ce9
+
+Page title
+HB5 UFO LED High Bay Light, Dimmable 100–200 W
+
+Selected text in the captured page
+HB5 UFO LED High Bay Light 100–200 W Dimmable with IP65 Protection
+Key attributes
+Other recommendations for your business
+150W UFO LED High Bay Light, DIP-Switchable, 150 lm/W, IP65, Selectable CCT
+3-in-1 Switchable LED High Bay Light 100–300W IP65 IK08
+300W HB5 LED High Bay Light with DIP Power Selection and IP65 Protection
+100W UFO LED High Bay Light with Selectable Power, Tri-CCT and IP65 Protection
+HB5 UFO LED High Bay Light 200W IP65 IK08 for Industrial Warehouses
+IP65 IK08 UFO LED High Bay Light, 120W to 200W, 100–277V AC
+HB5 Industrial LED High Bay Light 100W to 300W with Selectable Optics and Controls
+100–200W UFO LED High Bay Light with Selectable CCT and IP65 Protection
+6500K UFO LED High Bay Light with IP65 IK08 Protection and 100–277V Input
+Dimmable UFO LED High Bay Light 100W to 150W IP65 IK08 for Industrial Spaces
+ENEC 190 lm/W Dimmable HB5 UFO High Bay Light
+Product and Technical Images
+Technical Specifications
+Parameter Specification
+Product / model HB5 UFO high-bay luminaire; DR-HB100DNN-8XX-BCP-DHGBX01
+Rated power range 100 W, 150 W, 200 W; platform documentation also specifies 240 W and 300 W options
+Selectable power 100 W version: 60/80/100 W; 150 W: 100/120/150 W; 200 W: 120/150/200 W. 240 W and 300 W configurations are also listed in the product documentation.
+Luminous efficacy 150 lm/W PROLine, 170 lm/W PRIMELine or 190 lm/W ULTRALine options. The overview text separately states up to 192 lm/W; confirm the selected configuration and test basis.
+Maximum delivered luminous flux 100 W: 15,000 / 17,000 / 19,000 lm; 150 W: 22,500 / 25,500 / 28,500 lm; 200 W: 30,000 / 34,000 / 38,000 lm for PRO / PRIME / ULTRA respectively. Higher platform outputs are listed for 240 W and 300 W.
+Optics / beam angle 60°, 90° or 120° options. Separate product text describes 110° as an option on the 200 W PROLine version; confirm optic by model.
+Color temperature Single CCT options: 3000 K, 4000 K, 5000 K, 5700 K or 6500 K. Optional 3-CCT switchable sets: 3000/4000/5000 K; 3000/4500/6000 K; or 4000/5000/6000 K.
+Color rendering CRI >80 Ra standard; >90 Ra option
+Ingress / impact protection IP65 in detailed product system specification; IK08. Attribute summary separately states IP66; verify the ordered configuration and supporting report.
+UGR Detailed photometry lists UGR (4H, 8H) 33.9 crosswise and longitudinally. UGR19 appears in the product title; request the photometric file for the selected optic and installation layout.
+Input supply 100–277 VAC, 50/60 Hz; 140–280 VDC
+Power factor / THD PF ≥0.97; THD <20%
+Dimming and controls ON/OFF, 1–10 V, DALI-2 and Zigbee are listed. PIR or microwave sensing, daylight threshold/daylight harvesting, and emergency options are available by configuration.
+LED source SMD2835; SAN’AN or LUMILEDS LEDs cited in product information
+Housing / diffuser ADC12 die-cast aluminium housing; injected PC diffuser with UV filter condition noted in the product documentation
+Finish / seals Electrostatically applied polyester powder coating; silicone-foam sealing gasket; metallic black RAL 9017 listed, with other colors optional
+Mounting Loop hanging or bracket mounting. Ceiling, wall and pipe-mounting options are referenced in the product description; confirm compatible accessories.
+Operating conditions −30 to +60 °C; 5–85% RH, non-condensing. Product statement limits use to indoor or semi-outdoor neutral environments unless the manufacturer confirms a more severe application.
+Electrical protection details Surge protection listed as differential mode 6 kV and common mode 6 kV; optional Type 2 SPD stated as 10 kV / 20 kA.
+Certifications stated for product range CE, RoHS, LM-79, LM-80, TUV/GS, SAA, RCM, CB and D-Mark are listed as available in the supplied product information. Scope and model applicability must be checked against the relevant documents.
+MOQ / capacity / trade terms Minimum order: 1 piece. Stated supply ability: 100,000 pieces/month. Price by inquiry; payment terms listed as L/C, T/T and Western Union. Stated delivery time: 5–15 business days, subject to order confirmation.
+Origin / packaging Shenzhen, China. Neutral packaging; OEM/ODM packaging available.
+Lighting services LitePro DLX and DIALux evo layouts, lighting and circuit design, and project installation services are listed.
+Dimensions by Rated Power
+Power Size A Size B Size C Size D Size E
+100 W Ø250 mm Ø184 mm 125 mm 180 mm 205 mm
+150 W Ø290 mm Ø226 mm 125 mm 180 mm 205 mm
+200 W Ø330 mm Ø265 mm 125 mm 180 mm 205 mm
+240 W Ø360 mm Ø300 mm 125 mm 184 mm 205 mm
+300 W Ø360 mm Ø300 mm 125 mm 184 mm 205 mm
+Packaging Reference
+Power Inner box Outer carton Units/carton Unit N.W. Carton G.W.
+100 W 270 × 270 × 150 mm 790 × 283 × 292 mm 5 2.4 kg 14.2 kg
+150 W 310 × 310 × 150 mm 790 × 323 × 332 mm 5 2.6 kg 15.6 kg
+200 W 350 × 350 × 150 mm 790 × 363 × 372 mm 5 2.8 kg 16.9 kg
+240 W 380 × 380 × 150 mm 790 × 393 × 402 mm 5 3.1 kg 18.2 kg
+300 W 380 × 380 × 150 mm 790 × 393 × 402 mm 5 3.2 kg 18.6 kg
+Engineering Overview and Application
+Construction and design features
+Typical applications
+Installation and operating guidance
+Manufacturer Profile
+Established 2010
+Employee range 50–100
+Business activities Manufacturer; distributor/wholesaler; exporter; seller
+Product focus shown in this listing LED high-bay and other LED lighting products
+Company logo
+Certifications and Quality Documents
+Record Issuer / reference Date Stated scope or relevance
+TÜV/GS TÜV SÜD Product Service GmbH Z1A 18 06 05099 001 2018-06-11 Fixed general-purpose luminaires (LED panel light); cited EN 60598 and related standards.
+TÜV LVD TÜV SÜD Product Service GmbH N8A 18 06 05099 003 2018-06-11 Fixed general-purpose luminaires (LED panel light).
+TÜV EMC TÜV SÜD Product Service GmbH E8A 18 06 05099 002 2018-06-15 Fixed general-purpose luminaires (LED panel light).
+TÜV Rheinland EMC / LVD TÜV Rheinland LGA Products GmbH Multiple references supplied 2018 Records separately identify tri-proof luminaires, floodlights and a UFO LED high-bay luminaire. The supplied high-bay references include EMC AE 50606998 0001 and LVD AE 50486725 0001. Verify the actual certificate and model schedule.
+ISO 9001:2015 NQA 130637 2021-12-14 R&D and production of LED lamps for export. Management-system certification; not a product-model approval.
+ISO 14001:2015 NQA 130638 2021-12-14 R&D and production of LED lamps for export. Management-system certification; not a product-model approval.
+RoHS certificate Shenzhen DE-Testing Detection Co., Ltd. DER17121R001 2018-03-15 Scope stated as LED flood light; confirm product configuration and document applicability.
+IK10 test report Shenzhen Southern LCS Compliance Testing Laboratory Ltd. LCS180904034BS 2018-09-10 IEC 62262 impact-protection test record. Its stated report title is IK10; the HB5 product specification lists IK08. Do not infer the product has IK10 from this separate record.
+UL certificate UL LLC 20151023-E475887 2015-10-23 Hazardous-location luminaires; listed models are DR-EXHB variants, not the HB5 model shown here.
+SAA other product records SAA Approvals Pty Ltd Multiple references supplied 2020 Additional schedules cover LED floodlights, street lights, tri-proof lights and panel lights. These are distinct scopes from the HB5 high bay.
+CE-EMC / CE-LVD Shenzhen Anbotek Compliance Laboratory Limited AT18240EC200491; AT18240SC200244 2022-09 Supplied model schedules identify D6 LED tri-proof light models. These records are not presented as HB5 approvals.
+IP67 / IP69K reports Shenzhen Anbotek Compliance Laboratory Limited 18290KC20123601; 18290KC20123701 2022-09-30 Scopes identify D6 LED tri-proof light, not the HB5 product.
+Trademark registrations EUIPO, USPTO and China National Intellectual Property Administration References supplied 2018–2019 Brand or service-mark registrations; not product-safety certifications.
+Available certificate images
+Export Fulfillment Evidence
+Timeframe / period Consolidated product categories and HS codes Target region / market Consolidated volume / shipment profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial shipment; recorded gross weight 120 kg.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+6022d3f415af1d12  19454346_s-w800xh800.jpg
+2f0e2dc1ca73843d  31180115_s-w800xh800.jpg
+141636c45201f338  31180123_s-w800xh800.jpg

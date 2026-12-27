@@ -1,0 +1,34 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  c034ba4c15f586c0ad614d5c2854f64b65b4705cecab9396f4944be6178bdac1
+
+Page title
+Product attestations matching "1150008747"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "1150008747" found 2 results.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+Hebei Juying Hoisting Machinery Manufacturing Co., Ltd.
+China (Mainland)
+Certificate of Conformity (Module A)
+Chain Hoist
+HSZ-C-1T HSZ-C-2T HSZ-C-3T HSZ-C-5T ...
+50333072
+Lifting Strap
+EB-01 EB-02 EB-03 EB-05 EB-08 EB-10
+50333074
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

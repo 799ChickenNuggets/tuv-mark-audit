@@ -1,0 +1,140 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  c6e639bc4883ac8dadd8ce766bc64a5de2d13e686909af123b1cbe1ecf27ce73
+
+Page title
+BFL64 4P 63 A Residual Current Circuit Breaker
+
+Selected text in the captured page
+BFL64 4P Residual Current Circuit Breaker 63 A DIN Rail RCCB
+Key attributes
+Other recommendations for your business
+BF62 Residual Current Circuit Breaker 2P 4P 6 to 63 A for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 6 kA RCCB for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 2P or 4P, 240/415 V
+4 Pole RCCB Circuit Breaker 40A 30mA for 400V Three-Phase Systems
+BF62 Double Pole RCCB 40 A 30 mA Residual Current Circuit Breaker
+BF62 RCCB Residual Current Circuit Breaker 6–63 A 10–300 mA DIN Rail
+NBSL1-100 100 A 4P Residual Current Circuit Breaker, 30–300 mA, 50/60 Hz
+BF62 40A Residual Current Circuit Breaker, 230V 1P+N, Flame-Resistant Housing
+NBSL1-100 Residual Current Circuit Breaker 100 A 230/415 V Type A or AC
+4-Pole 25A 30mA Type A RCCB Residual Current Circuit Breaker 50/60Hz
+RCCB 4P Residual Current Circuit Breaker, BFL64 Series
+Procurement parameter Specification
+Product type Residual current circuit breaker (RCCB); electronic or electromagnetic type is listed as available
+Brand NBSE
+Model number BFL64
+Number of poles 4P
+Rated current 63 A
+Rated voltage 240 V / 415 V; technical data specifies AC 400/415 V for 4-pole configurations
+Rated frequency 50/60 Hz
+Rated residual operating current options 10 mA, 30 mA, 100 mA, 300 mA; technical series data also lists 500 mA
+Residual-current type options Type A or Type AC, according to the technical series data
+Residual non-operation current 0.5 × rated residual operating current (IΔn), as listed for the series
+Residual operating current range 0.5 × IΔn to IΔn
+Residual-current operating time ≤ 0.3 s
+Electrical/mechanical endurance ≥ 4,000 operations, as stated in the series technical data
+Terminal protection IP20
+Installation Vertical mounting on standard 35 mm DIN rail
+Operating ambient −5 °C to +40 °C; 24-hour average not exceeding +35 °C
+Altitude and humidity Altitude below 2,000 m; relative humidity up to 50% at 40 °C and up to 90% at 25 °C
+Installation and pollution category Installation category II or III; pollution degree 2
+Origin China
+Warranty 2 years in the product attributes; raw product material separately states a 36-calendar-month guarantee. Confirm the applicable contractual warranty for the order.
+Minimum order quantity 100 pcs
+Supply ability 30,000 pcs per month in product attributes; raw FAQ separately states a monthly capacity of 400,000 pcs. Confirm capacity allocation and schedule for the required configuration.
+Indicative delivery time 10–20 days in product attributes; raw FAQ cites approximately 30 days for 30,000 pcs. Confirm lead time against quantity, configuration, and order schedule.
+Packaging Export carton; carton, color box, or white box options are described in the product information
+Payment terms L/C, T/T, Western Union; the product FAQ describes T/T with a 30% deposit and 70% balance against copy of bill of lading
+Price Negotiable
+Shipping methods Sea, air, and courier services are listed in the product information
+Application, Construction and Installation
+Series technical reference
+Series parameter Listed reference
+Series identifiers F360, BFL62 and BFL64
+Pole configurations 2P and 4P
+Rated-current range 25 A, 32 A, 40 A and 63 A
+Rated residual operating current range 10 mA, 30 mA, 100 mA, 300 mA and 500 mA
+Rated voltage reference AC, 2P: 230/240 V; 4P: 400/415 V
+Residual-current type Type A or Type AC
+Ultimate short-circuit breaking capacity (Inc) 3,000 A in the supplied series technical table
+Endurance At least 4,000 operations
+Referenced standards IEC 61008-1 and GB 16916 in the product description; confirm the applicable edition and conformity documents for the ordered model.
+Construction features described by the manufacturer
+Mounting and operating conditions
+Product reference illustrations
+Manufacturer Profile
+Certifications and Test Documents
+RCCB CB testing report
+BN60 10 kA CB testing report
+ISO 9001:2015
+RCCB NBSL1-100 CE
+MCB NBSB1-63 CE
+RCCB BF62 CE
+Manufacturer Export and Fulfillment Records
+Consolidated shipment overview
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+4 June 2026 MCB production components and mechanical parts (85389019, 73209090, 73181510, 73182310, 73182400, 39269099); corrugated packaging (48191000). Vietnam Approximately 227,000 components and 892 packaging pieces.
+Buyer due-diligence checklist
+Bulk Buyer FAQ
+Procurement team verification checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+1000000-1200000
+Model Number
+10-20days
+Model: BFL64
+Rated current: 63 A
+Standard listed: IEC 61008-1
+Model number
+BFL64
+63 A
+Rated voltage
+240 V / 415 V; technical data specifies AC 400/415 V for 4-pole configurations
+10 mA, 30 mA, 100 mA, 300 mA; technical series data also lists 500 mA
+Type A or Type AC, according to the technical series data
+Breaking-capacity listing
+Product attributes state 6 kA / 10 kA. The technical series table separately lists an ultimate short-circuit breaking capacity (Inc) of 3,000 A; confirm the applicable rating and test basis for the exact variant before specification.
+≥ 4,000 operations, as stated in the series technical data
+IP20
+−5 °C to +40 °C; 24-hour average not exceeding +35 °C
+Altitude below 2,000 m; relative humidity up to 50% at 40 °C and up to 90% at 25 °C
+2 years in the product attributes; raw product material separately states a 36-calendar-month guarantee. Confirm the applicable contractual warranty for the order.
+30,000 pcs per month in product attributes; raw FAQ separately states a monthly capacity of 400,000 pcs. Confirm capacity allocation and schedule for the required configuration.
+Before purchase, align the selected rated residual current, Type A or Type AC, operating mechanism, rated voltage, breaking-capacity basis, applicable standard, and test documentation with the final part number and approved datasheet.
+F360, BFL62 and BFL64
+25 A, 32 A, 40 A and 63 A
+Rated voltage reference
+AC, 2P: 230/240 V; 4P: 400/415 V
+Ultimate short-circuit breaking capacity (Inc)
+3,000 A in the supplied series technical table
+IEC 61008-1 and GB 16916 in the product description; confirm the applicable edition and conformity documents for the ordered model.
+Use in ambient temperatures from −5 °C to +40 °C, with a 24-hour average not exceeding +35 °C.
+Install below 2,000 m altitude and within the stated humidity conditions: no more than 50% at 40 °C and no more than 90% at 25 °C.
+The supplied product and certification information concerns circuit-breaker products, including residual-current circuit breakers and miniature circuit breakers.
+The records below are presented with their stated document scopes. A certificate or report relating to another model or product category should not be treated as automatic evidence of conformity for the BFL64 configuration. Verify model applicability, current validity, and destination-market requirements against the original documents.
+Certificate number:
+HU-001389-M1
+TÜV Rheinland InterCert Kft.
+IEC 60898-1:2002 (Ed. 1) + A1 + A2, EU group differences
+Circuit-breakers for overcurrent protection. This stated scope is not, by itself, confirmation of BFL64 RCCB conformity.
+Circuit-breakers for overcurrent protection; the supplied record identifies the BN60 model.
+1317GQ10005R1M
+Design, development, production, and service of miniature circuit breaker, earth leakage circuit breaker, and moulded case circuit breaker products within the scope of the qualification certificate. This is a quality-management scope, not a product-specific performance certification for every BFL64 variant.
+AN 50285263 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+Residual current circuit breaker, model NBSL1-100. The listed model is not BFL64.
+AN 50293384 0001
+Miniature circuit breaker. This document concerns an MCB product category, not the BFL64 RCCB.
+AN 50282314 0001
+Residual current circuit breaker, model BF62. The listed model is not BFL64.
+Confirm the BFL64 part number, pole count, rated current, residual-current setting, residual-current type, voltage, and breaking-capacity basis on the order documents and product marking.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+856d8acc6d380c60  24593756_s-w800xh800.jpg
+22eca76bf9426c60  24594248_s-w800xh800.jpg
+652afa0c7bff1cb9  24594455_s-w800xh800.jpg

@@ -1,0 +1,87 @@
+Public page extract
+Source host  cabletiesmanufacturer.com
+Source SHA-256  80bdd9951bc7ac461cd086f67168d0be837677f2d813b4cf06a3f09ce9348290
+
+Page title
+Cable Tie Certifications & Test Reports | ISO, RoHS, TÜV | Shangbo
+
+Selected text in the captured page
+Cable tie certifications & test reports you can verify
+Our certificates & test reports
+Certification summary for your audit file
+Document Issuing Body Standard / Scope Download
+ISO 9001:2015 Certificate No. 29024Q12400-07R0S · Issued 30-07-2024 · Valid to 29-07-2027 ZhongTai Union Certification (CNAS accredited) Quality management system — production of nylon cable ties PDF
+TÜV Rheinland Product Certificate No. R 50557065, sheets 0001–0003 · Issued 23-09-2022 TÜV Rheinland LGA Products GmbH EN IEC 62275:2019 — nylon cable ties 2.5 to 9 mm wide, loop tensile 80 to 800 N PDF
+CE Certificate of Conformity Registration no. AN 50559920 0001 · Issued 23-09-2022 TÜV Rheinland LGA Products GmbH Low Voltage Directive 2014/35/EU — cable ties (pages 5–7 of the PDF) PDF
+TÜV Type Test Report Report no. CN223PIA 001 · Issued 23-09-2022 · Result: Pass TÜV Rheinland (Shanghai) Co., Ltd. IEC 62275:2018 / EN IEC 62275:2019 — type test, 29 pages PDF
+TÜV Constructional Data Form Certificate ref. R50557065 0001–0003 · Signed 23-09-2022 TÜV Rheinland Declared ratings: Type 1, −15 °C to +85 °C, non-flame propagating, black ties resistant to ultraviolet light PDF
+RoHS Test Report No. NGBPC24007626501 · Dated 30-12-2024 · Result: Pass SGS-CSTC Standards Technical Services Co., Ltd., Ningbo Branch EU RoHS Directive (EU) 2015/863, ten restricted substances — tested to IEC 62321 PDF
+UL 62275 Certificate of Compliance Nylon cable ties UL UL 62275 — cable ties for electrical installations View
+What each certification means for your order
+ISO 9001:2015 — Quality Management
+IEC / EN IEC 62275 — The Cable Tie Standard
+RoHS (IEC 62321) — Hazardous Substances
+TÜV Data Form — Declared Ratings
+Certified processes, from raw material to shipment
+The products behind these certificates
+Need certificates for your supplier approval?
+Certifications
+Anhui Shangbo Plastic Co., Ltd. backs every cable tie, zip tie and wire tie with independently issued certifications and third-party test reports — from ISO 9001:2015 quality management to SGS RoHS and TÜV testing. View or download any document below for your supplier approval, import compliance or audit file.
+Click any certificate to open the full PDF — every document is issued by an independent body and can be verified with the certificate number.
+USCC 91341600MA2XHYMN4L
+ISO 9001:2015
+TÜV — IEC 62275
+Cable Tie Product Certification
+TÜV — EN IEC 62275
+Type Test Report
+IEC 62321 Hazardous Substances Test
+TÜV Data Form
+Declared Ratings, EN IEC 62275
+Certificate of Compliance
+Download
+Unified Social Credit Code 91341600MA2XHYMN4L · Registered 06-04-2021 · Term: long-term
+ISO 9001:2015 Certificate
+No. 29024Q12400-07R0S · Issued 30-07-2024 · Valid to 29-07-2027
+ZhongTai Union Certification (CNAS accredited)
+TÜV Rheinland Product Certificate
+No. R 50557065, sheets 0001–0003 · Issued 23-09-2022
+TÜV Rheinland LGA Products GmbH
+EN IEC 62275:2019 — nylon cable ties 2.5 to 9 mm wide, loop tensile 80 to 800 N
+CE Certificate of Conformity
+Registration no. AN 50559920 0001 · Issued 23-09-2022
+Low Voltage Directive 2014/35/EU — cable ties (pages 5–7 of the PDF)
+TÜV Type Test Report
+Report no. CN223PIA 001 · Issued 23-09-2022 · Result: Pass
+TÜV Rheinland (Shanghai) Co., Ltd.
+IEC 62275:2018 / EN IEC 62275:2019 — type test, 29 pages
+TÜV Constructional Data Form
+Certificate ref. R50557065 0001–0003 · Signed 23-09-2022
+TÜV Rheinland
+RoHS Test Report
+No. NGBPC24007626501 · Dated 30-12-2024 · Result: Pass
+SGS-CSTC Standards Technical Services Co., Ltd., Ningbo Branch
+EU RoHS Directive (EU) 2015/863, ten restricted substances — tested to IEC 62321
+UL 62275 Certificate of Compliance
+Certificate holder:
+Anhui Shangbo Plastic Co., Ltd. · Unified Social Credit Code 91341600MA2XHYMN4L · High-tech Zone, Bozhou City, Anhui Province, China. Documents issued in 2022 show our previous address in Qiaocheng District, Bozhou.
+The international product standard written specifically for cable ties used in electrical installations. TÜV testing covers loop tensile strength, operating temperature range and flammability. If you supply electrical wholesalers or contractors in Europe, this is the document their engineers will ask for.
+SGS laboratory testing confirms our cable ties are free from lead, mercury, cadmium and other restricted substances. Mandatory for products entering the EU and expected by most global buyers — our RoHS test report drops straight into your import compliance file.
+The TÜV Rheinland constructional data form lists what our nylon cable ties are rated for under EN IEC 62275: Type 1 loop tensile strength, an operating temperature of −15 °C to +85 °C, non-flame propagating, and black ties classed as resistant to ultraviolet light. Check this document when ties are specified for
+These certificates are not just badges — they describe how our Bozhou, Anhui factory actually runs every day. What they mean for your order:
+— ISO 9001-managed production from genuine imported INVISTA PA66 to 100% final inspection.
+— RoHS test reports and TÜV documentation ready for EU, UK, US and Australian customs and customer audits.
+— black ties are classed as resistant to ultraviolet light on our TÜV Rheinland data form to EN IEC 62275.
+1 · INVISTA PA66 Raw Material
+3 · Laboratory Testing (UL94 / Tensile)
+4 · Final Approval & Shipment
+Request verification numbers, batch test reports or a pre-shipment inspection arrangement — our export team replies within 24 hours.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+f4d767858d8c0579  shangbo-iso-certificates.pdf
+a24a6bae2b793efb  shangbo-sgs-rohs-iec62321-test-report.pdf
+e2c1396801a6ba65  shangbo-tuv-en-iec-62275-test-report.pdf
+f6f91c09532b9597  shangbo-tuv-iec-62275-certificate.pdf
+ee2672ca3c339782  shangbo-ul-certificate.png.webp
+e46c771bd94bc452  shangbo-uv-resistant-certificate.pdf

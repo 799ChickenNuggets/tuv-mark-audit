@@ -1,0 +1,134 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  bc83825f71db985ac162bad584c969f0fb908a7a3a739220d4847686b87e61ef
+
+Page title
+NBSL1-100 Residual Current Circuit Breaker 100A
+
+Selected text in the captured page
+NBSL1-100 Residual Current Circuit Breaker 100A Curve D 230/415V AC
+Key attributes
+Other recommendations for your business
+BF62 Residual Current Circuit Breaker 2P 4P 6 to 63 A for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 6 kA RCCB for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 2P or 4P, 240/415 V
+4 Pole RCCB Circuit Breaker 40A 30mA for 400V Three-Phase Systems
+BF62 Double Pole RCCB 40 A 30 mA Residual Current Circuit Breaker
+BF62 RCCB Residual Current Circuit Breaker 6–63 A 10–300 mA DIN Rail
+NBSL1-100 100 A 4P Residual Current Circuit Breaker, 30–300 mA, 50/60 Hz
+BF62 40A Residual Current Circuit Breaker, 230V 1P+N, Flame-Resistant Housing
+NBSL1-100 Residual Current Circuit Breaker 100 A 230/415 V Type A or AC
+4-Pole 25A 30mA Type A RCCB Residual Current Circuit Breaker 50/60Hz
+100A Curve D ELCB Circuit Breaker Earth Leakage Protection Unit
+Technical Specifications
+Parameter Specification
+Product type Residual current circuit breaker (RCCB / ELCB)
+Model NBSL1-100
+Applicable standard IEC/EN 61008; product attribute also states IEC 61008-1
+Rated current Attribute range: 16–100 A; detailed model table lists 6, 10, 16, 20, 25, 32, 40, 50 and 63 A. Confirm ordered configuration.
+Poles 1P+N or 3P+N
+Rated voltage Ue AC 230 V / 415 V, according to pole arrangement
+Rated residual operating current 30 mA, 100 mA or 300 mA
+Residual-current type Type A or AC, as listed; confirm the selected version
+Frequency 50/60 Hz
+Rated breaking capacity 1 A as stated in the supplied technical table; confirm the applicable test rating and product documentation before selection
+Operating time under IΔn ≤ 0.1 s
+Impulse withstand voltage Uimp (1.2/50) 4,000 V
+Dielectric test voltage, 1 minute 2 kV at industrial frequency
+Pollution degree 2
+Trip curve characteristic C or D listed; confirm selected product configuration
+Electrical endurance 4,000 operating cycles
+Mechanical endurance 20,000 operating cycles
+Protection degree IP20
+Storage temperature −25°C to +70°C
+Terminal cable capacity 25 mm² stated; AWG 18–3 listed
+Origin China
+Brand NBSE / OEM
+Certification claim in product attributes CE, CB, CCC, RoHS and WEEE; see certificate records and scope notes below
+Application and Operating Principle
+Pole configuration reference
+Installation and commissioning checks
+Ordering and Supply Information
+Procurement item Stated terms
+Minimum order quantity 100 pieces
+Supply capacity 30,000 pieces per month
+Indicative lead time 10–20 days in product attributes; FAQ states 15–20 days after deposit. Confirm the order-specific schedule in the contract.
+Price Negotiable
+Payment terms L/C, T/T or Western Union listed; manufacturer FAQ also describes a deposit and balance arrangement. Confirm mutually agreed terms in the sales contract.
+Packaging Export carton
+Warranty 2 years, as stated in product attributes; confirm coverage and start date in the order documentation.
+Sample Manufacturer states that a sample may be offered, with shipping cost borne by the buyer; confirm availability and sample configuration.
+OEM/ODM Logo customization is stated as available; artwork, labeling and approval requirements should be agreed before production.
+Manufacturer Profile
+Certificates and Scope
+Manufacturer Export and Fulfillment Record
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+4 June 2026 MCB production components and mechanical parts (85389019, 73209090, 73181510, 73182310, 73182400, 39269099); corrugated packaging (48191000). Vietnam Approximately 227,000 component pieces and 892 packaging pieces.
+Buyer due-diligence checks
+Bulk Buyer FAQ
+Procurement due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+1000000-1200000
+Model Number
+10-20days
+IEC61008-1
+Model reference
+230/415 V AC
+Rated voltage, configuration-dependent
+Model
+IEC/EN 61008; product attribute also states IEC 61008-1
+Attribute range: 16–100 A; detailed model table lists 6, 10, 16, 20, 25, 32, 40, 50 and 63 A. Confirm ordered configuration.
+Rated voltage Ue
+AC 230 V / 415 V, according to pole arrangement
+Rated breaking capacity
+1 A as stated in the supplied technical table; confirm the applicable test rating and product documentation before selection
+Impulse withstand voltage Uimp (1.2/50)
+4,000 V
+Dielectric test voltage, 1 minute
+IP20
+Terminal cable capacity
+Certification claim in product attributes
+CE, CB, CCC, RoHS and WEEE; see certificate records and scope notes below
+Use the product nameplate and current manufacturer technical documentation as the controlling source for final electrical selection, installation and coordination with upstream overcurrent protection.
+Confirm the circuit voltage, pole arrangement, rated current, residual operating current and Type A/AC version against the intended application.
+Supply capacity
+Logo customization is stated as available; artwork, labeling and approval requirements should be agreed before production.
+Certificate records below are shown with their stated product scope, standard and issuing body. They are not blanket evidence that every NBSL1-100 rating or configuration is covered. Buyers should match the exact model, configuration, validity and applicable market requirements against the original certificate and current product documentation.
+Certificate No.: HU-001389-M1
+Issuer: TÜV Rheinland InterCert Kft.
+Standard: IEC 60898-1:2002, Edition 1, with A1/A2 EU group differences
+BN60 10 kA CB Testing Report
+ISO 9001:2015
+Certificate No.: 1317GQ10005R1M
+Certificate No.: AN 50285263 0001
+Issuer: TÜV Rheinland LGA Products GmbH
+Standard: Low Voltage Directive 2006/95/EC
+Certificate No.: AN 50293384 0001
+Stated scope: Circuit breaker (miniature circuit-breaker); this certificate is for the stated MCB scope.
+RCCB BF62 CE
+Certificate No.: AN 50282314 0001
+Can the supplier provide material certificates or independent laboratory reports?
+Ask which material certificates, production test records and independent laboratory reports are available for the exact ordered model and production batch. The certificate records displayed here identify their own stated scope; they should not be treated as evidence for unlisted configurations. Specify report format and verification requirements before order confirmation.
+Confirm the exact model, current rating, pole configuration, residual-current threshold, Type A or AC selection, curve, voltage, frequency, terminal capacity, label language, carton quantity, certificates and destination-specific compliance requirements. Request approved artwork and pre-shipment records where applicable.
+Review certificate issuer, standard, stated scope, model coverage and applicable market requirements.
+Confirm MOQ, production capacity allocation, lead-time milestones, warranty and after-sales procedure in writing.
+Product specifications, performance metrics, certification details and export records are synthesized from manufacturer documentation, third-party databases and customs data. This content is for reference only and does not guarantee absolute accuracy or timeliness. Buyers should independently verify product and supplier details before placing orders or transferring payments. ECER and its affiliates do not endorse, certify or guarantee any supplier, product or supplier conduct, and assume no liability for the accuracy of supplier-provided information.
+ABN103C 3-Pole Magnetic Molded Case Circuit Breaker 15–100 A IEC 60947-2
+BM60 20A Type C Miniature Circuit Breaker, DIN Rail Mount, 50/60 Hz
+NBSe N30-32 1P+N Miniature Circuit Breaker 32A 230V Type C
+NBSB1-63 1P 40A Miniature Circuit Breaker, 6kA AC 50/60Hz Overload Protection
+NBSM30-125 Industrial Miniature Circuit Breaker 100A 230/400V AC 6kA DIN Rail
+NBSe ABN203C Three Pole MCCB, 100–250 A, 750 V Insulation Rating
+GV2-ME32C Motor Protection Circuit Breaker 24–32 A Thermal Magnetic Trip
+BN60 Miniature Circuit Breaker 1–63 A, 10 kA, DIN Rail Mounted
+BN60 DC Miniature Circuit Breaker, 1000V, 35 mm DIN Rail, 1–4 Pole
+DZ47-63 Low Voltage Micro Circuit Breaker 1–63A, 230/400V, 35mm DIN Rail
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+856d8acc6d380c60  24593756_s-w800xh800.jpg
+22eca76bf9426c60  24594248_s-w800xh800.jpg
+652afa0c7bff1cb9  24594455_s-w800xh800.jpg

@@ -1,0 +1,106 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  a8270000d47ae19feb10b351de59010d45ecbfcd3d0a3244c0d1e4de3b62b7fd
+
+Page title
+100W UFO LED High Bay with DIP Power Selection
+
+Selected text in the captured page
+100W UFO LED High Bay Light with DIP Power and 3CCT Selection
+Key attributes
+Other recommendations for your business
+150W UFO LED High Bay Light, DIP-Switchable, 150 lm/W, IP65, Selectable CCT
+3-in-1 Switchable LED High Bay Light 100–300W IP65 IK08
+300W HB5 LED High Bay Light with DIP Power Selection and IP65 Protection
+100W UFO LED High Bay Light with Selectable Power, Tri-CCT and IP65 Protection
+HB5 UFO LED High Bay Light 200W IP65 IK08 for Industrial Warehouses
+IP65 IK08 UFO LED High Bay Light, 120W to 200W, 100–277V AC
+HB5 Industrial LED High Bay Light 100W to 300W with Selectable Optics and Controls
+100–200W UFO LED High Bay Light with Selectable CCT and IP65 Protection
+6500K UFO LED High Bay Light with IP65 IK08 Protection and 100–277V Input
+Dimmable UFO LED High Bay Light 100W to 150W IP65 IK08 for Industrial Spaces
+HB2 100W DIP-Switchable and 3CCT UFO LED High Bay
+Product Specifications
+Model number DR-HB100DNN-8XX-BCP-BGBX03
+Rated power 100W model with DIP selection of 60W, 80W or 100W. The family also lists 150W and 200W versions with their own selectable power ranges.
+Input supply 100–277 VAC, 50/60 Hz; 140–280 VDC
+Luminous efficacy 150 lm/W PROLine, 170 lm/W PRIMELine or 190 lm/W ULTRALine options. The product title identifies the 170 lm/W configuration.
+CCT Single CCT options: 3000K, 4000K, 5000K, 5700K or 6500K. Optional 3CCT sets: 3000/4000/5000K; 3000/4500/6000K; or 4000/5000/6000K.
+LED source and CRI SMD2835 LEDs; standard CRI >80 Ra, with >90 Ra option
+Optics 60°, 90° or 120° beam angle options; lens optic, with PC or aluminium reflector options
+Housing and diffuser High-pressure die-cast ADC12 aluminium housing and injected polycarbonate diffuser. Material description also identifies aluminium alloy and PC.
+Finish Corrosion-resistant polyester powder coating; metallic black (RAL 9017) standard listing, other colors optional
+Ingress / impact protection IP65 / IK08, as stated in the product description
+Electrical performance Power factor listed as 0.95 in product attributes and ≥0.97 in the technical description; THD <20%; surge protection 6 kV differential mode and 6 kV common mode, Criterion B.
+Controls ON/OFF, 1–10V dimming and optional DALI-2 or Zigbee; PIR or microwave motion sensing, daylight sensing/harvesting and emergency options are described.
+Operating conditions −30°C to +60°C; 5–85% RH, non-condensing. Product documentation limits use to indoor or semi-outdoor neutral environments unless the manufacturer confirms otherwise.
+Installation Loop hanging and bracket mounting are specified; ceiling and wall mounting are presented as optional installation arrangements. Confirm the supplied mounting hardware and approved method.
+Recommended mounting height 5–15 m
+Supply capacity Listed capacity: 100,000 pieces per month
+Minimum order quantity 1 piece listed; confirm commercial MOQ by configuration and destination
+Packaging DUALRAYS, OEM, ODM or OBM packaging options
+Lead time and payment Listed delivery time: 5–15 business days. Payment terms listed: T/T, L/C and PayPal. Confirm production schedule, payment milestones and shipping terms in the sales contract.
+Price Quotation-based; price is subject to configuration, order quantity and shipping terms.
+Origin and brand Shenzhen, China; DUALRAYS brand, with OEM/ODM/OBM options
+Family Configuration Reference
+Family rating DIP power settings PROLine maximum output PRIMELine maximum output
+100W 60 / 80 / 100W 15,000 lm 17,000 lm
+150W 100 / 120 / 150W 22,500 lm 25,500 lm
+200W 120 / 150 / 200W 30,000 lm 34,000 lm
+Published Dimensional and Packing Data
+Power Dimension A Dimension B Dimension C Dimension D Dimension E
+100W Ø240 mm Ø184 mm 119 mm 150.5 mm 178.5 mm
+150W Ø280 mm Ø226 mm 119 mm 163.5 mm 191.5 mm
+200W Ø320 mm Ø265 mm 119 mm 164.5 mm 192.5 mm
+Power Inner box Outer carton Quantity/carton Unit net weight Gross weight/carton
+100W 260 × 260 × 150 mm 790 × 273 × 282 mm 5 pcs 2.1 kg 13.6 kg
+150W 300 × 300 × 150 mm 790 × 313 × 322 mm 5 pcs 2.3 kg 14.1 kg
+200W 350 × 350 × 150 mm 790 × 363 × 372 mm 5 pcs 2.6 kg 14.8 kg
+Product Description, Engineering Notes and Visual Materials
+Product Images and Technical Artwork
+Installation and Handling Guidance
+Manufacturer-Listed Technical Reference Values
+Manufacturer Profile and Certification Records
+Selected Product and Management-System Evidence
+Additional Certificates, Reports and Registrations in the Supplied Record Set
+Record Issuer / reference Recorded scope or standard
+TÜV-LVD TÜV Rheinland · AN 50326843 0001 · 12 Apr 2018 Fixed luminaire (LED tri-proof light); Low Voltage Directive 2014/35/EU.
+TÜV-EMC TÜV Rheinland · AE 50327768 0001 · 24 Mar 2018 Fixed luminaire (LED tri-proof light); EC Council Directive 2004/108/EC on electromagnetic compatibility.
+TÜV-EMC TÜV Rheinland · AE 50343218 0001 · 12 Mar 2018 Flood light; EC Council Directive 2014/30/EU on electromagnetic compatibility.
+TÜV-LVD TÜV Rheinland · AE 50392264 0001 · 5 Mar 2018 Flood light; Low Voltage Directive 2014/35/EU.
+IK10 test report Shenzhen Southern LCS Compliance Testing Laboratory · LCS180904034BS · 10 Sep 2018 IEC 62262:2002 impact-protection test report.
+RoHS certificate Shenzhen DE-Testing Detection · DER17121R001 · 15 Mar 2018 Recorded scope: LED flood light; IEC 62321 series methods.
+UL certificate UL LLC · 20151023-E475887 · 23 Oct 2015 Hazardous-location luminaires, Class I, Division 2, Groups A–D; listed models DR-EXHB50-CG1, DR-EXHB80-CG1 and DR-EXHB200-CG1.
+SAA certificates SAA Approvals Pty Ltd · SAA201781 · 4 Aug 2020 LED flood light; AS/NZS 60598.2.5:2018 and AS/NZS 60598.1:2017 (including amendment 1), with companion suitability record.
+SAA certificate SAA Approvals Pty Ltd · SAA201953 · 13 Aug 2020 LED street light; AS/NZS 60598.2.3:2015 and AS/NZS 60598.1:2017 (including amendment 1), with companion suitability record.
+SAA certificates SAA Approvals Pty Ltd · SAA202174 · 8 Sep 2020 Non-prescribed LED tri-proof light and LED tri-proof light; AS/NZS 60598.2.1:2014 (including amendments 1–2) and AS/NZS 60598.1:2017 (including amendment 1).
+SAA certificates SAA Approvals Pty Ltd · SAA202549 · 12 Oct 2020 LED flood light; AS/NZS 60598.2.5:2018 and AS/NZS 60598.1:2017 (including amendment 1), with companion suitability record.
+SAA certificates SAA Approvals Pty Ltd · SAA202022 · 1 Oct 2020 LED panel light; AS/NZS 60598.2.2:2016 (including amendment 1) and AS/NZS 60598.1:2017 (including amendment 1). Certificate notes use with independent SELV LED drivers under identified approvals.
+CE-EMC Shenzhen Anbotek Compliance Laboratory · AT18240EC200491 · 24 Sep 2022 2014/30/EU; model list identifies DR-TPL-series tri-proof lights.
+CE-LVD Shenzhen Anbotek Compliance Laboratory · AT18240SC200244 · 23 Sep 2022 2014/35/EU; recorded scope is D6 LED tri-proof light and associated DR-TPL model list.
+IK10 test report Shenzhen Anbotek Compliance Laboratory · 18290KC20123501 · 23 Sep 2022 Test report record; the supplied entry does not identify this as an HB2-specific report.
+IP67 / IP69K test reports Shenzhen Anbotek Compliance Laboratory · 18290KC20123601 / 18290KC20123701 · 30 Sep 2022 Recorded scope: D6 LED tri-proof light; IEC 60529:1989 with amendments. Not evidence of an HB2 IP67 or IP69K rating.
+National high-tech enterprise Shenzhen municipal authorities · GR202244203204 · 19 Dec 2022 Enterprise recognition record; not product-level certification.
+Trademark registrations EUIPO 017910734; USPTO 87946569 and 5,888,379; China registration 35713246 and 35718721 Brand and trademark registrations; these do not certify luminaire performance or safety.
+Company Export Fulfillment Evidence
+Consolidated Shipment Overview
+Timeframe Product category and HS code Target region Shipment profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama, Central America One documented commercial batch; recorded gross weight 120 kg.
+Procurement Due-Diligence Checks
+Supplier Trade Data Disclaimer
+Bulk Procurement FAQ
+Procurement Due-Diligence Checklist
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+Input Voltage
+100~277VAC/ 50/60Hz, 140-280VDC
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+6022d3f415af1d12  19454346_s-w800xh800.jpg
+2f0e2dc1ca73843d  31180115_s-w800xh800.jpg
+141636c45201f338  31180123_s-w800xh800.jpg

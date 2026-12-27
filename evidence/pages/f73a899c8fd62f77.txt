@@ -1,0 +1,115 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  f73a899c8fd62f7700eb0d09b45c3807b1085ec925c3c763d2a9f3aeb513ceac
+
+Page title
+20-Tube Heat Pipe Solar Collector | PASSION
+
+Selected text in the captured page
+20-Tube Heat Pipe Solar Collector with 40 mm Rock Wool Insulation
+Key attributes
+Other recommendations for your business
+30-Tube Heat Pipe Solar Collector with 58 mm by 1800 mm Evacuated Tubes
+Copper Heat Pipe Solar Collector with 15 to 30 Vacuum Tubes for Hot Water Systems
+Heat Pipe Solar Vacuum Tube Collector with 15 to 30 Tubes and 0.6 MPa Working Pressure
+14 mm Copper Heat Pipe Solar Collector, 10–30 Tubes, 6 Bar Pressurized System
+25-Tube Heat Pipe Solar Collector with 58 × 1,800 mm Borosilicate Glass Tubes
+30-Tube Heat Pipe Solar Collector, 300 L Indirect Thermosiphon Water Heater
+20 Tube Heat Pipe Solar Collector with 58 × 1800 mm Evacuated Tubes
+20-Tube Heat Pipe Solar Collector with 14 mm Copper Condenser for Home Hot Water
+Heat Pipe Solar Collector with 58 mm Evacuated Tubes and 10 to 30 Tube Options
+Aluminum Alloy Heat Pipe Solar Collector with 58 mm Evacuated Tubes
+Manifold Rock Wool Heat Pipe Solar Collector for Anti-Freezing, High-Temperature Applications
+Product Specifications
+Specification Value
+Model number 20tubes
+Heating collector 20 tubes
+Collector type Heat pipe
+Brand PASSION / OEM
+Manifold color Silver
+Manifold inner material Red copper
+Manifold outer shell Aluminum alloy
+Bracket material Aluminum alloy
+Heat-pipe material 99.93% pure copper, lead-free; 45% silver brazing alloy as specified
+Seals and rubber rings HTV-grade silicone rubber
+Insulation material Rock wool; polyurethane is listed as an alternative
+Insulation thickness 40 mm
+Vacuum tube options 47 × 1,500 mm or 58 × 1,800 mm, with heat pipe
+Installation angles 0°, 30°, 38° or 45° (optional configurations)
+Assembly / installation Inclined roof
+Application Swimming pool
+Daily efficiency 55% stated; 42% stated for winter conditions. Test conditions are not specified in the source.
+Hail resistance 25 mm diameter hailstone stated; test method and impact conditions are not specified.
+Optional flow rate 0.1 L/min per tube; source also lists 0.026 G/min per tube
+Heat-pipe anti-freezing value −40°C, as stated by the manufacturer
+Pressure ratings Maximum operating pressure: 12 bar; working pressure: 0.6 MPa (6 bar), as separately stated
+Service-life statements More than 15 years in the technical description; more than 20 years in the FAQ. Confirm the applicable service-life basis for the selected configuration.
+Certification attribute CE listed; see certificate records and scope notes below
+Place of origin China
+Supply capacity 5,000 units per month
+Minimum order quantity 1
+Price Negotiable
+Payment terms L/C, T/T
+Stated delivery time 10 working days
+Packaging details Cartons, plywood case or pallet
+Operating Principle and Installation Considerations
+Installation and commissioning checks
+Product Description and Reference Images
+Product images supplied with the description
+Supply and service details stated in product documentation
+Manufacturer Profile
+Certification Records
+CE certificate — Solar Water Heater
+Certificate number IT041448PS170410
+Issuing body ISET S.R.L.
+Standards / directives Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+Issue date 10 April 2017
+Stated scope Solar Water Heater
+CE certificate — Electric Auxiliary Heating Solar Water Storage Tank
+Certificate number AN 50313305 0001
+Issuing body TÜV Rheinland LGA Products GmbH
+Standard / directive Low Voltage Directive 2006/95/EC
+Issue date 6 August 2015
+Stated scope Water heating device (electrically operated), identified as an electric auxiliary heating solar water storage tank
+Bulk Buyer FAQ and Due-Diligence Checklist
+Procurement due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+A 20-tube evacuated-tube collector configuration with a heat-pipe transfer system, aluminum-alloy manifold shell and bracket, and rock-wool insulation. Product documentation specifies swimming-pool applications and inclined-roof assembly.
+Stated supply capacity
+Model number
+More than 15 years in the technical description; more than 20 years in the FAQ. Confirm the applicable service-life basis for the selected configuration.
+Certification attribute
+CE listed; see certificate records and scope notes below
+Supply capacity
+Verify that the pressure rating of every connected component is compatible with the system design pressure and required safety devices.
+The FAQ states a 10-year guarantee for the complete solar water heater set. Confirm whether this warranty applies to the collector configuration being purchased and review its terms.
+The records below identify the certificate references, issuing bodies, dates and product scopes shown on the supplied certificate information. Scope is limited to the stated products and directives; these records should not be interpreted as proof that every collector configuration is covered.
+Certificate number
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+AN 50313305 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+The second certificate scope names an electrically operated water-heating device and auxiliary-heating solar storage tank. Neither certificate record should be taken to establish coverage of a particular heat-pipe collector model unless the relevant product and configuration are confirmed against the certificate documentation.
+Can material certificates, inspection reports or third-party test reports be supplied?
+The listing describes copper and aluminum-alloy materials and provides certificate records for specified product scopes. Before order confirmation, identify the documents required for the selected model, such as material test certificates, dimensional and pressure-test records, inspection reports, and any independent laboratory testing. Agree report format, sampling plan, acceptance criteria and issuing party in the purchase contract.
+What after-sales and technical support arrangements are described?
+Confirm the contracting and payment-receiving legal entity, product model, tube configuration and approved technical drawing.
+Reconcile certificate scope and product identity against the exact goods being procured and the destination-market requirements.
+3LSIS 24V Solar Water Pump with Screw Impeller and Integrated MPPT Controller
+USD10/UNIT
+SR609C Solar Water Heater Controller, 220 V or 110 V, 0–99°C Temperature Range
+Solar Water Heater Circulating Pump RS15/6, 10 Bar, Three-Speed Control
+USD60/UNIT
+LSPS DC Brush Solar Deep Well Pump with 20 m Cable for Clean Water
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

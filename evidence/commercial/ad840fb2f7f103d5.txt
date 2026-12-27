@@ -1,0 +1,146 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  ad840fb2f7f103d5146a27d45669ef208c519dcceb0df72758e4eb2dd15c9f76
+
+Page title
+240W LED Street Light, 150 lm/W IP66 Roadway Luminaire
+
+Selected text in the captured page
+240W LED Street Light, 150 lm/W, IP66 IK10, 36,000 lm Roadway Luminaire
+Key attributes
+Other recommendations for your business
+Dualrays S4 180W LED Street Light, 150 lm/W, IP66 for Roadway Lighting
+30W LED Street Light S4 Series with IP66 IK10 Protection and 100–277V Input
+DUALRAYS S4 Series 120W LED Street Light, IP66 Adjustable Roadway Luminaire
+150W LED Street Light, IP66 Die-Cast Aluminum, 18,000–22,500 lm Output
+DUALRAYS 60W IP66 LED Street Light, 7,200–9,000 lm for Roadway Projects
+SSL5 30W All-in-One Solar LED Street Light IP66 with 160 lm/W Efficiency
+Smart LED Street Light 180W, 140 lm/W, IP66 Dimming for Roadway Lighting
+Dualrays S4 Series 120W IP66 LED Street Light with Dimming and Control Options
+DUALRAYS S4 120W LED Street Light with IP66 Protection and Adjustable Head
+120 W IP66 LED Street Light with Zigbee or DALI Dimming and Roadway Optics
+240W Intelligent LED Street Light, IP66, 150 lm/W
+Technical Specifications
+Parameter Specification
+Model DR-ST240-DGXP
+Rated power 240 W
+Luminaire efficacy 150 lm/W
+Luminous flux 36,000 lm ±5%
+Input voltage AC 100–277 V, 50/60 Hz (product specification table)
+Power factor PF >0.9 (product attributes); PF >0.95 (secondary description table)
+Color temperature Warm white: 3000 K; neutral white: 4000 K; daylight white: 5000 K; cool white: 5700 K ±200 K. A separate source table lists a broader 2700–6500 K range.
+Color rendering index Ra >80; Ra >70 available as an option
+Ingress / impact rating IP66 / IK10
+Operating temperature −40°C to +50°C
+Service-life rating >50,000 hours; source description also states L80/B10 at 50,000 hours
+Switching endurance 100,000 switching cycles before failure (listed value)
+LED source SMD2835 is listed in the model specification table; the narrative separately refers to LUXEON SMD3030 LEDs.
+Optics / beam angle Model table: 60° × 120° or 75° × 135°. Narrative lists alternative road-light optics, including 50° (vertical) × 120° (horizontal) and 75° (vertical) × 150° (horizontal).
+Housing / materials Aluminium (AL) and PMMA listed; narrative describes a die-cast aluminium housing and a PC reflector optic with toughened-glass protection.
+Housing colors Silver, black, grey, or other listed options
+Dimensions 950 × 455 × 125 mm (L × W × D)
+Driver brands Meanwell or Sosen
+Color temperature / sensor control Motion/daylight sensor capability is stated in the product title; confirm sensor type, settings, and control options for the ordered configuration.
+Place of origin Shenzhen, China
+Manufacturer-stated certifications CE, RoHS, LM-79, LM-80 (product attribute listing; check product/model scope and current documentation)
+Supply capacity 100,000 pieces per month (stated supplier capacity)
+Minimum order quantity 2 pieces
+Indicative lead time 5–15 business days (supplier-stated; confirm against order quantity and configuration)
+Packaging Neutral packaging; OEM/ODM packaging stated as available
+Payment terms Western Union, T/T, or L/C
+Price Negotiable
+Product Description and Application
+Design and stated features
+Application environments
+Installation and commissioning considerations
+Images from the supplied product description
+Manufacturer Profile
+Certifications and Quality Evidence
+SAA Certificate — LED Street Light
+SAA Certificate of Suitability — LED Street Light
+ISO 9001:2015
+ISO 14001:2015
+RoHS Certificate — LED Flood Light
+IK10 Test Report
+TÜV EMC Certificate — LED Panel Light
+UL Certificate — Hazardous-Location Luminaires
+CE-LVD — D6 LED Triproof Light
+CE-EMC — Listed Triproof Models
+IP67 Test Report — D6 LED Triproof Light
+ISO 9001:2015 — Certificate Copy
+ISO 14001:2015 — Certificate Copy
+SAA Certificate of Suitability — LED Flood Light
+National High-Technology Enterprise
+Export Fulfillment Evidence and Global Buyer Network
+Consolidated shipment overview
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial batch; recorded gross weight 120 kg.
+Buyer due-diligence checks
+Supplier Trade Data Disclaimer
+Bulk Procurement FAQ
+Procurement due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+USD155.68 to USD203.58
+Outdoor road lighting · Model DR-ST240-DGXP
+240 W
+IP66
+IK10
+Model
+DR-ST240-DGXP
+Input voltage
+AC 100–277 V, 50/60 Hz (product specification table)
+IP66 / IK10
+>50,000 hours; source description also states L80/B10 at 50,000 hours
+SMD2835 is listed in the model specification table; the narrative separately refers to LUXEON SMD3030 LEDs.
+Model table: 60° × 120° or 75° × 135°. Narrative lists alternative road-light optics, including 50° (vertical) × 120° (horizontal) and 75° (vertical) × 150° (horizontal).
+Manufacturer-stated certifications
+CE, RoHS, LM-79, LM-80 (product attribute listing; check product/model scope and current documentation)
+Supply capacity
+100,000 pieces per month (stated supplier capacity)
+IP66 and IK10 ratings are stated for outdoor road-lighting use.
+The lamp head is described as adjustable: ±15°/−90° for models above 90 W; the lower-power range is listed separately as ±10°/−90°.
+Verify the site supply voltage, protective earthing, circuit protection, and driver input range against the nameplate and approved wiring documentation.
+Confirm pole-arm fit, luminaire orientation, mounting torque, and aiming angle using the installation instructions for the purchased model.
+The original description labels a version illustration for 30 W and 60 W variants.
+The original description labels a version illustration for 90 W, 120 W, 150 W, and 180 W variants.
+The source description labels this image as an IP66 recessed retrofit LED canopy light.
+The following records are displayed as manufacturer-associated certificates, registrations, test reports, and awards. Their scopes vary by product, model, standard, and purpose; inclusion here does not establish that each record applies to the DR-ST240-DGXP street light. Match the exact model and destination-market requirements to the original certificate and its issuing body before relying on a compliance claim.
+Certificate:
+SAA201953
+SAA Approvals Pty Ltd
+DER17121R001
+IEC 62321 series
+LCS180904034BS
+IEC 62262:2002
+E8A 18 06 05099 002
+TÜV SÜD Product Service GmbH
+Fixed general-purpose luminaires (LED panel light); this scope is not stated for the street-light model.
+20151023-E475887
+Listed hazardous-location luminaire models DR-EXHB50-CG1, DR-EXHB80-CG1, and DR-EXHB200-CG1. This is not a street-light scope.
+AT18240SC200244
+Low Voltage Directive 2014/35/EU; EN 60598-1:2015+A1:2018; EN 60598-2-1:1989; EN 62493:2015
+AT18240EC200491
+Listed DR-TPL series models; not identified as DR-ST240-DGXP.
+18290KC20123601
+IEC 60529:1989, including AMD1:1999 and AMD2:2013
+D6 LED triproof light; distinct from the product's stated IP66 rating.
+SAA201781
+GR202244203204
+Enterprise-level recognition; not a product conformity certificate.
+120 kg
+The available shipment category is metal LED electric luminaires under HS 940549900000. This category-level record does not identify the shipment as model DR-ST240-DGXP.
+One documented commercial batch; recorded gross weight 120 kg.
+Confirm the ordered model's wattage, voltage, efficacy, IP/IK ratings, sensor configuration, color temperature, lifetime, warranty, and compliance documents.
+Request the model-specific datasheet, wiring and installation instructions, photometric files, test reports, and certificates applicable to the exact configuration. Agree whether third-party inspection or testing is required, which laboratory and methods are acceptable, and what results constitute acceptance. The supplied records include reports and certificates for multiple lighting categories, so confirm each document's scope and model coverage.
+What after-sales and technical support should be agreed?
+Are the listed certificates sufficient for every destination market?
+Not automatically. Certificate applicability depends on the precise model, configuration, certificate scope, validity, and destination-market rules. The supplied certificate records cover different luminaires and product categories. Check the original documents and obtain model-specific evidence accepted by the importing jurisdiction.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+f19dc2005e8902fc  31180057_s-w800xh800.jpg

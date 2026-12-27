@@ -1,0 +1,23 @@
+Public page extract
+Source host  www.hepsa.mx
+Source SHA-256  7c6dd468325d2716d7e26e4b8224800ff7861d4febb302636b567b83b0ef840d
+
+Page title
+M-01250 GARRUCHA CROMADA MANUAL WP 0.5T 3M WESTON
+
+Selected text in the captured page
+Product Pdf
+Preguntas
+M-01250
+0.5 TONELADAS
+Certificado de calidad :
+Basado en 0 opiniones.
+11.00kg
+Capacidad: 0.5 toneladas
+Capacidad de quiebre: 0.75 toneladas
+Peso neto: 11 kg
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+cd083bd7a19b8e1c  a6971d693c1009aad9df8c46f25f7107-CTGarruchaCromadaWestonPlus.pdf

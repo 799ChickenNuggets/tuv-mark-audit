@@ -1,0 +1,46 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  55e38d85d9e15131e14f593abad45f50fd2f26c780150728a6d29b74017a0619
+
+Page title
+Certificate No. AE 50327576
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+Shenzhen Abest Lighting Co., Ltd.
+5th floor, Building 8,HuaFeng
+Science and Technology Park
+TangWei, FuYong Town
+Bao'An District, Shenzhen
+Guangdong
+China (Mainland)
+Certificate Number
+AE 50327576
+Order Number
+164035942
+Certified Product
+Fixed Luminaire (LED Tri-proof Light)
+Model Designation:
+A2001-600-20W A2001-600-30W A2001-900-30W
+A2001-900-40W A2001-900-50W A2001-1200-40W
+A2001-1200-50W A2001-1200-60W A2001-1500-50W
+A2001-1500-60W A2001-1500-80W
+Fulfilled Standards
+EN 61547:2009
+EN 55015:2013
+EN 61000-3-3:2013
+EN 61000-3-2:2014
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2016-03-22
+Certificate Type
+Certificate of Conformity EMC
+CoC (Certificate of Conformity)
+Certificate of Conformity
+The certificate of conformity (CoC) refers to the product specified in the certificate. The certificate demonstrates that a product sample was tested and evaluated at a specific time, and found to be in conformity with the assessment requirements specified in the certificate.
+A CoC is relevant to importers and exporters to prove that products comply with local regulations.
+This certificate does not imply an assessment of the product’s production and does not permit the use of a TÜV Rheinland test mark.
+The holder of the certificate is authorized to use this certificate in connection in with the EC declaration of conformity unless the product is altered.
+Further Information

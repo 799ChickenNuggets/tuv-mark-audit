@@ -1,0 +1,49 @@
+Public page extract
+Source host  www.opendisplayfridge.com
+Source SHA-256  2e0c5d67f41da2cc246c89c945cf599fe4219aa54707ab5811db67974c96233a
+
+Page title
+Quality Control - ANHUI SOCOOL REFRIGERATION CO., LTD.
+
+Selected text in the captured page
+ANHUI SOCOOL REFRIGERATION CO., LTD. Quality Control
+Quality Control System
+Raw Material Quality Control
+Stable Suppliers
+Batch Testing
+Months of Verification
+Production Management
+Precision Machinery
+CFC free Cyclopentane
+Daily Inspection
+Testing Management
+Packing Management
+Surface Check
+Parts Verification
+Secure Packaging
+Trust in Every Detail
+40KG/m³ density, eco-friendly insulation.
+Every finished product will be strictly tested and checked in the testing lab on the temperature performances, electrical safety. Every unit will be tested at least 6 hours in the lab.
+Our Certificates
+Certificate Number:
+2018-12-10
+TUV SUD
+AE502048470001
+TUV Rheinland
+AE502048470002
+2018-07-18
+AE502048470003
+ISO 9001
+AMT-CN-171165
+2017-09-20
+Your message must be between 20-3,000 characters!
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+5caa3306fd9722c0  anhui_socool_refrigeration_co_ltd.jpg
+79afda39143f7699  anhui_socool_refrigeration_co_ltd.jpg
+be4c582c4533262e  anhui_socool_refrigeration_co_ltd.jpg
+e8da9de154b6b3a8  qd22127247-anhui_socool_refrigeration_co_ltd.jpg
+4c5e49752dde4aaf  qd22127377-anhui_socool_refrigeration_co_ltd.jpg
+7536ddac9dbecfc3  qd22127487-anhui_socool_refrigeration_co_ltd.jpg

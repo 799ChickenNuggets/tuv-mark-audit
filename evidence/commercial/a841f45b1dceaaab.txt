@@ -1,0 +1,31 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  a841f45b1dceaaab463a012e37f41f102e70d71198a8bee2093a49347ecaf033
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. AN 50343218
+Certificate Holder
+KJI Industrial Ltd.
+Unit 3510-11, 35/F, Cable TV Tower
+9 Hoi Shing Road, Tsuen Wan,
+Hong Kong
+Certificate Number
+AN 50343218
+Certified Product
+Kitchen Machine (Table blender)
+Model Designation:
+KJ-1208 (KJi)
+Fulfilled Standards
+EN 62233:2008
+EN 60335-2-14:2006+A1+A11
+EN 60335-1:2012+A11
+AfPS GS 2014:01
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2016-06-06
+This certificate is no longer valid.

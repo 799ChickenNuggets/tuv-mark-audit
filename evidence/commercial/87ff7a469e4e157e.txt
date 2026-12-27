@@ -1,0 +1,148 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  87ff7a469e4e157e80b08f7677de1cbea6e0982bede3501b119746bfd20333a6
+
+Page title
+IP66 LED Street Light for Roadway and Outdoor Areas
+
+Selected text in the captured page
+IP66 IK10 LED Street Light 180W with 150 lm/W Efficacy and Dimmable Controls
+Key attributes
+Other recommendations for your business
+Dualrays S4 180W LED Street Light, 150 lm/W, IP66 for Roadway Lighting
+30W LED Street Light S4 Series with IP66 IK10 Protection and 100–277V Input
+DUALRAYS S4 Series 120W LED Street Light, IP66 Adjustable Roadway Luminaire
+150W LED Street Light, IP66 Die-Cast Aluminum, 18,000–22,500 lm Output
+DUALRAYS 60W IP66 LED Street Light, 7,200–9,000 lm for Roadway Projects
+SSL5 30W All-in-One Solar LED Street Light IP66 with 160 lm/W Efficiency
+Smart LED Street Light 180W, 140 lm/W, IP66 Dimming for Roadway Lighting
+Dualrays S4 Series 120W IP66 LED Street Light with Dimming and Control Options
+DUALRAYS S4 120W LED Street Light with IP66 Protection and Adjustable Head
+120 W IP66 LED Street Light with Zigbee or DALI Dimming and Roadway Optics
+IP66 Outdoor LED Street Light with High Color Rendering and 50,000-Hour Rated Life
+Product highlights
+Typical application areas
+Technical Specifications
+Parameter Specification
+Model number DR-SL180-DGX
+Brand DUALRAYS
+Product type Outdoor LED street light
+Input voltage and frequency AC 95–277 V, 50/60 Hz
+LED source Lumileds LUXEON LEDs; SMD3030 stated in the detailed description
+Driver Mean Well ELG or HLG
+Ingress and impact protection IP66 and IK10, as stated in the product description
+Surge protection 10 kV or 20 kV SPD available as an option
+Color temperature Warm white: 3000 ± 200 K; neutral white: 4000 ± 200 K; daylight white: 5000 ± 200 K; cool white: 5700 ± 200 K
+Color rendering index >70 Ra standard; >80 Ra optional, according to the description
+Rated efficacy Up to 150 lm/W, as stated by the manufacturer
+Dimming Optional 0–10 V, 1–10 V, PWM, DALI, or Zigbee
+Protection class Class I
+Starting time <0.1 (unit not specified in source)
+Lumen maintenance at 6,000 hours >95%, as stated in the product description
+Switching cycles before failure 100,000, as stated in the product description
+Total harmonic distortion <10%
+Power factor >0.95
+Electrical protections Short circuit, overcurrent, overvoltage, overtemperature, and surge protection
+Anti-salt-spray grade Grade A, as supplied; test method and exposure duration should be confirmed for project requirements
+Origin Shenzhen, China
+Supply capacity 50,000 pieces per month, as stated by the supplier
+Minimum order quantity 2 pieces
+Indicative lead time 5–15 business days, subject to order specifications and confirmation
+Price Negotiated
+Payment methods T/T, L/C, Western Union, or PayPal; confirm transaction terms in the pro forma invoice
+Packaging Neutral packaging; OEM and ODM packaging available
+Product certifications stated in attributes CE, RoHS, TUV/GS, LM-79, and LM-80; verify certificate scope and model applicability before procurement
+Engineering and Configuration Notes
+Optical, thermal, and electrical design
+Configuration review before order
+Product Details and Reference Images
+DUALRAYS LIGHTING Co.,LTD.
+Company profile
+Operating and supply information
+Certifications and Compliance Records
+SAA Certificate — LED Street Light
+SAA Certificate of Suitability — LED Street Light
+ISO 9001:2015 Quality Management
+ISO 14001:2015 Environmental Management
+RoHS Test Certificate
+IK10 Test Report
+IP67 Test Report
+IP69K Test Report
+TÜV/GS Certificate
+TÜV EMC Certificate
+Manufacturer Export Fulfillment Evidence
+Timeframe Product category and HS code Target region / market Shipment profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial batch; recorded gross weight 120 kg.
+Procurement due-diligence checklist
+Supplier Trade Data Disclaimer
+Buyer FAQ and Procurement Checks
+Pre-order due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+Short circuit/Over current/Over voltage/Over temperature/Surge protection
+USD155.68 to USD203.58
+Model DR-SL180-DGX · DUALRAYS · Designed for roadway and outdoor area lighting applications.
+IP66 ingress protection and IK10 impact-resistance rating, as stated in the product description.
+Lumileds LUXEON SMD3030 LEDs; efficacy stated by the manufacturer as up to 150 lm/W.
+Optional dimming methods: 0–10 V, 1–10 V, PWM, DALI, or Zigbee.
+The product title states a 50,000-hour life span. Confirm the applicable test basis, operating conditions, warranty period, and selected configuration with the supplier during specification approval.
+Model number
+DR-SL180-DGX
+Input voltage and frequency
+AC 95–277 V, 50/60 Hz
+Lumileds LUXEON LEDs; SMD3030 stated in the detailed description
+IP66 and IK10, as stated in the product description
+Optional 0–10 V, 1–10 V, PWM, DALI, or Zigbee
+Short circuit, overcurrent, overvoltage, overtemperature, and surge protection
+Supply capacity
+Product certifications stated in attributes
+CE, RoHS, TUV/GS, LM-79, and LM-80; verify certificate scope and model applicability before procurement
+Confirm rated wattage and corresponding model code for each line item.
+Specify input-voltage range, driver variant, dimming protocol, and surge-protection level.
+Request current technical drawings, IES/LDT files, and applicable test documentation for the exact configuration.
+30 W and 60 W version reference.
+90 W, 120 W, 150 W, and 180 W version reference.
+Stated monthly supply capacity: 50,000 pieces
+Company profile details are presented as supplier-provided information. Confirm the contracting entity, production site, manufacturing capacity, and order-specific commercial terms during procurement due diligence.
+Selected records are shown with their recorded issuer, reference, and stated scope. A certificate or test report applies only to the products, models, standards, and conditions identified in that document; it should not be interpreted as blanket certification of this street-light model.
+SAA201953
+SAA Approvals Pty Ltd
+DER17121R001
+IEC 62321 series, as listed in the record
+LCS180904034BS
+IEC 62262:2002
+18290KC20123601
+IEC 60529:1989 with AMD1:1999 and AMD2:2013
+18290KC20123701
+Z1A 18 06 05099 001
+TÜV SÜD Product Service GmbH
+EN 60598-2-1:1989; EN 60598-2-2:2012; EN 60598-1:2015; EN 62471:2008; EN 62493:2015; AfPS GS 2014:01 PAK
+Fixed general-purpose luminaires (LED panel light), not identified as this street-light model.
+E8A 18 06 05099 002
+EN 55015:2013/A1:2015; EN 61547:2009; EN 61000-3-2:2014; EN 61000-3-3:2013
+120 kg
+One documented commercial batch; recorded gross weight 120 kg.
+Match the ordered product model and configuration against the shipment description and product documentation.
+Verify electrical safety, EMC, energy-efficiency, ingress-protection, and restricted-substance requirements applicable at destination.
+Use pre-shipment inspection or independent testing to verify wattage, voltage, efficacy, CCT, IP rating, optical configuration, and warranty terms.
+Which inspection records and test reports should be requested?
+Request a production inspection plan and order-specific final inspection report covering visual condition, model and label verification, electrical operation, wattage, power factor, THD, dimming function where selected, and packaging. Where required, arrange independent third-party inspection and testing. Request applicable photometric files and current reports for the exact model and configuration; confirm the scope of any certificate before relying on it.
+What technical and after-sales support is described?
+Approve a complete technical specification and a model-specific bill of materials.
+Confirm certificate and test-report scope, status, and destination-market relevance.
+Portable Marine LED Work Light IP67 with 5-Year Warranty for Shipbuilding and Construction
+40W 1.2m TB7 LED Tubular Light, 130 lm/W for Industrial and Agricultural Use
+HB5 200W LED High Bay Light IP65 IK08 for Warehouse and Industrial Lighting
+150W UFO LED High Bay Light, DIP-Switchable, 150 lm/W, IP65, Selectable CCT
+2 ft 20 W IP65 LED Moisture-Proof Lamp with Optional 4 W Emergency Backup
+1.2 m 40 W TB7 LED Tubular Light with IP69K and IK10 Options for Harsh Environments
+D5 IP65 LED Moisture-Proof Light with Selectable CCT and DIP Power, 600–1500 mm
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+f19dc2005e8902fc  31180057_s-w800xh800.jpg

@@ -1,0 +1,130 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  1c706a8a545607492c56f47ffd38059104252ed6960aa45f8c9c8100bfb3a651
+
+Page title
+50W IP65 LED Floodlight for Stadium and Sports Lighting
+
+Selected text in the captured page
+50W IP65 LED Flood Light for Stadiums with 120° Optics and Dimming Options
+Key attributes
+Other recommendations for your business
+2 ft 20 W IP65 LED Moisture-Proof Lamp with Optional 4 W Emergency Backup
+D5 IP65 LED Moisture-Proof Light with Selectable CCT and DIP Power, 600–1500 mm
+5 ft 60 W D5 LED Moisture-Proof Light with DIP Power and 3-CCT Selection
+150W LED Outdoor Flood Light, 22,500 lm, IP66, 5-Year Warranty
+900W LED Sports Ground Floodlight with Meanwell Driver for Stadiums and Arenas
+1000W Modular LED Sports Floodlight IP65 for Stadiums and Sports Grounds
+600W LED Basketball Court Floodlight, 96,000 lm, IP65, Meanwell ELG/HLG Driver
+300 W LED Sports Ground Floodlight IP66 with Dimming and Selectable Optics
+200W LED Stadium Floodlight with 25,000 lm Output for Sports Grounds
+600W IP65 LED Sports Ground Floodlight, Aluminum and PC, 96,000 lm Output
+50W LED Flood Light, 130 lm/W for Stadium and Sports Ground Lighting
+Technical Specifications
+Specification Listed value
+Product type Slim LED floodlight for stadium, sports ground and large-area lighting
+Model number DR-FL50-CGXP in product attributes; DR-FL050-CGXX appears in the detailed model series
+System power options 50W, 100W, 150W, 200W and 300W
+Input voltage and frequency AC 100–277V, 50/60Hz
+System efficacy 130 lm/W in product attributes; detailed model table states 120–125 lm/W
+Lumen output 50W: 6,500 lm ±5%; 100W: 12,500 lm ±5%; 150W: 18,750 lm ±5%; 200W: 25,000 lm ±5%; 300W: 37,500 lm ±5%
+Correlated color temperature Product attributes: 3000K, 4000K, 5000K and 5700K. Detailed series table: 5000K standard; 3000K, 4000K, 5700K and 6500K optional.
+Color rendering index Product attributes: CRI >80. Detailed series table: >70 Ra standard; >80 Ra optional.
+Beam distribution Symmetrical 30°, 60°, 90° or 120°; asymmetrical Type II, Type III or Type IV options
+Power factor / THD Power factor >0.95; THD <10%
+Ingress protection / electrical class IP65 / Class I
+Driver options Sosen or Mean Well ELG/HLG
+Dimming and controls 1–10V, DALI, PWM or Zigbee, subject to configuration
+Additional options Microwave motion sensor; adjustable support bracket
+Safety functions Open-circuit, short-circuit, over-voltage and over-temperature protection
+Warranty 5 years in product attributes
+Minimum order quantity 1 piece listed
+Supply ability 50,000 pieces per month listed
+Delivery lead time 5–15 business days listed; confirm against order quantity, configuration and delivery destination.
+Price and payment Negotiable; L/C, T/T and Western Union listed
+Origin Shenzhen, China
+Packaging Neutral packaging; OEM/ODM packaging available
+Listed certifications CE, RoHS, LM79, LM80, TUV/GS, SAA, RCM, CB and D-Mark stated as available; confirm the certificate and model scope for the selected configuration.
+Product Description and Configuration
+Construction and optical features
+Options and project support described by the manufacturer
+Application areas
+Reference Model Series
+Model family 50W 100W 150W 200W 300W
+Model number DR-FL050-CGXX DR-FL100-CGXX DR-FL150-CGXX DR-FL200-CGXX DR-FL300-CGXX
+System watts 50W 100W 150W 200W 300W
+System efficacy 120–125 lm/W stated for this series
+Lumen output 6,500 ±5% 12,500 ±5% 18,750 ±5% 25,000 ±5% 37,500 ±5%
+Standard CCT 5000K; 3000K, 4000K, 5700K and 6500K listed as options
+CRI >70 Ra standard; >80 Ra listed as an option
+Fixture dimensions by power
+Dimension 100W 150W 200W 240W 300W
+A (mm) 389 389 437 493 582
+B (mm) 297 297 346 379 444
+C (mm) 57 57 57 57 60
+Single-unit packaging reference
+Model Net weight Outer carton (mm) Gross weight Quantity per carton
+DR-FL050-CGXX 3.6 kg 355 × 350 × 165 4.5 kg 1 piece
+DR-FL100-CGXX 3.8 kg 355 × 350 × 165 4.7 kg 1 piece
+DR-FL150-CGXX 4.5 kg 415 × 410 × 175 5.8 kg 1 piece
+DR-FL200-CGXX 5.7 kg 475 × 470 × 195 7.3 kg 1 piece
+DR-FL300-CGXX 9.3 kg 475 × 470 × 195 11.5 kg 1 piece
+Manufacturer Profile
+Certificates and Compliance Records
+Additional records in the manufacturer-provided certification list
+Record Reference / issuer Stated scope or qualification
+SAA Certificate SAA201953; SAA Approvals Pty Ltd LED Street Light; dated 13 August 2020. Not identified as this floodlight.
+SAA Certificate SAA201781; SAA Approvals Pty Ltd LED Flood Light; certificate of suitability dated 4 August 2020.
+SAA Certificate SAA202174; SAA Approvals Pty Ltd LED Tri-proof Light; dated 8 September 2020. Not identified as this floodlight.
+SAA Certificate SAA202175; SAA Approvals Pty Ltd LED High Bay and non-prescribed LED High Bay; dated 7 September 2020. Not identified as this floodlight.
+SAA Certificate SAA201977; SAA Approvals Pty Ltd UFO LED High Bay Light; dated 9 September 2020. Not identified as this floodlight.
+SAA Certificate SAA202022; SAA Approvals Pty Ltd LED Panel Light; dated 1 October 2020. Not identified as this floodlight.
+CE EMC / LVD Shenzhen Anbotek Compliance Laboratory Limited; dated September 2022 Listed models and scope refer to D6 LED tri-proof light models. Verify that any offered document covers the purchased floodlight model.
+IP67 / IP69K reports References 18290KC20123601 and 18290KC20123701; dated 30 September 2022 Stated scope: D6 LED tri-proof light. Not evidence of an IP67 or IP69K rating for this floodlight.
+Additional EMC / LVD files TÜV Rheinland LGA Products GmbH; 2018 Some records cover LED tri-proof luminaires or UFO LED high-bay luminaires; their scopes are product-specific.
+UL certificate 20151023-E475887; UL LLC Hazardous-location luminaires with listed DR-EXHB models; not identified as this floodlight.
+Trademark registrations EU 017910734; US 87946569 and 5,888,379; China 35713246 and 35718721 Trademark and service-mark records establish intellectual property registration, not product performance or safety compliance.
+Utility model patents Multiple references issued by the national intellectual property authority, 2020–2022 Listed subjects include lighting controls, installation aids and a combined LED stadium light; patent records do not establish product certification.
+Manufacturer Export Fulfillment Evidence
+Consolidated shipment overview
+Timeframe Product category and HS code Target region / market Shipment profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama, Central America One documented commercial batch; recorded gross weight 120 kg.
+Buyer due-diligence checklist
+Bulk Procurement FAQ
+Procurement due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+Input voltage
+220~240VAC/ 50/60Hz, 180-264VDC
+A slim LED floodlight platform with 50W to 300W model options, selectable beam distributions, and configurable dimming controls for outdoor and large-area lighting projects.
+50W, 100W, 150W, 200W and 300W listed model options.
+IP65 stated in the detailed series specifications.
+Confirm the final efficacy, model code, CRI, optical distribution and included accessories against the quotation and approved product configuration. The attribute summary and detailed series table contain different efficacy and CRI figures.
+Model number
+DR-FL50-CGXP in product attributes; DR-FL050-CGXX appears in the detailed model series
+50W, 100W, 150W, 200W and 300W
+Input voltage and frequency
+AC 100–277V, 50/60Hz
+130 lm/W in product attributes; detailed model table states 120–125 lm/W
+50W: 6,500 lm ±5%; 100W: 12,500 lm ±5%; 150W: 18,750 lm ±5%; 200W: 25,000 lm ±5%; 300W: 37,500 lm ±5%
+IP65 / Class I
+1–10V, DALI, PWM or Zigbee, subject to configuration
+Safety functions
+Open-circuit, short-circuit, over-voltage and over-temperature protection
+Listed certifications
+CE, RoHS, LM79, LM80, TUV/GS, SAA, RCM, CB and D-Mark stated as available; confirm the certificate and model scope for the selected configuration.
+The listing contains related but non-identical model identifiers and performance values. Treat the purchase-order model code and approved submittal as the controlling specification for procurement.
+Optional 1–10V, DALI, PWM and Zigbee control, depending on the selected system configuration.
+Model family values below are transcribed from the detailed product information. Confirm the exact ordering code and configuration before purchase.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+6022d3f415af1d12  19454346_s-w800xh800.jpg
+f19dc2005e8902fc  31180057_s-w800xh800.jpg
+939d06a19115480c  31180105_s-w800xh800.jpg
+9c22116ea29c4174  31180109_s-w800xh800.jpg

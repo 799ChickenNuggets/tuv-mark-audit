@@ -1,0 +1,127 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  0b4ce61e56ccf5aaa97123a69e2499c93aad7028f01ee1aee30b3684e97e6577
+
+Page title
+300 L Heat Pipe Solar Water Heater with 30 Tubes
+
+Selected text in the captured page
+Pressurized Heat Pipe Solar Water Heater 300 L with 30-Tube Evacuated Collector
+Key attributes
+Other recommendations for your business
+Integrated Heat Pipe Solar Water Heater 150–300 L with Stainless Steel Tank
+Pressurized Heat Pipe Solar Water Heater 100–300 L with 0.6 MPa Working Pressure
+300 L Pressurized Heat Pipe Solar Water Heater with 0.6 MPa Working Pressure
+300 L Pressurized Heat Pipe Solar Water Heater with 0.6 MPa Maximum Working Pressure
+200 L Heat Pipe Solar Water Heater with 6 Bar High-Pressure Tank
+200 L Pressurized Heat Pipe Solar Water Heater with SUS304 Tank, 6 Bar
+200 L Pressurized Heat Pipe Solar Water Heater with 20 Borosilicate Vacuum Tubes
+200 L Pressurized Heat Pipe Solar Water Heater with Stainless Steel Tank and Electric Backup
+200 L Pressurized Heat Pipe Solar Water Heater with SUS304 Stainless Steel Tank
+250L Rooftop Heat Pipe Solar Water Heater with 6 Bar Pressurized Tank
+2000L Pressurized Hotel Solar Water Heating System with 30-Tube Heat Pipe Collector
+Product Specifications
+Parameter Specification
+Product type Pressurized solar water heater; integrated tank and heat-pipe collector
+Collector type Evacuated glass tube with copper heat pipe
+Tube quantity and size 30 tubes; 58 × 1,800 mm
+Absorber area 2.125 m² stated for the described configuration
+Storage tank capacity 300 L stated in the detailed description; model series spans 100–300 L
+Inner tank material Food-grade SUS304-2B stainless steel, 1.2 mm stated; model series also lists SUS316L options
+Outer tank material 0.4 mm color steel / fluorocarbon-coated steel stated; series options include stainless steel variants
+Insulation 55 mm, 45 kg/m³ high-density polyurethane foam stated
+Maximum pressure 0.6 MPa (6 bar) stated for the system
+Collector glass 3.3 borosilicate glass with N/Al coating; 1.6 mm wall thickness stated
+Vacuum level P ≤ 0.005 Pa stated in product description
+Optical and thermal figures Absorptance α = 0.93–0.96 (AM1.5); emittance εh = 0.04–0.06 at 80°C ± 5°C; idle-sunning parameter Y = 220–260 m²·°C/kW; average heat-loss coefficient ULT = 0.6–0.7 W/(m²·°C), as stated by the manufacturer
+Heat pipe TU1 red copper; condenser Ø14 × 70 mm; transfer power ≥150 W; heat-pipe working and welding pressure stated as 4 MPa
+Inlet and outlet connections Male G 1/2 in and G 3/4 in stated
+Support frame 1.5 mm galvanized steel stated; model-series options include coated galvanized steel, aluminum alloy, and stainless steel; bracket angles 0°, 20°, 30°, or 45°
+System structure Integrated; tank layout described with air vent, water inlet and outlet, electric-heater port, and magnesium-rod port
+Collector mounting Dual-purpose bracket for flat and inclined roofs; confirm roof structure and wind-load suitability with the project engineer
+Brand / OEM PASSION / OEM
+Origin China
+Certification field CE listed; see certification module for certificate identifiers and stated scopes
+Supply capacity 5,000 units per month stated
+Minimum order quantity 1 unit
+Price and payment Negotiable; L/C or T/T listed. Product remarks also list Western Union.
+Packaging Cartons, plywood cases, or pallets
+Delivery 10 working days listed in attributes; product remarks state 7–15 working days after receipt of payment. Confirm the applicable schedule in the order.
+Trade terms FOB, CFR, and CIF listed
+Reference Model Series
+Model PT-H-10 PT-H-15 PT-H-18 PT-H-20 PT-H-24 PT-H-25 PT-H-30
+Tank capacity 100 L 150 L 180 L 200 L 240 L 250 L 300 L
+Tube quantity 10 15 18 20 24 25 30
+Contour aperture area 1.23 m² 1.84 m² 2.22 m² 2.47 m² 2.96 m² 3.08 m² 3.70 m²
+Aperture area 0.95 m² 1.42 m² 1.70 m² 1.89 m² 2.27 m² 2.36 m² 2.83 m²
+Absorption area 0.82 m² 1.22 m² 1.46 m² 1.62 m² 1.96 m² 2.04 m² 2.43 m²
+Inner tank Series options: SUS304 2B / SUS316L Series options: SUS304 2B / SUS316L
+Outer tank Series options: colored steel, SUS201, SUS304 2B, or SUS316L Series options: colored steel, SUS201, SUS304 2B, or SUS316L
+Insulation layer High-density polyurethane foam
+Working pressure 0.6 MPa stated
+Vacuum tube Ø58 × 1,800 mm; 3.3 borosilicate glass; selective absorption coating; vacuum degree P ≤ 5 × 10⁻³ Pa stated
+Bracket options Coated galvanized steel, aluminum alloy, SUS201, SUS304 2B, or SUS316L; 0°, 20°, 30°, or 45° options
+Optional Accessories
+Accessory Description
+Electric heater 1,500–2,000 W; 220–230 V
+Intelligent controller SR609, identified for integrated pressurized systems
+Pressure and temperature relief valve WAY-20; 0.7 MPa stated
+Magnesium rod 20 mm diameter × 230 mm length; copper connector
+Additional components Temperature sensor, air vent valve, vacuum valve, and check valve
+Series accessories Temperature/pressure valve, electric heater, and magnesium bar are listed as optional
+System Design and Operating Characteristics
+Operating Principle
+Materials and Fabrication Details
+Assembly / parameter Manufacturer-stated detail
+Inner tank Food-grade SUS304-2B stainless steel; 1.2 mm thickness stated. SUS316L is listed as a model-series option.
+Outer tank 0.4 mm color steel / fluorocarbon-coated steel stated; alternate finishes and stainless-steel variants are listed for the series.
+Insulating layer 55 mm polyurethane foam at 45 kg/m³ stated.
+Collector tube glass 3.3 borosilicate glass with N/Al coating; 1.6 mm thickness stated.
+Heat-pipe material TU1 red copper with water working medium as described in the model table.
+Bracket Galvanized steel, 1.5 mm thickness stated; alternative series materials are listed in the model comparison.
+Welding Argon arc welding stated.
+Fasteners Stainless-steel screws stated.
+Seals EPDM dustproof rubber stated for the series.
+Connections Male G 1/2 in and G 3/4 in ports stated; confirm thread form and connection schedule against the approved drawing.
+Installation and Commissioning Considerations
+Product Images
+Product Videos
+Manufacturer
+Certification Records and Scope
+Bulk-Buyer FAQ
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Tank capacity stated in technical description
+Storage tank capacity
+300 L stated in the detailed description; model series spans 100–300 L
+Food-grade SUS304-2B stainless steel, 1.2 mm stated; model series also lists SUS316L options
+55 mm, 45 kg/m³ high-density polyurethane foam stated
+Absorptance α = 0.93–0.96 (AM1.5); emittance εh = 0.04–0.06 at 80°C ± 5°C; idle-sunning parameter Y = 220–260 m²·°C/kW; average heat-loss coefficient ULT = 0.6–0.7 W/(m²·°C), as stated by the manufacturer
+TU1 red copper; condenser Ø14 × 70 mm; transfer power ≥150 W; heat-pipe working and welding pressure stated as 4 MPa
+1.5 mm galvanized steel stated; model-series options include coated galvanized steel, aluminum alloy, and stainless steel; bracket angles 0°, 20°, 30°, or 45°
+Certification field
+CE listed; see certification module for certificate identifiers and stated scopes
+Supply capacity
+The comparison below reproduces the model-series options described in the product specification. Values are series references and do not supersede a confirmed order drawing or bill of materials.
+Model
+Tank capacity
+Series options: SUS304 2B / SUS316L
+Series options: colored steel, SUS201, SUS304 2B, or SUS316L
+Coated galvanized steel, aluminum alloy, SUS201, SUS304 2B, or SUS316L; 0°, 20°, 30°, or 45° options
+1,500–2,000 W; 220–230 V
+SR609, identified for integrated pressurized systems
+Food-grade SUS304-2B stainless steel; 1.2 mm thickness stated. SUS316L is listed as a model-series option.
+55 mm polyurethane foam at 45 kg/m³ stated.
+TU1 red copper with water working medium as described in the model table.
+Galvanized steel, 1.5 mm thickness stated; alternative series materials are listed in the model comparison.
+Install pressure relief and temperature protection devices in accordance with the equipment configuration and applicable local plumbing and safety regulations. Do not isolate or obstruct safety-valve discharge paths.
+The following certificates are shown with their stated certificate details and product scopes. A certificate’s scope is limited to the item and requirements identified on that certificate; these records should not be interpreted as blanket certification of every model, configuration, or system component.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

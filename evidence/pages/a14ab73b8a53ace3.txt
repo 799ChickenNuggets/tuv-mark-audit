@@ -1,0 +1,132 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  a14ab73b8a53ace34be84f5852e03c7538cfe0d3d0f1fc8b2d78004aa544b048
+
+Page title
+10-Tube U-Pipe Solar Collector for Residential Heating
+
+Selected text in the captured page
+10-Tube U-Pipe Solar Collector with 58 mm Evacuated Tubes and Copper Heat Pipes
+Key attributes
+Other recommendations for your business
+25-Tube U-Pipe Solar Collector with 58 × 1,800 mm Evacuated Tubes
+30-Tube U-Pipe Solar Collector with 4 m² Area and Aluminum Alloy Frame
+30-Tube U-Pipe Evacuated Tube Solar Collector with Stainless Steel Reflector
+30-Tube U-Pipe Evacuated Tube Solar Collector with Copper Heat Transfer Circuit
+18-Tube U-Pipe Evacuated Tube Solar Collector for Water and Room Heating
+U-Pipe Solar Collector with 58 x 1800 mm Evacuated Tubes for Water Heating
+30-Tube U-Pipe Solar Collector with 45-Degree Aluminum Alloy Frame for Hospitals
+20-Tube U-Pipe Solar Collector with 58 × 1800 mm Evacuated Tubes
+10-Tube U-Pipe Evacuated Tube Solar Collector for Tile Roof Water Heating
+Copper U-Pipe Evacuated Tube Solar Collector with 22 mm Connections
+Black-Coated 10-Tube U-Pipe Solar Collector
+Product Specifications
+Attribute Specification
+Product type Evacuated-tube solar collector, U-pipe design
+Model number 10tubes
+Tube quantity 10 tubes
+Manifold color Black
+Absorber coating SS-ALNx/Cu
+Absorptance ≥92%
+Emittance ≤8%
+Vacuum tube diameter 58 mm
+U-pipe material and size Copper pipe, 8 mm
+Tube spacing 80 mm
+Tube glass Borosilicate glass 3.3
+Glass thermal expansion coefficient (3.3 − 0.1) × 10 −6 /K
+Vacuum grade 10 −6 bar
+Manifold shell Aluminum alloy
+Manifold inlet and outlet 22 mm
+Maximum working pressure 6 bar
+Stagnation temperature >200°C in the technical table; 252°C stated in product remarks
+Maximum service temperature 95°C, as stated in product remarks
+Freezing resistance >−20°C, as stated in the technical table
+Hail resistance 25 mm, as stated in the technical table
+Heat-transfer medium Water
+Insulation Rock wool and polyurethane
+Frame Aluminum alloy
+Installation orientation Pitched roof listed; product description also states suitability for flat roofs or facades
+Bracket angle 20°
+Origin China
+Brand PASSION / OEM
+Certification field CE listed; see certificate scopes in the Manufacturer and Certifications section
+Minimum order quantity 1 unit
+Supply capacity 5,000 units per month
+Price Negotiable
+Payment terms L/C, T/T
+Listed delivery time 10 working days
+Packaging options Cartons, plywood cases, or pallets
+Operating Principle and Installation Considerations
+Detailed Product Description
+Design and functional characteristics
+Technical reference data
+Category Parameter Value
+Absorber Coating SS-ALNx/Cu
+Absorber Absorptance / emittance ≥92% / ≤8%
+Evacuated tube Diameter / glass material 58 mm / borosilicate glass 3.3
+Evacuated tube Vacuum grade 10 −6 bar
+Heat-transfer unit U-pipe 8 mm copper pipe
+Collector configuration Tube count / tube spacing 10 tubes / 80 mm
+Manifold Shell / connections Aluminum alloy / 22 mm inlet and outlet
+Operating limits Maximum working pressure 6 bar
+Operating limits Stagnation temperature >200°C in the table; 252°C in remarks
+Operating limits Freezing resistance / hail resistance >−20°C / 25 mm
+Test reference Test pressure 1 MPa, as stated in product remarks
+Packaging, Delivery and Commercial Terms
+Item Listed information
+Packaging description The product description states that a water tank and solar panel are packed one piece per carton; samples are placed in a wooden case, with cartons described as standard packaging for sea delivery.
+Minimum order 1 unit
+Monthly supply capacity 5,000 units
+Listed delivery time 10 working days in the product attributes. The description separately states dispatch within five days after receipt of part of the deposit. Confirm the applicable schedule in the order contract.
+Payment terms T/T and L/C listed in product attributes. The description specifies 30% T/T deposit with balance after receipt of the bill-of-lading copy, and L/C at sight for orders meeting the stated container-volume condition.
+Sample and LCL terms The product description mentions Western Union and One Touch Business for sample or LCL orders. Confirm accepted payment methods and terms directly in the platform transaction documentation.
+OEM / ODM Available according to the product description; trademark authorization is required for use of a buyer’s mark.
+Manufacturer Profile and Certifications
+Certificate records
+CE certificate — Solar Water Heater
+CE certificate — Electric Auxiliary Heating Solar Water Storage Tank
+Bulk Buyer FAQ
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+MOQ: 1 unit · Supply capacity: 5,000 units/month
+Model number
+>200°C in the technical table; 252°C stated in product remarks
+>−20°C, as stated in the technical table
+25 mm, as stated in the technical table
+Certification field
+CE listed; see certificate scopes in the Manufacturer and Certifications section
+Supply capacity
+Protect the system against overheating, stagnation, freezing, and pressure excursions using correctly selected system controls and safety components.
+Monthly supply capacity
+The certificates below are shown with their stated scopes. Their presence does not establish that every product or configuration offered by the manufacturer is covered. Buyers should match the certificate holder, product model, applicable directives, validity status, and shipment configuration against the original certificate before purchase.
+Certificate number:
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+AN 50313305 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+The stated construction includes borosilicate 3.3 glass tubes, 8 mm copper U-pipes, and an aluminum-alloy manifold and frame. The product information does not state dimensional tolerances or material test certificate requirements. Include approved drawings, material grades, critical dimensions, inspection methods, and acceptance limits in the purchase specification before production.
+Can the supplier provide inspection records or independent test reports?
+Agree the required inspection plan and documentation before order confirmation. Specify whether the shipment requires a certificate of conformity, material certificates, pressure-test records, dimensional inspection results, functional checks, or third-party inspection. Verify report scope, test method, sample identification, and issuing organization.
+What technical information is needed before system integration?
+Confirm the exact model, 10-tube configuration, drawings, materials, connection dimensions, operating limits, and agreed acceptance criteria.
+Validate certificate authenticity, issuing-body details, current status, model coverage, and stated product scope against original records.
+Confirm warranty duration, spare-parts availability, technical support channels, and the process for handling transit damage or defects.
+30-Tube Heat Pipe Solar Collector with 58 mm by 1800 mm Evacuated Tubes
+3LSIS 24V Solar Water Pump with Screw Impeller and Integrated MPPT Controller
+USD10/UNIT
+SR609C Solar Water Heater Controller, 220 V or 110 V, 0–99°C Temperature Range
+Solar Water Heater Circulating Pump RS15/6, 10 Bar, Three-Speed Control
+USD60/UNIT
+LSPS DC Brush Solar Deep Well Pump with 20 m Cable for Clean Water
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

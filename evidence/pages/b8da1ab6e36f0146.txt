@@ -1,0 +1,59 @@
+Public page extract
+Source host  figraindustrial.com
+Source SHA-256  b8da1ab6e36f0146ce48ba3ebf12110d1bd1810004453bc3857f50eab625922e
+
+Page title
+Eslinga ojo A ojo poliéster verde 2x3M 2 capas 2T WESTON
+
+Selected text in the captured page
+Datos técnicos
+Medidas relacionadas
+Medida Clave Precio Existencia
+2x3M 2 · esta ficha ME-1100 $166.68 por pieza · IVA incluido 51 disponibles
+2x4M 2 ME-1102 $228.66 por pieza · IVA incluido 82 disponibles
+2x6M 2 ME-1103 $358.85 por pieza · IVA incluido 111 disponibles
+Especificaciones
+SKU ME-1100
+Marca WESTON
+Medida 2x3M 2
+Código de barras (GTIN) 7506468708746
+Unidad de venta pieza
+Precio sin IVA $143.69 por pieza
+Familia Manejo de materiales
+Subfamilia Eslingas
+Descripción
+Envío, pagos y factura
+Más en Eslingas
+Clave ME-1100
+2x3M 2
+ME-1100
+2x4M 2
+ME-1102
+2x6M 2
+ME-1103
+SKU
+Eslingas
+Eslinga ojo A ojo poliéster verde 2x3M 2 capas 2T, marca WESTON. Se vende por pieza. Referencia FIGRA ME-1100.
+Disponibles en 2 y 3 capas
+Certificado de la línea
+CT_EslingaOjoAOjo_C.pdf
+eslingas
+C-02050
+Eslinga de cadena 1/2" G80 6M doble gancho de quijada con seguro
+C-02065
+Eslinga de cadena 1/2" G80 12M cuádruple gancho traba
+ME-1130
+Eslinga ojo A ojo poliéster amar. 3x6M 2 capas 3T
+Eslinga ojo A ojo poliéster verde 2x6M 2 capas 2T
+C-02000
+Eslinga de cadena 3/8" G80 6M doble gancho traba
+C-02085
+ME-1200
+Eslinga ojo A ojo poliéster gris 4x6M 3 capas 6T
+C-02075
+Eslinga de cadena 1/2" G80 12M cuádruple gancho de quijada con seguro
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+e45f6071eec548be  CT_EslingaOjoAOjo_C.pdf

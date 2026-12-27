@@ -1,0 +1,122 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  d74aed95d17a0e12a171ae37c6d3e02e994e74b390b0c79105b031e9f21337c6
+
+Page title
+Certificate No. AE 50660761
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+ZHEJIANG JORTAN ELECTRONICS TECHNOLOGY
+Co.,LTD.
+No. 1118, Xicheng North Road, Heyetang, Futian Street,
+Yiwu City,
+322000 Zhejiang
+China (Mainland)
+Certificate Number
+AE 50660761
+Order Number
+180309815
+Certified Product
+LED-Lamp (Solar Light)
+Model Designation:
+JT-ZJTZ-1000, JT-TYDBTRT-400,
+JT-TYDBTGK-400, JT-TYDLSRT1000,
+JT-TYDLSGK1000, JT-HSRT-500,
+JT-HSGK-500, JT-TYSRT-500,
+JT-TYSGK-500, JT-QBTRT-500,
+JT-QBTGK-500, JT-TYGK-150,
+JT-TYGK-200, JT-TYGK-300,
+JT-TYRT-150, JT-TYRT-200,
+JT-TYRT-300, JT-FYTJGK-300,
+JT-FYTJGK-400, JT-FYTJGK-500,
+JT-FYTJRT-300, JT-FYTJRT-400,
+JT-FYTJRT-500, JT-FYGK-300,
+JT-FYGK-400, JT-FYGK-500,
+JT-FYRT-300, JT-FYRT-400,
+JT-FYRT-500, JT-GKRT-50,
+JT-GKRT-100, JT-GKRT-150,
+JT-GKRT-200, JT-GKRT-250,
+JT-GKRT-300, JT-GKGK-50,
+JT-GKGK-100, JT-GKGK-150,
+JT-GKGK-200, JT-GKGK-250,
+JT-GKGK-300, JT-WZRT-60,
+JT-WZRT-120, JT-WZRT-180,
+JT-WZRT-240, JT-WZGK-60,
+JT-WZGK-120, JT-WZGK-180,
+JT-WZGK-240, JT-ZSRT-200,
+JT-ZSRT-300, JT-ZSRT-400,
+JT-ZSGK-200, JT-ZSGK-300,
+JT-ZSGK-400, JT-YSTZ-100,
+JT-YSTZ-200, JT-YSTZ-300,
+JT-YSTZ-400, JT-ZJTZ-200,
+JT-ZJTZ-400, JT-ZJTZ-600,
+JT-ZJTZ-800, JT-ZJTZ-1200,
+JT-BJTYNRT-50, JT-BJTYNRT-100,
+JT-BJTYNRT-150, JT-BJTYNGK-50,
+JT-BJTYNGK-100, JT-BJTYNGK-150,
+JT-BCRT-600, JT-BCRT-800,
+JT-BCRT-1000, JT-BCGK-600,
+JT-BCGK-800, JT-BCGK-1000,
+JT-HKHWRT-500, JT-HKHWRT-600,
+JT-HKHWRT-700, JT-HKHWRT-800,
+JT-HKHWGK-500, JT-HKHWGK-600,
+JT-HKHWGK-700, JT-HKHWGK-800,
+JT-91001-YY50, JT-91001-YY100,
+JT-91001-YY200, JT-91001-YY300,
+JT-91001-YY500, JT-SKBJ50W,
+JT-SKBJ100W, JT-SKBJ150W,
+JT-SKBJ200W, JT-SKBJ400W,
+JT-SKBJ600W, JT-92008-RY100,
+JT-92008-RY200, JT-92008-RY400,
+JT-92008-RY600, JT-92008-RY800,
+JT-92008-RY1000, JT-BJ10-TZ,
+JT-BJ50-TZ, JT-BJ100-TZ,
+JT-BJ150TZ, JT-BJ200-TZ,
+JT-BJ400-TZ, JT-BJ600-TZ,
+JT- BJ1200-TZ, JT-18200-XM200,
+JT-18400-XM400, JT-18600-XM600,
+JT-18800-XM800, JT-181000-XM1000,
+JT-92001-BS100-Y, JT-92001-BS200-Y,
+JT-92001-BS400-Y, JT-92001-BS600-Y,
+JT-92001-BS800-Y, JT-92001-BS100-F,
+JT-92001-BS200-F, JT-92001-BS400-F,
+JT-92001-BS600-F, JT-92001-BS800-F,
+JT-100DBD, JT-90DBD,
+JT-TYCOB-50, JT-TYCOB-100,
+JT-TYCOB-200, JT-TYCOB-300,
+JT-TYCOB-400, JT-TYTP-50,
+JT-TYTP-100, JT-TYTP-200,
+JT-TYTP-300, JT-TYTP-400,
+JT-TYNXDD40-F, JT-TYNXDD60-F,
+JT-TYNXDD100-F, JT-TYNXDD200-F,
+JT-TYNXDD300-F, JT-TYNXDD40-Y,
+JT-TYNXDD60-Y, JT-TYNXDD100-Y,
+JT-TYNXDD200-Y, JT-TYNXDD300-Y,
+JT-XTY-150, JT-XBJ-100,
+JT-XBJ-150, JT-XBJ-300,
+JT-XBJ-400, JT-XFYCOB-300,
+JT-XFYCOB-400, JT-XFYCOB-500,
+JT-XFYTP-300, JT-XFYTP-400,
+JT-XFYTP-500, JT-83088-XMZR,
+JT-83088-XMZR-4GGB, JT-83088-XMZR-4GMB,
+JT-83088-XMZR-4G0B, JT-93500-ZY500,
+JT-931000-ZY1000, JT-932000-ZY2000,
+JT-933000-ZY3000, JT-935000-ZY5000
+Fulfilled Standards
+EN IEC 55015:2019+A11
+EN IEC 61547:2023
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2025-01-07
+Certificate Type
+Certificate of Conformity EMC
+CoC (Certificate of Conformity)
+Certificate of Conformity
+The certificate of conformity (CoC) refers to the product specified in the certificate. The certificate demonstrates that a product sample was tested and evaluated at a specific time, and found to be in conformity with the assessment requirements specified in the certificate.
+A CoC is relevant to importers and exporters to prove that products comply with local regulations.
+This certificate does not imply an assessment of the product’s production and does not permit the use of a TÜV Rheinland test mark.
+The holder of the certificate is authorized to use this certificate in connection in with the EC declaration of conformity unless the product is altered.
+Further Information

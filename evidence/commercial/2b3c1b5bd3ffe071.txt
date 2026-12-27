@@ -1,0 +1,19 @@
+Public page extract
+Source host  fuji-solar.com
+Source SHA-256  2b3c1b5bd3ffe071e2a94db3a1f90a960fce9a12a88296dee56a4e7fb434c37c
+
+Page title
+Hybrid Inverter – Fuji solar
+
+Selected text in the captured page
+Archives
+Categories
+FU-SUN-12/14/16K-SG01LP1 | 12-16KW | Single Phase | 2 MPPT | Hybrid Inverter
+FU-SUN-3.6/5/6/7.6/8K-SG05LP1-EU | 3.6-8KW | Single Phase | 2 MPPT | Hybrid Inverter | Low Voltage Battery
+FU-SUN-3.6/5/6K-SG03LP1-EU | 3.6-6KW | Single Phase | 2 MPPT | Hybrid Inverter | Low Voltage Battery
+FU-SUN-3/3.6/5/6K-SG04LP1 | 3-6KW | Single Phase | 2 MPPT | Hybrid Inverter | Low Voltage Battery
+FU-SUN-5/6/8/10/12K-SG04LP3 | 5-12KW | Three Phase | 2 MPPT | Hybrid Inverter | Low Voltage Battery
+FU-SUN-5/6K-SG01LP1-US SUN-7.6/8K-SG01LP1-US/EU | 5-8KW | Single Phase | 2 MPPT | Hybrid Inverter | Low Voltage Battery
+SUN-29.9/30/35/40/50K-SG01HP3-EU-BM2/3/4 | 29.9-50kW | Three Phase | 2/3/4 MPPT | Hybrid Inverter | High Voltage Battery
+SUN-5/6/8/10/12/15/20/25K-SG01HP3-EU-AM2 | 5-25kW | Three Phase | 2 MPPT | Hybrid Inverter | High Voltage Battery
+SUN-5/6/8/10/12K-SG04LP3 | 5-12kW | Three Phase | 2 MPPT | Hybrid Inverter | Low Voltage Battery

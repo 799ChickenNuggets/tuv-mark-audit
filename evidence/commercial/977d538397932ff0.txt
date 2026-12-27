@@ -1,0 +1,34 @@
+Public page extract
+Source host  multilineaperu.com
+Source SHA-256  977d538397932ff0ef3d849d82a409a7f4dede8e2bb9348e83c06b6804b54062
+
+Page title
+Multilinea | 1066 - ESCALERA FIBRA SIMPLE ACCESO 8 PASOS 113KG 2.44m FTS113-8I AMERICAN BULL
+
+Selected text in the captured page
+eslingas, cadenas y cables
+eslingas
+boa 6x19 a/a
+cobra 6x19 a/f
+galvanizado 6x19 a/c
+cascabel 6x36 a/a
+superflex 6x36 a/f
+especiales (eslinga cadena cable)
+para eslinga 5:1
+para eslinga 7:1
+ESCALERA FIBRA SIMPLE ACCESO 5 PASOS 113KG 1.53m FTS113-5I AMERICAN BULL
+ESCALERA FIBRA SIMPLE ACCESO 6 PASOS 113KG 1.83m FTS113-6I AMERICAN BULL
+ESCALERA FIBRA SIMPLE ACCESO 7 PASOS 113KG 2.13m FTS113-7I AMERICAN BULL
+FIBRA ESCALERA TIJERA SIMPLE 1.53m GFTS5-II GORILLAZ 102KG
+FIBRA ESCALERA TIJERA SIMPLE 1.83m GFTS6-II GORILLAZ 102KG
+FIBRA ESCALERA TIJERA SIMPLE 2.13m GFTS7-II GORILLAZ 102KG
+FIBRA ESCALERA TIJERA SIMPLE 2.44m GFTS8-II GORILLAZ 102KG
+Certificaciones
+Lunes a viernes: 9:00 a.m. a 12:30 p.m.
+Sábados: 9:00 a.m. a 12:30 p.m.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+7ca1ca1c255d47cb  FT-BULL-ESCALERA-FIBRA-TIJERA-SIMPLE-113KG.pdf
+a4ed68191bb6be40  certificado-escalera-bull-fibra-de-vidrio.pdf

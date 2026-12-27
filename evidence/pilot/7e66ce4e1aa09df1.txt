@@ -1,0 +1,45 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  7e66ce4e1aa09df1a69fb4d34d3238d88a01bc628994f716407435be5e952a0b
+
+Page title
+Certificate No. AE 50679241
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+Shenzhen Xihuida Electronics Co., Ltd
+2nd Floor, No. 3 Jiayi Yuan Digital
+Technology Park, Xinshi Community,
+Dalang Street, Longhua District,
+Shenzhen
+518109 Guangdong
+China (Mainland)
+Certificate Number
+AE 50679241
+Order Number
+170418394
+Certified Product
+Power Supply (PD FAST CHARGER)
+Model Designation:
+XHD-PD20W XHD-2530 PD25W
+XHD-PD45W XHD-20WUK XHD-4503
+XHD-PD100W XHD-PD100W2C1A XHD-PD200W
+Fulfilled Standards
+EN 55032:2015+A11+A1
+EN 55035:2017+A11
+EN IEC 61000-3-2:2019+A1+A2
+EN 61000-3-3:2013+A1+A2
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2025-05-28
+Certificate Type
+Certificate of Conformity EMC
+CoC (Certificate of Conformity)
+Certificate of Conformity
+The certificate of conformity (CoC) refers to the product specified in the certificate. The certificate demonstrates that a product sample was tested and evaluated at a specific time, and found to be in conformity with the assessment requirements specified in the certificate.
+A CoC is relevant to importers and exporters to prove that products comply with local regulations.
+This certificate does not imply an assessment of the product’s production and does not permit the use of a TÜV Rheinland test mark.
+The holder of the certificate is authorized to use this certificate in connection in with the EC declaration of conformity unless the product is altered.
+Further Information

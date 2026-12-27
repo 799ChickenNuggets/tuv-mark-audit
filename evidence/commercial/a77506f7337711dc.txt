@@ -1,0 +1,32 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  a77506f7337711dc84c3dda1eee909651fd89792844a130e63dd7005bbd01de8
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. S 50418949
+Certificate Holder
+Zhejiang Zhaoxin Special Fiber
+Technology Co., Ltd.
+999 Touba Rd., Tangpu Ind. Zone,
+Anji County, Huzhou City,
+Zhejiang
+China (Mainland)
+Certificate Number
+S 50418949
+Certified Product
+Ratchet Tie Down
+Model Designation:
+0.8T:ZXRTD08 1.5T:ZXRTD1.5 2T:ZXRTD2 3T:ZXRTD3 4T:ZXRTD4 5T:ZXRTD5 8T:ZXRTD8 8TZXRTD8
+Fulfilled Standards
+EN 12195-2:2000
+EK5/AK6 18-01:2018
+AfPS GS 2019:01 PAK
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2021-06-10
+This certificate is no longer valid.

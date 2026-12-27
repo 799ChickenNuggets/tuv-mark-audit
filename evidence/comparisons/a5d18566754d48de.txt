@@ -1,0 +1,20 @@
+Public page extract
+Source host  jianangauze.suppliergo.com
+Source SHA-256  a5d18566754d48de7f2005288fa5360b75c788ffe058ca75ef241c2ff6649771
+
+Page title
+Quality Control & Certifications - Nantong Jianan Medical Products Co., Ltd.
+
+Selected text in the captured page
+Product Categories
+Quality Control
+Certifications
+Your inquiry content must be between 10 to 5000 characters
+-- Maximum 5 Files, and each file 5M max
+Tuvalu
+2008-11-25
+2009-02-24
+ISO 13845-4
+ISO 13485-3
+ISO 13485-2
+ISO 13485-1

@@ -1,0 +1,41 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  dff44569a584495b01cb1f57bf46f9eb8a9ef3e464d9dac4b0088d43ab3bc2b8
+
+Page title
+Certificate No. AN 50695594
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+ANHUI KINGSUN WASHING MACHINE CO., LTD.
+Longshan Road
+Economic and technological Development Zone
+chuzhou city
+239000 Anhui
+China (Mainland)
+Certificate Number
+AN 50695594
+Order Number
+326067584
+Certified Product
+Clothes Dryer (Tumble Dryer)
+Model Designation:
+KDV25-M996G, KDV25-M998GW, KDV30-M996G
+KDV30-M998GW, KDV40-M996G, KDV40-M998GW
+Fulfilled Standards
+EN 60335-1:2012+A11+A13+A1+A14+A2+A15
+EN IEC 60335-2-11:2022+A11
+EN 62233:2008+AC
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2025-09-24
+Certificate Type
+Certificate of Conf. Low Voltage D.
+CoC (Certificate of Conformity)
+The certificate of conformity (CoC) refers to the product specified in the certificate. The certificate demonstrates that a product sample was tested and evaluated at a specific time, and found to be in conformity with the assessment requirements specified in the certificate.
+A CoC is relevant to importers and exporters to prove that products comply with local regulations.
+This certificate does not imply an assessment of the product’s production and does not permit the use of a TÜV Rheinland test mark.
+The holder of the certificate is authorized to use this certificate in connection in with the EC declaration of conformity unless the product is altered.
+Further Information

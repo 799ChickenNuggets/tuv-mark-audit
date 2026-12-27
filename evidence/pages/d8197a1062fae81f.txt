@@ -1,0 +1,110 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  d8197a1062fae81f408d18f7934a75030c1e90c148decc2f7c74f71d7b443720
+
+Page title
+Non-Pressurized Evacuated Tube Solar Water Heater
+
+Selected text in the captured page
+Non-Pressurized Solar Water Heater with 58 mm Evacuated Tubes
+Key attributes
+Other recommendations for your business
+200 L Non-Pressurized Thermal Solar Water Heater with Evacuated Tubes
+150 L Balcony Wall-Mounted Solar Water Heater with Evacuated Glass Tubes
+200 L Non-Pressurized Vacuum Tube Solar Water Heater with 24 Tubes
+300 L Non-Pressurized Solar Water Heater with 32 Evacuated Glass Tubes
+200L 300L Non-Pressure Solar Water Heater with Evacuated Glass Tubes
+200 L Pressurized Thermal Solar Water Heater with Stainless Steel 316 Tank
+150 L Pressurized Solar Water Heater with Heat Pipe Tubes and Electric Backup
+200 L Non-Pressurized Solar Water Heater with 20 Vacuum Tubes for Home
+100 L Non-Pressurized Solar Water Heater with 30 Evacuated Tubes
+200 L Heat Pipe Solar Water Heater with 20 Evacuated Tubes and Stainless Steel Tank
+Product Overview
+Product Specifications
+Specification Details
+Product type Non-pressurized solar water heater with evacuated-tube collector
+Inner tank Food-grade stainless steel; detailed specification states SUS304-2B, 0.31 mm. The product attribute separately references stainless steel 316L; material grade should be confirmed for the selected model.
+Outer tank Painted / colored steel shell; detailed specification identifies 201 stainless steel sheet, 0.31 mm
+Support frame / bracket Product attributes list aluminum alloy; detailed specification lists 1.2 mm SS 202 stainless steel sheet. Frame material should be confirmed for the ordered configuration.
+Collector tubes All-glass evacuated tubes, high-borosilicate glass; 58 mm outer diameter, 47 mm inner diameter, 1,800 mm length; AL-N-AL absorber coating
+Tube wall thickness 2.0–2.2 mm (reference comparison data)
+Insulation Polyurethane foam, 50–65 mm in the general specification; comparison table lists 50 mm and density of 36 kg/m³
+Heat retention 72 hours stated in the product specification; test conditions are not specified in the supplied product information
+Hail resistance 25 mm hail resistance stated in the product specification
+System operation Passive thermosiphon circulation; gravity supplies outlet pressure unless a booster pump is installed
+Packaging Cartons, plywood cases or pallets; additional terms also list export cartons
+Payment terms L/C, T/T and D/P in product attributes; detailed terms list L/C and T/T
+Minimum order quantity 1 unit in product attributes; detailed terms state 2 sets. Confirm the applicable MOQ for the selected model and order configuration.
+Delivery time 10 working days in product attributes; detailed terms state 15 days after receipt of payment. Confirm schedule and start point in the purchase agreement.
+Port and shipping Ningbo or Shanghai; sea freight
+Origin / brand China; PASSION or OEM
+Certification attribute CE listed; refer to the certification records and their stated scopes below
+Configuration Reference
+Parameter Reference A Reference B Reference C
+Storage tank capacity 100 L 150 L 200 L
+Inner tank diameter 360 mm 360 mm 360 mm
+Insulation material / thickness Polyurethane / 50 mm Polyurethane / 50 mm Polyurethane / 50 mm
+Insulation density 36 kg/m³ 36 kg/m³ 36 kg/m³
+Outer tank diameter 460 mm 460 mm 460 mm
+Collector tube count 12 15 20
+Tube outer / inner diameter 58 / 47 mm 58 / 47 mm 58 / 47 mm
+Tube length 1,800 mm (general specification) 1,800 mm (general specification) 1,800 mm (general specification)
+Aperture area (source value) 0.96 m² 1.2 m² 1.63 m²
+System output Q factor at 16 MJ/m² (source value) 14.454 16.090 25.063
+Hail test statement 25 mm resistance 25 mm resistance 25 mm resistance
+Optional Accessories
+Operating Principle and Installation
+Installation and commissioning checks
+Manufacturer Profile
+Certification Records
+CE Certificate — Solar Water Heater
+CE Certificate — Electric Auxiliary Heating Solar Water Storage Tank
+Product Images
+Bulk Procurement FAQ
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+CE certificates listed
+Tank capacity options shown in reference data
+Model / capacity references
+Food-grade stainless steel; detailed specification states SUS304-2B, 0.31 mm. The product attribute separately references stainless steel 316L; material grade should be confirmed for the selected model.
+Polyurethane foam, 50–65 mm in the general specification; comparison table lists 50 mm and density of 36 kg/m³
+1 unit in product attributes; detailed terms state 2 sets. Confirm the applicable MOQ for the selected model and order configuration.
+Certification attribute
+CE listed; refer to the certification records and their stated scopes below
+The following comparison values are reproduced from the supplied technical tables. Confirm the final tank size and tube count as one matched configuration before order placement.
+Storage tank capacity
+36 kg/m³
+Verify roof or support structure capacity, anchorage, wind exposure and safe access before installation.
+Confirm the selected tank capacity, tube count, frame material, plumbing interfaces and local electrical requirements before assembly.
+The certificates below are displayed with their stated issuing bodies, dates, standards and scopes. A certificate's scope is limited to the equipment and requirements identified in that certificate and should not be read as blanket certification of every product configuration.
+Certificate number:
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+AN 50313305 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+How should the capacity and model configuration be confirmed?
+Specify the required inner-tank grade and thickness, outer-shell construction, bracket material and thickness, tube dimensions, insulation thickness and interfaces. Agree sampling frequency, measurement methods, acceptance tolerances and traceability requirements in the inspection plan. Request material certificates where applicable and verify the delivered configuration against approved documents.
+Inspection scope and reporting should be agreed before order confirmation. Buyers may specify pre-shipment inspection, dimensional and visual checks, leak checks where applicable, electrical checks for auxiliary heaters, and review of material or test documents. Confirm availability of MTCs, product test reports and independent inspection services for the exact model and batch.
+What technical and after-sales support should be agreed?
+Agree the signed quotation and purchase order, approved configuration and drawings, packing list, commercial invoice, certificate and test-document copies relevant to the ordered model, and shipping documents. Verify that names, quantities, model identifiers and destination details are consistent across the transaction documents.
+Resolve capacity, material, frame, MOQ and lead-time differences in a signed order specification.
+Verify certificate validity, issuing body, product identity and scope for the exact configuration.
+30-Tube Heat Pipe Solar Collector with 58 mm by 1800 mm Evacuated Tubes
+3LSIS 24V Solar Water Pump with Screw Impeller and Integrated MPPT Controller
+USD10/UNIT
+SR609C Solar Water Heater Controller, 220 V or 110 V, 0–99°C Temperature Range
+Solar Water Heater Circulating Pump RS15/6, 10 Bar, Three-Speed Control
+USD60/UNIT
+LSPS DC Brush Solar Deep Well Pump with 20 m Cable for Clean Water
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

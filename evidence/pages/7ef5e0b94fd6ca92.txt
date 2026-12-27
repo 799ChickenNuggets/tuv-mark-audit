@@ -1,0 +1,56 @@
+Public page extract
+Source host  ara-arbeitsschutz.de
+Source SHA-256  7ef5e0b94fd6ca92e30d1434a091e1b44707c87c0cacde12b05013ab68737912
+
+Page title
+HASE Oslo K, Schweißerhandschuh aus Narbenleder, Kevlar-Nähte, Typ A, 3211060
+
+Selected text in the captured page
+Beschreibung
+HASE Oslo K 3211060 - Schweißerhandschuh aus Rindnarbenleder mit Kevlar-Nähten
+Produkt-Highlights
+Normen, Zertifizierungen und Schutzklassen
+Technische Daten und Eigenschaften
+Materialaufbau und Beschichtung
+Größen und Verpackungseinheiten
+Branchen und Einsatzbereiche
+Dokumente & Downloads
+Datenblatt (deutsch)
+Datenblatt (englisch)
+Gebrauchsanleitung
+Spezifikationen
+Marken Hase Safety Gloves
+Farbe
+Geschlecht Unisex
+Handschuh-Groessen 9 , 10 , 11
+Eigenschaften (Handschuhe) mechanische Gefahren
+Normen EN 388 , EN 407 , EN 12477
+Angaben zur Produktsicherheit
+Ähnliche Artikel
+HASE Kairo I, Schweißerhandschuh aus Spaltleder, Typ A, 295000
+HASE Kuba I, Schweißerhandschuh aus Spaltleder, Typ A, 302020
+HASE Peru K, Schweißerhandschuh aus Nappaleder, Kevlar-Nähte, Typ A, Schnittschutz C, 403835K
+HASE Aruba II, Schweißerhandschuh aus Nappaleder, Kevlar-Nähte, Typ B, 403860
+HASE Oslo, Schweißerhandschuh aus Narbenleder, Typ A, 100500
+HASE Weser Eco-Tan, Schweißerhandschuh aus Nappaleder, chromfrei, Typ B, 6522035
+HASE Kairo II, Schweißerhandschuh aus Narben-/Spaltleder, Typ A, 296000
+HASE Chile, Schweißerhandschuh aus Nappaleder, Kevlar-Nähte, Typ B, 403840
+HASE Mühlheim Blue, Schweißerhandschuh aus Spaltleder, verstärkt, ESD, Typ A, 301080
+EN 388: 3143X
+EN 407: 413X4X
+EN 12477: Typ A
+TÜV GS
+- Geprüfte Sicherheit
+Hase Safety Gloves
+EN 388
+EN 407
+EN 12477
+Hase Safety Gloves GmbH
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+9f724e3a656eb3e1  dat_kon_oslo_k_3211060.pdf
+f386dd5af45cb6c9  dat_kon_oslo_k_3211060.pdf
+653f10399ab3a121  en_dat_kon_oslo_k_3211060.pdf
+ea19646e1124ec72  en_dat_kon_oslo_k_3211060.pdf

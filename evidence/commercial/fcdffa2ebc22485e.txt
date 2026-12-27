@@ -1,0 +1,45 @@
+Public page extract
+Source host  www.thermalsolarwaterheater.com
+Source SHA-256  fcdffa2ebc22485ee8c045d7fc696aecc8ee6cd3e0ed2d904c6e5fc956307ff3
+
+Page title
+China JIAXING PASSION NEW ENERGY TECHNOLOGY CO., LTD. quality control
+
+Selected text in the captured page
+JIAXING PASSION NEW ENERGY TECHNOLOGY CO., LTD. quality control
+Thermal Solar Water Heater
+Flat Plate Solar Water Heater
+Heat Pipe Solar Water Heater
+Flat Plate Solar Collector
+Heat Pipe Solar Collector
+Vacuum Tube Solar Water Heater
+Split Solar Water Heater
+Pre Heated Solar Water Heater
+U Pipe Solar Collector
+Vacuum Tube Solar Collector
+Thermal Solar Collector
+Solar Water Heater Controller
+Solar Pump Station
+Solar Water Heater Accessories
+Solar Water Pumping System
+300L Pressurized Solar Water Heater 20tubes Pressure Heat Pipe Solar Collector 200L White Solar Water Tank Silver Tank
+Inclined Roof Stainless Steel Solar Water Heater 304 Presssure Solar Water Heating
+Rooftop Presssure Solar Water Heater 300L Compact Heat Pipe Solar Heating System
+Split Pressurized Solar Water Heater 300 Liter , Electric Solar Water Heater
+150L Solar Panel Hot Water Heater , Solar Assisted Water Heater Blue Titanium
+Compact Pressure Solar Water Heater 150 Liter Anode Oxidation Coating
+Your message must be between 20-3,000 characters!
+Certification
+Our company through ISO9001:2008 certified.
+The products certified with CE, Solar Keymark EN12975 and SRCC OG-100 and have a good quality reputation throughout Europe, South America, South Africa and Middle-East countries.
+IT041148PS170410
+AN50313305
+2016-06-02
+2017-06-01
+TUV
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+d48f1bf923cc07c5  jiaxing_passion_new_energy_technology_co_ltd.jpg
+8d0a96ddec90254c  qd16358355-jiaxing_passion_new_energy_technology_co_ltd.jpg

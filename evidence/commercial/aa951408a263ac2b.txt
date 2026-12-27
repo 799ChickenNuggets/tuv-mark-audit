@@ -1,0 +1,33 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  aa951408a263ac2b5e7cb67376619e42a491129b92ba025d78d8e5647a7a5498
+
+Page title
+Product attestations matching "SL-1000A"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "SL-1000A" found 3 results.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+Zhejiang Hand Brand Lifting Machinery Co., Ltd.
+China (Mainland)
+Certificate of Conformity (Module A)
+Chain Hoist
+SL-025A SL-050A SL-100A SL-150A SL-2...
+50059736
+50181676
+50200157
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

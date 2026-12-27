@@ -1,0 +1,149 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  3baa1f0b8c814e7ab119f45aa97f45caf9a05d766babbc331b2b70e0589d8e28
+
+Page title
+150W LED Sports Ground Floodlight | DUALRAYS
+
+Selected text in the captured page
+150W LED Sports Ground Floodlight IP65 IK08 with Adjustable Beam Optics
+Key attributes
+Other recommendations for your business
+2 ft 20 W IP65 LED Moisture-Proof Lamp with Optional 4 W Emergency Backup
+D5 IP65 LED Moisture-Proof Light with Selectable CCT and DIP Power, 600–1500 mm
+5 ft 60 W D5 LED Moisture-Proof Light with DIP Power and 3-CCT Selection
+150W LED Outdoor Flood Light, 22,500 lm, IP66, 5-Year Warranty
+900W LED Sports Ground Floodlight with Meanwell Driver for Stadiums and Arenas
+1000W Modular LED Sports Floodlight IP65 for Stadiums and Sports Grounds
+600W LED Basketball Court Floodlight, 96,000 lm, IP65, Meanwell ELG/HLG Driver
+300 W LED Sports Ground Floodlight IP66 with Dimming and Selectable Optics
+200W LED Stadium Floodlight with 25,000 lm Output for Sports Grounds
+600W IP65 LED Sports Ground Floodlight, Aluminum and PC, 96,000 lm Output
+IP65 150W IK08 LED Sports Ground Flood Lights
+Product Specifications
+Brand DUALRAYS
+Attribute model number DR-FL600-DGXP
+Title power reference 150 W
+Detailed series models DR-SPL300-DGXX, DR-SPL600-DGXX, DR-SPL900-DGXX, DR-SPL1200-DGXX, DR-SPL1500-DGXX, DR-SPL1800-DGXX
+Input voltage AC 200–240 V, 50/60 Hz
+System efficacy 130–140 lm/W; 150–160 lm/W optional
+Maximum lumen output by series model 48,000 lm (300 W); 96,000 lm (600 W); 144,000 lm (900 W); 192,000 lm (1,200 W); 240,000 lm (1,500 W); 288,000 lm (1,800 W), each ±5%
+LED source SMD3030 or SMD5050
+Standard CCT 5,000 K; 3,000 K, 4,000 K, 5,700 K, and 6,500 K optional
+Color rendering CRI >70 Ra standard; >80 Ra optional
+Color consistency SDCM <5
+Power factor / THD Power factor >0.95; THD <10%
+Beam optics Symmetrical 25°, 40°, 50°, or 90° options
+Driver and controls Mean Well ELG/HLG driver options; 1–10 V, DALI, PWM, or Zigbee dimming options
+Ingress protection IP65 in detailed series data; other supplied records list IP66. Confirm exact model rating and evidence.
+Impact protection IK08 in product title; general attributes list IK10. Confirm exact model rating and test evidence.
+Materials Product attribute: 6063 aluminium alloy and PC. Detailed series description: aluminium and PC.
+Rated service life 70,000 hours at Ta = 30°C, L70 (manufacturer-stated)
+Operating temperature −40°C to +50°C
+Storage temperature −40°C to +65°C
+Switching cycles / start time 100,000 cycles; 0.5 seconds stated
+Protection functions Open-circuit, short-circuit, over-voltage, and over-temperature protection
+Electrical protection class Class I
+Finish Black RAL 9017 standard; white RAL 9016 optional
+Origin Shenzhen, China
+Warranty / guarantee 5 years stated
+Supply capacity 50,000 pieces per month stated
+MOQ / price 1 piece stated; price negotiable
+Payment terms L/C, T/T, or Western Union
+Lead time 5–15 business days stated; confirm schedule against order quantity and configuration.
+Packaging Neutral packaging; OEM/ODM packaging available
+Certification statement in product attributes CE, RoHS, LM79, LM80, TUV/GS, SAA, RCM, CB, and D-Mark listed as available; confirm model-specific documents and applicability.
+Reference Model Series
+Model System power Maximum output Net weight Carton size (mm) Qty/carton
+DR-SPL300-DGXX 300 W 48,000 lm ±5% 8.5 kg 585 × 315 × 260 1
+DR-SPL600-DGXX 600 W 96,000 lm ±5% 17.4 kg 625 × 620 × 260 1
+DR-SPL900-DGXX 900 W 144,000 lm ±5% 26.1 kg 625 × 820 × 260 1
+DR-SPL1200-DGXX 1,200 W 192,000 lm ±5% 34.2 kg 625 × 1,150 × 260 1
+DR-SPL1500-DGXX 1,500 W 240,000 lm ±5% 39.3 kg 790 × 1,240 × 260 1
+DR-SPL1800-DGXX 1,800 W 288,000 lm ±5% 42.1 kg 790 × 1,240 × 260 1
+Configuration options
+Applications and Installation Considerations
+Engineering and commissioning checklist
+Manufacturer Profile
+Established 2010
+Employee range 50–100
+Business roles Manufacturer, distributor/wholesaler, exporter, and seller
+Product context LED lighting products, including the sports-ground floodlight series described on this page
+Certificates and Quality Records
+Selected records relevant to lighting and management systems
+IK10 Test Report
+RoHS Certificate
+TÜV Rheinland EMC Certificate
+TÜV Rheinland Low Voltage Certificate
+SAA Certificate of Suitability
+ISO 9001:2015
+ISO 14001:2015
+National High-Tech Enterprise
+Utility Model Patent
+Additional listed records
+Record Issuer / reference Stated scope or subject
+TÜV/GS TÜV SÜD; Z1A 18 06 05099 001 Fixed general-purpose luminaires (LED panel light).
+TÜV Low Voltage TÜV SÜD; N8A 18 06 05099 003 Fixed general-purpose luminaires (LED panel light).
+TÜV EMC TÜV SÜD; E8A 18 06 05099 002 Fixed general-purpose luminaires (LED panel light).
+CE EMC / Low Voltage Shenzhen Anbotek; AT18240EC200491 / AT18240SC200244 Listed model scope covers D6 LED tri-proof light models, not this floodlight series unless independently confirmed.
+IP67 / IP69K test reports Shenzhen Anbotek; 18290KC20123601 / 18290KC20123701 Listed scope: D6 LED tri-proof light.
+SAA certificates SAA Approvals; multiple certificate references Records cover LED flood lights, street lights, tri-proof lights, high-bay lights, and panel lights as individually stated.
+UL certificate UL LLC; 20151023-E475887 Hazardous-location luminaires; listed DR-EXHB models.
+Trademark registrations EU, United States, and China intellectual property offices DUALRAYS brand registrations; these are intellectual property records, not product safety approvals.
+Membership and awards SSLA; BST Testing Group; China Intelligent Network Organizational membership and award records; not product conformity certificates.
+Export Fulfillment Evidence
+Timeframe / period Consolidated product categories and HS codes Target region / major markets Consolidated volume / shipment profile
+2025-08 Metal LED electric luminaires; HS 940549900000 Panama, Central America One documented commercial batch; recorded gross weight 120 kg.
+Procurement verification checklist
+Buyer FAQ and Due-Diligence Checklist
+Procurement due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+150 W title reference
+IP65 in detailed series data
+IK08 title reference
+Specifications consolidated from the product attributes and detailed series description. Model-dependent values and options are identified separately to support accurate RFQ comparison.
+Attribute model number
+DR-FL600-DGXP
+150 W
+Detailed series models
+DR-SPL300-DGXX, DR-SPL600-DGXX, DR-SPL900-DGXX, DR-SPL1200-DGXX, DR-SPL1500-DGXX, DR-SPL1800-DGXX
+Input voltage
+AC 200–240 V, 50/60 Hz
+Maximum lumen output by series model
+48,000 lm (300 W); 96,000 lm (600 W); 144,000 lm (900 W); 192,000 lm (1,200 W); 240,000 lm (1,500 W); 288,000 lm (1,800 W), each ±5%
+SMD3030 or SMD5050
+Mean Well ELG/HLG driver options; 1–10 V, DALI, PWM, or Zigbee dimming options
+IP65 in detailed series data; other supplied records list IP66. Confirm exact model rating and evidence.
+IK08 in product title; general attributes list IK10. Confirm exact model rating and test evidence.
+Open-circuit, short-circuit, over-voltage, and over-temperature protection
+Supply capacity
+Certification statement in product attributes
+CE, RoHS, LM79, LM80, TUV/GS, SAA, RCM, CB, and D-Mark listed as available; confirm model-specific documents and applicability.
+Model
+DR-SPL300-DGXX
+300 W
+8.5 kg
+DR-SPL600-DGXX
+600 W
+17.4 kg
+DR-SPL900-DGXX
+900 W
+26.1 kg
+DR-SPL1200-DGXX
+1,200 W
+34.2 kg
+DR-SPL1500-DGXX
+1,500 W
+39.3 kg
+DR-SPL1800-DGXX
+1,800 W
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+939d06a19115480c  31180105_s-w800xh800.jpg
+9c22116ea29c4174  31180109_s-w800xh800.jpg

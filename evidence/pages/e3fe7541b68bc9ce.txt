@@ -1,0 +1,102 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  e3fe7541b68bc9ceea73889be67a7cf1e67d528006e889b8ea55d9b30f650af1
+
+Page title
+Pressurized Heat Pipe Solar Water Heater | 200–300 L
+
+Selected text in the captured page
+Pressurized Heat Pipe Solar Water Heater with 200 L or 300 L Stainless Steel Tank
+Key attributes
+Other recommendations for your business
+Integrated Heat Pipe Solar Water Heater 150–300 L with Stainless Steel Tank
+Pressurized Heat Pipe Solar Water Heater 100–300 L with 0.6 MPa Working Pressure
+300 L Pressurized Heat Pipe Solar Water Heater with 0.6 MPa Working Pressure
+300 L Pressurized Heat Pipe Solar Water Heater with 0.6 MPa Maximum Working Pressure
+200 L Heat Pipe Solar Water Heater with 6 Bar High-Pressure Tank
+200 L Pressurized Heat Pipe Solar Water Heater with SUS304 Tank, 6 Bar
+200 L Pressurized Heat Pipe Solar Water Heater with 20 Borosilicate Vacuum Tubes
+200 L Pressurized Heat Pipe Solar Water Heater with Stainless Steel Tank and Electric Backup
+200 L Pressurized Heat Pipe Solar Water Heater with SUS304 Stainless Steel Tank
+250L Rooftop Heat Pipe Solar Water Heater with 6 Bar Pressurized Tank
+Integrated Pressurized Solar Water Heater Rooftop Stainless Steel Solar Heating System
+Technical Specifications
+Parameter Specification
+Product type Integrated, pressurized solar water heater; heat-pipe collector
+Model / capacity Product attributes: 200 L / 300 L. Reference series: PT-H-10, PT-H-15, PT-H-18, PT-H-20, PT-H-24, PT-H-25 and PT-H-30, corresponding to 100 L, 150 L, 180 L, 200 L, 240 L, 250 L and 300 L tanks.
+Inner tank Stainless steel 304/316; detailed description specifies food-grade SUS304-2B, 1.2 mm thickness. Series table also lists SUS316L as an option.
+Insulation 55 mm high-density polyurethane foam; stated density 45 kg/m³
+Working pressure 0.6 MPa maximum pressure is stated in the product description and series table; verify rating for the ordered model.
+Collector tubes 3.3 borosilicate glass with selective coating; 58 mm diameter × 1,800 mm length. Reference 300 L configuration: 30 tubes.
+Heat pipe Red copper TU1 with working fluid identified as water; condenser diameter × length: 14 mm × 70 mm; stated transfer power ≥150 W.
+Vacuum level Stated as P ≤ 0.005 Pa in the description; model-series table states P ≤ 5 × 10⁻³ (unit as represented in the source specification).
+Optical performance Solar absorption: 0.93–0.96 (AM1.5); emission ratio: 0.04–0.06 at 80°C ± 5°C.
+Thermal figures Idle-sunning parameter: Y = 220–260 m²·°C/k; average heat-loss coefficient: 0.6–0.7 W/(m²·°C). Confirm test method and units with the supplier before engineering comparison.
+Connections Male G 1/2 and G 3/4 inlet/outlet connections
+Mounting structure Dual-purpose bracket for flat or inclined roofs. Reference materials include galvanized steel, aluminum alloy, SUS201, SUS304 2B and SUS316L; listed angles: 0°, 20°, 30° and 45°.
+Welding / fasteners Argon arc welding; stainless-steel fastening screws
+Absorber area 2.125 m² stated for the described 300 L configuration. Series reference lists model-specific areas.
+Packaging Cartons, plywood cases and/or pallets; confirm export packing configuration and dimensions per order.
+Brand / origin PASSION / OEM; China
+Payment / trade terms L/C or T/T listed in product attributes. Detailed description also references Western Union and FOB, CFR or CIF; confirm the agreed contract terms.
+Warranty stated 5 years for the complete system, 15 years for vacuum tubes and 1 year for accessories. Confirm coverage, exclusions and claim process in the sales contract.
+Minimum order / supply MOQ: 1 unit; stated supply ability: 5,000 units/month
+Reference Model Series
+Model PT-H-10 PT-H-15 PT-H-18 PT-H-20 PT-H-24 PT-H-25 PT-H-30
+Tank capacity 100 L 150 L 180 L 200 L 240 L 250 L 300 L
+Tube quantity 10 15 18 20 24 25 30
+Contour aperture area 1.23 m² 1.84 m² 2.22 m² 2.47 m² 2.96 m² 3.08 m² 3.70 m²
+Aperture area 0.95 m² 1.42 m² 1.70 m² 1.89 m² 2.27 m² 2.36 m² 2.83 m²
+Absorption area 0.82 m² 1.22 m² 1.46 m² 1.62 m² 1.96 m² 2.04 m² 2.43 m²
+System Features and Engineering Notes
+Installation and Commissioning Controls
+Product Images and Videos
+Product Videos
+Manufacturer Profile
+Certification Records and Scope
+CE — Certificate IT041448PS170410
+CE — Certificate AN 50313305 0001
+Buyer FAQ
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Nominal capacity
+200 L / 300 L options; model-series reference also lists 100–300 L.
+Maximum pressure stated as 0.6 MPa; verify the final rated operating pressure and safety-device settings for the selected configuration.
+55 mm high-density polyurethane foam, with a stated density of 45 kg/m³.
+Model / capacity
+Stainless steel 304/316; detailed description specifies food-grade SUS304-2B, 1.2 mm thickness. Series table also lists SUS316L as an option.
+55 mm high-density polyurethane foam; stated density 45 kg/m³
+0.6 MPa maximum pressure is stated in the product description and series table; verify rating for the ordered model.
+Red copper TU1 with working fluid identified as water; condenser diameter × length: 14 mm × 70 mm; stated transfer power ≥150 W.
+Stated as P ≤ 0.005 Pa in the description; model-series table states P ≤ 5 × 10⁻³ (unit as represented in the source specification).
+Idle-sunning parameter: Y = 220–260 m²·°C/k; average heat-loss coefficient: 0.6–0.7 W/(m²·°C). Confirm test method and units with the supplier before engineering comparison.
+Dual-purpose bracket for flat or inclined roofs. Reference materials include galvanized steel, aluminum alloy, SUS201, SUS304 2B and SUS316L; listed angles: 0°, 20°, 30° and 45°.
+2.125 m² stated for the described 300 L configuration. Series reference lists model-specific areas.
+Model
+Tank capacity
+A 300 L reference configuration lists 30 tubes, 58 mm × 1,800 mm, a 2.125 m² absorber area and a galvanized-steel bracket. Verify configuration against the model schedule.
+Check roof load capacity, anchorage, exposure, orientation and local wind or snow requirements before installation.
+Confirm heater voltage, power, protective earthing and electrical protection before energizing any auxiliary heater or controller.
+The records below are displayed with their stated certification scopes. Buyers should match the certificate holder, product model, applicable directive or standard, validity and shipment configuration against the documents for the ordered goods.
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU.
+This certificate record identifies a solar water heater scope. Confirm the certificate’s current status and exact model coverage for the proposed order.
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC.
+This record is scoped to the electrically operated auxiliary heating device described above; it should not be interpreted as certification of every complete solar water-heater configuration.
+Can the minimum order quantity or capacity mix be customized?
+The description specifies a 1.2 mm food-grade SUS304-2B inner tank and lists SUS316L as a series option. Require the purchase specification to identify the exact grade, finish, thickness and components covered. Where required, request material test certificates traceable to the production lot and define dimensional and weld acceptance criteria before manufacture.
+Can inspection reports, material certificates or third-party tests be supplied?
+Agree required documents in advance, such as material certificates, production inspection records, pressure or leakage test reports, electrical safety documentation for auxiliary heaters, and independent inspection reports. Specify the inspection standard, sampling plan, acceptance criteria, issuing party and document delivery milestone in the purchase contract.
+Which technical documents should be approved before production?
+Match the contracting entity, beneficiary bank details, invoice issuer and certificate holder to verified corporate records.
+Confirm model, volume, tank materials and thickness, collector quantity, pressure rating and included accessories on the signed technical schedule.
+Review certificate scope, issuing body, model coverage, issue details and current validity for the destination market.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

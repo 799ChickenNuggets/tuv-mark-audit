@@ -1,0 +1,36 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  53bdfd4e0f5efc30303062fb6eebef6363e0559ba90d5a12cd768fff3de555d1
+
+Page title
+Certificate No. RT 60098386
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+LG Electronics Inc.
+222, LG-ro, Jinwi-myeon
+Pyeongtaek-si
+17709 Gyeonggi-do
+Republic of Korea
+Certificate Number
+RT 60098386
+Order Number
+133039523
+Certified Product
+Radio Equipment (LED TV)
+Model Designation:
+42LY75##-Z#, 42LW75##-Z#
+Fulfilled Standards
+Directive 1999/5/EC (R&TTE)
+Article 3.1(a) Health
+Article 3.1(a) Electrical Safety
+Article 3.1(b) EMC
+Article 3.2 Radio spectrum
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2014-12-12
+Certificate Type
+EU-Type Examination Certificate
+Further Information

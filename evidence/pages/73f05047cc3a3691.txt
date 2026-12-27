@@ -1,0 +1,111 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  73f05047cc3a3691c9e7b054bb6e7d543d8266441374f50bc2ac5087b4ed2bc1
+
+Page title
+200L Heat Pipe Solar Water Heater | 20-Tube System
+
+Selected text in the captured page
+200L Pressurized Heat Pipe Solar Water Heater with 20 Evacuated Glass Tubes
+Key attributes
+Other recommendations for your business
+Integrated Heat Pipe Solar Water Heater 150–300 L with Stainless Steel Tank
+Pressurized Heat Pipe Solar Water Heater 100–300 L with 0.6 MPa Working Pressure
+300 L Pressurized Heat Pipe Solar Water Heater with 0.6 MPa Working Pressure
+300 L Pressurized Heat Pipe Solar Water Heater with 0.6 MPa Maximum Working Pressure
+200 L Heat Pipe Solar Water Heater with 6 Bar High-Pressure Tank
+200 L Pressurized Heat Pipe Solar Water Heater with SUS304 Tank, 6 Bar
+200 L Pressurized Heat Pipe Solar Water Heater with 20 Borosilicate Vacuum Tubes
+200 L Pressurized Heat Pipe Solar Water Heater with Stainless Steel Tank and Electric Backup
+200 L Pressurized Heat Pipe Solar Water Heater with SUS304 Stainless Steel Tank
+250L Rooftop Heat Pipe Solar Water Heater with 6 Bar Pressurized Tank
+200L Pressure Solar Water Heater, 20-Tube High-Pressure Solar Collector
+Product type Integrated pressurized solar water heater with heat-pipe collector
+Reference configuration PT-H-20: 200L storage tank and 20 tubes
+Other documented configuration 300L tank with 30 tubes; product description identifies a 300L tank and 30 tubes
+Working pressure 0.6 MPa (6 bar), as stated in the product specifications
+Inner tank material Food-grade stainless steel; description specifies SUS304-2B, while attribute data lists Stainless Steel 316
+Insulation 55 mm high-density polyurethane foam; description states 45 kg/m³
+Collector Heat-pipe evacuated glass tubes; 3.3 borosilicate glass with selective coating
+Minimum order quantity Attribute data: 1 unit; FAQ in source documentation: 4 sets. Confirm the order-specific MOQ.
+Price and payment Price negotiable; listed terms include L/C and T/T
+Production and delivery references Supply ability listed as 5,000 units/month; listed delivery time 10 working days. Source remarks also state 7–15 working days, depending on order conditions.
+Packaging Cartons, plywood cases or pallets; source FAQ distinguishes plywood cases for LCL shipments and export cartons for full-container shipments
+Origin / brand China / PASSION or OEM
+Technical Specifications
+System structure Integrated, pressurized system; hot-water delivery is driven by the incoming water supply pressure
+Tank outer material Description: 0.4 mm color steel or fluorocarbon-coated steel. Series table also lists colored steel, SUS201, SUS304 2B or SUS316L options.
+Tank inner material Product description: food-grade 1.2 mm SUS304-2B stainless steel. Attribute data: Stainless Steel 316. Series table lists SUS304 2B / SUS316L. Confirm grade and thickness for the ordered model.
+Tank insulation 55 mm high-density polyurethane foam, stated density 45 kg/m³
+Inlet and outlet connections Male G 1/2 and G 3/4
+Maximum system pressure 0.6 MPa (6 bar)
+Evacuated tube 3.3 borosilicate glass; 58 mm diameter × 1,800 mm length; 1.6 mm glass thickness stated in description
+Tube coating Selective absorber coating; description gives N/Al coating and the series table references SS-AL-Nx/Cu coating
+Vacuum level ≤ 0.005 Pa in the product description; series table states ≤ 5 × 10⁻³ Pa
+Optical / thermal data Absorptance: 0.93–0.96 (AM1.5); emittance: 0.04–0.06 at 80°C ± 5°C; daily heat gain listed as 8.5 MJ/m² in the series table
+Heat-pipe details Condenser: Ø14 × 70 mm; 0.5 mm thickness; TU1 red copper and water; transfer power ≥150 W; listed working and welding pressure: 4 MPa
+Absorber area 2.125 m² stated for the described configuration; series table gives model-specific values
+Support bracket Description: 1.5 mm galvanized steel. Series options include coated galvanized steel, aluminum alloy and stainless steel; listed installation angles: 0°, 20°, 30° or 45°
+Tank ports and fittings Five tank openings are described for air vent, water inlet, water outlet, electric heater and magnesium rod
+Welding and fasteners Argon arc welding; stainless-steel screws
+Seal material EPDM dustproof rubber
+Optional accessories Electric heater, intelligent controller, pressure/temperature valve, magnesium rod, temperature sensor, air vent valve, vacuum valve and check valve
+Reference Model Series
+Model Tank capacity Tube quantity Contour aperture area Aperture area Absorption area
+PT-H-10 100L 10 1.23 m² 0.95 m² 0.82 m²
+PT-H-15 150L 15 1.84 m² 1.42 m² 1.22 m²
+PT-H-18 180L 18 2.22 m² 1.70 m² 1.46 m²
+PT-H-20 200L 20 2.47 m² 1.89 m² 1.62 m²
+PT-H-24 240L 24 2.96 m² 2.27 m² 1.96 m²
+PT-H-25 250L 25 3.08 m² 2.36 m² 2.04 m²
+PT-H-30 300L 30 3.70 m² 2.83 m² 2.43 m²
+Shared series construction Inner tank: SUS304 2B / SUS316L listed. Outer tank options: colored steel (silver or white), SUS201, SUS304 2B or SUS316L. Insulation: high-density polyurethane foam.
+Tube and pressure data Working pressure: 0.6 MPa. Tube specification: Ø58 × 1,800 mm, 3.3 borosilicate glass; vacuum level ≤ 5 × 10⁻³ Pa.
+Bracket options Coated galvanized steel, aluminum alloy, SUS201, SUS304 2B or SUS316L; listed mounting angles 0°, 20°, 30° or 45°.
+Optional components Pressure/temperature valve, electric heater and magnesium bar.
+OEM marking Source documentation states that logo printing on product and packaging is available for container orders.
+Operating Principle and Installation Considerations
+Product Description and Images
+Construction and materials
+Performance and assembly references
+System operation
+Documented application and configuration features
+Accessories listed in source documentation
+Commercial and service references
+Manufacturer Profile
+Established 1996
+Employee count 100–150
+Business type Manufacturer and exporter
+Product brand PASSION / OEM
+Product category represented on this page Pressurized solar water heaters and heat-pipe solar collectors
+Certification Records
+CE Certificate
+Bulk Buyer FAQ
+Procurement Due-Diligence Checklist
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Food-grade stainless steel; description specifies SUS304-2B, while attribute data lists Stainless Steel 316
+55 mm high-density polyurethane foam; description states 45 kg/m³
+Description: 0.4 mm color steel or fluorocarbon-coated steel. Series table also lists colored steel, SUS201, SUS304 2B or SUS316L options.
+Product description: food-grade 1.2 mm SUS304-2B stainless steel. Attribute data: Stainless Steel 316. Series table lists SUS304 2B / SUS316L. Confirm grade and thickness for the ordered model.
+55 mm high-density polyurethane foam, stated density 45 kg/m³
+Condenser: Ø14 × 70 mm; 0.5 mm thickness; TU1 red copper and water; transfer power ≥150 W; listed working and welding pressure: 4 MPa
+2.125 m² stated for the described configuration; series table gives model-specific values
+Values above are transcribed and organized from the supplied product and series documentation. Material grade, tank capacity, tube quantity, connection details and accessory scope should be stated on the final purchase specification.
+The series table below distinguishes the documented 20-tube / 200L option from adjacent configurations. Confirm final model coding and the applicable dimensions and materials with the supplier’s order documentation.
+Model
+Tank capacity
+Inner tank: SUS304 2B / SUS316L listed. Outer tank options: colored steel (silver or white), SUS201, SUS304 2B or SUS316L. Insulation: high-density polyurethane foam.
+Coated galvanized steel, aluminum alloy, SUS201, SUS304 2B or SUS316L; listed mounting angles 0°, 20°, 30° or 45°.
+Install the bracket for the roof type and angle specified in the project design. Verify roof load capacity, wind exposure, fixing method, drainage and safe maintenance access.
+Inner tank: food-grade 1.2 mm SUS304-2B stainless steel in the detailed description. Other attribute and series data also list grade 316 / SUS316L options; confirm the ordered specification.
+Insulation: 55 mm, 45 kg/m³ high-density polyurethane foam.
+Bracket: 1.5 mm galvanized steel in the description; alternate materials and angles are listed in the model series table.
+Average heat-loss coefficient: 0.6–0.7 W/(m²·°C), as stated in the source description.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

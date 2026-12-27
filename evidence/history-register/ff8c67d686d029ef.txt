@@ -1,0 +1,15 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  ff8c67d686d029ef3676037515f511b68f599ad46f7f7d66232944912635513e
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate Holder:
+Xiantao Xingrong Protective Products Co., Ltd.
+This certificate is no longer valid.
+
+Link text in the register page
+Certificate No. DD 60104282

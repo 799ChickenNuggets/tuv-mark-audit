@@ -1,0 +1,148 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  862136a3295fedfc9ddea6672bcfba246c4e9bea175280185f172d63ba013745
+
+Page title
+2 Ton European Type Electric Wire Rope Hoist
+
+Selected text in the captured page
+2 Ton European Type Electric Wire Rope Hoist with 6 to 36 m Lifting Height
+Key attributes
+Other recommendations for your business
+CD1 Electric Wire Rope Hoist 1–25 Ton with Custom Lift Heights for Crane Handling
+Yellow MD1 Double-Speed Electric Wire Rope Hoist, 0.25–20 Ton Capacity
+CD1 Electric Wire Rope Hoist 0.25–20 t with 3–30 m Lifting Height
+10 Ton SH Electric Wire Rope Hoist for Overhead Bridge Cranes, Double Speed
+CD1 2 Ton Electric Wire Rope Hoist with 8 m/min Lifting Speed for Industrial Use
+PA600B Mini Electric Wire Rope Hoist, 600 kg Double Hook, 220/230 V Pendant Control
+JCYC CD1 MD1 Electric Wire Rope Hoist 0.25–50 Ton Custom Color
+CD1 Electric Wire Rope Hoist 5 Ton with 20 m/min Travel Speed for Crane Systems
+CD1 Electric Wire Rope Hoist 1 Ton, 6 m Lift for Single Girder Cranes
+500 kg CD1 MD1 Electric Wire Rope Hoist with Pendant Control and 8 m/min Lift Speed
+European Type 2t Theater Electric Wire Rope Hoist
+Product Specifications
+Product / model European Type Electric Wire Rope Hoist / SHSL Brand JCYC
+Lifting capacity 2–20 t listed; product title specifies 2 t Lifting height 6–36 m, configuration dependent
+Power supply 220–440 V, three-phase, 50/60 Hz Lifting speed 0.6–8 m/min listed; see configuration table
+Traveling speed 5/20 m/min listed Work duty M4, M5, M6 listed; confirm selection for the operating cycle
+Motor ABM motor listed Minimum order quantity 1 set
+Supply ability 300 sets per month Price Negotiable
+Delivery time 15–20 working days listed Packaging Standard export cases
+Origin China Listed certification CE, ISO (confirm document and model scope for the order)
+Payment terms L/C, T/T, Western Union, D/A, D/P, (L/C is listed twice in the source attributes)
+Reference Configuration Performance
+Capacity Lifting height (m) Lifting speed (m/min) Lifting motor (kW) Traveling speed (m/min) Traveling motor (kW)
+2 t 6 / 9 / 12 / 15 / 18 5 / 0.8 3.2 / 0.45 5 / 20 0.37
+3.2 t 6 / 9 / 12 / 15 / 18 5 / 0.8 3.2 / 0.45 5 / 20 0.37
+5 t 6 / 9 / 12 / 15 / 18 5 / 0.8 6.1 / 1 5 / 20 0.37
+6.3 t 6 / 9 / 12 / 15 / 18 5 / 0.8 6.1 / 1 5 / 20 0.37
+8 t 6 / 9 / 12 / 15 / 18 5 / 0.8 9.5 / 1.5 5 / 20 0.75
+10 t 6 / 9 / 12 / 15 / 18 5 / 0.8 9.5 / 1.5 5 / 20 0.75
+12.5 t 6 / 9 / 12 / 15 / 18 4 / 0.6 12.5 / 2 5 / 20 0.75
+16 t 6 / 9 / 12 / 15 / 18 4 / 0.6 16 / 2.6 5 / 20 0.75 × 2
+20 t 6 / 9 / 12 / 15 / 18 4 / 0.6 16 / 2.6 5 / 20 0.75 × 2
+8 t 20 / 24 / 28 / 32 / 36 8 / 1.3 12.5 / 2 5 / 20 0.75
+10 t 20 / 24 / 28 / 32 / 36 8 / 1.3 16 / 2.6 5 / 20 0.75
+12.5 t 20 / 24 / 28 / 32 / 36 6.3 / 1 16 / 2.6 5 / 20 0.75
+Design Features and Applications
+Typical Use
+Product Parts and Assembly Images
+Manufacturer Overview
+Certificates and Scope Notes
+Export Fulfillment Evidence and Global Markets
+Representative Shipment Summary
+Timeframe / period Consolidated product categories and HS codes Target region / major markets Consolidated volume / shipment profile
+2011 Q3 Chain blocks, electric hoists, loading chains, hand winches, and related lifting equipment; HS code not reported. Pakistan / South Asia Consolidated machinery consignment containing multiple palletized lifting-equipment items.
+2018 Q3 Hoist accessories; HS code not reported. Pakistan / South Asia Compact accessory-oriented shipment.
+2023 Q4 Industrial lifting equipment and manual hoists; HS 842519. Russia / Eastern Europe Heavy industrial-equipment batch.
+2023 Q4 Forged or machined industrial clamp component; HS 7326191000. Kazakhstan / Central Asia Heavy component shipment associated with industrial machinery applications.
+Buyer Due-Diligence Checklist
+Supplier Trade Data Disclaimer
+Bulk Buyer FAQ and Procurement Checks
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+Model Number
+European Type Electric Wire Rope Hoist
+Industrial lifting equipment · Model SHSL
+2 t
+Product title capacity
+6–36 m
+The detailed performance table contains multiple capacity and lift-height variants. Values differ by configuration and are presented separately below; confirm the selected model and operating conditions before procurement.
+Product / model
+European Type Electric Wire Rope Hoist / SHSL
+Lifting capacity
+2–20 t listed; product title specifies 2 t
+6–36 m, configuration dependent
+220–440 V, three-phase, 50/60 Hz
+0.6–8 m/min listed; see configuration table
+5/20 m/min listed
+Listed certification
+CE, ISO (confirm document and model scope for the order)
+Capacity
+3.2 t
+5 t
+6.3 t
+8 t
+10 t
+12.5 t
+16 t
+20 t
+Inverter safety circuit:
+A safety circuit is described for variable-frequency lifting configurations. Confirm the supplied control architecture and safety functions for the selected unit.
+The certificates below are displayed as supplied company-level records. Their stated scopes cover different products and equipment categories; they do not collectively establish that every certificate applies to this European-type SHSL wire rope hoist. Verify the original document, current validity, issuing body, and exact model/configuration scope for the product being purchased.
+Certificate: TS2450041-2017
+Issuer: Chongqing Municipal Bureau of Quality and Technical Supervision
+Issued: 2014-10-14
+Scope: Light and small lifting equipment, Category B; CD1 up to 16 t, MD1 up to 16 t, HC up to 32 t, and explosion-proof HB (dIIbt4) up to 16 t.
+Certificate: GB/1067/5542/15
+Issued: 2015-08-24
+Standards: EN 14492-2:2006+A1:2009; EN ISO 12100:2010
+Scope: QDH Series Chain Pneumatic Hoist.
+Certificate: M.2015.103.4838
+Issuer: UDEM International Certification Auditing Training Centre Industry and Trade Co. Ltd.
+Issued: 2015-07-07
+Standards: Machinery Directive 2006/42/EC and Low Voltage Directive 2014/35/EU
+Scope: Electric Chain Hoist.
+Special Equipment Type-Test Certificate
+Certificate: TX4000-24-12-0158
+Issuer: Jiangsu Special Equipment Safety Supervision Inspection Institute
+Issued: 2012-11-06
+Scope: CD1 electric wire rope hoists, 0.5–16 t; up to 16 t.
+Issued: 2012-01-05
+Scope: CDi electric wire rope hoists up to 16 t.
+TÜV
+Certificate: AM 50265397 0001
+Issuer: TÜV Rheinland LGA Products GmbH
+Issued: 2013-09-17
+Standard: EC Machinery Directive 2006/42/EC
+Scope: Chain Hoist (Lever Hoist).
+Conformity Certificate for Electrical Apparatus for Explosive Atmospheres
+Certificate: CNEX09.0779
+Issued: 2015-05-03
+Scope: Explosion-proof manual chain block, HBSQ, 5 t.
+Certificate: 07662086AA01
+Issued: 2008-02-01
+Standard: EN 61326:1997+A3:2003
+Certificate: TX4000-24-12-0157
+Scope: HB explosion-proof electric hoist, 0.5–16 t; HB16t and below, dⅡBT4.
+Certificate: TX4000-24-12-0160
+Issued: 2012-07-05
+Scope: LD electric single-girder cranes up to 16 t.
+Certificate: TX4000-24-12-0159
+Issued: 2012-11-01
+Scope: MDi electric wire rope hoists up to 16 t.
+Certificate: TX4000-24-12-0161
+Issued: 2012-08-01
+Scope: MHX electric hoist gantry cranes up to 20 t.
+Certificate: EC.1282.0A140418.WWMQX71
+Issuer: Ente Certificazione Macchine Srl
+Standard: EN 60204-1:2006+AC:2010
+Scope: Suspended platforms ZLP250, ZLP500, ZLP630, ZLP800, ZLP1000, and ZLP series.
+Quality Certificate
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+8d5647ed65c19932  20135935_s-w800xh800.jpg

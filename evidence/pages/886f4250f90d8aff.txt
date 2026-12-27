@@ -1,0 +1,22 @@
+Public page extract
+Source host  www.hepsa.mx
+Source SHA-256  886f4250f90d8aff465cfba483c5293a0d33fedc0d42b2b75356cdcb2182cd14
+
+Page title
+ME-1200 ESLINGA PLANA OJO A OJO POLIÉSTER GRIS 4"X6M 3 CAPAS 6T WESTON
+
+Selected text in the captured page
+Product Pdf
+Preguntas
+ME-1200
+ESLINGA
+6 TONELADAS
+Certificado de calidad :
+Basado en 0 opiniones.
+1.00kg
+Capacidad: 6 toneladas
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+e45f6071eec548be  99c21b59ecd54336498e27d1fca07c9f-CTEslingaOjoAOjoC.pdf

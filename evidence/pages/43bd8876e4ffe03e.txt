@@ -1,0 +1,155 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  43bd8876e4ffe03e0abc4f6b86a72e0758a8447f65c44671951fe5efb4296da6
+
+Page title
+IP65 LED Tri-Proof Light 20W to 50W | DUALRAYS
+
+Selected text in the captured page
+PC Housing LED Tri-Proof Light 20W to 50W IP65 Up to 160 lm/W
+Key attributes
+Other recommendations for your business
+2 ft 20 W IP65 LED Moisture-Proof Lamp with Optional 4 W Emergency Backup
+D5 IP65 LED Moisture-Proof Light with Selectable CCT and DIP Power, 600–1500 mm
+5 ft 60 W D5 LED Moisture-Proof Light with DIP Power and 3-CCT Selection
+150W LED Outdoor Flood Light, 22,500 lm, IP66, 5-Year Warranty
+900W LED Sports Ground Floodlight with Meanwell Driver for Stadiums and Arenas
+1000W Modular LED Sports Floodlight IP65 for Stadiums and Sports Grounds
+600W LED Basketball Court Floodlight, 96,000 lm, IP65, Meanwell ELG/HLG Driver
+300 W LED Sports Ground Floodlight IP66 with Dimming and Selectable Optics
+200W LED Stadium Floodlight with 25,000 lm Output for Sports Grounds
+600W IP65 LED Sports Ground Floodlight, Aluminum and PC, 96,000 lm Output
+PC Housing LED Tri-Proof Light, 160 lm/W, IP65, Dimmable
+Technical Specifications
+Parameter Specification
+Brand DUALRAYS
+Product model / series Attribute model: D3. Detailed model series: DR-TP020-CG2XPX, DR-TP030-CG4XPX, DR-TP040-CG4XPX, DR-TP040-CG5XPX and DR-TP050-CG5XPX
+System power 20 W, 30 W, 40 W or 50 W, depending on model
+System efficacy 130 lm/W or 160 lm/W, optional
+Lumen output 20 W: 2,600 / 3,200 lm; 30 W: 3,900 / 4,800 lm; 40 W: 5,200 / 6,400 lm; 50 W: 6,500 / 8,000 lm. The listed outputs are ±5% and correspond to the two efficacy options.
+Input voltage AC 200–240 V, 50/60 Hz; AC 100–277 V, 50/60 Hz optional
+Housing and material PC + PC, as specified in the product details
+LED source SMD2835; LED brand listed as EPISTAR
+Ingress protection IP65 in the detailed model specifications; IP66 in the attribute summary. Confirm the ordered configuration and relevant test evidence.
+Impact protection IK08 in the detailed model specifications
+Dimming and controls Optional 1–10 V, DALI or Zigbee. The attribute summary lists DALI.
+Colour temperature 5,000 K standard; 3,000 K, 4,000 K, 5,700 K or 6,500 K optional
+Colour rendering CRI >80 Ra standard; >70 Ra option
+Colour consistency SDCM <6
+Power factor / THD Power factor >0.91; THD <10%
+Beam angle / UGR 120° beam angle; UGR <22
+Driver BOKE fixed-power driver; DIP-switch power-adjustable driver optional
+Optional functions Daylight sensor, microwave sensor and emergency function (5 W for 3 hours or customized)
+Rated life Attribute summary: 50,000 hours. Detailed specification: 54,000 hours at L70, Ta = 30°C.
+Operating temperature −40°C to +50°C
+Storage temperature −40°C to +65°C
+Junction temperature <80°C (attribute summary)
+Protection class / finish Class I; white RAL 9016 finish optional
+Installation Suspension, ceiling mounting or wall mounting, subject to selected accessories and configuration
+Origin Shenzhen, China
+Minimum order quantity 10 pieces
+Supply capacity 30,000 pieces per month (manufacturer-stated)
+Price and payment Price by negotiation; L/C, T/T or Western Union listed
+Lead time 5–15 business days, subject to order confirmation and configuration
+Packaging Neutral packaging listed; packing configuration to be confirmed against order quantity and shipping route
+Certifications stated for product CE, RoHS, LM79, LM80, TUV/GS, SAA, RCM, CB and D-Mark listed as available. Confirm the certificate, model coverage and destination-market applicability for the ordered configuration.
+Reference Model Series
+Parameter 20 W 30 W 40 W 40 W 50 W
+Model number DR-TP020-CG2XPX DR-TP030-CG4XPX DR-TP040-CG4XPX DR-TP040-CG5XPX DR-TP050-CG5XPX
+Lumen output (lm) 2,600 / 3,200 3,900 / 4,800 5,200 / 6,400 5,200 / 6,400 6,500 / 8,000
+Length reference 2 ft 4 ft 4 ft 4 ft 5 ft
+Dimensions and Packing Reference
+Length class Dimension A Dimension B Dimension C Dimension D
+2 ft 602 mm 638 mm 63 mm 73 mm
+4 ft 1,202 mm 1,238 mm 63 mm 73 mm
+5 ft 1,502 mm 1,538 mm 63 mm 73 mm
+Model reference Net weight Outer carton (mm) Gross weight Quantity/carton
+DR-TP020-CG2XP 12.5 kg 670 × 440 × 200 13.2 kg 9 pcs
+DR-TP030-CG4XP 15.8 kg 1,270 × 360 × 200 17.5 kg 9 pcs
+DR-TP040-CG4XP 16.1 kg 1,270 × 360 × 200 18.3 kg 9 pcs
+DR-TP040-CG5XP 19.1 kg 1,570 × 360 × 200 20.6 kg 9 pcs
+DR-TP050-CG5XP 19.5 kg 1,570 × 360 × 200 21.4 kg 9 pcs
+Product Description and Reference Images
+Configuration and application notes
+Installation and safety
+DALI configuration reference
+Manufacturer Profile
+Certifications and Compliance Records
+Export Fulfillment Evidence and Market Footprint
+Timeframe Consolidated product category and HS code Target region / major market Consolidated volume / shipment profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial shipment; recorded gross weight 120 kg
+Procurement due-diligence checklist
+Supplier Trade Data Disclaimer
+Bulk Buyer FAQ
+Procurement readiness checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+ON-OFF | 1-10V dimming | DALI-2 | Mesh | Zigbee | Casambi
+IP65
+20–50 W
+Model-series power range
+Product model / series
+Attribute model: D3. Detailed model series: DR-TP020-CG2XPX, DR-TP030-CG4XPX, DR-TP040-CG4XPX, DR-TP040-CG5XPX and DR-TP050-CG5XPX
+20 W, 30 W, 40 W or 50 W, depending on model
+20 W: 2,600 / 3,200 lm; 30 W: 3,900 / 4,800 lm; 40 W: 5,200 / 6,400 lm; 50 W: 6,500 / 8,000 lm. The listed outputs are ±5% and correspond to the two efficacy options.
+Input voltage
+AC 200–240 V, 50/60 Hz; AC 100–277 V, 50/60 Hz optional
+SMD2835; LED brand listed as EPISTAR
+IP65 in the detailed model specifications; IP66 in the attribute summary. Confirm the ordered configuration and relevant test evidence.
+IK08 in the detailed model specifications
+Optional 1–10 V, DALI or Zigbee. The attribute summary lists DALI.
+Daylight sensor, microwave sensor and emergency function (5 W for 3 hours or customized)
+Supply capacity
+Certifications stated for product
+CE, RoHS, LM79, LM80, TUV/GS, SAA, RCM, CB and D-Mark listed as available. Confirm the certificate, model coverage and destination-market applicability for the ordered configuration.
+20 W
+30 W
+40 W
+50 W
+Model number
+DR-TP020-CG2XPX
+DR-TP030-CG4XPX
+DR-TP040-CG4XPX
+DR-TP040-CG5XPX
+DR-TP050-CG5XPX
+The paired lumen values correspond to the stated 130 lm/W and 160 lm/W options. Model suffixes and length mapping should be reconfirmed on the final quotation and approved datasheet.
+These are the dimensions shown in the supplied product reference. Confirm drawing datum points, mounting clearances and the selected model before installation.
+Model reference
+DR-TP020-CG2XP
+12.5 kg
+13.2 kg
+DR-TP030-CG4XP
+15.8 kg
+17.5 kg
+DR-TP040-CG4XP
+16.1 kg
+18.3 kg
+DR-TP040-CG5XP
+19.1 kg
+20.6 kg
+DR-TP050-CG5XP
+19.5 kg
+21.4 kg
+Controls: Zigbee wireless control, 1–10 V dimming and optional daylight or microwave sensors.
+Emergency option: 5 W for 3 hours or a customized configuration.
+The records below identify certificates and recognition documents supplied for the manufacturer. Certificate scope varies by product and document: several records concern LED panels, floodlights, street lights, high-bay luminaires, hazardous-location luminaires or other named models. They must not be interpreted as blanket approvals for this tri-proof light. Confirm the certificate holder, model schedule, validity and destination-market requirements for the exact ordered configuration.
+TÜV/GS
+Certificate Z1A 18 06 05099 001; TÜV SÜD Product Service GmbH; issued 11 June 2018.
+Scope stated: fixed general-purpose luminaires (LED panel light). Standards listed: EN 60598-2-1:1989, EN 60598-2-2:2012, EN 60598-1:2015, EN 62471:2008, EN 62493:2015 and AfPS GS 2014:01 PAK.
+TÜV-LVD
+Certificate N8A 18 06 05099 003; TÜV SÜD Product Service GmbH; issued 11 June 2018.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+6022d3f415af1d12  19454346_s-w800xh800.jpg
+30aaac30a572371e  31180075_s-w800xh800.jpg
+d0f73f3013d56723  31180098_s-w800xh800.jpg
+939d06a19115480c  31180105_s-w800xh800.jpg
+9c22116ea29c4174  31180109_s-w800xh800.jpg
+2f0e2dc1ca73843d  31180115_s-w800xh800.jpg
+141636c45201f338  31180123_s-w800xh800.jpg

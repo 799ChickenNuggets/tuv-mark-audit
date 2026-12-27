@@ -37,7 +37,7 @@ No machine-learning model was fitted. The manually selected fields and registry-
 
 ## What readers can verify
 
-The tables include local case IDs, text read from the graphics, image hashes, pixel positions, issuer records and [six public examples](../data/examples.csv). Links to comparison listings and issuer records can identify businesses. The tables omit the two unresolved listing URLs, the original scans and the page files.
+The tables include local case IDs, text read from the graphics, image hashes, pixel positions, issuer records and [six public examples](../data/examples.csv). Links to comparison listings and issuer records can identify businesses. The [archive index](../evidence/index.csv) joins source receipts to the [seven saved graphics](../evidence/earlier.md#the-first-30-listings) and page extracts.
 
 A matching hash establishes that a file has the same bytes as the recorded copy. It cannot establish the file’s origin, capture time or accuracy. A changed live page cannot establish what appeared there previously.
 

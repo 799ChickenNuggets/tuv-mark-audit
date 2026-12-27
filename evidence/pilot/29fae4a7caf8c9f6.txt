@@ -1,0 +1,35 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  29fae4a7caf8c9f6b6b031e2b6c3a71a3097ce769c4861b09441190dc251984c
+
+Page title
+Certificate No. AQ 50500899
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+Yuyao Yongzheng Electric Appliance
+Co., Ltd.
+#18 Shaobei Road,
+Yuyao
+315400 Zhejiang
+China (Mainland)
+Certificate Number
+AQ 50500899
+Order Number
+180204146
+Certified Product
+Battery Charger (Battery charger)
+Model Designation:
+YZ-S06CBxxxyyyy YZ-S12CBxxxzzzz
+Fulfilled Standards
+BS EN 60335-1:2012+A11+A13
+BS EN 60335-2-29:2004+A2
+BS EN 62233:2008
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2021-04-20
+Certificate Type
+Conf. Elec. Equip. (Safety) Reg. 2016
+Further Information

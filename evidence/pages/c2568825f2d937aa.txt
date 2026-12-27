@@ -1,0 +1,129 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  c2568825f2d937aaf6df0d4a310a50eb4c16eee0c5f4ac53bf152b624f30dfbc
+
+Page title
+100W UFO LED High Bay Light | DUALRAYS
+
+Selected text in the captured page
+100W UFO LED High Bay Light with Die-Cast Aluminum Housing, IP65 and 140 lm/W
+Key attributes
+Other recommendations for your business
+150W UFO LED High Bay Light, DIP-Switchable, 150 lm/W, IP65, Selectable CCT
+3-in-1 Switchable LED High Bay Light 100–300W IP65 IK08
+300W HB5 LED High Bay Light with DIP Power Selection and IP65 Protection
+100W UFO LED High Bay Light with Selectable Power, Tri-CCT and IP65 Protection
+HB5 UFO LED High Bay Light 200W IP65 IK08 for Industrial Warehouses
+IP65 IK08 UFO LED High Bay Light, 120W to 200W, 100–277V AC
+HB5 Industrial LED High Bay Light 100W to 300W with Selectable Optics and Controls
+100–200W UFO LED High Bay Light with Selectable CCT and IP65 Protection
+6500K UFO LED High Bay Light with IP65 IK08 Protection and 100–277V Input
+Dimmable UFO LED High Bay Light 100W to 150W IP65 IK08 for Industrial Spaces
+100W UFO LED High Bay Light, Anti-Corrosion Die-Cast Aluminum
+Technical Specifications
+Item Specification
+Model number DR-HB100-EG2
+Rated power 100 W
+LED light source SMD3030; product description identifies LUMILEDS LED chips
+System efficacy 140 lm/W, as stated in the product description
+Input voltage and frequency AC 100–277 V, 50/60 Hz
+Correlated color temperature 3000 K, 4000 K, 5000 K, 5700 K or 6500 K
+Color rendering index >80 Ra; >70 Ra listed as an option in the product description
+Beam angle 60°, 90° or 110°
+Housing material Die-cast aluminum
+Finish options Black RAL 9017 or white RAL 9016
+LED driver options Mean Well HBG, ELG or HLG series; Sosen
+Ingress protection stated in description IP65, per IEC 60529
+Impact protection stated in description IK08; product description cites EN 62262
+Service life 50,000 hours, as stated in product attributes
+Mounting options Loop hanging, ceiling mounting, wall mounting or pipe mounting; project-specific customization is stated as available
+Origin Shenzhen, China
+Supply capacity 100,000 pieces per month, as stated by the supplier
+Minimum order quantity 2 pieces
+Price Negotiated
+Payment terms L/C, T/T or Western Union; confirm the agreed method in the sales contract
+Stated delivery time 5–15 business days; confirm schedule against order configuration and shipping terms
+Packaging Standard package; OEM and ODM packaging stated as available
+Certification statement in product attributes CE, RoHS, LM-79, LM-80, TUV/GS, SAA, RCM, CB and D-Mark listed as available. Verify the certificate, model coverage and destination-market applicability for the ordered configuration.
+Installation and Configuration
+Product Description and Applications
+Control and Dimming Options
+Typical Applications
+Product Image
+Reference Dimensions Across Listed Power Variants
+Dimension 100 W 150 W 200 W 240 W
+A Ø350 mm Ø350 mm Ø420 mm Ø420 mm
+B 210 mm 210 mm 220 mm 220 mm
+Manufacturer Profile
+Certifications and Compliance Records
+Records Specifically Identifying UFO or High-Bay Luminaires
+Record Reference and date Stated scope Issuer / standard
+TUV-EMC Certificate AE 50606998 0001; 2018-04-08 Fixed luminaire (UFO LED High Bay Light) TÜV Rheinland LGA Products GmbH; EC Council Directive 2014/30/EU, Electromagnetic Compatibility
+TUV-LVD Certificate AE 50486725 0001; 2018-04-02 Fixed luminaire (UFO LED High Bay Light) TÜV Rheinland LGA Products GmbH; Low Voltage Directive 2014/35/EU
+SAA Certificate SAA201977; 2020-09-09 UFO LED High Bay Light SAA Approvals Pty Ltd; Certificate of Suitability and AS/NZS 60598.2.1:2014, including amendments, and AS/NZS 60598.1:2017, including A1
+SAA Certificate SAA202175; 2020-09-07 LED High Bay; stated model DR-HB200-CGXP, 200W, 100–277 Vac, IP65, Class I SAA Approvals Pty Ltd; AS/NZS 60598.2.1:2014, including amendments, and AS/NZS 60598.1:2017, including A1. This record names a 200W model, not DR-HB100-EG2.
+UL Certificate 20151023-E475887; 2015-10-23 Hazardous-location luminaires: listed DR-EXHB models UL LLC; UL 844 and CSA C22.2 No. 137-M1981. Scope is limited to the listed hazardous-location models.
+Other Company and Product-Family Records
+Export Fulfillment Evidence and Market Activity
+Timeframe Consolidated product category and HS code Target region Shipment profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial consignment; recorded gross weight 120 kg
+Procurement Verification Checklist
+Bulk Procurement FAQ
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+Model DR-HB100-EG2 is a 100W industrial high-bay luminaire with a die-cast aluminum housing, SMD3030 LED source, selectable beam angles and multiple control options.
+100 W
+Rated product model
+Performance and configuration depend on the ordered model, driver, optics and control options. Confirm the approved configuration and applicable test documentation in the purchase specification.
+Model number
+DR-HB100-EG2
+SMD3030; product description identifies LUMILEDS LED chips
+Input voltage and frequency
+AC 100–277 V, 50/60 Hz
+IP65, per IEC 60529
+IK08; product description cites EN 62262
+Supply capacity
+Certification statement in product attributes
+CE, RoHS, LM-79, LM-80, TUV/GS, SAA, RCM, CB and D-Mark listed as available. Verify the certificate, model coverage and destination-market applicability for the ordered configuration.
+Isolate the electrical supply before installation. Confirm the supply voltage, driver input range, grounding method and wiring diagram for the purchased configuration.
+Options stated by the manufacturer include Zigbee wireless control, 1–10 V dimming, motion sensing, emergency operation, DALI control and daylight sensing. Confirm availability and electrical compatibility for the specific order.
+The manufacturer’s source description shows a reference comparison for 100W, 150W, 200W and 240W variants. The following dimensions are reproduced from that comparison and should be confirmed against the ordered model.
+150 W
+200 W
+240 W
+Certification records below are presented with their stated scope. A certificate covering a different luminaire category, model, or corporate process should not be interpreted as product approval for model DR-HB100-EG2. Buyers should verify certificate authenticity, validity, model listing, applicable standards and destination-market requirements before procurement.
+TUV-EMC Certificate
+AE 50606998 0001; 2018-04-08
+TÜV Rheinland LGA Products GmbH; EC Council Directive 2014/30/EU, Electromagnetic Compatibility
+TUV-LVD Certificate
+AE 50486725 0001; 2018-04-02
+TÜV Rheinland LGA Products GmbH; Low Voltage Directive 2014/35/EU
+SAA Certificate
+SAA201977; 2020-09-09
+SAA Approvals Pty Ltd; Certificate of Suitability and AS/NZS 60598.2.1:2014, including amendments, and AS/NZS 60598.1:2017, including A1
+SAA202175; 2020-09-07
+LED High Bay; stated model DR-HB200-CGXP, 200W, 100–277 Vac, IP65, Class I
+SAA Approvals Pty Ltd; AS/NZS 60598.2.1:2014, including amendments, and AS/NZS 60598.1:2017, including A1. This record names a 200W model, not DR-HB100-EG2.
+UL Certificate
+20151023-E475887; 2015-10-23
+Hazardous-location luminaires: listed DR-EXHB models
+UL LLC; UL 844 and CSA C22.2 No. 137-M1981. Scope is limited to the listed hazardous-location models.
+The supplier’s records also include RoHS testing for LED Flood Light; TUV/GS and TUV-LVD records scoped to LED Panel Light; TUV-EMC and TUV-LVD records for LED Tri-proof Light and LED Flood Light; SAA records for flood lights, street lights, tri-proof lights and panel lights; and CE-EMC and CE-LVD records listing D6 LED Tri-proof Light models. These are category- or model-specific records and are not presented as approvals for DR-HB100-EG2.
+TUV-EMC — UFO LED High Bay Light
+Reference AE 50606998 0001; TÜV Rheinland. Certificate image supplied with company records.
+TUV-LVD — UFO LED High Bay Light
+Reference AE 50486725 0001; TÜV Rheinland. Certificate image supplied with company records.
+Reference SAA201977; SAA Approvals. Certificate image supplied with company records.
+Reference DER17121R001. The stated scope is LED Flood Light, not this high-bay model.
+ISO 9001:2015 — Management system
+ISO 14001:2015 — Management system
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+2f0e2dc1ca73843d  31180115_s-w800xh800.jpg
+141636c45201f338  31180123_s-w800xh800.jpg

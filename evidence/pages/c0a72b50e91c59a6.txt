@@ -1,0 +1,22 @@
+Public page extract
+Source host  www.hepsa.mx
+Source SHA-256  c0a72b50e91c59a6f9a68ab5155778d105b0879593bf50aab219a4f8044435a7
+
+Page title
+M-01070 GARRUCHA MANUAL 0.5T 3M LEVANTE WESTON
+
+Selected text in the captured page
+Product Pdf
+Preguntas
+M-01070
+0.5 TONELADAS
+Certificado de Calidad :
+Basado en 0 opiniones.
+9.00kg
+Capacidad: 0.5 toneladas
+Capacidad de quiebre: 0.75 toneladas
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+2fa3959fab924475  880a96778070840670718487611fd052-CTGarruchaManualC.pdf

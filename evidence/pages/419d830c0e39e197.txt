@@ -1,0 +1,112 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  419d830c0e39e197a895c2e2a27ad7888d4e4016fdb1765a1fb439573c50bde9
+
+Page title
+Dual-Temperature Supermarket Island Freezer Showcase
+
+Selected text in the captured page
+Dual-Temperature Island Freezer Showcase 2090 mm with R290 Refrigerant
+Key attributes
+Other recommendations for your business
+900 L Commercial Chest Freezer with R290, Sliding LOW-E Glass Lids and Static Cooling
+I7 VENUS 210 Island Display Freezer 900L with Sliding Glass Lids
+I7 OCEANUS Commercial Island Freezer with Sliding Glass Top, -18 to -22°C
+2500 mm Curved Glass Island Chest Freezer with Static Cooling and Automatic Defrost
+Sliding Glass Island Freezer for Frozen Food Display at −18 to −22 °C
+Modular Supermarket Island Freezer with Dual Temperature Display and LED Lighting
+Commercial Island Freezer 868 L, 2000 mm, R290 Static Cooling with Sliding Glass Doors
+I7 JUMBO Static Plug-In Island Freezer, R290, -16°C to -22°C
+I7 VENUS Commercial Island Freezer with Sliding Glass Lids, 800 L and R404A
+VISION 200G Dual-Temperature Supermarket Island Freezer 320 L, 220 V
+Low-E Sliding-Door Dual-Temperature Island Showcase with R290 Natural Refrigerant
+Product Specifications
+Brand KOLDBLUE
+Model in product attributes VISION G
+Model in technical description VISION 200G
+Product format Plug-in, self-service island showcase
+Cabinet length 2,090 mm
+Depth 970 mm
+Height 990 mm
+Shelf depth 733 mm
+Stated capacity 260 L
+Loading capacity 160 kg/m²
+Temperature classes Chiller: -3M0; freezer: -3L1
+Refrigerant R290 natural refrigerant
+Compressor Self-contained Secop compressor; inverter compressor listed as an accessory option
+Fan motor SAIWEI EC evaporator and condenser fan motor
+Temperature controller Carel digital thermostat
+Door type Low-E glass sliding lids with flexible opening direction
+Defrost and condensate handling Automatic hot-gas defrost with self-evaporating water tray
+Lighting Internal LED lighting
+Optional configuration Inverter compressor; custom exterior color
+Origin China
+Packaging Wooden crate
+Supply capacity 100 units per month
+Minimum order quantity 5 units
+Listed delivery time 25 days
+Price basis Negotiable
+Payment terms listed L/C, D/P, T/T, Western Union,
+Certification claims in product attributes CE, CB, SABER, GEMS; verify document, model, and destination-market applicability before order
+Operating and Installation Considerations
+Manufacturer Profile
+Certification Records
+Export Fulfillment Evidence and Global Buyer Network
+Period Consolidated categories and HS codes Markets Reported shipment profile
+2026 Q3 Refrigerated showcases and commercial display cabinets; HS 84185000, 8418500000, 8418500090 Ecuador, Peru Multi-unit commercial consignments, including glass-front and vertical display formats with associated components.
+2026 Q3 Display chiller showcases; HS 84185000 Pakistan Project-scale consignment of multiple display chiller units; reported aggregate net weight approximately 8.2 metric tonnes.
+2026 Q3 Refrigerated display cabinets and spare parts; HS 8418500090, 8418999000 Ecuador Showcase consignment exceeding 5 metric tonnes, accompanied by a small component shipment including condenser- and valve-related items.
+2026 Q2–Q3 Commercial refrigeration equipment and display showcases; HS 84185000 series Philippines, Mexico, India, Indonesia, and other markets Recurring activity combining standard refrigeration units with model-specific configurations.
+Buyer Due-Diligence Checklist
+Bulk Procurement FAQ
+Supplier's popular products
+Trade Alert - Delivery new products to you
+5000000-6000000
+Model Number
+Loading Capacity
+160 kg/m²
+2,090 mm cabinet length; R290 natural refrigerant; stated loading capacity of 160 kg/m²; minimum order quantity of 5 units.
+Model in product attributes
+Model in technical description
+Stated capacity
+Loading capacity
+Supply capacity
+Certification claims in product attributes
+CE, CB, SABER, GEMS; verify document, model, and destination-market applicability before order
+VISION G and VISION 200G are both names present in the supplied product information. Buyers should confirm the exact model designation and configuration on the quotation, drawings, and purchase order.
+Place the cabinet on a stable, level floor and maintain the service and ventilation clearances specified in the model-specific installation manual.
+Use a suitably rated electrical supply compatible with the final unit nameplate and destination-market requirements. Confirm voltage, frequency, phase, plug, and protective-device requirements before shipment.
+CE-EMC — Certificate N8 08 12 68837 001
+Issuer: TÜV SÜD Product Service GmbH
+Standard: EN 60335-2/A2:2006
+CE-EMC — Certificate AE 50204847 0001
+Issuer: TÜV Rheinland LGA Products GmbH
+Standard: EC Council Directive 2004/108/EC
+CE-EMC — Certificate AE 50204847 0002
+CE-EMC — Certificate AE 50204847 0003
+ISO 9001 — Certificate AMT-CN-171165
+Standard: ISO 9001:2008
+Project-scale consignment of multiple display chiller units; reported aggregate net weight approximately 8.2 metric tonnes.
+Showcase consignment exceeding 5 metric tonnes, accompanied by a small component shipment including condenser- and valve-related items.
+Recurring activity combining standard refrigeration units with model-specific configurations.
+Request recent bills of lading, commercial invoices, packing lists, and shipment photographs for the intended cabinet models and configuration.
+Match the exporter, manufacturer, contract party, invoice issuer, manufacturing address, and customs-declaration entity before issuing a purchase order or letter of credit.
+Confirm destination-specific electrical, refrigerant, environmental, safety, labeling, and energy-efficiency requirements, and review the applicable supporting documents.
+Record the exact model, refrigerant, voltage and frequency, dimensions, temperature class, compressor configuration, glass construction, warranty terms, spare-parts plan, and service responsibilities in the order documents.
+What is the minimum order quantity, and can a mixed-model order be considered?
+The listed minimum order quantity is 5 units. Mixed-model quantities, color choices, and accessory combinations should be confirmed in a written quotation, including whether each configuration has a separate MOQ or production schedule.
+Agree written acceptance criteria with the supplier for cabinet dimensions, finish, door travel and alignment, glass condition, electrical safety, controller operation, cooling performance, defrost operation, and visible transit damage. Request the applicable inspection records and a documented sampling or pre-shipment inspection plan. Material certificates or dimensional tolerances should be confirmed for the specific components where required.
+Request the model-specific inspection and functional-test report, nameplate and wiring details, applicable electrical-safety and EMC documents, refrigerant and charge information, and any destination-market conformity documentation. Where material test certificates or independent laboratory testing are relevant to the procurement specification, define the required standard, test scope, sampling, issuing laboratory, and acceptance criteria before production.
+How should the stated 25-day delivery time be interpreted?
+PRIMA 1DF Upright Glass Door Freezer with 400 L Capacity and Dixell Control
+3.75 m Remote Multideck Display Fridge with 6 Heated Glass Doors
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+efea2d1ce5471c1f  22127060_s-w800xh800.jpg
+59e62ad8d75b166a  22127247_s-w800xh800.jpg
+15a362adcf291cd4  22127377_s-w800xh800.jpg
+e6e9d9dd48a18c17  22127487_s-w800xh800.jpg

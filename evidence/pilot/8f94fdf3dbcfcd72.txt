@@ -1,0 +1,38 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  8f94fdf3dbcfcd7266f1418c039cd0a0bcfdd9f1cb91d56c14fa18d0965a0301
+
+Page title
+Certificate No. AE 50654604
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+Dongguan 7Go Technology Co., Ltd
+No.101 Changhe Road 6, Dalang town,
+Dongguan City,
+523770 Guangdong
+China (Mainland)
+Certificate Number
+AE 50654604
+Order Number
+326056740
+Certified Product
+EPAC Bicycles (EPAC Bicycle)
+Model Designation:
+EB2\ EB8\ EB3
+Fulfilled Standards
+EN 15194:2017
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2024-12-24
+Certificate Type
+Certificate of Conformity EMC
+CoC (Certificate of Conformity)
+Certificate of Conformity
+The certificate of conformity (CoC) refers to the product specified in the certificate. The certificate demonstrates that a product sample was tested and evaluated at a specific time, and found to be in conformity with the assessment requirements specified in the certificate.
+A CoC is relevant to importers and exporters to prove that products comply with local regulations.
+This certificate does not imply an assessment of the product’s production and does not permit the use of a TÜV Rheinland test mark.
+The holder of the certificate is authorized to use this certificate in connection in with the EC declaration of conformity unless the product is altered.
+Further Information

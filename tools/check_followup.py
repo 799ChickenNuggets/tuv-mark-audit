@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Recount the anonymized marketplace data without loading websites or images."""
+"""Recount the coded marketplace observations without loading websites or images."""
 import argparse
 import csv
 import json

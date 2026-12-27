@@ -1,0 +1,34 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  b2c0994b80e3ad4b7705f72594fe7db9b1b68ff5910e58c07bce768a3a9d2347
+
+Page title
+Certificate No. BP 60174154
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+Hase Safety Gloves GmbH
+Am Hillernsen Hamm 6
+26441 Jever
+Germany
+Certificate Number
+BP 60174154
+Order Number
+1136693
+Certified Product
+Protective Gloves for Welders (gemäß EN 12477+A1:2005 und gegen mechanische Risiken gemäß EN 388:2016+A1)
+Model Designation:
+Artikel Nr.: 100500 OSLO
+Fulfilled Standards
+EN 388:2016+A1
+EN 12477/A1:2005
+EUV 425/2016
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2024-02-19
+Certificate Type
+EU type-examination certificate PPE
+The EU type-examination certificate refers to the product as specified in the certificate. This is to certify that the product complies with the requirements of Annex II of the personal protection equipment directive/regulation mentioned in the certificate. This certificate does not imply assessment of the production of the product and does not permit the use of a TÜV Rheinland test mark. The holder is entitled to use this certificate in connection with the declaration of conformity.
+Further Information

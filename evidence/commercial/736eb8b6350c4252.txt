@@ -1,0 +1,31 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  736eb8b6350c425277e28c3b6e87f25dd02149cfe0ab600a7493bc08d7ffdb59
+
+Page title
+Product attestations matching "AN 50282314"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "AN 50282314" found one result.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+VESTEL TICARET A.S.
+Türkiye
+Certificate of Conformity EMC
+Iron
+VESTEL KEHRIBAR BUHAR JENERATÖRLÜ ÜTÜ
+50282314
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

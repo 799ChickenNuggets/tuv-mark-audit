@@ -1,0 +1,156 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  76cc906a89266a7f080a325c19a463ddc7e105fd9b6600db0f5fb79b16bfd723
+
+Page title
+Outdoor LED Street Light with LUMILEDS LEDs
+
+Selected text in the captured page
+IK08 Outdoor LED Street Light with LUMILEDS LEDs, 140 lm/W and Type I-V Optics
+Key attributes
+Other recommendations for your business
+Dualrays S4 180W LED Street Light, 150 lm/W, IP66 for Roadway Lighting
+30W LED Street Light S4 Series with IP66 IK10 Protection and 100–277V Input
+DUALRAYS S4 Series 120W LED Street Light, IP66 Adjustable Roadway Luminaire
+150W LED Street Light, IP66 Die-Cast Aluminum, 18,000–22,500 lm Output
+DUALRAYS 60W IP66 LED Street Light, 7,200–9,000 lm for Roadway Projects
+SSL5 30W All-in-One Solar LED Street Light IP66 with 160 lm/W Efficiency
+Smart LED Street Light 180W, 140 lm/W, IP66 Dimming for Roadway Lighting
+Dualrays S4 Series 120W IP66 LED Street Light with Dimming and Control Options
+DUALRAYS S4 120W LED Street Light with IP66 Protection and Adjustable Head
+120 W IP66 LED Street Light with Zigbee or DALI Dimming and Roadway Optics
+IK08 Vibration-Grade Outdoor LED Street Light with LUMILEDS LUXEON LEDs
+Product Specifications
+Brand DUALRAYS
+Product model (attribute record) DR-SL150-DG2
+Model reference in detailed description DR-ST120-DGX
+LED source LUMILEDS LUXEON LEDs; detailed description specifies SMD5050
+Input voltage and frequency Attribute record: AC 95–277 V, 50/60 Hz. Detailed description: AC 100–277 V, 50/60 Hz. Confirm the applicable model rating.
+Power factor >0.95 (detailed-description reference)
+Total harmonic distortion <10% (detailed-description reference)
+Color rendering index CRI >70; CRI >80 available as an option
+Optical distributions Type I, Type II, Type III, Type IV and Type V
+Reflector / optic PC reflector-optic, described for reduced-glare applications
+Dimming options 0–10 V / 1–10 V, PWM, DALI or Zigbee, subject to configuration
+Surge protection option 10 kV or 20 kV SPD
+Protection class Class I (detailed-description reference)
+IK rating IK08 stated in the product title; confirm the specific model’s test documentation
+Stated efficacy 140 lm/W, manufacturer-stated; configuration-dependent
+Stated life 50,000 hours, manufacturer-stated
+Origin Shenzhen, China
+Certification stated for product CE, RoHS, TUV/GS, LM-79 and LM-80 are listed in the product attributes. Check certificate scope and model coverage before procurement.
+Supply capacity 50,000 pieces per month (manufacturer-stated)
+Minimum order quantity 2 pieces
+Lead time 7–15 business days (manufacturer-stated; confirm order quantity and configuration)
+Price Negotiated
+Payment terms T/T, L/C, Western Union or PayPal, subject to contract agreement
+Packaging Standard package; OEM and ODM packaging options stated
+Design Features and Applications
+Reference Model and Configuration Notes
+Reference Specification stated Procurement confirmation
+DR-SL150-DG2 Model number in the product attributes Confirm wattage, voltage range, optics, driver, dimming and certification coverage.
+30 W / 60 W versions Identified as versions in the supplied product material Request corresponding datasheets, photometric files and exact model codes.
+90 W / 120 W / 150 W / 180 W versions Identified as versions in the supplied product material Request configuration-specific electrical, optical and thermal specifications.
+Optional controls 0–10 V / 1–10 V, PWM, DALI and Zigbee are listed Confirm compatible driver, control protocol, wiring and commissioning requirements.
+Manufacturer Profile
+Certifications and Supporting Records
+SAA Certificate — LED Street Light
+SAA Certificate of Suitability — LED Street Light
+IK10 Test Report
+RoHS Certificate — LED Flood Light
+ISO 9001:2015
+ISO 14001:2015
+ISO 9001:2015 — Certificate Copy
+ISO 14001:2015 — Certificate Copy
+TÜV/GS
+TÜV Low Voltage Certificate
+TÜV EMC Certificate
+TÜV Rheinland EMC Certificate
+TÜV Rheinland Low Voltage Certificate
+UL Certificate — Hazardous-Location Luminaires
+SAA Certificate — LED Flood Light
+SAA Certificate of Suitability — LED Flood Light
+Impact-Protection Test Record
+SAA Certificate — Non-Prescribed LED Tri-Proof Light
+SAA Certificate — LED Tri-Proof Light
+SAA Certificate — LED High-Bay Luminaire
+SAA Certificate of Suitability — LED High Bay
+SAA Certificate — UFO LED High-Bay Light
+SAA Certificate — LED Panel Light
+National High-Tech Enterprise
+National High-Tech Enterprise Recognition
+CE EMC Certificate — Specified Tri-Proof Models
+CE EMC Certificate Copy — Specified Tri-Proof Models
+CE Low Voltage Certificate — D6 Tri-Proof Light
+CE Low Voltage Certificate — Specified Tri-Proof Models
+IK10 Test Report — D6 Tri-Proof Light
+IP67 Test Report — D6 Tri-Proof Light
+IP69K Test Report — D6 Tri-Proof Light
+Laboratory Record — D6 Tri-Proof Light
+Quality Innovation Award
+SSLA Membership
+Shenzhen High-Tech Enterprise
+Rookie Enterprise Award
+DUALRAYS EU Trademark Record
+DUALRAYS EU Trademark Registration
+DUALRAYS U.S. Trademark Record
+DUALRAYS U.S. Service Mark
+DUALRAYS China Trademark — Class 35
+DUALRAYS China Trademark — Class 11
+Utility Model Patent — Infrared Control
+Utility Model Patent — Dimming Power Supply
+Utility Model Patent — Bluetooth Lighting Control
+Utility Model Patent — Zigbee Network Control
+Utility Model Patent — Street-Light Design
+Utility Model Patent — Installation and Adjustment System
+Utility Model Patent — Modular LED Sports Light
+Product Description and Reference Images
+Construction and Performance Features
+Manufacturer-Stated Supply and Engineering Support
+Detailed-Description Reference Specifications
+Reference model DR-ST120-DGX
+Protection class Class I
+Dimming options 0–10 V / 1–10 V, PWM, DALI or Zigbee
+Rated input AC 100–277 V, 50/60 Hz
+LED light source SMD5050
+Total harmonic distortion <10%
+Power factor >0.95
+Color rendering >70 Ra; >80 Ra optional
+Application Areas
+Product and Configuration Images
+Export Fulfillment Evidence
+Timeframe / Period Consolidated Product Categories and HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial batch; recorded gross weight of 120 kg.
+Procurement Due-Diligence Checklist
+Supplier Trade Data Disclaimer
+Buyer FAQ and Procurement Checklist
+Pre-Order Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+USD155.68 to USD203.58
+Manufacturer-stated product life: 50,000 hours. Model references in the supplied product information are DR-SL150-DG2 and DR-ST120-DGX; confirm the exact model and configuration on the purchase order.
+LUMILEDS LUXEON LEDs; the detailed description also references SMD5050 LED packages.
+Values below retain the supplied manufacturer specifications. Verify model-level ratings, regional electrical requirements and options in the approved technical submittal.
+Product model (attribute record)
+DR-SL150-DG2
+Model reference in detailed description
+DR-ST120-DGX
+LUMILEDS LUXEON LEDs; detailed description specifies SMD5050
+Input voltage and frequency
+Attribute record: AC 95–277 V, 50/60 Hz. Detailed description: AC 100–277 V, 50/60 Hz. Confirm the applicable model rating.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+6022d3f415af1d12  19454346_s-w800xh800.jpg
+f19dc2005e8902fc  31180057_s-w800xh800.jpg
+30aaac30a572371e  31180075_s-w800xh800.jpg
+d0f73f3013d56723  31180098_s-w800xh800.jpg
+939d06a19115480c  31180105_s-w800xh800.jpg
+9c22116ea29c4174  31180109_s-w800xh800.jpg
+2f0e2dc1ca73843d  31180115_s-w800xh800.jpg
+141636c45201f338  31180123_s-w800xh800.jpg

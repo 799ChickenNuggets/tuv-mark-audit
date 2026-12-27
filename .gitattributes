@@ -1,0 +1,8 @@
+# Preserve archived hashes on checkout, including Windows.
+evidence/** -text
+evidence/**/*.md text eol=lf
+evidence/**/*.csv text eol=lf
+evidence/**/*.pdf binary
+evidence/**/*.png binary
+evidence/**/*.jpg binary
+evidence/**/*.webp binary

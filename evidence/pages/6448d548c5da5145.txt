@@ -1,0 +1,125 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  6448d548c5da5145a1833d96cc334b37c40cefaf1658a481d92fdb7cd4869923
+
+Page title
+300 L Flat Plate Solar Water Heater | PASSION
+
+Selected text in the captured page
+300 L Integrated Pressurized Flat Plate Solar Water Heater with Stainless Steel 316 Tank
+Key attributes
+Other recommendations for your business
+Centralized Pressurized Flat Plate Solar Water Heater 3000L and 5000L Systems
+300 L Pressurized Flat Plate Solar Water Heater with Blue Titanium Collector
+200L Blue Titanium Flat Plate Solar Water Heater with 2 kW Electric Booster
+100L and 150L Flat Plate Solar Water Heater with Blue-Coated Collector
+300L Pressurized Flat Plate Solar Water Heater with 6 Bar Tank Pressure
+250 L Pressurized Flat Plate Solar Water Heater with 2 kW Electric Booster
+150L 200L Pressurized Flat Plate Solar Water Heater with Blue Titanium Collector
+Integrated Flat Plate Solar Water Heater with 100 to 300 L Stainless Steel Tank
+150L–300L Flat Plate Solar Water Heater with Copper Collector and Steel Tank
+300 L Flat Plate Solar Water Heater with 2 m² Collector for Kitchen Use
+Integrated Pressurized Flat Plate Solar Water Heater Rooftop Collector
+Product Specifications
+Specification Reported value
+Model number 300 L (product attributes); SC01 (description table)
+Capacity 300 L (product attributes); 200 L (description table)
+Operating principle Pressurized (product attributes); description also lists “Unpressurized”
+System structure Integrated
+Collector Flat plate
+Absorber surface Blue titanium (product attributes); black-chromed or blue-sputtered coating also listed in technical data
+Primary materials Copper-aluminum (product attributes); collector absorber described as red copper
+Inner tank Stainless steel 316
+Mounting bracket Stainless steel 201; listed angle options: 0°, 20°, 30° and 45°
+Brand PASSION / OEM
+Origin China; Zhejiang, China (Mainland), as stated in the product description
+Packaging Cartons, plywood cases or pallets; description specifies wooden cases for LCL and export cartons for FCL
+Supply ability 5,000 units per month
+Minimum order quantity 1 unit
+Price basis Negotiable
+Payment terms L/C or T/T
+Delivery time 10 working days; description states after receipt of deposit or original L/C
+Warranty statement Six years is stated in the product advantages and technical details; confirm the covered components and terms in the sales contract
+Collector Technical Data
+Parameter Reported value
+Collector type Flat plate
+External dimensions 2,000 × 1,060 × 75/82/95 mm
+Aperture area 2 m²
+Cover material Tempered textured glass
+Cover thickness 4 mm
+Cover transmittance 87%
+Absorber dimensions 1,840 × 980 × 0.15 mm
+Absorber material Red copper
+Absorber construction Fin-and-tube, ultrasonic welded
+Absorber surface coating Black-chromed or blue-sputtered
+Absorptivity α = 0.93 ± 0.05
+Emittance ξ = 0.12 ± 0.02
+Header tube Reported as 1,886 mm × Ø10 mm; source notation also includes “0.458pcs” and should be confirmed against the approved drawing
+Insulation Fiberglass, 25 mm back insulation; reported conductivity ≤ 0.048 W/(m·K) at 70°C
+Frame Aluminum alloy
+Back plate 0.3 mm galvanized steel plate
+Housing material Color steel, as listed in the product description
+Maximum operating temperature 200°C maximum temperature is listed; 120°C is separately stated as maximum working temperature
+Pressure ratings 1,400 kPa maximum pressure is listed; 10 bar maximum working pressure is also stated
+Gasket EPDM
+Daily output volume 105–300 L
+Thermal retention More than 72 hours, as stated in the product description
+Service life Approximately 15 years, as stated by the manufacturer
+Product Description and Design Features
+Reported design features
+Installation and operation considerations
+Commercial, Packaging and Fulfilment Details
+Item Details
+MOQ 1 unit
+Production capability 5,000 units per month, as stated by the manufacturer
+Indicative lead time 10 working days after deposit or receipt of original L/C, subject to confirmation of specifications and production schedule
+Payment terms T/T or L/C
+Packaging options Cartons, plywood cases and pallets; the description identifies wooden cases for LCL shipments and export cartons for FCL shipments
+Customization OEM branding and product customization are described as available; confirm artwork, packaging specifications, MOQ and approval requirements before order placement
+Product Images
+Manufacturer Overview
+Certification Records
+Certificate Issuer and date Certificate number Stated standard and scope
+CE ISET S.R.L. 2017-04-10 IT041448PS170410 Low Voltage Directive 2014/35/EU and Electromagnetic Compatibility Directive 2014/30/EU. Stated scope: Solar Water Heater.
+CE TÜV Rheinland LGA Products GmbH 2015-08-06 AN 50313305 0001 Low Voltage Directive 2006/95/EC. Stated scope: electrically operated water-heating device, identified as electric auxiliary heating for a solar water storage tank.
+Buyer FAQ
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Model / capacity
+Model number
+300 L (product attributes); SC01 (description table)
+Capacity
+Blue titanium (product attributes); black-chromed or blue-sputtered coating also listed in technical data
+Six years is stated in the product advantages and technical details; confirm the covered components and terms in the sales contract
+Fiberglass, 25 mm back insulation; reported conductivity ≤ 0.048 W/(m·K) at 70°C
+Selective absorber coating, with reported absorptivity and emittance values listed in the technical data.
+OEM branding and product customization are described as available; confirm artwork, packaging specifications, MOQ and approval requirements before order placement
+The records below are presented with their stated certificate scope and issue details. Certification status, validity, applicable product configuration, and current regulatory applicability should be checked against the original documents before procurement.
+Certificate
+Certificate number
+2017-04-10
+IT041448PS170410
+Low Voltage Directive 2014/35/EU and Electromagnetic Compatibility Directive 2014/30/EU. Stated scope: Solar Water Heater.
+TÜV Rheinland LGA Products GmbH
+2015-08-06
+AN 50313305 0001
+Low Voltage Directive 2006/95/EC. Stated scope: electrically operated water-heating device, identified as electric auxiliary heating for a solar water storage tank.
+Certificate scopes are limited to the products and directives stated on each record. The 2015 certificate refers specifically to an electrically operated water-heating device and auxiliary heating for a solar storage tank; it should not be interpreted as certifying every component or configuration of the integrated collector system. Confirm that certificate-holder identity, model coverage, validity and market requirements match the intended purchase.
+Can material certificates or third-party inspection reports be arranged?
+Inspection and documentation requirements should be agreed in the purchase contract. Specify whether material test certificates, dimensional inspection, pressure or leak-test records, electrical safety documents, performance test reports, or third-party pre-shipment inspection are required, and define the applicable standards, sampling plan, witness points and report format.
+How should the stated 10-working-day lead time be interpreted?
+Which technical details should be fixed before issuing a purchase order?
+Confirm the exact model and capacity, pressurized or unpressurized design, approved drawings, pressure and temperature limits, collector and tank materials, mounting configuration, included accessories, certification coverage, packaging, inspection criteria, delivery point, payment terms and warranty. Resolve inconsistencies in the supplier documentation before production approval.
+Match the contracting entity, beneficiary bank account, invoice issuer and certificate holder against verified corporate documentation.
+Approve a model-specific datasheet and drawing resolving capacity, model number, pressurized configuration, working limits and dimensions.
+Verify certificate authenticity, holder identity, validity, product scope and destination-market applicability.
+Confirm import classification, local installation requirements, water-quality considerations and applicable building and safety codes.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

@@ -1,0 +1,148 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  7a4cb16dee82c0744123cfdbec51004ab09b843bd6f2644439e9dc46e16185a4
+
+Page title
+HC-B Electric Wire Rope Hoist 16–80 Ton Industrial Lifting
+
+Selected text in the captured page
+HC-B Electric Wire Rope Hoist 16–80 Ton Capacity for Industrial Lifting
+Key attributes
+Other recommendations for your business
+CD1 Electric Wire Rope Hoist 1–25 Ton with Custom Lift Heights for Crane Handling
+Yellow MD1 Double-Speed Electric Wire Rope Hoist, 0.25–20 Ton Capacity
+CD1 Electric Wire Rope Hoist 0.25–20 t with 3–30 m Lifting Height
+10 Ton SH Electric Wire Rope Hoist for Overhead Bridge Cranes, Double Speed
+CD1 2 Ton Electric Wire Rope Hoist with 8 m/min Lifting Speed for Industrial Use
+PA600B Mini Electric Wire Rope Hoist, 600 kg Double Hook, 220/230 V Pendant Control
+JCYC CD1 MD1 Electric Wire Rope Hoist 0.25–50 Ton Custom Color
+CD1 Electric Wire Rope Hoist 5 Ton with 20 m/min Travel Speed for Crane Systems
+CD1 Electric Wire Rope Hoist 1 Ton, 6 m Lift for Single Girder Cranes
+500 kg CD1 MD1 Electric Wire Rope Hoist with Pendant Control and 8 m/min Lift Speed
+16–80 Ton Electric Wire Rope Hoist for Industry and Construction
+Manufacturer-stated applications
+Product Specifications
+Attribute Listed value
+Product type Electric wire rope hoist
+Series / model HC-B; reference models HC-B16, HC-B20, HC-B25, HC-B32, HC-B50 and HC-B80
+Rated capacity 16–80 t, depending on model
+Lifting height 9–48 m in product attributes; the model comparison specifies 9–48 m for HC-B16 and 9–24 m for HC-B20 through HC-B80
+Lifting speed Attribute listing: 0.24, 2.4, 0.35 and 3.5 m/min. Refer to the model table for the model-specific speed entries.
+Power supply 220–440 V, 50/60 Hz, three-phase (as listed)
+Usage Industry, construction, ports and related material-handling applications
+Working duty Product attribute listing: Mid 3; Light M3, M6. Model-specific entries are shown in the comparison table.
+Brand JCYC
+Origin China
+Certification attribute CE, ISO (as stated in product attributes; certificate records and their individual scopes are listed separately)
+Packaging Standard export package
+Supply ability 5,500 pieces per month (manufacturer-stated)
+Minimum order quantity 1 unit
+Price Negotiable
+Payment terms L/C, T/T, Western Union
+Indicative delivery time Approximately 12 working days when not in stock; confirm schedule and dispatch basis for the ordered configuration.
+HC-B model reference comparison
+Model Capacity (t) Lift height (m) Lifting speed (m/min) Travel speed (m/min) Rope construction Rope diameter (mm) I-beam track type Duty class Hoisting motor power (kW) Hoisting motor speed (r/min)
+HC-B16 16 9–48 3.5 (3.5/0.35) 20 6×19 17.5 50a–63c M3 13 (13/1.5) 920 (1400)
+Models Travel motor power (kW) Travel motor speed (r/min) Power supply listed for motors
+HC-B16 0.8 × 2 1,380 220–440 V, 50/60 Hz, three-phase
+HC-B20 0.8 × 4 1,380
+HC-B25 0.8 × 4 1,380
+HC-B32 1.5 × 4 1,380
+HC-B50 1.5 × 4 1,380
+HC-B80 1.5 × 4 1,380
+Construction, Features and Use
+Manufacturer-described features and options
+Handling and operating considerations
+Manufacturer Overview
+Certifications and Test Records
+Manufacture License for Special Equipment of the People's Republic of China
+CE Certificate
+Special Equipment Type-Test Certificate
+TÜV Certificate
+Certificate of Conformity for Protection of Electrical Apparatus for Explosive Atmospheres
+Quality Certificate
+Export Fulfillment and Global Buyer Markets
+Representative shipment overview
+Timeframe / period Consolidated product categories and HS codes Target region / major markets Consolidated volume / shipment profile
+2011 Q3 Chain blocks, electric hoists, loading chains and hand winches; HS code not reported in the summarized record. Pakistan / South Asia Consolidated machinery consignment with multiple palletized lifting-equipment items.
+2018 Q3 Hoist accessories; HS code not reported in the summarized record. Pakistan / South Asia Compact accessory-oriented shipment.
+2023 Q4 Industrial lifting equipment and manual hoists; HS 842519. Russia / Eastern Europe Heavy industrial-equipment batch.
+2023 Q4 Forged or machined industrial clamp-related component; HS 7326191000. Kazakhstan / Central Asia Heavy component shipment associated with industrial machinery applications.
+Procurement verification checklist
+Bulk Buyer FAQ
+Buyer due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+Model Number
+0.24, 2.4, 0.35, 3.5m/min
+Model series
+Rated capacity range
+16–80 t, by model
+9–48 m in product attributes; model-specific values are shown below
+Electric wire rope hoist
+Series / model
+HC-B; reference models HC-B16, HC-B20, HC-B25, HC-B32, HC-B50 and HC-B80
+Rated capacity
+16–80 t, depending on model
+9–48 m in product attributes; the model comparison specifies 9–48 m for HC-B16 and 9–24 m for HC-B20 through HC-B80
+Attribute listing: 0.24, 2.4, 0.35 and 3.5 m/min. Refer to the model table for the model-specific speed entries.
+220–440 V, 50/60 Hz, three-phase (as listed)
+Product attribute listing: Mid 3; Light M3, M6. Model-specific entries are shown in the comparison table.
+Certification attribute
+CE, ISO (as stated in product attributes; certificate records and their individual scopes are listed separately)
+Model
+Capacity (t)
+Hoisting motor power (kW)
+Hoisting motor speed (r/min)
+50a–63c
+Models
+220–440 V, 50/60 Hz, three-phase
+The blue-color electric wire rope hoist is described as a high-capacity lifting unit based on the MD1 design. The manufacturer lists applications in factories, mines, harbours, warehouses, cargo storage areas and shops.
+Documented certificates
+The records below are displayed with the certificate names, numbers, issuers, dates and product scopes as supplied. A certificate's stated scope applies only to the product or equipment category named on that record; it should not be read as blanket certification of every HC-B hoist configuration. Verify current validity, issuing-body status and applicability to the exact ordered model and destination market during procurement.
+Certificate no.
+TS2450041-2017
+Chongqing Municipal Bureau of Quality and Technical Supervision
+2014-10-14
+EN 14492-2:2006+A1:2009; EN ISO 12100:2010
+2015-08-24
+QDH Series Chain Pneumatic Hoist
+UDEM International Certification Auditing Training Centre Industry and Trade Co. Ltd.
+2006/42/EC Machinery Directive; 2014/35/EU Low Voltage Directive
+2015-07-07
+Electric Chain Hoist
+TX4000-24-12-0158
+Jiangsu Special Equipment Safety Supervision Inspection Institute
+2012-11-06
+CD1 electric wire rope hoists from 0.5 t to 16 t; CD1 models up to and including 16 t.
+2012-01-05
+CDi electric wire rope hoists up to and including 16 t, as specified on the certificate record.
+AM 50265397 0001
+TÜV Rheinland LGA Products GmbH
+EC Council Directive 2006/42/EC Machinery
+2013-09-17
+Chain hoist (lever hoist)
+CNEX09.0779
+2015-05-03
+Explosion-proof hand chain block, model HBSQ, 5 t.
+07662086AA01
+EN 61326:1997+A3:2003
+2008-02-01
+TX4000-24-12-0157
+HB explosion-proof electric hoists from 0.5 t to 16 t; HB16t dII BT4 and below.
+TX4000-24-12-0160
+2012-07-05
+LD electric single-girder overhead cranes up to and including 16 t.
+TX4000-24-12-0159
+2012-11-01
+MDi electric wire rope hoists up to and including 16 t.
+TX4000-24-12-0161
+2012-08-01
+MHX electric hoist gantry cranes up to and including 20 t.
+EC.1282.0A140418.WWMQX71
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+8d5647ed65c19932  20135935_s-w800xh800.jpg

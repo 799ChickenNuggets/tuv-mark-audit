@@ -1,0 +1,140 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  345db8d1cf3f02facd2f8fdcff803575c9ee3b455dd2cc3c7c9d840e23f0b296
+
+Page title
+25-Tube Heat Pipe Solar Collector for Water Heating
+
+Selected text in the captured page
+25-Tube Heat Pipe Solar Collector with Evacuated Tubes and Copper Heat Pipes
+Key attributes
+Other recommendations for your business
+30-Tube Heat Pipe Solar Collector with 58 mm by 1800 mm Evacuated Tubes
+Copper Heat Pipe Solar Collector with 15 to 30 Vacuum Tubes for Hot Water Systems
+Heat Pipe Solar Vacuum Tube Collector with 15 to 30 Tubes and 0.6 MPa Working Pressure
+14 mm Copper Heat Pipe Solar Collector, 10–30 Tubes, 6 Bar Pressurized System
+25-Tube Heat Pipe Solar Collector with 58 × 1,800 mm Borosilicate Glass Tubes
+30-Tube Heat Pipe Solar Collector, 300 L Indirect Thermosiphon Water Heater
+20 Tube Heat Pipe Solar Collector with 58 × 1800 mm Evacuated Tubes
+20-Tube Heat Pipe Solar Collector with 14 mm Copper Condenser for Home Hot Water
+Heat Pipe Solar Collector with 58 mm Evacuated Tubes and 10 to 30 Tube Options
+Aluminum Alloy Heat Pipe Solar Collector with 58 mm Evacuated Tubes
+High-Pressure Heat Pipe Solar Collector — Indirect Thermosiphon Structure
+Product Specifications
+Parameter Specification
+Brand PASSION / OEM
+Model / model number 25 Tubes / 25tubes
+Structure Indirect thermosiphon
+Collector type Heat pipe
+Heat pipe 24 mm condenser copper (attribute listing)
+Frame material Aluminum alloy
+Manifold color Silver
+Insulation layer 40 mm (attribute listing); detailed manifold specification lists 55 mm rock wool
+Origin China
+Assembly / mounting Pitched roof assembly; technical data lists plane-roof or slope-roof mounting
+Packaging Cartons, plywood cases, or pallets
+Minimum order quantity 1 unit
+Price Negotiable
+Payment terms L/C, T/T
+Listed delivery time 10 working days; confirm schedule against order configuration and destination
+Certification attribute CE; see certificate scope details below
+Working Principle and Design Features
+Stated product features
+Detailed Engineering Specifications
+Assembly Component and stated specification
+Manifold outer case 1001 aluminum alloy with plastic coating; 2.0 mm thickness
+Manifold insulation Rock wool; 55 mm thickness; density 120–140 kg/m³
+Copper header tube TU2 copper; 1.0 mm thickness; 75 mm hole spacing; maximum operating pressure stated as 6 bar; phosphor-copper brazing
+End cover Nylon
+Dust ring Silicone rubber 110
+Tube holder Nylon 66
+Frame Aluminum alloy with plastic coating; 2.0 mm thickness
+Evacuated tube Three-high-vacuum tube; ALN/ALN-SS/CU absorber coating; 58 mm diameter × 1,800 mm length
+Copper heat pipe TU1 copper; silver soldered. Condenser: 14 mm diameter × 70 mm length, 1.0 mm wall. Remaining pipe: 8 mm diameter × 1,700 mm length, 0.8 mm wall.
+Aluminum fin Aluminum; 0.2 mm thickness × 1,600 mm length
+Tube plug Silicone rubber and stainless steel
+Technology and interface data
+Parameter Stated value
+Manifold casing Painted aluminum, described as having an un-oxidized layer
+Frame material options Aluminum or stainless steel with painted layer
+Header pipe / heater pipe Copper
+Insulation material Rock wool
+Rubber seals and rings UV-stabilized, high-temperature silicone rubber
+Test pressure 9 bar (technology table); the detailed header specification separately states maximum operating pressure of 6 bar
+Collector mounting Plane roof or sloped roof
+Operating angle 10–80°
+Inlet / outlet Ø22 mm or 3/4-inch male connection
+Reference Model Series
+Model Hot water supply (L) Tube size (mm) Tube quantity Absorber area (m²) 20GP / 40HQ loading
+PT-SC-58-1800-10 100 58 × 1,800 10 1.41 148 / 361
+PT-SC-58-1800-15 150 58 × 1,800 15 2.10 138 / 336
+PT-SC-58-1800-18 180 58 × 1,800 18 2.52 116 / 282
+PT-SC-58-1800-20 200 58 × 1,800 20 2.80 95 / 237
+PT-SC-58-1800-25 250 58 × 1,800 25 3.50 86 / 215
+PT-SC-58-1800-30 300 58 × 1,800 30 4.20 61 / 152
+PT-SC-58-1800-36 360 58 × 1,800 36 4.80 52 / 128
+Installation and Operation Considerations
+Quality and Procurement Controls
+Procurement control Recommended purchase-order evidence
+Configuration control Approved drawing, tube count, materials, connection dimensions, operating limits, and bill of materials.
+Incoming material verification Material identification and traceability documents for copper, aluminum, stainless-steel options, seals, and insulation where applicable.
+Inspection and testing Defined inspection plan with acceptance criteria; pressure-test record and functional checks for the agreed configuration.
+Shipment protection Approved packing specification, component segregation, impact protection, moisture control, and container loading plan.
+Warranty and remedies Written coverage period, exclusions, claim evidence, response process, replacement responsibilities, and freight allocation.
+Product Image
+Manufacturer Profile
+Certification Records and Scope
+Bulk Buyer FAQ
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+A roof-mounted solar thermal collector using evacuated tubes and copper heat pipes to transfer solar energy to a water circuit. The listed configuration is a 25-tube model with an indirect thermosiphon structure.
+Listed model
+25 tubes / Model number 25tubes
+Pitched roof assembly; technical data also lists flat-roof or sloped-roof mounting
+Supply capacity
+Model / model number
+Pitched roof assembly; technical data lists plane-roof or slope-roof mounting
+Certification attribute
+CE; see certificate scope details below
+Rock wool; 55 mm thickness; density 120–140 kg/m³
+The following figures are reproduced as the manufacturer’s reference configurations. They describe tube counts and associated capacity data, rather than confirming that every configuration is included in the listed 25-tube product offer.
+Model
+PT-SC-58-1800-10
+PT-SC-58-1800-15
+PT-SC-58-1800-18
+PT-SC-58-1800-20
+PT-SC-58-1800-25
+PT-SC-58-1800-30
+PT-SC-58-1800-36
+Stated monthly supply capacity
+The certificate records below are displayed with their stated scopes. A certificate’s presence does not establish that every product configuration or model is covered; buyers should match the certificate scope and model identification to the goods being procured.
+Certificate number:
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+AN 50313305 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+Can inspection records, material certificates, or third-party testing be arranged?
+Define required documents before production, such as material test certificates (MTCs), dimensional inspection reports, pressure-test records, and third-party inspection or laboratory reports where contractually agreed. Confirm test methods, sampling levels, acceptance criteria, inspection timing, and report language in writing.
+How should the stated 10-working-day delivery time be interpreted?
+What technical information is important before installation?
+Confirm the exact model, tube count, materials, dimensions, interfaces, pressure limits, and approved bill of materials.
+Match each certificate number, issuer, date, product scope, and model identification to the goods ordered.
+Review destination-country installation, safety, building, and regulatory requirements with the responsible technical team.
+3LSIS 24V Solar Water Pump with Screw Impeller and Integrated MPPT Controller
+USD10/UNIT
+SR609C Solar Water Heater Controller, 220 V or 110 V, 0–99°C Temperature Range
+Solar Water Heater Circulating Pump RS15/6, 10 Bar, Three-Speed Control
+USD60/UNIT
+LSPS DC Brush Solar Deep Well Pump with 20 m Cable for Clean Water
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

@@ -1,0 +1,24 @@
+Public page extract
+Source host  www.juyinghoist.com
+Source SHA-256  939430b2cfb7596490b2fcf775947f2320e3d607c7bcadfdae0084e033ee9c3d
+
+Page title
+Lifting Equipment for Sale Industrial Hoist System Supplier | JUYING HOISTING
+
+Selected text in the captured page
+Complete Certificates
+Wire Rope Electric Hoist
+Electric Chain Hoist
+Lifting Sling
+Established in 2005, Hebei Juying Hoisting Machinery Co., Ltd. owns brand GSTOYO.
+We specialize in hoists, slings, magnetic lifters, winches and lifting equipment.
+Certified by ISO9001, CE, GS, TUV, our products are safe, reliable and sold worldwide.
+Our Certificates
+Industrial Stability with Custom 4 Leg Chain Sling Solutions
+12V Electric Winch Specifications: How to Read the 9500lbs Model
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+7fd1ed13265476f7  2-1-20260211082138.webp
+2a5eab2bd1e3e995  2-2-20260211082138.webp

@@ -1,0 +1,33 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  32d92819ae498e342089e7923fbdefee11d3cad473e6e25e8d775c2d0bef7d1c
+
+Page title
+Product attestations matching "1143003514"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "1143003514" found 2 results.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+TIANJIN FEIMA CRANE RIGGING CO., LTD.
+China (Mainland)
+Certificate of Conformity (Module A)
+Rundschlinge
+RA-40T
+50189021
+Tianjin Feima Hongye Belt Co., LTD.
+50189678
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

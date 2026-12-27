@@ -1,0 +1,109 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  bc93b30fd403907aae0ef4e29089d8d9a1d015eb9bab5b2d56b907d697926e6b
+
+Page title
+600 mm 20 W IP65 LED Tubular Triproof Light
+
+Selected text in the captured page
+600 mm 20 W IP65 LED Tubular Triproof Light for Industrial and Commercial Use
+Key attributes
+Other recommendations for your business
+40W 1.2m TB7 LED Tubular Light, 130 lm/W for Industrial and Agricultural Use
+1.2 m 40 W TB7 LED Tubular Light with IP69K and IK10 Options for Harsh Environments
+TB6 Industrial LED Tubular Light 40W 1200mm with IP69K and IK10 Options
+TB7 IP69K LED Tubular Light with 160 lm/W Efficacy and Selectable CCT
+TB6 LED Tubular Light IP67 IP69K, 130 or 160 lm/W, 600 to 1500 mm
+600 mm 20 W IP69K IK10 TB7 LED Tubular Light with Linkable Wiring Options
+TB7 1500 mm 60 W IP69K IK10 LED Tubular Light with Linkable Through-Wiring
+TB7 LED Tubular Light, 160 lm/W, 3-CCT, IP67/IP69K, 600–1500 mm
+IP69K IK10 LED Tubular Light for Food Processing and Industrial Environments
+TB7 Industrial LED Tubular Light IP69K, 20–60 W, Selectable CCT and Through-Wiring
+DUALRAYS 600 mm, 20 W IP65 LED Triproof Light
+Product Specifications
+Specification Value or configuration
+Product type LED tubular light
+Model TB6
+Product-title configuration 600 mm, 20 W, IP65
+Color temperature 2700 K–6500 K listed in product attributes. The technical description separately lists single-CCT options of 3000 K, 4000 K, 5000 K, 5700 K, and 6500 K; confirm availability for the selected model.
+Beam angle 120°, 200°, 280°, or 360° optional in the product attributes and description; detailed photometry table lists 120°, 280°, and 360°.
+Ingress protection IP65 in product title; IP67/IP69K stated for specified TB6 configurations in the detailed technical description and test documents. Confirm the ordered configuration.
+Impact protection IK10 stated for the described configuration; the feature text also references an IK06 PMMA option. Confirm material and impact rating together.
+Housing / diffuser Extruded PC or PMMA options; white housing, RAL 9016, with other colors optional. Aluminum luminaire body is described for thermal dissipation.
+Mounting Ceiling/surface mount, suspension, magnetic mount, and rotatable wall mounting, subject to selected hardware.
+Dimming and controls ON/OFF, 1–10 V, DALI/DALI-2, motion or PIR sensor, daylight sensor, Zigbee, Mesh, Casambi, and emergency options are described; confirm compatibility and availability.
+Electrical input 220–240 VAC, 50/60 Hz; 180–264 VDC is stated in the detailed technical description. Confirm input compatibility for the destination installation.
+Power factor / harmonics PF ≥0.96; THD <10% as stated in the technical description.
+Rated life and warranty 61,000 hours (L80B10) stated in the photometry section; a separate operation-condition entry states up to 100,000 hours under its stated condition. Warranty: 5 years.
+CRI / efficacy CRI >80 Ra standard, >90 Ra optional. Efficacy options stated as 130 lm/W (PROLine) or 160 lm/W (PRIMELine); confirm the selected output and configuration.
+Operating conditions −20 °C to +60 °C and 5–85% RH, non-condensing, as stated in the detailed description.
+Supply capacity / lead time 50,000 pieces per month listed as supply ability; stated delivery time is 5–15 business days. Confirm schedule against quantity, configuration, and shipping terms.
+MOQ / commercial terms 9 pieces minimum; price by negotiation; payment term listed as T/T.
+Packaging Neutral, OEM, ODM, or OBM packaging listed as available. Detailed carton data is shown below.
+Origin / brand Shenzhen, China; DUALRAYS. OEM/ODM/OBM options are listed.
+Performance and Configuration Reference
+Item Documented options / values Procurement confirmation
+Length and power family 2 ft / 600 mm: 20 W or 30 W; 4 ft / 1200 mm: 30 W or 40 W; 5 ft / 1500 mm: 40 W or 60 W. Confirm the exact length, rated wattage, and product line.
+Delivered luminous flux at 5000 K, CRI >80 For 600 mm / 20 W: 2,600 lm PROLine or 3,200 lm PRIMELine, according to the supplied table. Confirm series, tolerance, CCT, and measured output on the selected datasheet.
+Other listed 2 ft outputs 30 W: 3,900 lm PROLine / 4,800 lm PRIMELine. Values refer to the stated table conditions and are not a substitute for model-specific photometry.
+Optical options 120°, 200°, 280°, or 360° options are referenced across the attribute and description content. Confirm optic and photometric file for the project layout.
+Controls 1–10 V, DALI/DALI-2, sensor, Zigbee, Mesh, Casambi, and emergency options appear in product documentation. Confirm control protocol, sensor type, wiring, and emergency operating requirements.
+Product Details and Technical Documentation
+Documented features
+General system and installation
+Parameter Documented detail
+Housing and diffuser Extruded PC/PMMA; UV filter is described as conditional. Housing color: white RAL 9016; other colors optional.
+Seals and condensation Silicone-foam sealing gasket; pressure-balancing valve described for moisture release and condensation management.
+Thermal management Passive convection through a finless 6063 aluminum luminaire body; no conductive fluid is used, according to the description.
+Mounting height Recommended 2–8 m.
+Wiring Through-wiring options: 3 × 1.5 mm², 5 × 1.5 mm², 3 × 2.5 mm², or 5 × 2.5 mm².
+Protection and safety IP67/IP69K and IK10 are listed for the described TB6 configuration; Class I; glow-wire test stated as 850 °C for under 30 seconds.
+Cable entry M20 cable gland; nylon or SS304/316 options.
+Electrical characteristics PF ≥0.96; THD <10%; flicker factor <1%; SVM <0.4; Pst <1, as stated in the description.
+LED and photometry SMD2835 (1 W); standard CRI >80 Ra, higher CRI >90 Ra optional; RG0 is stated for photobiological safety.
+Ambient and storage Operating: −20 °C to +60 °C, 5–85% RH non-condensing. Storage: −40 °C to +80 °C, 5–85% RH non-condensing.
+Pack-out reference
+Length Inner box Outer carton Qty/carton Unit N.W. Carton G.W.
+600 mm 733 × 93 × 93 mm 748 × 294 × 304 mm 9 pcs 1.4 kg 13.2 kg
+1200 mm 1333 × 93 × 93 mm 1348 × 294 × 304 mm 9 pcs 2.1 kg 19.8 kg
+1500 mm 1633 × 93 × 93 mm 1648 × 294 × 304 mm 9 pcs 2.8 kg 26.4 kg
+Installation sequence and safety
+All supplied product-description images
+Manufacturer Profile
+Certifications and Scope
+Relevant triproof-light records
+Additional company and product-line records
+Record Issuer / reference Documented scope or distinction
+TÜV/GS TÜV SÜD Product Service GmbH; Z1A 18 06 05099 001; 11 June 2018 Fixed general-purpose luminaires (LED Panel Light); EN 60598 series, EN 62471, EN 62493, and AfPS GS 2014:01 PAK. Not identified as a TB6 triproof certificate.
+TÜV LVD TÜV SÜD; N8A 18 06 05099 003; 11 June 2018 Fixed general-purpose luminaires (LED Panel Light). Scope is panel light.
+TÜV EMC TÜV SÜD; E8A 18 06 05099 002; 15 June 2018 Fixed general-purpose luminaires (LED Panel Light).
+ISO 9001:2015 NQA; certificate 130637; 14 December 2021 R&D and production of LED lamps for export only. Management-system scope, not a product-level conformity certificate.
+ISO 14001:2015 NQA; certificate 130638; 14 December 2021 R&D and production of LED lamps for export only. Management-system scope, not a product-level conformity certificate.
+Export Fulfillment Evidence and Recorded Markets
+Timeframe Consolidated product category and HS code Target region / market Consolidated shipment profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama, Central America One documented commercial batch; recorded gross weight 120 kg.
+Procurement verification checklist
+Supplier Trade Data Disclaimer
+Buyer FAQ and Due-Diligence Checklist
+Procurement due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+2700K-6500K
+Model reference
+600 mm / 20 W
+IP65
+Model
+600 mm, 20 W, IP65
+2700 K–6500 K listed in product attributes. The technical description separately lists single-CCT options of 3000 K, 4000 K, 5000 K, 5700 K, and 6500 K; confirm availability for the selected model.
+IP65 in product title; IP67/IP69K stated for specified TB6 configurations in the detailed technical description and test documents. Confirm the ordered configuration.
+IK10 stated for the described configuration; the feature text also references an IK06 PMMA option. Confirm material and impact rating together.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+30aaac30a572371e  31180075_s-w800xh800.jpg
+d0f73f3013d56723  31180098_s-w800xh800.jpg

@@ -1,0 +1,23 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  6122bb7c3f1e9d300abe602ab517c010bbb454713409f70d04b6cc5e2ef6232c
+
+Page title
+Certificate No. HU-001056-HU
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Number
+HU-001056-HU
+Certified Product
+RCCBs
+Model Designation:
+BF62;BF64
+Fulfilled Standards
+IEC 61008-1:2010(ed.3)
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2013-02-28
+Certificate Type
+CB Test Certificate

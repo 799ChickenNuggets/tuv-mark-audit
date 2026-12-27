@@ -1,0 +1,31 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  41e54c0ec5e998a7bdfbcae2600dcf34ae6c6b6bdbff5f945636f6ce1a6d538a
+
+Page title
+Product attestations matching "SD-T-x"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "SD-T-x" found one result.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+SIDITE ENERGY CO.,LTD.
+China (Mainland)
+Certificate of Conf. Low Voltage D.
+Water Heating Device (elect. operated)
+SP-H-x SD-T-x SD-G-x
+50313303
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

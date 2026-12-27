@@ -1,0 +1,28 @@
+Public page extract
+Source host  www.hepsa.mx
+Source SHA-256  d1d78ca68b11f19cbc2377176136bcfb7c4dbf553cb2710868005f796e3d5057
+
+Page title
+ME-1150 ESLINGA PLANA OJO A OJO POLIÉSTER GRIS 4"X3M 2 CAPAS 4T WESTON
+
+Selected text in the captured page
+Product Pdf
+Preguntas
+ME-1150
+ESLINGA
+4 TONELADAS
+Certificado de calidad :
+Basado en 0 opiniones.
+1.89kg
+Capacidad: 4 toneladas
+EP214 ESLINGA DE POLIÉSTER PLANA TIPO OJO-OJO REFORZADA 1"X4M 2 CAPAS URREA
+EP214 ESLINGA DE POLIÉSTER PLANA TIPO OJO-OJO REFORZADA 1"X4M 2 CAPAS URREAAlta resistencia a la tensión100% Poliéster que permite mayor durabilidadAp..
+EP215 ESLINGA DE POLIÉSTER PLANA TIPO OJO-OJO REFORZADA 1"X5M 2 CAPAS URREA
+EP215 ESLINGA DE POLIÉSTER PLANA TIPO OJO-OJO REFORZADA 1"X5M 2 CAPAS URREAAlta resistencia a la tensión100% Poliéster que permite mayor durabilidadAp..
+EP223 ESLINGA DE POLIÉSTER PLANA TIPO OJO-OJO REFORZADA 2"X3M 2 CAPAS URREA
+EP223 ESLINGA DE POLIÉSTER PLANA TIPO OJO-OJO REFORZADA 2"X3M 2 CAPAS URREAFabricados en poliéster de alta tenacidad con recubrimiento UVResistentes a..
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+3efac29a1c3cd3d8  0a3fe070df9fee42be08f984f3f0b7bf-CTEslingaOjoAOjoC.pdf

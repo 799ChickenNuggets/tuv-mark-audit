@@ -1,0 +1,118 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  94b2e9cc9bbafa2c3fb8e548e0ba54d81d084befdfdf9a76685715aa6d61ca6e
+
+Page title
+500W IP66 LED Flood Light for Sports Lighting
+
+Selected text in the captured page
+500W IP66 Modular LED Flood Light for Sports Courts and Stadiums, 85-277V
+Key attributes
+Other recommendations for your business
+2 ft 20 W IP65 LED Moisture-Proof Lamp with Optional 4 W Emergency Backup
+D5 IP65 LED Moisture-Proof Light with Selectable CCT and DIP Power, 600–1500 mm
+5 ft 60 W D5 LED Moisture-Proof Light with DIP Power and 3-CCT Selection
+150W LED Outdoor Flood Light, 22,500 lm, IP66, 5-Year Warranty
+900W LED Sports Ground Floodlight with Meanwell Driver for Stadiums and Arenas
+1000W Modular LED Sports Floodlight IP65 for Stadiums and Sports Grounds
+600W LED Basketball Court Floodlight, 96,000 lm, IP65, Meanwell ELG/HLG Driver
+300 W LED Sports Ground Floodlight IP66 with Dimming and Selectable Optics
+200W LED Stadium Floodlight with 25,000 lm Output for Sports Grounds
+600W IP65 LED Sports Ground Floodlight, Aluminum and PC, 96,000 lm Output
+500W DUALRAYS F5 Modular LED Flood Light
+Model number DR-FL500-EGXX
+Product family DUALRAYS F5 modular LED flood light
+Power consumption 500 W
+Input voltage and frequency AC 85–277 V, 50/60 Hz
+Ingress protection IP66, as specified in the product attributes
+Color temperature options 3000 K, 4000 K, 5000 K, 5700 K or 6500 K
+Rated service life L80/B10 at 50,000 hours, as listed by the supplier
+Mounting options Ground, wall, ceiling or pipe mounting; confirm bracket and aiming requirements for the project
+Applications Football and tennis courts, tunnels, stadiums and other sports-lighting areas
+Minimum order quantity 1 piece
+Supply capacity 50,000 pieces per month, as stated by the supplier
+Pricing Negotiated after inquiry
+Delivery time 5–15 business days, subject to order confirmation and configuration
+Warranty 5 years, subject to agreed warranty terms
+Brand DUALRAYS or OEM
+Origin Shenzhen, China
+Packaging Standard packaging; OEM and ODM packaging options listed
+Payment terms L/C, T/T or Western Union
+Certification options stated for the product CE, RoHS, LM-79, LM-80, TUV/GS, SAA, RCM, CB and D-Mark are listed as available. Confirm the certificate, model coverage and destination-market applicability for the exact order.
+Product Description and Technical Reference
+Installation and commissioning reference
+Product Images and Technical Illustrations
+DUALRAYS LIGHTING Co.,LTD.
+Certifications and Compliance Records
+Export Fulfillment Evidence and Market Activity
+Timeframe Product category and HS code Target region Shipment profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial batch; recorded gross weight 120 kg
+Buyer due-diligence checklist
+Bulk Procurement FAQ
+Procurement due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+3 CCT optional (3000-4000-5000K | 3000-4500-6000K | 4000-5000-6000K for choice)
+IP66 modular LED floodlight for outdoor sports lighting, including football grounds, tennis courts and tunnel applications. The listed product configuration is 500 W, with AC 85–277 V input and selectable color temperatures.
+500 W
+Rated power listed for this model
+IP66
+Model number
+DR-FL500-EGXX
+Input voltage and frequency
+AC 85–277 V, 50/60 Hz
+IP66, as specified in the product attributes
+L80/B10 at 50,000 hours, as listed by the supplier
+Supply capacity
+Certification options stated for the product
+CE, RoHS, LM-79, LM-80, TUV/GS, SAA, RCM, CB and D-Mark are listed as available. Confirm the certificate, model coverage and destination-market applicability for the exact order.
+Photometric design, light distribution, lumen output, efficacy, driver details and mounting hardware should be confirmed against the selected configuration and project requirements before specification approval.
+Verify model, input supply, selected color temperature, optic and mounting configuration against the approved purchase specification.
+Performance values beyond the attributes shown here are configuration-dependent. Obtain the applicable datasheet, photometric files and test documentation for the exact model before design freeze.
+Technical illustration — 650 × 260 px
+Technical illustration — 650 × 262 px
+Technical illustration — 650 × 263 px
+The records below are reproduced as company-level documentation with their stated product scopes. A certificate for a different luminaire category, model family or management system should not be treated as evidence of certification for this 500 W floodlight. Buyers should check the original document, validity, issuing body, model coverage and destination-market requirements for the exact ordered configuration.
+SAA Certificate — SAA201781
+Issued by SAA Approvals Pty Ltd, 4 August 2020. Scope stated: LED flood light. Verify exact model coverage on the certificate.
+SAA Certificate of Suitability
+Certificate SAA201781; stated scope: LED flood light. The document is a supplier-held record and should be checked against the purchased model.
+SAA Certificate — SAA202549
+Issued by SAA Approvals Pty Ltd, 12 October 2020. Stated scope: LED flood light.
+SAA Certificate — LED Flood Light
+Listed standards: AS/NZS 60598.2.5:2018 and AS/NZS 60598.1:2017 including Amendment 1. Confirm the certificate schedule for model applicability.
+RoHS Certificate — DER17121R001
+Issued by Shenzhen DE-Testing Detection Co., Ltd., 15 March 2018. Stated scope: LED flood light; listed test standards include IEC 62321 methods.
+TÜV Rheinland EMC Certificate — AE 50343218 0001
+TÜV Rheinland LVD Certificate — AE 50392264 0001
+Issued 5 March 2018. Stated scope: flood light (LED flood light); Low Voltage Directive 2014/35/EU.
+TÜV/GS — Z1A 18 06 05099 001
+TÜV SÜD Product Service GmbH; issued 11 June 2018. Stated scope: fixed general-purpose luminaires (LED panel light), not identified as this floodlight model.
+ISO 9001:2015 — Certificate 130637
+NQA; issued 14 December 2021. Stated scope: research and production of LED lamps for export. This is a management-system scope, not product certification.
+ISO 14001:2015 — Certificate 130638
+Certificate GR202244203204; issued 19 December 2022. Enterprise recognition; it is not a product safety approval.
+Utility Model Patent
+Issued by the National Intellectual Property Administration; stated scope: combined LED stadium light. Patent documentation does not establish product certification.
+The company record also lists certificates and reports for other product categories, including LED panel lights, tri-proof lights, street lights, high-bay lights and hazardous-location luminaires. Those scopes are not presented here as approvals for the DR-FL500-EGXX floodlight.
+120 kg
+One documented commercial batch; recorded gross weight 120 kg
+Request relevant bills of lading, customs declarations, commercial invoices, packing lists and shipment photographs to validate transaction details and product configuration.
+Confirm destination-country electrical safety, EMC, energy-efficiency and restricted-substance requirements for the exact model.
+Cross-check wattage, voltage, efficacy, ingress rating, color temperature, service-life basis and warranty against approved documentation and, where appropriate, third-party inspection.
+Yes. Buyers can include factory inspection, pre-shipment inspection or third-party testing in the contract. Request reports that identify the tested model, sample, test methods, laboratory and date. A material test certificate (MTC) is generally relevant to specified materials or components; request it only where applicable and identify the material and traceability requirements.
+What after-sales and technical support terms should be agreed?
+How can the buyer verify certification applicability to this model?
+Obtain the full certificate and schedules, then match the issuing body, certificate number, scope, model list, ratings and validity to DR-FL500-EGXX and the intended market. Records scoped to panel, tri-proof, street or high-bay luminaires should not be assumed to cover this floodlight.
+Approve the exact technical configuration, photometry, drawings, accessories and packaging specification.
+Confirm destination-market compliance and certificate scope for the ordered model.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+939d06a19115480c  31180105_s-w800xh800.jpg
+9c22116ea29c4174  31180109_s-w800xh800.jpg

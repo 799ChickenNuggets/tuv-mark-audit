@@ -1,0 +1,12 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  92d369da57f512aa760347da8888a45ebe04bf0d114651d25ef5db7081e168ff
+
+Page title
+Ungültiges Zertifikat
+
+Selected text in the captured page
+Kontakt
+Zertifikatsinhaber:
+Xiantao Zhongtai Protective Products Co., Ltd.
+Dieses Zertifikat ist nicht mehr gültig.

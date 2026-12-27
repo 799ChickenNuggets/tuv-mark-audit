@@ -1,0 +1,142 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  6d5dd505cc1037482767d89cf5d0b5d5fcbd09555b90584df880f30c933549e5
+
+Page title
+NOD1 AC 220 V Overvoltage Protection Circuit Breaker
+
+Selected text in the captured page
+NOD1 AC 220 V Overvoltage and Undervoltage Protection Circuit Breaker, 32–63 A
+Key attributes
+Other recommendations for your business
+NBSe MV+MN Under-Voltage Protector for DZ47 MCB, 220 V AC, 24 V DC
+NBSe MX+OF Shunt Trip Circuit Breaker Accessory for DZ47 MCB 220V AC 24V DC
+MX+OF Shunt Trip Circuit Breaker Accessory for DZ47 MCB, IP20, 40,000 Operations
+MX DC 24 V Shunt Trip Circuit Breaker Accessory for DZ47 Miniature Breakers
+MX+OF Shunt Trip Accessory for DZ47 MCB, 220 V AC and 24 V DC Options
+NOD1 220V Three-Phase Neutral Overvoltage Undervoltage Protection Breaker 63A
+MX Shunt Trip Circuit Breaker Accessory for DZ47-63 and DZ47-100, 220 V AC
+NU213 DIN Rail Bell Alarm Accessory for C45N DZ47-63 Circuit Breakers 12 to 220 V
+NOD1 Automatic Self-Resetting AC 220 V Overvoltage and Undervoltage Protection Circuit Breaker
+Technical Specifications
+Parameter Specification
+Model NOD1, 2P / 4P
+Function Automatic overvoltage and undervoltage protection; self-reset after fault
+Nominal voltage range AC 220 V
+Overvoltage operation value 265 V
+Overvoltage reset value 257 V
+Undervoltage operation value 175 V
+Undervoltage reset value 180 V
+Rated frequency 50/60 Hz
+Rated current options 32 A, 40 A, 50 A, 63 A
+Burden Maximum 3 VA AC
+Action delay 1 s
+Power-up delay 2 s
+Reset time 30 s
+Measurement error ≤1%
+Protection degree Front panel: IP40; terminals: IP20
+Installation One-module format, DIN-rail mounting
+Weight 0.1 kg per piece
+Stated standards EN 60255-1; IEC 60947-5-1
+Product certification stated in specifications CE
+Origin Zhejiang, China (Mainland)
+Packaging Export carton
+Documented lead-time range 10–20 days in product attributes; other order-stage schedules are detailed in the procurement FAQ
+Construction and Operating Features
+Application
+Installation and commissioning reference
+Product Images
+Manufacturer Profile
+Certifications and Scope
+RCCB CB testing report
+BN60 10 kA CB testing report
+ISO 9001:2015
+RCCB NBSL1-100 CE
+MCB NBSB1-63 CE
+RCCB BF62 CE
+Manufacturer Export and Fulfillment Profile
+Consolidated shipment overview
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+Buyer due-diligence checklist
+Supplier Trade Data Disclaimer
+Bulk Procurement FAQ
+Procurement team checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+1000000-1200000
+Model Number
+10-20days
+Voltage Relay
+NBSe NOD1 is a DIN-rail-mounted voltage protection device for household equipment and electrical installations. It monitors supply voltage and automatically resets after a fault condition, subject to the stated reset interval.
+Supply capacity:
+Model
+Automatic overvoltage and undervoltage protection; self-reset after fault
+Nominal voltage range
+AC 220 V
+Overvoltage operation value
+265 V
+Overvoltage reset value
+257 V
+Undervoltage operation value
+175 V
+Undervoltage reset value
+180 V
+32 A, 40 A, 50 A, 63 A
+Front panel: IP40; terminals: IP20
+0.1 kg per piece
+EN 60255-1; IEC 60947-5-1
+Product certification stated in specifications
+Supply-voltage measurement and protection with a double-bus wiring design.
+Intended for overvoltage and undervoltage protection of household equipment. The device monitors supply voltage and operates according to the stated threshold and delay values.
+After installation, verify supply voltage, LED status indication, and protective operation using a suitable commissioning procedure. Do not exceed the product’s stated ratings.
+The records below identify the named certificate, issuer, standard, date, and stated scope. Certification evidence is product- or scope-specific: the RCCB and MCB documents refer to their named breaker categories, while the ISO 9001 certificate describes a quality-management scope covering miniature circuit breakers, earth leakage circuit breakers, and moulded case circuit breakers. These records should not be interpreted as blanket certification of every NOD1 configuration.
+Certificate No.:
+HU-001389-M1
+TÜV Rheinland InterCert Kft.
+IEC 60898-1:2002 (Ed. 1) + A1 + A2, EU Group Differences
+2016-01-25
+1317GQ10005R1M
+2017-12-01
+Design, development, production, and service of miniature circuit breakers, earth leakage circuit breakers, and moulded case circuit breakers within the qualification certificate scope.
+AN 50285263 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+2015-04-16
+AN 50293384 0001
+2015-04-01
+AN 50282314 0001
+2015-05-15
+Recorded batches include finished breaker units, production components, and corrugated packaging across dated shipment windows from 2026-05-05 to 2026-07-08.
+2026-05-05 to 2026-05-06
+2026-06-04 and 2026-06-23
+2026-07-08
+Confirm the NOD1 part number, pole configuration, rated current, voltage thresholds, wiring diagram, and approved drawing against the purchase order.
+Define sample approval or first-article inspection criteria before authorizing a production batch.
+Product information lists CE and cites EN 60255-1 and IEC 60947-5-1. The manufacturer also has listed certificates for specified breaker categories and a quality-management scope. Agree which current, model-specific inspection or test reports are required, whether an independent inspection is needed, and the acceptance criteria before order confirmation.
+How should after-sales and technical support be documented?
+□ Approve part number, model configuration, drawings, and wiring information.
+□ Confirm technical limits, acceptance criteria, and inspection plan.
+□ Confirm certificate identity, validity, issuer, and scope for the ordered product.
+ABN103C 3-Pole Magnetic Molded Case Circuit Breaker 15–100 A IEC 60947-2
+BM60 20A Type C Miniature Circuit Breaker, DIN Rail Mount, 50/60 Hz
+NBSe N30-32 1P+N Miniature Circuit Breaker 32A 230V Type C
+NBSB1-63 1P 40A Miniature Circuit Breaker, 6kA AC 50/60Hz Overload Protection
+BF62 Residual Current Circuit Breaker 2P 4P 6 to 63 A for Electrical Protection
+NBSM30-125 Industrial Miniature Circuit Breaker 100A 230/400V AC 6kA DIN Rail
+NBSe ABN203C Three Pole MCCB, 100–250 A, 750 V Insulation Rating
+GV2-ME32C Motor Protection Circuit Breaker 24–32 A Thermal Magnetic Trip
+BN60 Miniature Circuit Breaker 1–63 A, 10 kA, DIN Rail Mounted
+BF62 Residual Current Circuit Breaker 6–63 A, 6 kA RCCB for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 2P or 4P, 240/415 V
+BN60 DC Miniature Circuit Breaker, 1000V, 35 mm DIN Rail, 1–4 Pole
+DZ47-63 Low Voltage Micro Circuit Breaker 1–63A, 230/400V, 35mm DIN Rail
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+856d8acc6d380c60  24593756_s-w800xh800.jpg
+22eca76bf9426c60  24594248_s-w800xh800.jpg
+652afa0c7bff1cb9  24594455_s-w800xh800.jpg

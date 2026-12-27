@@ -1,0 +1,148 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  335df2cd44e7ffbea6bdcc39cb5e5ccc6bde75b0e66f8223d33b21a3510c7293
+
+Page title
+200 L Split Solar Water Heater with Heat Pipe Collector
+
+Selected text in the captured page
+200 L Split Solar Water Heater with Heat Pipe Collector and Electric Backup
+Key attributes
+Other recommendations for your business
+500 L Split Solar Water Heater with Copper Coil and 6 Bar Working Pressure
+500 L Split Pressure Solar Water Heater with Flat Plate Collector and Two Copper Coils
+Split Pressurized Flat Plate Solar Water Heater, 100–1,500 L Capacity
+250 L Split Solar Water Heater with Flat Plate Collector and 304 or 316 Steel Tank
+Split Pressurized Solar Water Heater with Flat Plate Collector, 1,000–3,000 L
+250 L Split Solar Water Heater with Copper Flat Plate Collector
+Split Pressurized Solar Water Heater with Flat Plate Collector 100L to 2000L
+200L Pressurized Split Solar Water Heater with 20-Tube Heat Pipe Collector
+300 L SUS304 Split Solar Water Heater with Pressurized Flat Plate Collector
+250 L Split Pressurized Solar Water Heater with Flat Plate Collectors and SUS304 Tank
+Product Overview
+Product Specifications
+Parameter Specification
+Model number 200 L listed model
+Capacity 200 L listed; referenced series spans 150 L to 500 L
+Structure Split system
+Collector Stainless-steel reflector solar collector; heat-pipe type described
+Inner tank Stainless steel 316 listed in product attributes. Detailed construction data separately specifies SUS304-2B stainless steel, 1.0–2.0 mm thick; confirm grade for the ordered configuration.
+Outer tank Colored steel listed in product attributes. Detailed construction data specifies 0.5 mm colored steel or 0.5 mm stainless steel; confirm selection at order.
+Bracket Stainless steel; 0°, 20°, 30° or 45° options
+Collector frame / reflector Aluminum-alloy frame; reflector material listed as aluminum or stainless steel depending on configuration
+Insulation Tank: 50–60 mm foamed polyurethane stated in detailed data. Collector manifold insulation: 45 mm glass fiber.
+Vacuum tube 58 mm × 1,800 mm; high-borosilicate glass stated in collector data
+Heat-transfer medium Water-glycol antifreeze fluid specified for the collector; the detailed text also references pure water or antifreeze liquid. Confirm operating medium against site climate and system design.
+Maximum collector operating pressure 6 bar; collector test pressure: 9 bar
+Maximum working temperature 250 °C stated for the collector
+Optional electric heater 1.5–3.0 kW in detailed data; standard electric auxiliary heating is also described. Confirm rating and inclusion for the order.
+Accessories listed P/T valve, safety valve, magnesium rod, electric heater and controller
+Installation angle Detailed data lists 20°, 38°, 40° and 45°; bracket options are separately listed as 0°, 20°, 30° and 45°. Confirm the selected mounting arrangement.
+Packaging Cartons, plywood case or pallet; sample shipment described as wooden-box packed
+Minimum order quantity 1 unit
+Supply ability 5,000 units per month
+Delivery time 10 working days stated; confirm against model, order quantity and agreed production schedule
+Payment terms L/C, T/T
+Origin China
+Brand PASSION / OEM
+Reference Model Series and Container Loading
+Model Collector model Capacity 20' GP 40' GP 40' HQ
+PT-15 PT15-58/1800 150 L 33 67 80
+PT-20 PT20-58/1800 200 L 28 58 68
+PT-24 PT12-58/1800 240 L 26 53 62
+PT-30 PT15-58/1800 300 L 20 40 48
+PT-36 PT12-58/1800 300 L 18 37 43
+PT-60 PT20-58/1800 500 L 13 26 32
+Tank and Collector Construction
+Component / parameter Manufacturer-stated detail
+Inner tank material SUS304-2B stainless steel, 1.0–2.0 mm thick in detailed construction data
+Outer tank material 0.5 mm colored steel or 0.5 mm stainless steel
+Vacuum tube 3.3 borosilicate glass; triple-target CU-SS-AL absorber coating stated
+Hail resistance 25 mm stated; test method and acceptance criteria should be agreed for project qualification
+Tank insulation 50–60 mm foamed polyurethane
+Capacity range 100–500 L stated in detailed construction data
+Frame material Aluminum alloy
+Reflector material Aluminum or stainless steel
+Heat-pipe flow type Heat pipe; copper heat-pipe material
+Heat-pipe dimensions Top: Ø14 × 1 mm; body: Ø8 × 0.75 mm
+Tube dimensions Ø58 × 1,800 mm
+Collector manifold pipe Copper, Ø35 × 1.0 mm
+Manifold casing Aluminum-alloy frame, 2.5 mm
+Manifold insulation Glass fiber, 45 mm thick; density 90 kg/m³ stated
+Collector frame Aluminum-alloy frame, 2.0 mm
+Frame and casing finish Black powder coating
+Sealing material EPDM
+Hydraulic connection G 3/4 in male thread
+Heat-Pipe Collector Technical Data
+Parameter PTSC-58-30 PTSC-58-20
+Number of tubes 30 20
+Approximate absorber area 2.439 m² 1.626 m²
+Overall dimensions 1.99 × 2.1 × 0.153 m 1.99 × 1.4 × 0.153 m
+Empty weight 93.5 kg 63 kg
+Packages per unit 3 cartons of tubes + 1 manifold carton 2 cartons of tubes + 1 manifold carton
+Collector loading reference (20' GP / 40' GP / 40' HQ) 63 / 130 / 145 90 / 185 / 210
+Fluid volume 1.7 L 1.2 L
+Minimum volume flow rate per collector 108 L/h 72 L/h
+Rated volume flow rate per collector 180 L/h 120 L/h
+Maximum volume flow rate per collector 1,200 L/h 1,200 L/h
+Maximum operating pressure 6 bar
+Test pressure 9 bar
+Heat-transfer fluid Water-glycol antifreeze fluid
+Maximum working temperature 250 °C
+Hot-water output stated 240 L/day 160 L/day
+Temperature rise (ΔT) 35 °C at stated radiation of ≥800 W/m²·day
+Collector efficiency 76.4% stated
+Heat-pipe start-up temperature ≤30 °C
+Heat-pipe material and dimensions Copper; top Ø14 × 1 mm and body Ø8 × 0.75 mm
+Vacuum tube and absorber coating High-borosilicate glass; Al-N-Al, copper or stainless-steel coating stated
+Heat-pipe fins Single 1.68 m aluminum fin
+Manifold pipe Copper, Ø35 × 1.0 mm
+Manifold casing and insulation 2.5 mm aluminum-alloy frame; glass-fiber insulation, 45 mm thick and 90 kg/m³ density
+Frame and finish 2.0 mm aluminum-alloy frame; black powder-coated frame and manifold case
+Sealing EPDM
+System Operation and Installation
+Packaging, Delivery and Service Information
+Item Information
+Packaging options Cartons, plywood cases or pallets. Export cartons are listed for selling packages; samples are described as using wooden-box packaging.
+Transport method Manufacturer text describes air transport for small LCL or higher-value shipments and sea freight for FCL shipments.
+Delivery time 10 working days stated; confirm the production and dispatch schedule for the selected configuration and quantity.
+Monthly supply ability 5,000 units per month stated
+Packaging design Customs carton design is stated as available free of charge for container shipments; confirm artwork, labeling and approval process.
+Manufacturer Overview
+Certification Records and Scope
+Product Description
+System description
+Key system features
+Construction and operating details
+Product image
+Bulk Buyer FAQ
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Nominal listed capacity
+200 L; the referenced model range includes capacities from 150 L to 500 L.
+Model number
+200 L listed model
+Capacity
+Stainless steel 316 listed in product attributes. Detailed construction data separately specifies SUS304-2B stainless steel, 1.0–2.0 mm thick; confirm grade for the ordered configuration.
+1.5–3.0 kW in detailed data; standard electric auxiliary heating is also described. Confirm rating and inclusion for the order.
+P/T valve, safety valve, magnesium rod, electric heater and controller
+10 working days stated; confirm against model, order quantity and agreed production schedule
+The following model/capacity and loading figures are transcribed from the manufacturer-provided reference table. Confirm final model matching, packing plan and container quantity before shipment.
+Model
+Collector model
+PT15-58/1800
+PT20-58/1800
+PT12-58/1800
+SUS304-2B stainless steel, 1.0–2.0 mm thick in detailed construction data
+Capacity range
+Glass fiber, 45 mm thick; density 90 kg/m³ stated
+PTSC-58-30
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

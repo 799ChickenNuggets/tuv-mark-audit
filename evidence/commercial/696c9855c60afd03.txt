@@ -1,0 +1,61 @@
+Public page extract
+Source host  www.electric-hoistcrane.com
+Source SHA-256  696c9855c60afd03eeb19630045c547e972524c0de28640eda4d491032b59727
+
+Page title
+China Chongqing Shanyan Crane Machinery Co., Ltd. quality control
+
+Selected text in the captured page
+Chongqing Shanyan Crane Machinery Co., Ltd. Quality Control
+company profile
+Factory Tour
+Quality Control
+Certifications
+News
+Your message must be between 20-3,000 characters!
+86-23-6888-2138
+Number:TS2450041-2017
+Issue Date:2014-10-14
+Expiry Date:2018-10-11
+Issue Date:2015-08-24
+Expiry Date:2020-12-31
+Issue Date:2015-07-06
+Standard:TYPE-TEST CERTIFICATE OF SPECIAL EQUIPMENT
+Number:TX4000-24-12-0158
+Issue Date:2012-04-05
+Standard:TUV
+Number:am502653970001
+Issue Date:2013-09-17
+Expiry Date:2017-09-04
+Standard:Conformity Certificate Of Protection of Electrial Apparatus For Explosion Atmoshperes
+Number:CNEX09.0779
+Issue Date:2015-05-03
+Expiry Date:2020-05-02
+Number:07662086AA01
+Issue Date:2008-02-01
+Expiry Date:2020-01-31
+Number:TX4000-24-12-0157
+Number:TX4000-24-12-0160
+Number:TX4000-24-12-0159
+Number:TX4000-24-12-0161
+Issue Date:2014-04-30
+Expiry Date:2014-04-29
+Standard:QUALITY CERTIFICATE
+Number:cnex11.2765
+Issue Date:2014-09-14
+Expiry Date:2019-09-13
+Number:TX-400-04-16 0050
+Issue Date:2016-03-07
+Number:AM 50234668 0001
+Issue Date:2012-10-26
+All electric hoists which will be delivered to customer are strictly inspected.
+CERTIFICATIONS
+TYPE-TEST CERTIFICATE OF SPECIAL EQUIPMENT
+TUV
+Conformity Certificate Of Protection of Electrial Apparatus For Explosion Atmoshperes
+QUALITY CERTIFICATE
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+a7fb9134e717da18  qd20135935-chongqing_shanyan_crane_machinery_co_ltd.jpg

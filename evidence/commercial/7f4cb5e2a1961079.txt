@@ -1,0 +1,61 @@
+Public page extract
+Source host  apex-solar.de
+Source SHA-256  7f4cb5e2a1961079a1a5654b975eda0024667ea6100b073e5cfef44010145f4d
+
+Page title
+Zertifikat - APEX Solar丨European Solar Solutions
+
+Selected text in the captured page
+APEX-E-P3-(5-12)KL
+Österreich
+Belgien
+CE
+EMV
+Europa
+Niederlande
+Polen
+VDE-Deutschland
+APEX-P3-(3000-15K)
+VDE
+PLATTE
+Batterie
+2. Prüfbericht OVE-Richtlinie R25
+1. Bureau Veritas-Konformitätszertifikat
+2. Bureau Veritas-Testbericht C10/11
+1. EIN Zertifikat der Conf. Niederspannung D.
+2. TÜV Rheinland Co-Lizenz-Zulassung
+3.R_50570143_0001-0005
+1.BL-DG22C0972-401
+2.BL-DG22C0972-402
+3.BL-DG22C0972D01
+4.BL-DG22C0972D02
+1.Apex_APEX-E-P3-xxKL_UNBED_EN-50549-1_U23-0008_EN
+1.Apex_APEX-E-P3-xxKL_UNBED_EN-50549-1_U23-0022_NLD
+1.Apex_APEX-E-P3-xxKL_UNBED_EN-50549_U23-0009_POL
+1.23SHD0045-01
+2.23SHD0046-01
+3.221201552SHA-001_tr
+1.AN_50570241_0001-0002
+2.CN21OJTA 006_TR
+3.R_50570220_0001-0007
+1.BL-DG22C0973-401
+2.BL-DG22C0973D01
+3.BL-DG22C0973D02
+1.Apex_APEX-E-PxxKL-P3 xxxx_UNBED_EN-50549-1_U23-0011_EN
+1.Apex_APEX-P3-xxK-xxxx-G_UNBED_EN 50549-1_U23-0013_NLD
+1.Apex_APEX-E-PxxKL-P3 xxxx_UNBED_EN-50549-1_U23-0012_POL
+2.CN2283DK 003
+1. die Apex Bificial Tuv Zertifizierung
+2. TÜV
+1. Batterie-Zertifizierung
+1.1 6121293.01-AOC
+1.2 6133357.01-AOC
+1.3 ECS4100-6125760.50-NL-80857
+Datenschutzerklärung
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+f6ac1152e1035810  AN_50570241_0001-0002.pdf
+3f49e06a1a6af75d  CN21OJTA-006_TR-signed.pdf
+f9c3590bbe4769fd  R_50570220_0001-0007.pdf

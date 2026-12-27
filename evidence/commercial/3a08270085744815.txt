@@ -1,0 +1,59 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  3a082700857448157c04a11af787aa74e3e11ff380986c636a7e60c7cd28c75d
+
+Page title
+Product attestations matching "GN1200TN"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "GN1200TN" found 14 results.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+QINGDAO SANTA REFRIGERATION EQUIPMENT CO.,LTD.
+China (Mainland)
+Certificate of Conformity (Module A)
+Refrigerator
+SNACK400TN SNACK400DTN SNACK400TNM S...
+50314506
+Certificate of Conformity EMC
+SNACK400TN GN600TNG GN650TN PA800TN ...
+50314813
+50317438
+Shandong Meileda Electrical Appliance Co., Ltd.
+GN650TN GN650TNM GN650TNG GN1410TN G...
+50319561
+50320966
+50366565
+Qingdao Three Two One Electric Appliance Co., Ltd
+Refrigerator for Commercial Use
+SNACK400TN SNACK400TNG SNACK400TNV S...
+50378634
+GN650TN GN650TNG GN650BT GN650BTG GN...
+50384188
+Qingdao Dashang Electric Appliance Co., Ltd.
+GN580TN-A GN580TNG-A GN600TN-A GN600...
+50417899
+GNH650TN GNH650TNM GNH650TNG GNH600T...
+50454660
+KINGCOOL LIMITED
+Hong Kong
+GN580TN GN580TNG GN600TN GN600TNG KR...
+50482580
+50483531
+50483569
+Shandong Vcher Electrical Appliance Co., Ltd
+50483596
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

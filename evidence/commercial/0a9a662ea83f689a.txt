@@ -1,0 +1,41 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  0a9a662ea83f689a6dd1d17e82a3f766a8fa8f4d98980308f6b04c3f31a9abc9
+
+Page title
+Certificate No. AM 50736823
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+Hebei Juying Hoisting Machinery
+Manufacturing Co., Ltd.
+Donglv Industrial District
+Qingyuan, Baoding
+071100 Hebei
+China (Mainland)
+Certificate Number
+AM 50736823
+Order Number
+178249072
+Certified Product
+Lifting Strap (Flat woven webbing sling)
+Model Designation:
+EB-01 EB-02 EB-03
+EB-05 EB-08 EB-10
+Fulfilled Standards
+EN 1492-1+A1:2008
+2023/1230 EU Annex III/06.2023
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2026-10-08
+Certificate Type
+Certificate of Conformity (Module A)
+CoC (Certificate of Conformity)
+Certificate of Conformity
+The certificate of conformity (CoC) refers to the product specified in the certificate. The certificate demonstrates that a product sample was tested and evaluated at a specific time, and found to be in conformity with the assessment requirements specified in the certificate.
+A CoC is relevant to importers and exporters to prove that products comply with local regulations.
+This certificate does not imply an assessment of the product’s production and does not permit the use of a TÜV Rheinland test mark.
+The holder of the certificate is authorized to use this certificate in connection in with the EC declaration of conformity unless the product is altered.
+Further Information

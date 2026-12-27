@@ -1,0 +1,117 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  3a6b60bf50352a5c233a523378719c43ed3f3783bf7bbd2bac22f158f702279a
+
+Page title
+300 L Heat Pipe Solar Water Heater | PASSION
+
+Selected text in the captured page
+300 L Roof Mounted Heat Pipe Solar Water Heater, 6 Bar Closed-Loop System
+Key attributes
+Other recommendations for your business
+Integrated Heat Pipe Solar Water Heater 150–300 L with Stainless Steel Tank
+Pressurized Heat Pipe Solar Water Heater 100–300 L with 0.6 MPa Working Pressure
+300 L Pressurized Heat Pipe Solar Water Heater with 0.6 MPa Working Pressure
+300 L Pressurized Heat Pipe Solar Water Heater with 0.6 MPa Maximum Working Pressure
+200 L Heat Pipe Solar Water Heater with 6 Bar High-Pressure Tank
+200 L Pressurized Heat Pipe Solar Water Heater with SUS304 Tank, 6 Bar
+200 L Pressurized Heat Pipe Solar Water Heater with 20 Borosilicate Vacuum Tubes
+200 L Pressurized Heat Pipe Solar Water Heater with Stainless Steel Tank and Electric Backup
+200 L Pressurized Heat Pipe Solar Water Heater with SUS304 Stainless Steel Tank
+250L Rooftop Heat Pipe Solar Water Heater with 6 Bar Pressurized Tank
+Roof Mounted Heat Pipe Solar Water Heater
+Technical Specifications
+Product / model Roof Mounted Heat Pipe Solar Water Heater / 300 L
+Place of origin China
+Brand PASSION / OEM
+System principle High-pressure, closed-loop heat-pipe solar water heating
+System structure Integrated
+Capacity 300 L listed model; documented options: 100, 120, 140, 150, 160, 180, 240, 300 and 360 L
+Inner tank 1.2 mm food-grade SUS 304-2B stainless steel, as stated in product documentation
+Outer tank 0.4 mm galvanized steel
+Collector tubes Evacuated glass vacuum tubes, Al/N/Al-SS-CC coating, 58 × 1,800 mm; 10–36 pieces according to configuration
+Heat-pipe header Red copper
+Frame 1.5 mm galvanized steel
+Insulation 50–60 mm polyurethane foam
+Tank diameters Outer tank: 460 mm; inner tank: 360 mm
+Maximum working pressure 6 bar, per product documentation
+Heat retention 72 hours in detailed product documentation; attribute listing states 3 days
+Hail resistance 25 mm, as stated in product documentation
+Accessories P/T valve, safety valve, magnesium rod, electrical heater and controller; configuration to be confirmed
+Electrical heater 1,500–2,000 W, 220–230 V, optional accessory as described
+Warranty 6 years, according to manufacturer product information; confirm coverage and terms in the sales contract
+Connection Closed loop
+Supply ability Listed attribute: 5,000 units/month. Product FAQ separately states 1,000 sets/month; confirm current capacity for the requested configuration.
+Certification attribute CE stated in the product attributes; see the certification section for certificate-specific scope.
+Operating Principle and Installation Considerations
+Installation and commissioning checks
+Commercial and Logistics Details
+Price Negotiable
+Minimum order quantity Attribute listing: 1 unit. Detailed product table: 10 units. FAQ: 4 sets. Confirm the applicable MOQ for the selected model and order terms in writing.
+Payment terms Attribute listing: L/C and T/T. Product information also references Western Union and PayPal. Confirm accepted methods and contractual payment milestones directly through the ECER transaction process.
+Packaging Cartons, plywood cases or pallets in the attribute listing; detailed information references plywood cases for LCL and export cartons for full-container orders.
+FOB ports Ningbo and Shanghai in the commercial details; product FAQ also lists Shenzhen, Guangzhou and Qingdao. Confirm the nominated port and Incoterms in the quotation.
+Sample availability Yes, according to product information; availability, cost and dispatch timing to be confirmed.
+Shipping modes Sea, air, rail or truck, subject to destination and shipment configuration.
+Accessories and Options
+Component Description in product documentation
+Electrical heater 1,500–2,000 W; 220–230 V
+Intelligent controller SR609, described for the integrated pressurized type
+P/T valve Pressure and temperature valve, WAY-20, 0.7 MPa
+Magnesium rod 20 mm diameter × 230 mm length; copper connector
+Other listed components Temperature sensor, air vent valve, vacuum valve and check valve
+Other attribute-listed accessories Safety valve; confirm whether included alongside the P/T valve in the selected configuration.
+Manufacturer Profile
+Certification Records
+CE certificate
+Product Description and Visual Reference
+Working principle
+Construction and performance values stated by the manufacturer
+Product image
+Catalogue reference
+Buyer FAQ
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+with an integrated tank and heat-pipe collector. The listed model is 300 L; the manufacturer’s product documentation also describes a capacity range from 100 L to 360 L.
+Product / model
+Capacity
+300 L listed model; documented options: 100, 120, 140, 150, 160, 180, 240, 300 and 360 L
+1.2 mm food-grade SUS 304-2B stainless steel, as stated in product documentation
+P/T valve, safety valve, magnesium rod, electrical heater and controller; configuration to be confirmed
+1,500–2,000 W, 220–230 V, optional accessory as described
+Listed attribute: 5,000 units/month. Product FAQ separately states 1,000 sets/month; confirm current capacity for the requested configuration.
+Certification attribute
+CE stated in the product attributes; see the certification section for certificate-specific scope.
+Confirm the selected tank capacity, tube count, orientation and collector layout against the project’s hot-water demand and available solar exposure.
+Verify the pressure rating of connected pipework and fittings against the documented maximum working pressure of 6 bar. Do not isolate or obstruct safety-relief devices.
+Before operation, inspect joints and electrical connections, fill and pressure-test the water circuit using the manufacturer’s commissioning instructions, then verify controller and safety-valve operation.
+Attribute listing: 1 unit. Detailed product table: 10 units. FAQ: 4 sets. Confirm the applicable MOQ for the selected model and order terms in writing.
+1,500–2,000 W; 220–230 V
+SR609, described for the integrated pressurized type
+Safety valve; confirm whether included alongside the P/T valve in the selected configuration.
+The records below are displayed with their stated certificate scopes. They should not be interpreted as blanket certification of every model, configuration, or product in the manufacturer’s range. Buyers should verify certificate validity, model coverage and applicable destination-market requirements with the issuing body and supplier.
+Certificate number:
+IT041448PS170410
+Low Voltage Directive 2014/35/EU and Electromagnetic Compatibility Directive 2014/30/EU.
+Certificate image supplied with the product information.
+AN 50313305 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC.
+Inner tank: 1.2 mm food-grade SUS 304-2B stainless steel.
+Capacity options described: 100, 120, 140, 150, 160, 180, 240, 300 and 360 L.
+Agree the inspection plan and request applicable production inspection records, pressure or leak-test results, electrical safety checks for the auxiliary heater and controller, and component verification. Material test certificates or independent laboratory testing can be specified contractually where relevant to the project and market.
+How should certification applicability be checked?
+Review each certificate number, issue date, issuing body, referenced directive and stated product scope. Confirm that the exact model and electrical configuration are covered and that the documentation meets current requirements for the destination market. The displayed records have distinct scopes and should not be treated as universal product-line certification.
+Resolve the applicable MOQ, capacity, tube count, included accessories, unit price, payment milestones and delivery schedule in the purchase order.
+Approve a controlled technical specification covering materials, dimensions, working pressure, electrical ratings, acceptance criteria and packaging.
+Review certificate originals or verifiable copies and check exact model scope, validity, directives and destination-market applicability.
+Agree pre-shipment inspection, test documentation, nonconformance handling and any independent inspection requirements.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

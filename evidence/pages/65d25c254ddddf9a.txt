@@ -1,0 +1,99 @@
+Public page extract
+Source host  www.difvan.com
+Source SHA-256  65d25c254ddddf9a974d4c26da798be23d70cc541a3fa639b3199f2f28f778d3
+
+Page title
+Custom Cable Ties with Logo, Printed Zip Ties | DIFVAN
+
+Selected text in the captured page
+Custom Cable Ties Printed with Your Logo, Text or Serial Numbers
+What We Print on Custom Cable Ties
+Types of Custom Zip Ties We Make
+Printed Standard Nylon 66 Ties
+Marker and Serial Number Ties
+Heavy Duty Custom Zip Ties
+Releasable Custom Zip Ties
+Custom Colored Cable Ties
+Stainless Steel 304/316 Ties
+How We Make and Print Custom Zip Ties
+1. Injection Molding
+2. Conditioning
+3. Printing
+4. Quality Check and Packing
+Why Buyers Order Printed Cable Ties
+One part, two jobs: it holds the bundle and carries information
+Cable Tie Printing Methods
+Method How it works Best for
+Silk-screen printing Ink is pressed through a screen onto the strap Logos and text in brand colors on nylon
+Hot stamping A heated die presses foil into the nylon surface Logos, text and sequential numbers on nylon
+Laser engraving A laser etches the mark into the material Stainless steel ties and permanent numbers
+Embossing Raised or recessed text is formed in the strap Fixed text that must never wear off
+One-Color and Two-Color Printing
+Print Samples
+Materials, Sizes and Colors
+Material Working temperature Key feature
+Nylon 66 (PA66) -40°C to +85°C UL94 V-2, the standard for printed ties
+UV black nylon 66 -40°C to +85°C Carbon black added for outdoor use
+Heat stabilized nylon 66 Up to +120°C For engine bays and hot panels
+Stainless steel 304/316 Up to +538°C Laser engraved, corrosion resistant
+Sizes and Tensile Strength
+Width (mm) Lengths available (mm) Min. loop tensile (lbs / kg)
+2.5 60, 80, 100, 120, 150, 160, 200 18 / 8
+3.6 140, 150, 200, 250, 280, 300, 370 40 / 18
+4.8 120, 160, 180, 200, 250, 280, 300, 350, 380, 400, 430, 450, 500 50 / 22
+7.2 150, 200, 250, 300, 350, 380, 400, 450, 500, 550 120 / 55
+9.0 400, 450, 500, 550, 600, 650, 700, 750, 800 175 / 80
+9.0 900, 1000, 1100, 1200 200 / 90
+12.0 650, 900 250 / 114
+Strap and Print Colors
+Custom Cable Ties Artwork, Pricing, MOQ and Lead Time
+Item Our terms
+Artwork files AI, PDF, EPS or high-resolution PNG
+Price Quoted per order, based on size, print and quantity
+Minimum order US$5,000 order value
+Printed samples 7-10 working days
+Production 20-30 days after deposit
+Ready stock (unprinted) 7-15 days
+What Affects the Price
+Sample and Production Lead Time
+Why the Minimum Order Is US$5,000
+Artwork Requirements
+How to Order
+Applications and Industries
+Branding and Promotion
+Data Centers and Telecom
+Asset Tracking and Logistics
+Utilities and Energy
+Why Choose DIFVAN for Printed Ties
+Inside Our Cable Tie Factory
+Shipping and Export Worldwide
+Packaging and Quality Certifications
+Packaging Options
+Our Certifications & Quality Standards
+Custom Cable Ties FAQ
+Get a Quote for Custom Cable Ties
+Send Your Inquiry Now
+Download Catalogue
+20-30 days
+“Do not remove”, “Inspected”, voltage or circuit labels.
+Nylon 66 (PA66)
+UL94 V-2, the standard for printed ties
+20-30 days after deposit
+We send printed samples within 7-10 working days so you can check the print before the bulk run. Once you approve the sample and pay the deposit, production takes 20-30 days.
+If you only have a PNG or JPG, we redraw it and send a digital proof for approval before any tie is printed.
+ISO 9001:2015 quality management, with UL, CE and RoHS certified cable ties.
+Printed samples 7-10 working days, production 20-30 days after deposit
+DIFVAN zip ties are manufactured under an ISO 9001:2015-certified quality management system and independently tested by third-party laboratories. Our nylon cable ties are UL Recognized Components under file E225194 (UL 62275), hold a TÜV Rheinland Constructional Data Form, and are RoHS-verified through SGS testing — ensuring reliable performance for electrical, industrial, automotive, and infrastructure applications worldwide. See every certificate number and scan on our
+certificate page
+View All Certificates
+Printed samples take 7-10 working days. Bulk production takes 20-30 days after deposit.
+Yes. We send printed samples for approval before bulk production starts.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+58ba3347c699aaed  REACH-Declaration-compressed-768x990.webp
+45d5db69da74e9fb  REACH-Declaration-compressed.webp
+021a925af1e3ab2c  SGS-RoHS-Test-Report.png
+a5fd913b63679da0  difvan-ul-certificate-compressed.webp
+af0e98477d1cf35e  iso-9001-compressed.webp

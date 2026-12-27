@@ -1,0 +1,31 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  3dc750f4b3940b0eda3d683d0d199b9eb91605be5ef475daaa85cd5d81cfe80a
+
+Page title
+Product attestations matching "A2001-600-20W"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "A2001-600-20W" found one result.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+Shenzhen Abest Lighting Co., Ltd.
+China (Mainland)
+Certificate of Conformity EMC
+Fixed Luminaire
+A2001-600-20W A2001-600-30W A2001-90...
+50327576
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

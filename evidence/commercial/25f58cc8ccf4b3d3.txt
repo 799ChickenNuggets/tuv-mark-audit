@@ -1,0 +1,23 @@
+Public page extract
+Source host  www.cccme.cn
+Source SHA-256  25f58cc8ccf4b3d3d38daf6d2bf773da0444a3d94e9ae7ebb069f832dfff1fe9
+
+Page title
+ratchet tie down
+
+Selected text in the captured page
+Member Details
+SUNRISE RIGGING(YANCHENG) CO.,LTD.
+webbing sling
+Specialized Industries
+Ratchet tie down is producted conform to the standard of CE/GS
+WEBBING BELT,WEBBING SLING , ROUND SLING ,RATCHET TIE DOWN,CARGO NET,SAFETY NET
+Standard/Certification Requirements
+Specification/Model
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+32f91118775ae3fc  6373742321273969463215320.png
+c5a6dde62e5a10c2  6373742321303660791772455.png
+3d2f189479f8274d  6373742321344295589830357.png

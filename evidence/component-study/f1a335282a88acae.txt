@@ -1,0 +1,45 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  f1a335282a88acaedff653c0ac3d4310f3d29e6f4501af8f288c345d1dfec1af
+
+Page title
+Certificate No. AE 50371785
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+Guangzhou Leishen Electric
+Manufacturing Co.,Ltd.
+(Building B4, 1F, 2F, 3F) No.5,
+Western Minying Erheng Road,
+Xintang Town, Zengcheng District,
+Guangzhou City,
+511340 Guangdong
+China (Mainland)
+Certificate Number
+AE 50371785
+Order Number
+174061333
+Certified Product
+Socket Outlet (Wall Socket-outlet with USB Charger)
+Model Designation:
+SP-9633 SP-9633B SP-9633F SP-9633FB
+Fulfilled Standards
+EN 55024:2010
+EN 61000-3-3:2013
+EN 55032:2012
+EN 61000-3-2:2014
+EN 55032:2015
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2017-02-23
+Certificate Type
+Certificate of Conformity EMC
+CoC (Certificate of Conformity)
+Certificate of Conformity
+The certificate of conformity (CoC) refers to the product specified in the certificate. The certificate demonstrates that a product sample was tested and evaluated at a specific time, and found to be in conformity with the assessment requirements specified in the certificate.
+A CoC is relevant to importers and exporters to prove that products comply with local regulations.
+This certificate does not imply an assessment of the product’s production and does not permit the use of a TÜV Rheinland test mark.
+The holder of the certificate is authorized to use this certificate in connection in with the EC declaration of conformity unless the product is altered.
+Further Information

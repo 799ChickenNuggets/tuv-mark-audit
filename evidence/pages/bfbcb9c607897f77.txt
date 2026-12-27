@@ -1,0 +1,104 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  bfbcb9c607897f771f10b4299388693a30f5bc93854d8c90a499830d4b1cb10c
+
+Page title
+THEA 500C Serve-Over Deli Display Refrigerator
+
+Selected text in the captured page
+KOLDBLUE THEA 500C 5,000 mm Serve-Over Deli Display Refrigerator
+Key attributes
+Other recommendations for your business
+1500 mm Refrigerated Deli Display Case with Lift-Up Glass and Under-Storage
+Curved Glass Meat Display Refrigerator 2000 mm with Fan Cooling and Automatic Defrost
+I7 THEA Fresh Meat Serve-Over Display Fridge 0 to +6°C, 2500 mm
+1500 mm Deli Display Fridge with Rear Storage and Fan Cooling, 0 to +6°C
+I7 THEA Deli Display Fridge with Sliding Glass and 90-Degree Corner Design
+Fan-Cooled Deli Display Fridge with -2 to +8°C Range and Custom Lengths
+Serve Over Deli Display Fridge with Rear Storage, LED Lighting, 1935 mm
+Fan-Cooled Deli Display Fridge 2000 mm, 175 L, 0 to +6°C
+PHEA 375R Meat Display Counter Chiller with SS 304 Interior, 0 to +6°C
+I7 THEA 250 Serve-Over Display Cooler with Digital Temperature Controller
+Product model THEA 500C
+Brand KOLDBLUE
+Cabinet length 5,000 mm, excluding endpanels
+Depth 1,200 mm
+Height 1,220 mm
+Bottom shelf depth 914 mm
+Temperature class 3M0, 3M1, 3M2
+Temperature range stated in product overview −1°C to +7°C
+Refrigerant R290 for the listed plug-in configuration
+Compressor Secop, plug-in R290 configuration
+Expansion valve Danfoss; remote-system refrigerant options are listed as R404A, R448A, or R449A
+Evaporator fan motor SAIWEI EC
+Thermostat Dual digital thermostat; Dixell digital thermostat is identified in the product description
+Interior material 304 stainless steel
+Front glass Curved lift-up front glass
+Lighting Interior top LED lights
+Endpanel Panoramic endpanel in the detailed description; solid or mirror options are listed in the commercial attributes
+Corner units Interior and exterior corner units listed
+Protection Stainless steel pipe bumper
+Voltage 220–240 V
+Custom option Custom color available
+Minimum order quantity 5 units
+Supply ability 100 units per month
+Indicative delivery time 25 days; confirm the applicable production and shipping schedule in the order contract
+Packaging Wood crate
+Price Negotiable
+Payment terms L/C, D/P, T/T, Western Union, or , subject to the agreed contract
+Listed certifications CE, CB, SABER, GEMS
+Place of origin China
+Timeframe / Period Consolidated Product Categories and HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+2026 Q3 Refrigerated showcases and commercial display cabinets; HS 84185000, 8418500000, 8418500090 Ecuador and Peru Reported multi-unit consignments of glass-front and vertical display formats with associated equipment components.
+2026 Q3 Display chiller showcases; HS 84185000 Pakistan Reported project-scale shipment of multiple units with aggregate declared net weight of approximately 8.2 metric tonnes.
+2026 Q3 Refrigerated display cabinets and spare parts; HS 8418500090, 8418999000 Ecuador Reported consolidated showcase shipment exceeding 5 metric tonnes, with a small spare-parts component including condenser- and valve-related items.
+Supplier's popular products
+Trade Alert - Delivery new products to you
+5000000-6000000
+Model Number
+Model
+Temperature class, operating temperature range, refrigeration arrangement, and optional components should be confirmed against the final model drawing and purchase specification before order approval.
+Technical Specifications and Commercial Terms
+Product model
+Danfoss; remote-system refrigerant options are listed as R404A, R448A, or R449A
+Voltage
+220–240 V
+Listed certifications
+Certificates and Scope Clarification
+The following certificate records were supplied for the manufacturer. Their stated scopes and standards are reproduced as recorded; the listed certificate entries do not, by themselves, establish that every certificate applies to the THEA 500C finished product. Buyers should verify validity, model coverage, applicable market requirements, and current documentation with the transaction documents.
+Certificate No. N8 08 12 68837 001
+Issuer: TÜV SÜD Product Service GmbH
+Standard: EN 60335-2/A2:2006
+Certificate No. AE 50204847 0001
+Issuer: TÜV Rheinland LGA Products GmbH
+Standard: EC Council Directive 2004/108/EC
+Certificate No. AE 50204847 0002
+Certificate No. AE 50204847 0003
+ISO 9001
+Certificate No. AMT-CN-171165
+Standard: ISO 9001:2008
+The certificate register supplied separately lists CE, CB, SABER, and GEMS for the product attributes. Only the certificate records and scopes itemized above include corresponding certificate numbers and images here. Confirm applicable approvals and current validity for the destination market and exact product configuration before shipment.
+Reported project-scale shipment of multiple units with aggregate declared net weight of approximately 8.2 metric tonnes.
+Reported consolidated showcase shipment exceeding 5 metric tonnes, with a small spare-parts component including condenser- and valve-related items.
+Reported recurring activity combining standard commercial refrigeration units and model-specific configurations.
+Can the buyer arrange factory inspection, test reports, or third-party testing?
+How should the stated 25-day delivery time be interpreted?
+What after-sales and technical support terms should be agreed?
+Which certificates and destination-market documents should be checked?
+Match each certificate to the exact model, configuration, certificate holder, issuing body, validity, and destination-market rules. The supplied records include CE-EMC entries with different stated product scopes and an ISO 9001:2008 record scoped to manufacture and sales of refrigeration equipment, freezers, cabinets, and kitchen equipment. Request current, applicable supporting documents and verify them with the issuer or relevant authority where required.
+Match the supplier, manufacturer, contracting entity, invoice entity, beneficiary, and customs declaration details before payment.
+Approve the model drawing and confirm dimensions, endpanel configuration, glass structure, temperature class, refrigerant, compressor, voltage, and frequency.
+Verify the certificate scope and destination-market compliance for the exact ordered model and configuration.
+For relevant export-history claims, independently validate specific transactions against bills of lading, customs declarations, or commercial invoices.
+PRIMA 1DF Upright Glass Door Freezer with 400 L Capacity and Dixell Control
+3.75 m Remote Multideck Display Fridge with 6 Heated Glass Doors
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+efea2d1ce5471c1f  22127060_s-w800xh800.jpg
+59e62ad8d75b166a  22127247_s-w800xh800.jpg
+15a362adcf291cd4  22127377_s-w800xh800.jpg
+e6e9d9dd48a18c17  22127487_s-w800xh800.jpg

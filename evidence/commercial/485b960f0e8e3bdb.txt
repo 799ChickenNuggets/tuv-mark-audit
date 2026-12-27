@@ -1,0 +1,31 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  485b960f0e8e3bdb242b8f6073a584daa2301baf6107044faefcdc14b70f8782
+
+Page title
+Product attestations matching "HSZ-2T"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "HSZ-2T" found 26 results.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+HEBEI TIANHANG MACHINERY CO.,LTD.
+China (Mainland)
+Certificate of Conformity (Module A)
+Chain Hoist
+HSZ-1T HSZ-2T HSZ-3T HSZ-5T HSZ-C-1T...
+50756257
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

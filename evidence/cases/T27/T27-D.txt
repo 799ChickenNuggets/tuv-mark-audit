@@ -1,0 +1,42 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  b52d9db7dd4e573276d5e0c657e816ad00417a072a0f77bc2bc5d9f527dc7f90
+
+Page title
+Certificate No. S 50650820
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+Hangzhou Apollo Lifting Equipment
+Co.,Ltd.
+No.493 Linping Road ,
+Hangzhou
+311100 Zhejiang
+China (Mainland)
+Certificate Number
+S 50650820
+Order Number
+326057915
+Certified Product
+Chain Hoist (Hand Chain Block)
+Model Designation:
+HSZ-1T HSZ-3T HSZ-5T
+Fulfilled Standards
+EN 13157:2004+A1
+AfPS GS 2019:01 PAK
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2024-12-06
+Certificate Type
+GS-Mark Approval
+Tested safety
+The German GS mark is a voluntary safety mark. It is not a universal quality seal, but is meant to ensure that the technical requirements for the safety of a product are met and will be monitored by an independent testing company such as TÜV Rheinland. All legal requirements for the product regarding human health and safety of are covered by the tests. Very different tests may be necessary, depending on the product.
+The manufacturer must arrange for the product to receive a so-called "type test" by an evaluation body such as TÜV Rheinland. TÜV Rheinland carries out the required tests in recognised laboratories worldwide.
+TÜV Rheinland performs checks to maintain the certification. Tests are carried out to ascertain whether the manufactured product still conforms to the tested type or whether changes have been made. Such inspections, which usually take place on an annual basis, also include a control of the quality system as well as the final examination. The aim is to determine whether mass production can ensure the safety requirements for the product.
+The award of the GS mark is governed by the Product Safety Act and limited to a maximum of five years. It expires automatically if there is any change to the tested product.
+Certified products may be labelled with the GS mark.
+More information can be found
+here
+Further Information

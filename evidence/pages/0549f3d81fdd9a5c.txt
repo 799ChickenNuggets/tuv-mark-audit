@@ -1,0 +1,137 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  0549f3d81fdd9a5cf367ead96e6cd4e4beb35157b384f7ed6b334c99de18f3e5
+
+Page title
+50W LED Tri-Proof Light for Parking and Workshops
+
+Selected text in the captured page
+50W LED Tri-Proof Light with IP66 Rating for Parking Garages and Workshops
+Key attributes
+Other recommendations for your business
+2 ft 20 W IP65 LED Moisture-Proof Lamp with Optional 4 W Emergency Backup
+D5 IP65 LED Moisture-Proof Light with Selectable CCT and DIP Power, 600–1500 mm
+5 ft 60 W D5 LED Moisture-Proof Light with DIP Power and 3-CCT Selection
+150W LED Outdoor Flood Light, 22,500 lm, IP66, 5-Year Warranty
+900W LED Sports Ground Floodlight with Meanwell Driver for Stadiums and Arenas
+1000W Modular LED Sports Floodlight IP65 for Stadiums and Sports Grounds
+600W LED Basketball Court Floodlight, 96,000 lm, IP65, Meanwell ELG/HLG Driver
+300 W LED Sports Ground Floodlight IP66 with Dimming and Selectable Optics
+200W LED Stadium Floodlight with 25,000 lm Output for Sports Grounds
+600W IP65 LED Sports Ground Floodlight, Aluminum and PC, 96,000 lm Output
+Interior Parking LED Tri-Proof Fixture, 50 W
+Technical Specifications
+Parameter Specification
+Brand / manufacturer DUALRAYS / DUALRAYS LIGHTING Co.,LTD.
+Model number DR-TP050-BGH2XPX
+Rated power 50 W
+Input voltage AC 200–240 V; 50/60 Hz. AC 100–277 V is listed as an optional range in the detailed product specification.
+Ingress protection IP66 in the product attributes; IP65 is also stated in the supplied description. Confirm the applicable model rating before order.
+Impact protection IK08, as stated in the detailed product description and model specification table.
+Correlated color temperature Attribute listing: 6000 K. Model-series description: 5000 K standard; 3000 K, 4000 K, 5700 K and 6500 K options are stated. Confirm selected CCT.
+Color rendering index Ra >80 standard; Ra >70 listed as an option in the model-series specification.
+LED source SMD2835; EPISTAR / SAN’AN LEDs are referenced in the descriptive text.
+Luminous efficacy 120 lm/W, with 140 lm/W optional per the model-series table.
+50 W lumen output 6,000 lm / 7,000 lm ±5%, corresponding to the listed 120 / 140 lm/W options.
+Beam angle 120°
+Power factor / THD PF >0.91; THD <10%
+SDCM / UGR SDCM <6; UGR <22, as stated in the series specification.
+Driver DUALRAYS-developed high-power-factor driver; flicker-free driver options are described. BOKE driver options are also referenced.
+Dimming / controls 1–10 V dimming is listed in the model table. Zigbee wireless control, daylight or microwave sensing, and CCT adjustment are described as options; configuration is model-dependent.
+Body / cover material PC is listed in the attributes; PC + PC is stated in the detailed series table.
+Service life 52,000 hours at Ta = 30°C, L70, per the series table. Other descriptive statements cite L80/B10 at 50,000 hours and L70/B20 at 52,000 hours; confirm the applicable maintenance criterion for the ordered configuration.
+Operating temperature −40°C to +50°C, as stated in the detailed specification.
+Storage temperature −40°C to +65°C
+Mounting Suspension or ceiling mounting; wall mounting is also described in the product text. Confirm included accessories.
+Warranty 5 years, manufacturer-stated.
+Minimum order quantity 4 pcs in the attributes; a single-piece sample is also stated as available in the supplied FAQ. Confirm sample and production-order terms.
+Supply capacity 100,000 pcs/month, as stated in the product attributes.
+Delivery time 5–15 business days in the attributes. The detailed FAQ separately states 3–5 business days for samples and 10–15 business days for bulk orders; confirm the schedule by quantity and configuration.
+Packaging Neutral package or color box; 4 pcs/carton; carton dimensions 1,270 × 360 × 200 mm.
+Origin / payment terms Shenzhen, China. L/C, T/T and Western Union are listed payment terms.
+Certification options stated for product CE, RoHS, LM79, LM80, TUV/GS, SAA, RCM, CB and D-Mark are listed as available. Applicability depends on the exact model and destination-market requirements.
+Reference Model Series
+Series rating 20 W 30 W 40 W 40 W listed variant 50 W
+Model DR-TP020-BHG2XPX DR-TP030-BHG2XPX DR-TP040-BHG2XPX DR-TP040-BHG2XPX DR-TP050-BHG2XPX
+Lumen output 2,400 / 2,800 lm ±5% 3,600 / 4,200 lm ±5% 4,800 / 5,600 lm ±5% 4,800 / 5,600 lm ±5% 6,000 / 7,000 lm ±5%
+Efficacy option 120 lm/W or 140 lm/W, as listed for the series
+Standard CCT 5,000 K stated; other listed options are 3,000 K, 4,000 K, 5,700 K and 6,500 K
+Electrical input AC 200–240 V, 50/60 Hz; AC 100–277 V listed as optional
+Design, Operation and Applications
+Listed application environments
+Installation and commissioning guidance
+Product Detail Images
+Manufacturer Profile
+Company history
+Employee range
+Business roles
+Product focus
+Certifications and Documented Credentials
+Certificates and reports with tri-proof or relevant product scope
+Other documented company, product-family and intellectual-property records
+TÜV/GS — Z1A 18 06 05099 001
+TÜV-LVD — N8A 18 06 05099 003
+TÜV-EMC — E8A 18 06 05099 002
+RoHS — DER17121R001
+SAA certificates
+ISO 9001:2015 — 130637
+ISO 14001:2015 — 130638
+National high-tech enterprise
+Trademark and software registrations
+Utility model patents
+Other recognition and membership
+Additional EMC / LVD and safety records
+Manufacturer Export Fulfillment Evidence
+Timeframe / Period Product Categories and HS Code Target Region / Market Shipment Volume / Profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial batch; recorded gross weight 120 kg.
+Buyer due-diligence checklist
+Buyer FAQ and Procurement Due Diligence
+Procurement checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+Input Voltage
+220~240VAC/ 50/60Hz, 180-264VDC
+Model DR-TP050-BGH2XPX by DUALRAYS. A PC-bodied linear LED luminaire specified for parking areas, workshops, warehouses, corridors and other indoor or outdoor lighting locations.
+50 W
+IP66
+IK08
+The product title and detailed description also reference IP65, while the attribute record states IP66. Confirm the required rating and the exact delivered model configuration in the purchase specification.
+Model number
+DR-TP050-BGH2XPX
+Input voltage
+AC 200–240 V; 50/60 Hz. AC 100–277 V is listed as an optional range in the detailed product specification.
+IP66 in the product attributes; IP65 is also stated in the supplied description. Confirm the applicable model rating before order.
+IK08, as stated in the detailed product description and model specification table.
+Attribute listing: 6000 K. Model-series description: 5000 K standard; 3000 K, 4000 K, 5700 K and 6500 K options are stated. Confirm selected CCT.
+Ra >80 standard; Ra >70 listed as an option in the model-series specification.
+SMD2835; EPISTAR / SAN’AN LEDs are referenced in the descriptive text.
+120 lm/W, with 140 lm/W optional per the model-series table.
+50 W lumen output
+1–10 V dimming is listed in the model table. Zigbee wireless control, daylight or microwave sensing, and CCT adjustment are described as options; configuration is model-dependent.
+52,000 hours at Ta = 30°C, L70, per the series table. Other descriptive statements cite L80/B10 at 50,000 hours and L70/B20 at 52,000 hours; confirm the applicable maintenance criterion for the ordered configuration.
+Supply capacity
+Certification options stated for product
+CE, RoHS, LM79, LM80, TUV/GS, SAA, RCM, CB and D-Mark are listed as available. Applicability depends on the exact model and destination-market requirements.
+The following comparison is transcribed from the supplied series specification. The source lists two 40 W columns with the same model designation; verify the intended variant with the supplier.
+20 W
+30 W
+40 W
+40 W listed variant
+Model
+DR-TP020-BHG2XPX
+DR-TP030-BHG2XPX
+DR-TP040-BHG2XPX
+DR-TP050-BHG2XPX
+AC 200–240 V, 50/60 Hz; AC 100–277 V listed as optional
+Indoor and outdoor locations, subject to the selected model’s rating and installation conditions
+Verify the nameplate voltage, selected wattage, CCT, IP rating and control option against the approved purchase specification before installation.
+No unprovided mechanical tolerances, material grade values or laboratory test results are inferred here. Obtain the model-specific drawing, test report and installation instructions for project approval.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+30aaac30a572371e  31180075_s-w800xh800.jpg
+d0f73f3013d56723  31180098_s-w800xh800.jpg

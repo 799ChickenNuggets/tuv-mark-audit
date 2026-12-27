@@ -1,0 +1,37 @@
+Public page extract
+Source host  hasesafetygloves.com
+Source SHA-256  d92cd7128b981d897dba4b4eb4d9b0cb0f3b3948c0eae462f5a42b666cd2764a
+
+Page title
+Oslo K | Hase Safety Gloves GmbH
+
+Selected text in the captured page
+Oslo K
+Ähnliche Produkte
+Kairo II
+Granada
+Granada K
+Oslo
+Oslo Super
+Mühlheim II Super
+Kuba II
+Mühlheim II Super SB
+Kontakt
+Hand aufs Herz
+Keine Produkte
+Kategorie unterschiedlich
+EN 388
+EN 407
+EN 12477
+14 kg
+Hase Safety Gloves GmbH
+EN 511
+EN 374-1
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+9f724e3a656eb3e1  dat_kon_oslo_k_3211060.pdf
+f386dd5af45cb6c9  dat_kon_oslo_k_3211060.pdf
+653f10399ab3a121  en_dat_kon_oslo_k_3211060.pdf
+ea19646e1124ec72  en_dat_kon_oslo_k_3211060.pdf

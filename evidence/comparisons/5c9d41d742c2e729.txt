@@ -1,0 +1,35 @@
+Public page extract
+Source host  www.syringe-china.com
+Source SHA-256  5c9d41d742c2e729f61107faa1e2503564348cdd14a5822f6302a00c40ac06bd
+
+Page title
+Honor of Changzhou Medical Appliances General Factory
+
+Selected text in the captured page
+China Disposable Syringe,Infusion Set,Latex Surgical Glove Manufacturer
+Home
+About Us
+Products
+Disposable syringes
+Safety Syringes/ Auto-Disable Syringes
+Oral/Enteral Syringes
+Infusion Sets
+Urine Bags
+Urine Cups
+Masks
+Latex Gloves
+Blog
+Company news
+Products news
+Company Profile
+History
+Honor
+FAQ
+Certificate
+(+)86-13616120206
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+74988425746b8f20  3901684201017624.png
+b51553c27d518999  5081718085905797.jpg

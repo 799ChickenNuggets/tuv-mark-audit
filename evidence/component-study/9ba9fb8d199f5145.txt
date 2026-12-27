@@ -1,0 +1,33 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  9ba9fb8d199f514524e4b80b9923145ca40dd7c115a33b562ee11345ac081945
+
+Page title
+Ungültiges Zertifikat
+
+Selected text in the captured page
+Kontakt
+Zertifikatsnr. AN 50489215
+Zertifikatsinhaber
+SHENZHEN BOYAXUAN TECHNOLOGY
+DEVELOPMENT CO., LTD.
+3/F, 1st Building,
+Xing Wei (Feng Huang)
+Third Industrial Area, Fuyong Street,
+Shenzhen
+518100 Guangdong
+China
+Zertifikatsnummer
+AN 50489215
+Zertifiziertes Produkt
+Netzgerät (AC/DC ADAPTER)
+Produktspezifikation:
+BYX2-XXXYYYYE, BYX3-XXXYYYYZ (BOYAXUAN)
+Prüfgrundlage(n)
+EN 61558-2-16:2009+A1
+EN IEC 61558-1:2019
+Diese Standards geben den Status zum Zeitpunkt der Erstellung des Zertifikates wieder.
+Für mehr Standards und/oder Änderungen vergleichen Sie bitte die letzte Seite des Zertifikats.
+Ausstellungsdatum
+2021-01-25
+Dieses Zertifikat ist nicht mehr gültig.

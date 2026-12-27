@@ -1,0 +1,36 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  a3813f3d302b5745794f9a64397971115cdddc9dcf22e48a2d9ca0d6ca002ca0
+
+Page title
+Product attestations matching "ANHUI SHANGBO"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "ANHUI SHANGBO" found 5 results.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+ANHUI SHANGBO PLASTIC CO.,LTD.
+China (Mainland)
+TÜV-Mark Approval
+Cable Tie-Cable Tie
+2.5 x 100 2.5 x 120 2.5 x 140 2.5 x ...
+1111258709
+1111324625
+Certificate of Conf. Low Voltage D.
+50559920
+50680854
+50752018
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

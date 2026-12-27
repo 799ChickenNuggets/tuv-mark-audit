@@ -1,0 +1,15 @@
+Public page extract
+Source host  www.berlin.de
+Source SHA-256  e23b09f0a2dc42764293911c20b09cb11521fc00bf4fae68643d38367bd96e0a
+
+Page title
+Produktsicherheit - Berlin.de
+
+Selected text in the captured page
+Produktsicherheit
+Landesamt für Arbeitsschutz, Gesundheitsschutz und technische Sicherheit Berlin
+(LAGetSi)
+Haus E / L
+Weitere Informationen zu diesem Auftritt
+montags zwischen 13.00 Uhr und 15.00 Uhr
+mittwochs zwischen 10.00 Uhr und 12.00 Uhr

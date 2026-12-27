@@ -1,0 +1,129 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  fab3d9a03fedaf3bbe2e64d955d1b5bc1dafa7923f86a8ad49897bdfdf5f5d90
+
+Page title
+150W IP65 UFO LED High Bay Light | DUALRAYS
+
+Selected text in the captured page
+150W IP65 Waterproof UFO LED High Bay Light with 100–277V Input and Sensor Options
+Key attributes
+Other recommendations for your business
+150W UFO LED High Bay Light, DIP-Switchable, 150 lm/W, IP65, Selectable CCT
+3-in-1 Switchable LED High Bay Light 100–300W IP65 IK08
+300W HB5 LED High Bay Light with DIP Power Selection and IP65 Protection
+100W UFO LED High Bay Light with Selectable Power, Tri-CCT and IP65 Protection
+HB5 UFO LED High Bay Light 200W IP65 IK08 for Industrial Warehouses
+IP65 IK08 UFO LED High Bay Light, 120W to 200W, 100–277V AC
+HB5 Industrial LED High Bay Light 100W to 300W with Selectable Optics and Controls
+100–200W UFO LED High Bay Light with Selectable CCT and IP65 Protection
+6500K UFO LED High Bay Light with IP65 IK08 Protection and 100–277V Input
+Dimmable UFO LED High Bay Light 100W to 150W IP65 IK08 for Industrial Spaces
+150W Waterproof LED UFO High Bay Light, IP65, 5-Year Warranty, Motion Sensor Option
+Specification Product Details
+Model number DR-HB150-EGXP
+Rated power 150 W
+Input voltage AC 100–277 V, 50/60 Hz
+Luminaire efficiency 140 lm/W (listed product attribute)
+Beam angle 120° listed; 60°, 90° and 110° optics are also described as options. Confirm the selected optic for the order.
+Ingress protection IP65, as specified for this product
+Warranty 5 years, subject to the supplier’s written warranty terms
+LED driver Meanwell or Sosen; detailed description also lists Meanwell HBG/ELG/HLG options
+LED source LUMILEDS SMD3030 LEDs, as stated in the product description
+Color rendering CRI >80 Ra; >70 Ra listed as an option
+Total harmonic distortion <10%
+Minimum order quantity 2 pieces
+Supply capacity 100,000 pieces per month (supplier-stated capacity)
+Price Negotiable
+Indicative delivery time 5–15 business days; confirm schedule, order quantity and destination before contracting
+Packaging Standard package; OEM and ODM packaging available
+Payment terms L/C, T/T or Western Union, subject to mutually agreed contract terms
+Place of origin Shenzhen, China
+Brand DUALRAYS
+Certification availability stated for product range CE, RoHS, LM79, LM80, TUV/GS, SAA, RCM, CB and D-Mark are listed as available. Verify the exact certificate, model coverage and destination-market applicability for the purchased configuration.
+Product Description and Configuration
+Technical characteristics
+Item Description
+System efficiency 140 lm/W listed in the product specification
+LED chips LUMILEDS SMD3030
+Driver choices Meanwell HBG (round), ELG/HLG (rectangular) or Sosen, subject to configuration
+System power 150 W
+Optical options 60°, 90° and 110° optics are listed; the description also identifies 120° without a lens
+Ingress protection IP65 stated for the luminaire
+Impact protection IK10 is stated in the product description. Request the applicable test evidence for the purchased model and configuration.
+Control options Motion sensor, daylight sensor, 1–10 V dimming, DALI, Zigbee wireless control and emergency configuration
+Mounting options Loop hanging, ceiling mounting, wall mounting or pipe mounting
+Reflector options PC reflector with or without cover; confirm mounting and accessory compatibility
+Applications listed by the manufacturer
+Configuration reference
+Dimension 100W 150W 200W 240W
+A Ø350 mm Ø350 mm Ø420 mm Ø420 mm
+B 210 mm 210 mm 220 mm 220 mm
+Installation and Operating Guidance
+Manufacturer Profile
+Company information Details
+Established 2010
+Employee count 50–100
+Business roles Manufacturer, distributor/wholesaler, exporter and seller
+Product origin listed Shenzhen, China
+Certifications and Quality Records
+Selected records with stated scope
+Record Issuer / date Stated scope Reference
+TÜV/GS, certificate Z1A 18 06 05099 001 TÜV SÜD Product Service GmbH; 11 June 2018 Fixed general-purpose luminaires (LED panel light); listed standards include EN 60598 series, EN 62471, EN 62493 and AfPS GS 2014:01 PAK. Certificate image below
+TÜV LVD, certificate N8A 18 06 05099 003 TÜV SÜD Product Service GmbH; 11 June 2018 Fixed general-purpose luminaires (LED panel light). Certificate image below
+TÜV Rheinland EMC, AE 50606998 0001 TÜV Rheinland; 8 April 2018 Fixed luminaire (UFO LED high bay light). Certificate image below
+TÜV Rheinland LVD, AE 50486725 0001 TÜV Rheinland; 2 April 2018 Fixed luminaire (UFO LED high bay light). Certificate image below
+SAA, SAA201977 SAA Approvals Pty Ltd; 9 September 2020 UFO LED high bay light; associated record lists AS/NZS 60598.2.1:2014 and AS/NZS 60598.1:2017. Certificate images below
+SAA, SAA202175 SAA Approvals Pty Ltd; 7 September 2020 LED high bay listing specifies 200W, IP65 and model DR-HB200-CGXP; it is not identified as the 150W model. Certificate images below
+RoHS certificate DER17121R001 Shenzhen DE-Testing Detection Co., Ltd.; 15 March 2018 LED flood light. Certificate image below
+ISO 9001:2015, certificate 130637 NQA; 14 December 2021 R&D and production of LED lamps for export. Certificate image below
+ISO 14001:2015, certificate 130638 NQA; 14 December 2021 R&D and production of LED lamps for export. Certificate image below
+IK10 test report LCS180904034BS Shenzhen Southern LCS Compliance Testing Laboratory Ltd.; 10 September 2018 Enclosure protection against external mechanical impacts under IEC 62262:2002. Certificate image below
+National High-Tech Enterprise, GR202244203204 Shenzhen Science and Technology Innovation Commission; 19 December 2022 Enterprise recognition; not a product certification. Certificate image below
+Certificate and supporting-record images
+Export Fulfillment Evidence and Market Activity
+Timeframe / period Consolidated product categories and HS codes Target region / major market Consolidated volume / shipment profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama, Central America One documented commercial batch; recorded gross weight 120 kg
+Buyer due-diligence checklist
+Bulk Buyer FAQ
+Procurement due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+100~277VAC/ 50/60Hz, 140-280VDC
+Model
+DR-HB150-EGXP
+Model number
+150 W
+Input voltage
+AC 100–277 V, 50/60 Hz
+IP65, as specified for this product
+LUMILEDS SMD3030 LEDs, as stated in the product description
+Supply capacity
+100,000 pieces per month (supplier-stated capacity)
+Certification availability stated for product range
+CE, RoHS, LM79, LM80, TUV/GS, SAA, RCM, CB and D-Mark are listed as available. Verify the exact certificate, model coverage and destination-market applicability for the purchased configuration.
+Configuration details, certificate coverage and performance values should be confirmed against the final product datasheet and purchase documentation.
+LUMILEDS SMD3030
+IP65 stated for the luminaire
+IK10 is stated in the product description. Request the applicable test evidence for the purchased model and configuration.
+Motion sensor, daylight sensor, 1–10 V dimming, DALI, Zigbee wireless control and emergency configuration
+The source description includes dimensional references for several power variants. These are presented as series-level reference data and are not a confirmed dimensional drawing for the 150W model.
+100W
+150W
+200W
+240W
+Confirm the product rating plate, input voltage, driver, optic, control accessories and mounting method against the approved purchase configuration.
+After installation, inspect seals, cable glands, fasteners and protective covers. Perform commissioning checks and record the installed model and configuration.
+Records supplied for the manufacturer include management-system certificates, product certificates and test reports, as well as intellectual-property registrations, awards and association records. Certificate scope is item-specific: many listed records cover LED panel lights, flood lights, street lights, tri-proof lights or other models rather than DR-HB150-EGXP. Their presence here does not establish certification of this specific high bay.
+For this product, the manufacturer lists CE, RoHS, LM79, LM80, TUV/GS, SAA, RCM, CB and D-Mark as available across its product range. Confirm the certificate copy, issuing body, validity, covered model, driver and configuration, and destination-market requirements before procurement.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+6022d3f415af1d12  19454346_s-w800xh800.jpg
+2f0e2dc1ca73843d  31180115_s-w800xh800.jpg
+141636c45201f338  31180123_s-w800xh800.jpg

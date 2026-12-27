@@ -1,0 +1,141 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  eb978bb88481a479a3aae3cbdb60b9c6c35d4fa91a6164596379ad1b76e21307
+
+Page title
+200W UFO LED High Bay Light | DUALRAYS HB3
+
+Selected text in the captured page
+200W UFO LED High Bay Light, 28,000 lm, Die-Cast Aluminium, 5-Year Warranty
+Key attributes
+Other recommendations for your business
+150W UFO LED High Bay Light, DIP-Switchable, 150 lm/W, IP65, Selectable CCT
+3-in-1 Switchable LED High Bay Light 100–300W IP65 IK08
+300W HB5 LED High Bay Light with DIP Power Selection and IP65 Protection
+100W UFO LED High Bay Light with Selectable Power, Tri-CCT and IP65 Protection
+HB5 UFO LED High Bay Light 200W IP65 IK08 for Industrial Warehouses
+IP65 IK08 UFO LED High Bay Light, 120W to 200W, 100–277V AC
+HB5 Industrial LED High Bay Light 100W to 300W with Selectable Optics and Controls
+100–200W UFO LED High Bay Light with Selectable CCT and IP65 Protection
+6500K UFO LED High Bay Light with IP65 IK08 Protection and 100–277V Input
+Dimmable UFO LED High Bay Light 100W to 150W IP65 IK08 for Industrial Spaces
+Dualrays 200W HB3 Eco UFO High Bay Light
+Product specifications
+Model DR-HB200-CGXP
+Rated power 200 W
+Luminous flux 28,000 lm ±5%
+Luminous efficacy 140 lm/W stated in the datasheet
+Color temperature options 3000 K, 4000 K, 5000 K, or 5700 K; stated tolerance ±200 K
+Color rendering Datasheet: >80 Ra. Product attribute: >83 Ra. Confirm the ordered LED configuration and acceptance criterion.
+Dimming and controls 1–10 VDC, DALI, PIR sensor, Zigbee wireless control, or daylight sensor; availability depends on selected configuration.
+Beam angles 60°, 90°, or 120° optional
+Ingress protection Product title and attribute state IP66; HB3 datasheet states IP65. Verify the exact supplied rating and supporting report for DR-HB200-CGXP.
+Impact protection Product title states IK10; HB3 feature text states IK08. Confirm the tested configuration and report before specification approval.
+Input voltage Product attribute: AC 90–305 V. Datasheet: AC 100–240 V, 50/60 Hz. Confirm voltage range for the selected driver.
+Power factor 0.95 / >0.95, as stated in the product data
+LED source LUMILEDS listed in product attributes; HB3 feature text also refers to SMD3030 LEDs.
+Housing material Aluminium alloy; die-cast aluminium is stated for heat dissipation.
+Junction temperature <80°C, as listed in product attributes
+Service life 50,000 hours stated; datasheet also states L80/B10 at 50,000 hours.
+Lumen maintenance >95% at 6,000 hours, as stated in the datasheet
+Switching cycles 100,000 cycles, as stated in the datasheet
+Starting time <0.1 seconds, as stated in the datasheet
+Protection functions Short circuit, overcurrent, overvoltage, and overtemperature
+Warranty 5 years
+Minimum order quantity 1 piece
+Supply ability 50,000 pieces per month, as stated by the supplier
+Packaging Neutral packaging; OEM and ODM packaging available
+Lead time 5–15 business days, subject to order confirmation and configuration
+Price and payment Price negotiated; L/C, T/T, and Western Union listed
+Origin Shenzhen, China
+Certifications stated in product attributes CE, RoHS, LM79, LM80, TUV/GS, SAA, RCM, CB, and D-Mark available. Confirm product-specific applicability and current documentation.
+Construction, configuration and applications
+Reference series comparison
+Reference variant Rated power Body diameter Body height
+HB3 series 100 W Ø322 mm 128 mm
+HB3 series 150 W Ø322 mm 128 mm
+HB3 series 200 W Ø322 mm 128 mm
+Installation and operating considerations
+Manufacturer profile
+Certifications and supporting records
+Records specifically listing a UFO high-bay or high-bay scope
+Other supplied certificates, reports and registrations
+Export fulfillment evidence and market footprint
+Consolidated shipment overview
+Timeframe / period Product categories and HS codes Target region / market Volume / shipment profile
+August 2025 Metal LED electric luminaires · HS 940549900000 Panama One documented commercial batch; recorded gross weight 120 kg.
+Procurement due-diligence checklist
+Bulk buyer FAQ
+Procurement readiness checklist
+Product description and datasheet
+HB3 series datasheet — model DR-HB200-CGXP
+Efficiency 140 lm/W, as stated
+Color temperature Warm white 3000 ±200 K; neutral white 4000 ±200 K; daylight 5000 ±200 K; cool white 5700 ±200 K
+Dimming function 1–10 VDC / DALI / PIR sensor
+Protection functions Short circuit / overcurrent / overvoltage / overtemperature
+Color rendering index >80 Ra
+Beam angle 60° / 90° / 120° optional
+IP rating IP65 stated in datasheet
+AC input AC 100–240 V, 50/60 Hz
+Power factor >0.95
+Starting time <0.1 seconds
+Lumen maintenance at 6,000 hours >95%
+Switching cycles before failure 100,000
+Service life 50,000 hours; L80/B10 at 50,000 hours stated in feature text
+Stated series features and options
+Reference dimensions
+Dimension 100 W 150 W 200 W
+A — diameter Ø322 mm Ø322 mm Ø322 mm
+B — height 128 mm 128 mm 128 mm
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+200 W rated power
+Model
+DR-HB200-CGXP
+200 W
+Product title and attribute state IP66; HB3 datasheet states IP65. Verify the exact supplied rating and supporting report for DR-HB200-CGXP.
+Product title states IK10; HB3 feature text states IK08. Confirm the tested configuration and report before specification approval.
+Input voltage
+Product attribute: AC 90–305 V. Datasheet: AC 100–240 V, 50/60 Hz. Confirm voltage range for the selected driver.
+LUMILEDS listed in product attributes; HB3 feature text also refers to SMD3030 LEDs.
+50,000 hours stated; datasheet also states L80/B10 at 50,000 hours.
+Short circuit, overcurrent, overvoltage, and overtemperature
+Certifications stated in product attributes
+CE, RoHS, LM79, LM80, TUV/GS, SAA, RCM, CB, and D-Mark available. Confirm product-specific applicability and current documentation.
+The title, product attributes, and legacy datasheet do not state identical IP and IK ratings or input-voltage ranges. Procurement documents should specify the agreed model revision, driver, rating, and evidence required for acceptance.
+Beam angle 60°/90°/120°; 1–10 V dimming, DALI, PIR, Zigbee, or daylight sensing; loop hanging, ceiling, wall, or pipe mounting. Confirm compatibility and included accessories on the order.
+Datasheet drawing lists approximately Ø322 mm body diameter and 128 mm height for 100 W, 150 W, and 200 W variants. Confirm the 200 W production drawing and mounting clearances before installation.
+100 W
+150 W
+Dimensions are transcribed from the supplied series drawing and should be confirmed against the approved drawing for the ordered model and accessories.
+Verify site voltage, frequency, circuit capacity, ambient conditions, mounting method, beam distribution, and applicable local electrical requirements before installation.
+The records below are presented with their stated product or organizational scopes. A certificate for another luminaire type, a corporate management system, a trademark, or a patent is not evidence that this specific DR-HB200-CGXP configuration is covered. Buyers should match the model, rating, manufacturer entity, certificate holder, and validity to the supplied original documentation.
+TÜV Rheinland EMC certificate
+No. AE 50606998 0001 · Issued 2018-04-08 · Scope: fixed luminaire (UFO LED high-bay light). Verify model coverage on the certificate.
+TÜV Rheinland LVD certificate
+No. AE 50486725 0001 · Issued 2018-04-02 · Scope: fixed luminaire (UFO LED high-bay light). Verify model coverage on the certificate.
+SAA certificate — LED high bay
+No. SAA202175 · Issued 2020-09-07 · Listed scope includes DR-HB200-CGXP, 100–277 Vac, 200 W, IP65, Class I, and the stated ambient temperature of 40°C. Confirm current status and configuration match.
+SAA certificate of suitability
+No. SAA202175 · Issued 2020-09-07 · Scope: non-prescribed LED high bay.
+No. SAA201977 · Issued 2020-09-09 · Scope: UFO LED high-bay light.
+SAA standards certificate
+No. SAA201977 · Issued 2020-09-09 · Standards stated: AS/NZS 60598.2.1:2014 incl. A1–2 and AS/NZS 60598.1:2017 incl. A1 · Scope: UFO LED high-bay light.
+UL hazardous-location certificate
+No. 20151023-E475887 · Issued 2015-10-23 · Scope lists hazardous-location models DR-EXHB50-CG1, DR-EXHB80-CG1, and DR-EXHB200-CG1. This scope is not stated as DR-HB200-CGXP.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+6022d3f415af1d12  19454346_s-w800xh800.jpg
+f19dc2005e8902fc  31180057_s-w800xh800.jpg
+30aaac30a572371e  31180075_s-w800xh800.jpg
+d0f73f3013d56723  31180098_s-w800xh800.jpg
+939d06a19115480c  31180105_s-w800xh800.jpg
+9c22116ea29c4174  31180109_s-w800xh800.jpg
+2f0e2dc1ca73843d  31180115_s-w800xh800.jpg
+141636c45201f338  31180123_s-w800xh800.jpg

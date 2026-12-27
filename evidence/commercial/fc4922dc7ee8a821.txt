@@ -1,0 +1,47 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  fc4922dc7ee8a82106784bfcedc00e06dae8a53f603abcade904c220864784f7
+
+Page title
+Zertifikatsnr. AE 50392264
+
+Selected text in the captured page
+Kontakt
+Gültiges Zertifikat
+Zertifikatsinhaber
+Zhejiang Aman Lighting Co., Ltd.
+4th Floor, No.161 North Star-bridge Road Linping,
+Hangzhou,
+Zhejiang
+China
+Zertifikatsnummer
+AE 50392264
+Auftragsnummer
+154278946
+Zertifiziertes Produkt
+LED-Leuchtmittel (Self-ballasted LED lamps)
+Produktspezifikation:
+T32-F-CC clear T32-SF-CC Amber C35L-SF-LIC AMBER
+C35-SF-LIC AMBER A60-SF-CC AMBER ST64-F-CC clear
+ST64-SF-CC Amber G80-SF-CC AMBER G95-SF-CC AMBER
+G125-SF-CC AMBER
+Prüfgrundlage(n)
+EN 61547:2009
+EN 61000-3-3:2013
+EN 61000-3-2:2014
+EN 55015:2013+A1
+Diese Standards geben den Status zum Zeitpunkt der Erstellung des Zertifikates wieder.
+Ausstellungsdatum
+2017-12-04
+Zertifikatstyp
+Konformitätsbesch. EMV Richtl.
+CoC (Certificate of Conformity, dt.
+Konformitätszertifikat)
+Konformitätszertifikat
+Das Konformitätszertifikat (CoC) bezieht sich auf das Produkt, das im Zertifikat spezifiziert ist. Das Zertifikat zeigt, dass ein Produktmuster zu einem bestimmten Zeitpunkt geprüft und bewertet wurde, und dass dieses die Beurteilungskriterien, die im Zertifikat festgelegt sind, erfüllt.
+Ein CoC betrifft Importeure und Exporteure und es beweist, dass ein Produkt den örtlichen Vorschriften entspricht.
+Dieses Zertifikat beinhaltet keine Beurteilung der Herstellung des Produktes und das Anbringen eines Prüfzeichens von TÜV Rheinland ist nicht gestattet.
+Der Halter des Zertifikates ist autorisiert, das Zertifikat in Verbindung mit der EC-Konformitätserklärung zu verwenden, es sei denn, das Produkt wurde verändert.
+Weiterführende Links
+Mehr Informationen zu Zhejiang Aman Lighting Co., Ltd. anfordern
+Alle Bescheinigungen für Produkte von Zhejiang Aman Lighting Co., Ltd.

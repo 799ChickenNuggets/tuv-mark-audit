@@ -1,0 +1,30 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  2821024f8d0cd9b33f33c4be9858f9bc9cdea82ec2590390a33b41e9a1da12c6
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. AM 50406441
+Certificate Holder
+CHENLI GROUP CO.,LTD.
+NO.252 FENGSHOU NORTH STREET, QINGYUAN DISTRICT,
+BAODING CITY,
+071100 Hebei
+China (Mainland)
+Certificate Number
+AM 50406441
+Certified Product
+Lifting Strap (Flat Woven Webbing Sling)
+Model Designation:
+EB-1T EB-2T EB-3T EB-4T
+EB-5T EB-6T EB-8T EB-10T
+Fulfilled Standards
+EN 1492-1+A1:2008
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2018-09-04
+This certificate is no longer valid.

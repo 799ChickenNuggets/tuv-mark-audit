@@ -1,0 +1,45 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  d2e4531bc0bff7cbc6adcb490e5b55a1332ca6bbc765de0fd755447ccd4ba956
+
+Page title
+Certificate No. AN 50559920
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Previous page
+01
+02
+Next page
+Certificate Holder
+ANHUI SHANGBO PLASTIC CO.,LTD.
+East of Wangzhou Road, West
+of Songtang River, South of
+Huaihua Road, and North of Hehuan
+Bozhou City
+236800 Anhui
+China (Mainland)
+Certificate Number
+AN 50559920
+Order Number
+244405769
+Certified Product
+Cable Tie-Cable Tie (Cable Ties)
+Model Designation:
+2.5 x 100 2.5 x 120 2.5 x 140
+2.5 x 150 2.5 x 160 2.5 x 200
+Fulfilled Standards
+EN IEC 62275:2019
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2022-09-23
+Certificate Type
+Certificate of Conf. Low Voltage D.
+CoC (Certificate of Conformity)
+The certificate of conformity (CoC) refers to the product specified in the certificate. The certificate demonstrates that a product sample was tested and evaluated at a specific time, and found to be in conformity with the assessment requirements specified in the certificate.
+A CoC is relevant to importers and exporters to prove that products comply with local regulations.
+This certificate does not imply an assessment of the product’s production and does not permit the use of a TÜV Rheinland test mark.
+The holder of the certificate is authorized to use this certificate in connection in with the EC declaration of conformity unless the product is altered.
+Further Information

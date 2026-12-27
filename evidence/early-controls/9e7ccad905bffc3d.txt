@@ -1,0 +1,42 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  9e7ccad905bffc3db587368ed23db4eeefbab40a2d9c6b16e5e5d3579238cd03
+
+Page title
+Certificate No. HD 60147882 0001
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Number
+HD 60147882 0001
+Certificate Holder
+Shenzhen Dongdixin Technology
+Co., Ltd.
+Floor 1-2, No.3 Building,
+Fanshen Xusheng Industrial Estate
+Xilixiaobaimang Nanshan District,
+518108 Shenzhen
+China (Mainland)
+Scope
+Clinical Electronic Thermometers,
+Infrared Ear/Forehead Thermometers,
+Infrared Ear Thermometers,
+Infrared Forehead Thermometers,
+Nerve and Muscle Stimulators,
+Electrical Acupuncture Stimulators,
+Transcutaneous Electrical Nerve Stimulators,
+Electrical Muscle Stimulators,
+Electrical Neuromuscular Incontinence Stimulators,
+Ultrasound Physical Therapy Devices,
+Ultrasound and Electrical Neuromuscular Stimulators,
+Magnetic Stimulators,
+Electromagnetic Stimulators,
+Stimulation Electrodes,
+Electromyograph (EMG) Biofeedback Device,
+Electromyograph (EMG) Biofeedback and Neuromuscular Stimulator,
+Shortwave Therapy Devices,
+Laser Therapy Devices
+Certificate Type
+MDD Annex II excl. 4
+Further Information

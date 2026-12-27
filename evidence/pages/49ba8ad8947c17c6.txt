@@ -1,0 +1,117 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  49ba8ad8947c17c6f607b003a387c0d6d013a4a55f8290bb3bbecb8e43f35ce2
+
+Page title
+JCYC HSH-C Manual Lever Hoist with G80 Load Chain
+
+Selected text in the captured page
+JCYC HSH-C Manual Lever Hoist with G80 Chain, 0.75 to 9 Tonne Capacity
+Key attributes
+Other recommendations for your business
+SY-MW Self-Locking Hand Winch with 10 m Wire Rope for Lifting
+0.5 Tonne Steel Single Sheave Pulley Block with 71 mm Sheave for Lifting
+HSZ Manual Hand Chain Hoist 1 to 30 Ton with G80 Chain and Alloy Hook
+JCYC Manual Hydraulic Hand Pallet Truck with 1,000–3,000 kg Capacity
+G80 U.S. Type Master Link Assembly, Alloy Steel, 4–120 Metric Ton WLL
+Wire Rope Lifting Sling, Single, Double or Four Leg, 6–60 mm, WLL 2.7–266 kN
+100% Polyester Round Lifting Sling, 1,000 kg to 1,000,000 kg WLL, OEM Options
+Cam Buckle Tie-Down Straps, 800–10,000 kg Breaking Strength, 25–100 mm Wide
+QS Double Steel Plate Lifting Clamp for H, I, T and L Sections, 1–10 Ton Capacity
+CE-Approved Manual Lever Block, 0.75–9 Ton Capacity, Grade 80 Alloy Steel Chain
+Industrial Lever Block Ratchet Lever Hoist with G80 Load Chain, CE Approved
+Product features
+Product and Procurement Specifications
+Product Lever block / lever hoist
+Model designation HSH-C
+Brand JCYC
+Capacity range Minimum listed capacity: 0.75 tonne; maximum listed capacity: 9 tonnes
+Load chain grade G80
+Power source Manual operation
+Standard lift height 1.5 m in the technical table; product attributes additionally list 3 m. Confirm the selected configuration in the order.
+Certification attribute CE stated in product attributes; see the certification section for the specific documented scope.
+Minimum order quantity 10 pieces
+Indicative supply ability 1,000 pieces per week
+Listed delivery time 15 working days; confirm against model, quantity, configuration, and shipment terms.
+Price Negotiable
+Payment terms L/C, T/T, Western Union
+Warranty One year, as stated in the product attributes; confirm coverage and start date in the contract.
+Packaging Carton; dimensions by capacity are listed in the technical table.
+Place of origin China
+Product attribute short name Pulley block
+Model reference data
+Model Capacity (t) Standard lift (m) Running* Headroom (mm) Hand force at full load (N) Load chain (mm) Net weight (kg) Packing dimensions (mm, verify)
+0.75T 0.75 1.5 0.937 325 140 6 7 340 × 125 × 195
+1T 1 1.5 1.25 325 140 6 7.5 340 × 125 × 195
+1.5T 1.5 1.5 1.875 380 220 8 11 520 × 160 × 210
+2T 2 1.5 2.5 380 220 8 12 520 × 160 × 210
+3T 3 1.5 3.75 480 320 10 19 550 × 185 × 230
+6T 6 1.5 7.5 480 320 10 21 550 × 185 × 230
+9T 9 1.5 11.25 690 350 10 42 550 × 185 × 230
+Product Description and Images
+Manufacturer profile and exhibitions
+Manufacturer Overview
+Certificates and Documented Scope
+Certificate Number Issuing body Standard / basis Issue date Stated product scope
+CE GB/1067/5542/15 AV Technology Ltd EN 14492-2:2006+A1:2009; EN ISO 12100:2010 2015-08-24 QDH series pneumatic chain hoist.
+CE M.2015.103.4838 UDEM International Certification Auditing Training Centre Industry and Trade Co. Ltd. Machinery Directive 2006/42/EC; Low Voltage Directive 2014/35/EU 2015-07-07 Electric chain hoist.
+Special Equipment Type-Test Certificate TX4000-24-12-0158 Jiangsu Special Equipment Safety Supervision Inspection Institute Detailed Rules for Type Testing of Light and Small Lifting Equipment 2012-11-06 CD1 electric wire-rope hoists, 0.5–16 t; CD1 up to 16 t.
+Special Equipment Type-Test Certificate TX4000-24-12-0158 Jiangsu Special Equipment Safety Supervision Inspection Institute Detailed Rules for Type Testing of Light and Small Lifting Equipment 2012-01-05 CDi wire-rope electric hoists up to 16 t.
+TÜV AM 50265397 0001 TÜV Rheinland LGA Products GmbH EC Council Directive 2006/42/EC on Machinery 2013-09-17 Chain hoist (lever hoist).
+Certificate of Conformity for Explosion-Protected Electrical Apparatus CNEX09.0779 National Quality Supervision and Inspection Centre for Explosion-Protected Electrical Products GB 3836.1-2010 2015-05-03 Explosion-proof chain block, HBSQ, 5 t.
+CE 07662086AA01 TELAB B.V. EN 61326:1997+A3:2003 2008-02-01 Crane scale.
+Special Equipment Type-Test Certificate TX4000-24-12-0157 Jiangsu Special Equipment Safety Supervision Inspection Institute Detailed Rules for Type Testing of Light and Small Lifting Equipment 2012-11-06 HB explosion-proof wire-rope electric hoists, 0.5–16 t; HB up to 16 t, dII BT4.
+Special Equipment Type-Test Certificate TX4000-24-12-0160 Jiangsu Special Equipment Safety Supervision Inspection Institute Detailed Rules for Type Testing of Bridge Cranes 2012-07-05 LD electric single-girder cranes up to 16 t.
+Special Equipment Type-Test Certificate TX4000-24-12-0159 Jiangsu Special Equipment Safety Supervision Inspection Institute Detailed Rules for Type Testing of Light and Small Lifting Equipment 2012-11-01 MDi wire-rope electric hoists up to 16 t.
+Special Equipment Type-Test Certificate TX4000-24-12-0161 Jiangsu Special Equipment Safety Supervision Inspection Institute Detailed Rules for Type Testing of Gantry Cranes 2012-08-01 MHX electric-hoist gantry cranes up to 20 t.
+CE EC.1282.0A140418.WWMQX71 Ente Certificazione Macchine Srl EN 60204-1:2006+AC:2010 Not stated in supplied record Suspended platform models ZLP250, ZLP500, ZLP630, ZLP800, ZLP1000, and ZLP.
+Quality Certificate CNEx11.2765 National Quality Supervision and Inspection Centre for Explosion-Protected Electrical Products GB 3836.1-2010; GB 3836.2-2010 2014-09-14 Explosion-proof limit switch, Model BLX101-40, 380 VAC, 40 A; Ex d II CT4 Gb; enclosure protection class IP55.
+Special Equipment Type-Test Certificate TX 4000-04-16 0050 National Quality Supervision and Inspection Centre for Hoisting and Conveying Machinery TSG Q7012-2008, Detailed Rules for Type Testing of Light and Small Lifting Equipment 2016-03-07 HHBDB 35 t, Ex d IIBT4 Gb and below.
+TÜV AM 50234668 0001 TÜV Rheinland (China) Ltd. AM Certificate of Conformity (Module A) 2012-10-26 Jaw winch.
+Special Equipment Manufacturing License
+CE — Pneumatic Chain Hoist
+CE — Electric Chain Hoist
+Special Equipment Type-Test Certificate — CD1 Hoist
+Special Equipment Type-Test Certificate — CDi Hoist
+TÜV — Chain Hoist (Lever Hoist)
+Explosion-Protected Equipment Conformity Certificate
+CE — Crane Scale
+Special Equipment Type-Test Certificate — HB Hoist
+Special Equipment Type-Test Certificate — LD Crane
+Special Equipment Type-Test Certificate — MDi Hoist
+Special Equipment Type-Test Certificate — MHX Crane
+CE — Suspended Platform
+Quality Certificate — Explosion-Proof Limit Switch
+Special Equipment Type-Test Certificate — HHBDB Hoist
+TÜV — Jaw Winch
+Company Export Activity and Global Markets
+Representative consolidated shipment activity
+Timeframe / period Consolidated product categories and HS codes Target region / major markets Consolidated volume / shipment profile
+2011 Q3 Chain blocks, electric hoists, load chains, hand winches, and related lifting equipment; HS code not reported. Pakistan / South Asia Consolidated machinery consignment containing multiple palletized lifting-equipment items.
+2018 Q3 Hoist accessories; HS code not reported. Pakistan / South Asia Compact, accessory-oriented shipment.
+2023 Q4 Industrial lifting equipment and manual hoists; HS 842519. Russia / Eastern Europe Heavy industrial-equipment batch.
+2023 Q4 Forged or machined industrial clamp-related component; HS 7326191000. Kazakhstan / Central Asia Heavy component shipment associated with industrial machinery applications.
+Procurement due-diligence checklist
+Bulk-Buyer FAQ and Procurement Checklist
+Pre-order verification checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+Model Number
+Min Capacity
+0.75 ton
+1.5 m/ 3m
+Rated capacity range
+0.75–9 tonnes, by model
+1.5 m; product attributes also list 3 m as an option to confirm
+Select the hoist by rated capacity, lift, headroom, chain arrangement, duty, environment, and compatible anchorage. Use only within the rated load and the manufacturer's operating instructions; never use a lifting hoist to carry people.
+Lever block / lever hoist
+Model designation
+Capacity range
+Minimum listed capacity: 0.75 tonne; maximum listed capacity: 9 tonnes
+1.5 m in the technical table; product attributes additionally list 3 m. Confirm the selected configuration in the order.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+8d5647ed65c19932  20135935_s-w800xh800.jpg

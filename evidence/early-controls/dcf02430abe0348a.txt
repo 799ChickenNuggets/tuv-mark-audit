@@ -1,0 +1,15 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  dcf02430abe0348ac231e848b0acd9f0703ec3728bfd0b4279fb14fe5c735293
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate Holder:
+Tonglu Zhouji Medical Instrument Co., Ltd.
+This certificate is no longer valid.
+
+Link text in the register page
+Certificate No. HD 60104799

@@ -1,0 +1,150 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  2ffbc6edb6cc77b3229359664351521694de8d033e822634c676908226ccba2d
+
+Page title
+BF62 Residual Current Circuit Breaker | NBSE
+
+Selected text in the captured page
+BF62 Residual Current Circuit Breaker 6–63 A with 30–300 mA Leakage Protection
+Key attributes
+Other recommendations for your business
+BF62 Residual Current Circuit Breaker 2P 4P 6 to 63 A for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 6 kA RCCB for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 2P or 4P, 240/415 V
+4 Pole RCCB Circuit Breaker 40A 30mA for 400V Three-Phase Systems
+BF62 Double Pole RCCB 40 A 30 mA Residual Current Circuit Breaker
+BF62 RCCB Residual Current Circuit Breaker 6–63 A 10–300 mA DIN Rail
+NBSL1-100 100 A 4P Residual Current Circuit Breaker, 30–300 mA, 50/60 Hz
+BF62 40A Residual Current Circuit Breaker, 230V 1P+N, Flame-Resistant Housing
+NBSL1-100 Residual Current Circuit Breaker 100 A 230/415 V Type A or AC
+4-Pole 25A 30mA Type A RCCB Residual Current Circuit Breaker 50/60Hz
+ELCB Residual Current Operated Circuit Breaker with Short-Circuit Protection
+Product Specifications
+Commercial Listing Attributes
+Product name Residual-current circuit breaker
+Model number BF62
+Brand NBSE / OEM
+Product type Residual-current; electronic or electromagnetic
+Rated current 6–63 A (commercial listing)
+Leakage action current 30 mA, 100 mA, 300 mA (commercial listing)
+Poles 2P, 4P (commercial listing)
+Rated voltage 240 V / 415 V (commercial listing)
+Rated frequency 50/60 Hz
+Breaking capability 6 kA / 10 kA (commercial listing)
+Standard IEC 61008-1 (commercial listing)
+Certification listed CE, CB (commercial listing)
+Minimum order quantity 100 pieces
+Supply ability 30,000 pieces per month (commercial listing)
+Delivery time 10–20 days (commercial listing; confirm against order quantity and schedule)
+Packaging Export carton
+Payment terms L/C, T/T, Western Union
+Warranty 2 years (commercial listing; confirm terms in the sales contract)
+Price Negotiable
+Place of origin China
+Series-Level Technical Parameters in Product Documentation
+Rated operating voltage (Ue) 230 V (1P+N) / 400 V (3P+N)
+Rated current (In) 16 A, 25 A, 32 A, 40 A, 50 A, 63 A, 80 A, 100 A
+Tripping mechanism Electronic or electromagnetic
+Characteristics Type A, Type AC, Type S
+Pole configurations 1P+N, 3P+N
+Rated insulation voltage (Ui) 500 V
+Rated residual current (IΔn) 10 mA, 30 mA, 100 mA, 300 mA
+Rated residual making and breaking capacity (IΔm) 800 A
+Rated residual short-circuit current limit (IΔc) 6,000 A
+Rated short-circuit current limit (Inc) 6,000 A
+Rated making and breaking capacity (Im) 800 A
+Maximum breaking time 0.3 s (as stated for IΔm in supplied technical data)
+Rated impulse withstand voltage (Uimp) 6 kV
+Mechanical endurance More than 10,000 operations
+Referenced standards IEC 61008; GB 16916
+Working temperature −5°C to +40°C; stated 24-hour average limit requires confirmation from the applicable product documentation
+Humidity Up to 50% at 40°C and up to 90% at 20°C; condensation arising from humidity changes is considered in the stated conditions
+Magnetic field Not more than five times the geomagnetic field
+Pollution degree / altitude Pollution degree 2 / up to 2,000 m
+Installation category Category III
+Mounting TH35-7.5 profile rail; installation face inclination stated as not more than 5° from vertical
+Terminal connection options Cable, U-type busbar, TH35 mm DIN rail mounting
+Conductor cross-section 1.5–25 mm²
+Copper terminal size 25 mm²
+Tightening torque 3.5 N·m
+Incoming supply Upper or lower incoming for ELM type; upper incoming only for ELE type, as specified in the source documentation
+Installation environment Install where there is no significant impact or vibration
+Product Details and Operating Features
+Operating Principle Diagram
+Working Principle Diagram
+Product Image
+Installation and Commissioning
+Manufacturer Overview
+Certifications and Test Documentation
+RCCB CB Testing Report
+BN60 10 kA CB Testing Report
+ISO 9001:2015
+RCCB NBSL1-100 CE
+MCB NBSB1-63 CE
+RCCB BF62 CE
+Manufacturer Export and Fulfillment Records
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+2026-06-04 MCB components and mechanical parts (HS 85389019, 73209090, 73181510, 73182310, 73182400, 39269099); corrugated paperboard packaging (HS 48191000) Vietnam Approximately 227,000 component pieces and 892 packaging pieces.
+Bulk Buyer Due-Diligence Checks
+Bulk Procurement FAQ
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+1000000-1200000
+Model Number
+10-20days
+NBSe BF62 series residual-current circuit breaker (RCCB), intended for electrical distribution applications. Product configurations and ratings should be confirmed against the selected model and current technical documentation.
+BF62
+Model reference
+6–63 A
+IEC 61008-1 listed in product attributes
+240 V / 415 V listed
+Commercial listing values and series-level technical parameters are shown separately where their stated ranges differ. Confirm the applicable rating for the exact BF62 configuration before ordering.
+Model number
+6–63 A (commercial listing)
+Rated voltage
+240 V / 415 V (commercial listing)
+IEC 61008-1 (commercial listing)
+Certification listed
+Rated operating voltage (Ue)
+230 V (1P+N) / 400 V (3P+N)
+16 A, 25 A, 32 A, 40 A, 50 A, 63 A, 80 A, 100 A
+Rated insulation voltage (Ui)
+500 V
+Rated residual making and breaking capacity (IΔm)
+800 A
+6,000 A
+Rated making and breaking capacity (Im)
+0.3 s (as stated for IΔm in supplied technical data)
+Rated impulse withstand voltage (Uimp)
+IEC 61008; GB 16916
+−5°C to +40°C; stated 24-hour average limit requires confirmation from the applicable product documentation
+Pollution degree 2 / up to 2,000 m
+TH35-7.5 profile rail; installation face inclination stated as not more than 5° from vertical
+Cable, U-type busbar, TH35 mm DIN rail mounting
+Verify the product model, rated voltage, rated current, residual operating current, pole configuration, and tripping characteristic against the approved circuit design.
+Mount on the specified TH35-7.5 rail and observe the stated orientation. Select a cable or compatible busbar within the specified conductor range.
+BF62 listing supply ability
+The records below are displayed according to their stated certificate titles and scopes. Certificate evidence is product- or scope-specific and should be checked against the ordered model, current certificate status, and applicable destination requirements.
+Certificate number:
+HU-001389-M1
+TÜV Rheinland InterCert Kft.
+IEC 60898-1:2002, Edition 1, Amendments A1 and A2, EU Group Differences
+2016-01-25
+1317GQ10005R1M
+2017-12-01
+Design, development, production, and service of miniature circuit breaker, earth-leakage circuit breaker, and molded-case circuit breaker products within the qualification certificate scope. This is a quality-management scope, not a product-specific conformity certificate.
+AN 50285263 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+2015-04-16
+AN 50293384 0001
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+856d8acc6d380c60  24593756_s-w800xh800.jpg
+22eca76bf9426c60  24594248_s-w800xh800.jpg
+652afa0c7bff1cb9  24594455_s-w800xh800.jpg

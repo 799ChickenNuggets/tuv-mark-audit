@@ -1,0 +1,34 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  998deb5ab2a71fba7269faffc79b6dc95bab503177f7b47ac9a4362aa845d082
+
+Page title
+Ungültiges Zertifikat
+
+Selected text in the captured page
+Kontakt
+Zertifikatsnr. R 50333891
+Zertifikatsinhaber
+Shenzhen Abest Lighting Co., Ltd.
+5th floor, Building 8,HuaFeng
+Science and Technology Park
+TangWei, FuYong Town
+Bao'An District, Shenzhen
+Guangdong
+China
+Zertifikatsnummer
+R 50333891
+Zertifiziertes Produkt
+Ortsfeste Leuchte (LED Tri-proof Light)
+Produktspezifikation:
+A2001-600-20W A2001-600-30W A2001-900-30W A2001-900-40W A2001-1200-40W A2001-900-50W A2001-1200-50W A2001-1500-50W A2001-1200-60W A2001-1500-60W A2001-1500-80W (ABEST)
+Prüfgrundlage(n)
+EN 60598-2-1:1989
+EN 62471:2008
+EN 62493:2010
+EN 60598-1:2015
+Diese Standards geben den Status zum Zeitpunkt der Erstellung des Zertifikates wieder.
+Für mehr Standards und/oder Änderungen vergleichen Sie bitte die letzte Seite des Zertifikats.
+Ausstellungsdatum
+2016-04-19
+Dieses Zertifikat ist nicht mehr gültig.

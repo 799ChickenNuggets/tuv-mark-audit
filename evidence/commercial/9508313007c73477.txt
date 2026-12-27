@@ -1,0 +1,149 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  9508313007c73477d040b35e2213538aefea97c2f839ee49fe00cff06382ecf7
+
+Page title
+DDC Adjustable Differential Circuit Breaker 30–60 A
+
+Selected text in the captured page
+DDC Double-Pole Differential Circuit Breaker 30–60 A with Adjustable Current Settings
+Key attributes
+Other recommendations for your business
+Adjustable Residual Current Circuit Breaker 2P 4P 5–60A Fire-Resistant PG Series
+PG Adjustable Earth Leakage Circuit Breaker 2P 4P 10A to 60A 300mA 500mA
+DDC Selective Earth Leakage Circuit Breaker 2P 500mA Adjustable Current 3kA
+DDC230 Adjustable Current RCBO Circuit Breaker 2 Pole 3 kA
+DDC Selective Branch Differential Circuit Breaker 2P 4P 300 mA 500 mA 3 kA
+DDC 2-Pole Molded-Case Circuit Breaker 220/240 V with 3 kA Breaking Capacity
+NBSE PG Adjustable Earth Leakage Circuit Breaker 2P 5–60 A for AC Distribution
+Adjustable Differential Circuit Breaker 10–60 A, 2P or 4P, 300/500 mA
+DDC Earth Leakage Circuit Breaker 220/240 V, Adjustable 5–90 A, 2P or 4P
+PG Adjustable Residual Current Circuit Breaker 2P 4P 5–60 A 300 mA or 500 mA
+DDC Double-Pole Differential Circuit Breaker — NFC 61450 RCBO Protection Device
+Technical Specifications
+Parameter Specification
+Product / model DDC double-pole differential circuit breaker; model DDC
+Pole configurations Product attribute: 24P (as supplied); series description: 2P and 4P. Confirm required pole configuration when ordering.
+Standard NFC 61450, as stated in product attributes
+Rated voltage 220/240 V in product attributes; series specification lists Ue 230/400 V
+Rated current Product attribute lists 40 A, 45 A, and 60 A. Series configuration includes a 30–60 A range with selectable settings of 30 A, 45 A, and 60 A.
+Additional series current ranges 5–15 A (5/10/15 A); 10–30 A (10/20/30 A); 10–30 A (10/15/20/25/30 A); and 60–90 A (60/75/90 A), subject to model configuration.
+Leakage operating setting 300 mA or 500 mA
+Breaking capacity 3 kA, as stated in the series specification
+Enclosure / type Molded-case type; fire-resistant shell stated in product attributes
+Current indication and adjustment Digital rated-current display and multi-step current adjustment, as described for the series
+Additional stated feature Anti-tamper function, as described in the series information
+Brand NBSE / OEM
+Origin China
+Minimum order quantity 100 pieces
+Supply capacity 30,000 pieces per month
+Indicative delivery time 15–25 days, subject to order confirmation and configuration
+Packaging Export carton
+Payment terms Letter of credit, telegraphic transfer, or Western Union
+Price Negotiable
+Product attribute certification CE and ISO 9000 are stated in the product attributes. Refer to the certificate module for the specific documents and their scopes.
+Series Configuration Reference
+Series setting Selectable rated current Configuration note
+5–15 A 5 / 10 / 15 A Series option; confirm pole count and order code.
+10–30 A 10 / 20 / 30 A Series option.
+10–30 A, extended steps 10 / 15 / 20 / 25 / 30 A Separate selectable-step option.
+30–60 A 30 / 45 / 60 A Series option; aligns with the stated 40–45–60 A product attribute only in part, so confirm the exact rated-current setting.
+60–90 A 60 / 75 / 90 A Series option.
+Product Description and Installation Reference
+Application
+Installation and commissioning considerations
+Manufacturer Profile
+Certificates and Scope
+RCCB CB Testing Report
+BN60 10 kA CB Testing Report
+ISO 9001:2015
+RCCB NBSL1-100 CE
+MCB NBSB1-63 CE
+RCCB BF62 CE
+Manufacturer Export and Fulfillment Experience
+Consolidated Shipment Overview
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+2026-06-04 Adjacent production components and mechanical parts (HS 85389019, 73209090, 73181510, 73182310, 73182400, 39269099); corrugated packaging (HS 48191000). Vietnam Approximately 227,000 component pieces and 892 packaging pieces.
+Buyer Due-Diligence Checklist
+Supplier Trade Data Disclaimer
+Buyer FAQ and Procurement Checklist
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+1000000-1200000
+Model Number
+15-25days
+NFC61450
+Rated voltage
+220/240 V in product attributes; 230/400 V listed for the series configuration
+Breaking capacity
+Confirm pole count, voltage, current-setting range, residual-current setting, and applicable installation requirements against the selected configuration and approved product documentation before ordering.
+Product / model
+DDC double-pole differential circuit breaker; model DDC
+220/240 V in product attributes; series specification lists Ue 230/400 V
+Product attribute lists 40 A, 45 A, and 60 A. Series configuration includes a 30–60 A range with selectable settings of 30 A, 45 A, and 60 A.
+5–15 A (5/10/15 A); 10–30 A (10/20/30 A); 10–30 A (10/15/20/25/30 A); and 60–90 A (60/75/90 A), subject to model configuration.
+Supply capacity
+Product attribute certification
+CE and ISO 9000 are stated in the product attributes. Refer to the certificate module for the specific documents and their scopes.
+5–15 A
+5 / 10 / 15 A
+10–30 A
+10 / 20 / 30 A
+10–30 A, extended steps
+10 / 15 / 20 / 25 / 30 A
+30–60 A
+30 / 45 / 60 A
+Series option; aligns with the stated 40–45–60 A product attribute only in part, so confirm the exact rated-current setting.
+60–90 A
+60 / 75 / 90 A
+Multi-step adjustable rated-current settings, depending on model.
+Safety-oriented circuit protection features described by the manufacturer.
+Manufacturer states that operation is not affected by ambient temperature; confirm operating limits in the approved technical documentation.
+Stated monthly supply capacity
+The records below identify the certificate or test-report scope stated in each document. Several documents cover circuit-breaker product categories or a quality-management scope; they should not be interpreted as universal certification of every DDC configuration. Buyers should match the applicable document, product model, standard, and market requirements before procurement.
+Certificate number:
+HU-001389-M1
+TÜV Rheinland InterCert Kft.
+IEC 60898-1:2002 (Edition 1) with A1 and A2, EU Group Differences
+2016-01-25
+1317GQ10005R1M
+2017-12-01
+Design, development, production, and service of miniature circuit breakers, earth-leakage circuit breakers, and molded-case circuit-breaker products within the qualification scope. This is a management-system scope, not product-specific certification of every model.
+AN 50285263 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+2015-04-16
+AN 50293384 0001
+2015-04-01
+AN 50282314 0001
+2015-05-15
+2026-05-05 to 2026-05-06
+2026-06-04
+2026-06-23
+2026-07-08
+Confirm the exact DDC part number, pole configuration, current setting, leakage setting, voltage, and drawing revision.
+Can material certificates or third-party test reports be supplied?
+Request the documents applicable to the exact model and production lot, such as available material documentation, routine inspection records, and relevant test reports. Specify any independent laboratory testing, applicable standard, sample quantity, and report format in the purchase agreement. The certificates displayed on this page have individual scopes and are not universal approvals for every configuration.
+How should the stated 15–25-day delivery time be treated?
+What should be agreed for after-sales and technical support?
+Match the model number and product drawing to the quotation, sample, and final purchase order.
+Approve inspection scope, sampling method, test records, and nonconformance handling before mass production.
+ABN103C 3-Pole Magnetic Molded Case Circuit Breaker 15–100 A IEC 60947-2
+BM60 20A Type C Miniature Circuit Breaker, DIN Rail Mount, 50/60 Hz
+NBSe N30-32 1P+N Miniature Circuit Breaker 32A 230V Type C
+NBSB1-63 1P 40A Miniature Circuit Breaker, 6kA AC 50/60Hz Overload Protection
+BF62 Residual Current Circuit Breaker 2P 4P 6 to 63 A for Electrical Protection
+NBSM30-125 Industrial Miniature Circuit Breaker 100A 230/400V AC 6kA DIN Rail
+NBSe ABN203C Three Pole MCCB, 100–250 A, 750 V Insulation Rating
+GV2-ME32C Motor Protection Circuit Breaker 24–32 A Thermal Magnetic Trip
+BN60 Miniature Circuit Breaker 1–63 A, 10 kA, DIN Rail Mounted
+BF62 Residual Current Circuit Breaker 6–63 A, 6 kA RCCB for Electrical Protection
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+856d8acc6d380c60  24593756_s-w800xh800.jpg
+22eca76bf9426c60  24594248_s-w800xh800.jpg
+652afa0c7bff1cb9  24594455_s-w800xh800.jpg

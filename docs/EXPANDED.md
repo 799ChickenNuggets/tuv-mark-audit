@@ -63,6 +63,6 @@ python3 tools/check_followup.py --summary
 
 [Document groups](../data/followup-documents.csv) assign labels A1–A3 and B1–B9. A shared `K` code means the images have the same digits. [Page groups](../data/followup-pages.csv) combine identical profile, image and repeated-text sets. Each row’s weight is the number of final URLs with that pattern. Profile labels G1–G4 apply only here.
 
-To avoid identifying businesses through unresolved claims, the tables omit the image files, URLs, registration numbers and hashes. Anyone can reproduce the counts. Independently checking the OCR, page links or authenticity would require the original material.
+The [source index](../evidence/index.csv) and [case files](../README.md#all-27-cases) connect the observations to saved images, page text and live URLs. The earlier coding remains unchanged. A shared image can occur in an entire product gallery.
 
 [Back to the investigation](../README.md) · [Check a certificate](CHECK.md) · [Data dictionary](DATA.md)

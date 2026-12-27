@@ -1,0 +1,30 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  c6315baca962cb9a5b28ac08b382720404e5f991d5e5d87f2756bd0c4387de0a
+
+Page title
+Ungültiges Zertifikat
+
+Selected text in the captured page
+Kontakt
+Zertifikatsnr. S 50322594
+Zertifikatsinhaber
+Zhejiang Hand Brand Hoist Co., Ltd.
+No. 9 Tenglong Road
+Huangze Industrial Functional Zone
+Zhejiang
+China
+Zertifikatsnummer
+S 50322594
+Zertifiziertes Produkt
+Kettenzug (Hand Chain Block)
+Produktspezifikation:
+SL-050A SL-100A SL-200A SL-300A SL-500A
+Prüfgrundlage(n)
+AfPS GS 2014:01
+EN 13157:2004+A1
+Diese Standards geben den Status zum Zeitpunkt der Erstellung des Zertifikates wieder.
+Für mehr Standards und/oder Änderungen vergleichen Sie bitte die letzte Seite des Zertifikats.
+Ausstellungsdatum
+2016-02-02
+Dieses Zertifikat ist nicht mehr gültig.

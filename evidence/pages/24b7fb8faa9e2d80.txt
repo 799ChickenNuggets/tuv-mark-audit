@@ -1,0 +1,112 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  24b7fb8faa9e2d8038970ba70f558692642dc8ac173a45ceabcdc8ac87d72a94
+
+Page title
+2900 mm Static Cooling Meat Display Counter with Lift Up Glass
+
+Selected text in the captured page
+2900 mm Static Cooling Serve Over Meat Display Counter with Lift Up Flat Glass
+Key attributes
+Other recommendations for your business
+1500 mm Refrigerated Deli Display Case with Lift-Up Glass and Under-Storage
+Curved Glass Meat Display Refrigerator 2000 mm with Fan Cooling and Automatic Defrost
+I7 THEA Fresh Meat Serve-Over Display Fridge 0 to +6°C, 2500 mm
+1500 mm Deli Display Fridge with Rear Storage and Fan Cooling, 0 to +6°C
+I7 THEA Deli Display Fridge with Sliding Glass and 90-Degree Corner Design
+Fan-Cooled Deli Display Fridge with -2 to +8°C Range and Custom Lengths
+Serve Over Deli Display Fridge with Rear Storage, LED Lighting, 1935 mm
+Fan-Cooled Deli Display Fridge 2000 mm, 175 L, 0 to +6°C
+PHEA 375R Meat Display Counter Chiller with SS 304 Interior, 0 to +6°C
+I7 THEA 250 Serve-Over Display Cooler with Digital Temperature Controller
+Product Overview
+Product Specifications
+Specification Parameter
+Product type Static-cooling serve-over meat display counter
+Model designation PHEA RDP (detailed description: PHEA 290 RDP)
+Cabinet length 2900 mm
+Depth 1177 mm
+Height 1200 mm
+Bottom shelf depth 844 / 876 mm
+Operating temperature −1 to 5°C (listed product attribute)
+Temperature class 3M0, 3M1, 3M2 (as stated in product description)
+Cooling system Static cooling with top-fin evaporator and bottom cold plate
+Refrigerant R290
+Compressor Secop compressor; plug-in configuration
+Temperature controller Dixell digital thermostat
+Glass arrangement Lift-up flat glass
+Interior material 304 stainless steel, as specified in product literature
+Loading capacity 160 kg/m²
+Cabinet construction Integrated plug-in type
+End-panel options Mirror or solid end panel; panoramic end panel is listed as a standard feature in the product description. Confirm the selected configuration.
+Lighting and accessories Inner top LED lights; stainless-steel pipe bumper; custom color listed as a standard feature in product literature, subject to order confirmation
+Brand KOLDBLUE
+Place of origin China
+Application focus Premium fresh meat display
+Packaging Wooden crate
+Supply ability 100 units per month (supplier-stated)
+Minimum order quantity 5 units
+Indicative lead time 25 days (supplier-stated; confirm from order acceptance and configuration)
+Price By negotiation
+Payment terms L/C, D/P, T/T, Western Union, or , subject to mutually agreed contract terms
+Listed certifications CE, CB, SABER, GEMS (verify applicable certificate, model scope, and destination requirements for the ordered configuration)
+Design and Operating Features
+Installation and Routine Operation
+Manufacturer Profile
+Certifications and Scope
+Export Fulfillment and Global Markets
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+2026 Q3 Refrigerated showcases and commercial display cabinets; HS 84185000, 8418500000, 8418500090 Ecuador and Peru Consolidated multi-unit consignments of glass-front and vertical display formats, with associated equipment components.
+2026 Q3 Display chiller showcases; HS 84185000 Pakistan Project-scale shipment comprising multiple units, with approximately 8.2 metric tonnes of aggregate declared net weight.
+2026 Q3 Refrigerated display cabinets and spare parts; HS 8418500090, 8418999000 Ecuador Showcase shipment exceeding 5 metric tonnes, accompanied by a small spare-parts component including condenser- and valve-related items.
+Procurement Due-Diligence Checklist
+Supplier Trade Data Disclaimer
+Bulk Buyer FAQ
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+5000000-6000000
+Model Number
+Model designation
+Loading capacity
+160 kg/m²
+Listed certifications
+CE, CB, SABER, GEMS (verify applicable certificate, model scope, and destination requirements for the ordered configuration)
+Connect only to the electrical supply stated on the approved equipment nameplate; confirm voltage, frequency, phase, earthing, and protective-device requirements before energizing.
+Allow the cabinet to reach its specified operating condition before loading. Arrange product evenly and remain within the stated loading capacity of 160 kg/m².
+Monitor and record cabinet temperature during operation. Keep the display and cold surfaces clear of obstructions and follow applicable food-safety procedures.
+The records below identify certificates supplied in the manufacturer profile. Certificate titles, standards, dates, issuing bodies, and stated scopes are reproduced as listed; they do not establish that every certificate covers this specific 2900 mm counter or its final configuration. Buyers should verify certificate validity, the certificate holder, model coverage, applicable directives or regulations, and destination-market requirements before shipment.
+Certificate: N8 08 12 68837 001
+Issuer: TÜV SÜD Product Service GmbH
+Standard: EN 60335-2/A2:2006
+Certificate: AE 50204847 0001
+Issuer: TÜV Rheinland LGA Products GmbH
+Standard: EC Council Directive 2004/108/EC
+Certificate: AE 50204847 0002
+Certificate: AE 50204847 0003
+ISO 9001
+Certificate: AMT-CN-171165
+Standard: ISO 9001:2008
+Stated scope: Manufacture and sales of refrigeration equipment, freezers, cabinets, and kitchen equipment. This is a management-system scope, not a product-specific certification.
+Project-scale shipment comprising multiple units, with approximately 8.2 metric tonnes of aggregate declared net weight.
+Showcase shipment exceeding 5 metric tonnes, accompanied by a small spare-parts component including condenser- and valve-related items.
+Recurring shipments combining standard commercial refrigeration units with model-specific configurations.
+Request bills of lading, commercial invoices, packing lists, and product photographs for relevant models and shipment configurations.
+Confirm the ordered model, refrigerant, voltage, frequency, phase, dimensions, temperature range, compressor arrangement, glass configuration, warranty, and spare-parts support in writing.
+Verify compliance documentation against the destination market, including applicable electrical safety, EMC, energy-efficiency, refrigerant, and environmental requirements.
+Which inspection records and test reports can be requested?
+Agree on a pre-shipment inspection plan covering model and nameplate identity, dimensions, finish, glass operation, electrical safety checks, controller operation, temperature performance under defined test conditions, packaging, and accessories. Request available inspection reports, test records, and material certificates where applicable. Arrange independent third-party testing when contract terms or destination rules require it; certificate coverage should be checked against the exact ordered model.
+How should the stated 25-day delivery time be interpreted?
+Which technical details should be finalized before payment and production release?
+PRIMA 1DF Upright Glass Door Freezer with 400 L Capacity and Dixell Control
+3.75 m Remote Multideck Display Fridge with 6 Heated Glass Doors
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+efea2d1ce5471c1f  22127060_s-w800xh800.jpg
+59e62ad8d75b166a  22127247_s-w800xh800.jpg
+15a362adcf291cd4  22127377_s-w800xh800.jpg
+e6e9d9dd48a18c17  22127487_s-w800xh800.jpg

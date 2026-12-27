@@ -1,0 +1,106 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  3949d795cc90456bcbb02e81b5719bc38fd0d68ad6b8dc888d8322eaeaff9e94
+
+Page title
+150L Evacuated Tube Solar Water Heater, Low Pressure
+
+Selected text in the captured page
+150L Low-Pressure Evacuated Tube Solar Water Heater with 0.5 Bar Design Pressure
+Key attributes
+Other recommendations for your business
+300 L Non-Pressurized Solar Water Heater with 304 Stainless Steel Tank
+100 L Non-Pressurized Vacuum Tube Solar Water Heater with 58 mm Evacuated Glass Tubes
+300 L Non-Pressurized Vacuum Tube Solar Water Heater with SUS304 Tank
+180L Compact Vacuum Tube Solar Water Heater with 58mm Evacuated Tubes
+300 L Non-Pressurized Vacuum Tube Solar Water Heater with SUS 304 Tank
+200 L Non-Pressurized Vacuum Tube Solar Water Heater with SUS304 Tank
+200 L Non-Pressurized Vacuum Tube Solar Water Heater with 304 Stainless Steel Tank
+150 L Non-Pressurized Vacuum Tube Solar Water Heater with 15 Evacuated Glass Tubes
+200 L Non-Pressurized Solar Water Heater with 58 × 1,800 mm Evacuated Tubes
+200 L Vacuum Tube Solar Water Heater with 304 Stainless Steel Tank and OEM Options
+Low-Pressure Evacuated-Tube Solar Hot Water System — Economical Type
+Technical Specifications
+Parameter Specification
+Model / rated capacity 150 L
+System type and structure Low-pressure, compact evacuated-tube solar water heater
+Application Bathing
+Vacuum tube dimensions Ø47 × 1,500 mm or Ø58 × 1,800 mm
+Tube quantity 15 / 18 / 20 / 24 / 30 / 36 pieces; confirm the configuration for the 150 L order
+Tube material and coating 3.3 borosilicate glass with magnetron-sputtered selective coating. Listed coating options include AL/ALN and copper/stainless-steel-based variants.
+Inner tank Attribute listing: stainless steel 316. Detailed construction: food-grade SUS304-2B; SUS316 is described as an available option. Confirm the contracted grade.
+Tank capacity range in product series 70–500 L stated for the inner-tank range; this listing is the 150 L model
+Insulation High-density polyurethane integrated foam, approximately 50–60 mm; heat retention stated as 72–80 hours in descriptive material
+Tank exterior Coated color steel; fluorocarbon-coated plate or stainless-steel shell described as alternatives
+Bracket Hot-dip galvanized steel; detailed specification states 1.2–1.5 mm thickness and a 1.5 mm configuration. Stainless steel or aluminum are also described as possible materials.
+Bracket / tilt angle Attribute listing: 0°, 20°, 30° or 45° frame options. Descriptive specifications give 20°–50° or 25°–50°. Confirm the supplied frame angle and roof compatibility.
+Stated design pressure 0.5 bar; low-pressure installation and plumbing components must be suitable for the system’s rated conditions
+Stated water output temperature 45–95 °C
+Stated hail resistance Ø25 mm hail diameter; test method and acceptance criteria should be confirmed for the selected configuration
+Wind-load statement Descriptive material states a design basis of 140 km/h for the bracket; site-specific structural suitability requires review against local wind loads and installation conditions
+Accessories Stainless-steel bolts and nuts, silicone seal, dustproof rubber seal and plastic pipe holder
+Optional devices Electric auxiliary heater, intelligent controller, auxiliary tank and magnesium anode rod
+Origin China
+Brand PASSION / OEM
+Certification field CE stated in product attributes; see the certification section for certificate-specific scope
+Packaging Cartons / plywood case / pallet; final packing configuration to be confirmed against order quantity and transport route
+Supply capability 5,000 units per month stated
+Payment terms L/C, T/T, D/P
+Delivery time 10 working days stated; confirm production schedule, configuration and shipment terms in the purchase contract
+Construction, Materials and Manufacturing Details
+Component Reference
+Assembly Description
+Evacuated tubes 3.3 borosilicate glass; magnetron-sputtered selective absorber coating. Tube dimensions and quantities are configuration-dependent.
+Inner storage tank Food-grade SUS304-2B stainless-steel plate is specified in the detailed construction. The listing also identifies SUS316; confirm material grade and thickness on the approved order documentation.
+Tank welding Argon-arc welding is described for the inner tank. The supplier states that inlet and outlet positions can be customized by request.
+Tank shell Coated color steel is specified, with fluorocarbon-coated plate and stainless-steel shell described as alternatives.
+Thermal insulation Integrated high-density polyurethane foam, approximately 50–60 mm thick. Stated heat retention is 72–80 hours; actual performance depends on test conditions and system use.
+Support frame Hot-dip galvanized steel plate, nominally 1.2–1.5 mm in the detailed specification. Frame material and geometry should be confirmed for the installation site.
+Included fittings Stainless-steel bolts and nuts, silicone gasket, dustproof rubber seal and plastic pipe holder.
+Optional equipment Electric auxiliary heater, intelligent controller, auxiliary tank and magnesium anode rod.
+Installation and Operating Considerations
+Manufacturer Profile
+Certification Records and Scope
+CE Certificate — Solar Water Heater
+Certificate number IT041448PS170410
+Issuing body ISET S.R.L.
+Recorded standards Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+Issue date 10 April 2017
+Stated scope Solar Water Heater
+CE Certificate — Electric Auxiliary Heating Solar Water Storage Tank
+Certificate number AN 50313305 0001
+Issuing body TÜV Rheinland LGA Products GmbH
+Recorded standard Low Voltage Directive 2006/95/EC
+Issue date 6 August 2015
+Stated scope Water-heating device, electrically operated; electric auxiliary heating solar water storage tank
+Bulk Procurement FAQ
+Buyer Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Nominal capacity
+Model / rated capacity
+Attribute listing: stainless steel 316. Detailed construction: food-grade SUS304-2B; SUS316 is described as an available option. Confirm the contracted grade.
+Tank capacity range in product series
+70–500 L stated for the inner-tank range; this listing is the 150 L model
+Certification field
+CE stated in product attributes; see the certification section for certificate-specific scope
+Food-grade SUS304-2B stainless-steel plate is specified in the detailed construction. The listing also identifies SUS316; confirm material grade and thickness on the approved order documentation.
+The certificates below are presented with their recorded issuer, standard, date and stated scope. Certificate scope is product-specific and should be checked against the exact model, configuration, market and current certificate status during procurement.
+Certificate number
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+AN 50313305 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+These records have distinct stated scopes and issue dates. The 2015 certificate specifically describes an electrically operated water-heating device and electric auxiliary heating solar water storage tank; it should not be interpreted as blanket certification of every solar heater configuration. Verify certificate validity, applicable directives and exact model coverage for the intended destination market.
+Request a signed material and configuration schedule that resolves the SUS304-2B versus SUS316 listing, tank and shell thicknesses, tube dimensions, frame thickness and tolerances. For production control, agree measurable inspection criteria, sampling plan, weld and leak-test acceptance requirements, and traceability documents before order confirmation. Material Test Certificates may be requested where applicable to the supplied material batch.
+Can inspection records, test reports or third-party testing be arranged?
+Agree inspection scope and deliverables before production, such as incoming material checks, dimensional inspection, weld and leak checks, accessory verification, visual inspection and packaging checks. Buyers may specify an independent inspection agency and request applicable material certificates, test records and product-specific reports. Confirm report format, sampling basis, acceptance criteria, costs and inspection hold points in writing.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

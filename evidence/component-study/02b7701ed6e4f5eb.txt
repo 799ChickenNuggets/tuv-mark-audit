@@ -1,0 +1,39 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  02b7701ed6e4f5eb3ff81c2f4c29b67a8128f80df1cf05302ddc0809b91f042f
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. S 50567276
+Certificate Holder
+Zhejiang G-Sports Technology Co.,Ltd.
+1# Workshop,No.3,
+Hengshan Road, Jiangdong
+Industry Zone,Jindong District,
+Jinhua City,
+321015 Zhejiang
+China (Mainland)
+Certificate Number
+S 50567276
+Certified Product
+Sports Toy (Toy Trampoline)
+Model Designation:
+GSD6FTK, GSD8FTK, GSD10FTK, GSD10FTK-1, GSD12FTK,
+GSD14FTK, GSD15FTK, GSD16FTK, GSD6FT, GSD8FT, GSD10FT,
+GSD10FT-1, GSD12FT, GSD14FT, GSD15FT, GSD16FT
+Fulfilled Standards
+EN 71-1:2014+A1
+EN 71-2:2020
+EN 71-3:2019+A1
+EN 71-14:2018
+2 PfG S 0160/01.2019
+AfPS GS 2019:01 PAK
+EK2/AK2.2 14-01:2019
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2023-06-26
+This certificate is no longer valid.

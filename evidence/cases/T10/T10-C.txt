@@ -1,0 +1,31 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  3e2cfa3c7f067d07e18569ab7c45e044c6554528eb95cd6951fca774dc688852
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. S 50236116
+Certificate Holder
+VITALI (HANGZHOU) MACHINERY
+CO., LTD.
+No. 109 Changda Road,
+Economic Development Zone, Yuhang Town,
+Hangzhou City,
+Zhejiang
+China (Mainland)
+Certificate Number
+S 50236116
+Certified Product
+Chain Hoist (Lever Hoist)
+Model Designation:
+HSH-0.75t HSH-1.5t HSH-3t HSH-6t
+Fulfilled Standards
+EN 13157+A1:2009
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2012-09-05
+This certificate is no longer valid.

@@ -1,0 +1,31 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  4f952c8c6c334b8823aa19706074524de528d5c1829d224af55e0e3f7c47ef12
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. TU 50506565
+Certificate Holder
+Alpha ESS Co., Ltd.
+JiuHua Road 888,
+Nantong High-Tech
+Industrial Development Zone,
+Nantong City
+226300 Jiangsu
+China (Mainland)
+Certificate Number
+TU 50506565
+Certified Product
+Lithium-ion battery (Rechargeable Lithium Ion Energy Storage Battery)
+Model Designation:
+SMILE-BAT-8.2PHA
+Fulfilled Standards
+ANSI/CAN/UL 1973:2018
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2021-06-02
+This certificate is no longer valid.

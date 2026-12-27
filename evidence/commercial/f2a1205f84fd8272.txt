@@ -1,0 +1,46 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  f2a1205f84fd827259a46f475a2ac1010a3a52150fe6d9aaa4582d970bac3db6
+
+Page title
+Zertifikatsnr. AN 50692708
+
+Selected text in the captured page
+Kontakt
+Gültiges Zertifikat
+Zertifikatsinhaber
+Sunshare Technology Co.,Ltd.
+Building A, No.2999 Jiyin Avenue,
+Jiangning District,
+Nanjing,
+211100 Jiangsu
+China
+Zertifikatsnummer
+AN 50692708
+Auftragsnummer
+168555502
+Zertifiziertes Produkt
+Energiespeichersystem (Sunshare Glory E1500)
+Produktspezifikation:
+SR-S1K2EEU-x
+(x = Battery number/Rated Capacity/Rated Energy,
+x = 1/53Ah/1526.4Wh,
+2/106Ah/3052.8Wh,
+or 3/159Ah/4579.2Wh)
+Prüfgrundlage(n)
+EN 62109-1:2010
+EN 62109-2:2011
+Diese Standards geben den Status zum Zeitpunkt der Erstellung des Zertifikates wieder.
+Ausstellungsdatum
+2025-10-13
+Zertifikatstyp
+Konformitätsbesch. NSpRL
+CoC (Certificate of Conformity, dt.
+Konformitätsbescheinigung)
+Die Konformitätsbescheinigung (CoC) bezieht sich auf das Produkt, das im Zertifikat spezifiziert ist. Das Zertifikat zeigt, dass ein Produktmuster zu einem bestimmten Zeitpunkt geprüft und bewertet wurde, und dass dieses die Beurteilungskriterien, die im Zertifikat festgelegt sind, erfüllt.
+Ein CoC betrifft Importeure und Exporteure und es beweist, dass ein Produkt den örtlichen Vorschriften entspricht.
+Dieses Zertifikat beinhaltet keine Beurteilung der Herstellung des Produktes und das Anbringen eines Prüfzeichens von TÜV Rheinland ist nicht gestattet.
+Der Halter des Zertifikates ist autorisiert, das Zertifikat in Verbindung mit der EC-Konformitätserklärung zu verwenden, es sei denn, das Produkt wurde verändert.
+Weiterführende Links
+Mehr Informationen zu Sunshare Technology Co.,Ltd. anfordern
+Alle Bescheinigungen für Produkte von Sunshare Technology Co.,Ltd.

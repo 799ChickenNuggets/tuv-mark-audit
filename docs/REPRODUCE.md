@@ -5,6 +5,8 @@ Run these commands from the repository root with Python 3.10 or later. The defau
 ## 1. Check the published data
 
 ```sh
+python3 tools/check_evidence.py
+python3 tools/check_copies.py --files evidence/examples
 python3 tools/screen.py --summary
 python3 tools/compare_pairs.py
 python3 tools/compare_images.py
@@ -21,6 +23,7 @@ python3 -m unittest discover -s tests
 
 | Check | Expected result |
 |---|---|
+| [Archive](../evidence/README.md) | 1,414 saved records, 80 principal sources, 258 page URLs and 3,493 repeated warning searches. |
 | [Commercial screen](SCREENING.md) | 27 groups on 258 URLs. Four in the higher tier, 23 in the other. Omit `--summary` for JSON including all rules and counts. |
 | [Masked pair review](../data/pairs.csv) | T08, T09 and T23 meet the same-copy requirements. T01 has a different comparison number. |
 | [Expanded historical set](HISTORY.md) | 124 groups, 31 reported originals and 37 scans. The generated index must match the comparison table. |
@@ -32,23 +35,24 @@ python3 -m unittest discover -s tests
 | [Original study](FINDINGS.md) | 30 listings, seven distinct graphics, six repeated hashes, 13 regions, nine references and 54 appearances. |
 | [Sample text](../examples/excerpt.txt) | Candidate IDs in JSON Lines. The input combines selected fields to illustrate parsing. |
 
-These checks verify counts and relationships in the tables. They cannot authenticate a document. Without source files, the reported number of images, PDFs and snapshots checked is zero.
+These checks verify file identity, counts and relationships in the tables. The archive checker compares saved bytes to their manifest and repeats the searches on the filtered views. An extract cannot reconstruct the original HTML. No check can authenticate the document on behalf of the issuer.
 
 ## 2. Compare actual file bytes
 
-If you have the right to retain a source file, obtain it locally using the direct image URL in [examples.csv](../data/examples.csv). Avoid screenshots, automatic conversion to JPEG and recompression. Save the D01 and D09 files under different names.
+Seven graphics from the initial study are [saved as captured](../evidence/earlier.md#the-first-30-listings). For a live comparison use the direct links in [examples.csv](../data/examples.csv). Avoid screenshots and automatic conversion or recompression.
 
 ```sh
-python3 tuv_audit.py identify anchor.webp sling.webp
+python3 tuv_audit.py verify --images evidence/pilot
+python3 tuv_audit.py identify evidence/pilot/I03.webp
 ```
 
-Both originals matched I03 at collection. A match returns prior readings for an exact digest. A different file returns `matched_graphic: null`. Inspect the live file before interpreting any difference. Some CDNs serve alternative formats, and sellers can change pages.
+The D01 and D09 originals both matched I03 at collection. A match returns prior readings for an exact digest. A different file returns `matched_graphic: null`. Inspect the live file before interpreting any difference. Some CDNs serve alternative formats, and sellers can change pages.
 
 When all seven images are available with names `I01.webp` through `I07.webp`, run `python3 tuv_audit.py verify --images DIR`. Use `--data DIR` to select another directory with the [same table structure](DATA.md).
 
 ### Compare decoded images
 
-Run `python3 tools/compare_images.py` to check the arithmetic in the [eight cross-site comparisons](../data/reuse-checks.csv). The public table provides measurements only. The source graphics for this set are withheld.
+Run `python3 tools/compare_images.py` to check the arithmetic in the [eight cross-site comparisons](../data/reuse-checks.csv). With Pillow installed, `python3 tools/compare_images.py --archive` remeasures all eight [saved pairs](../evidence/earlier.md#cross-site-image-comparisons) and checks each measurement against the table.
 
 To measure two of your own upright, single-frame images, install Pillow in your environment and pass both paths.
 
@@ -84,7 +88,7 @@ Optional. The captured environment used Python 3.12, Tesseract 5.5.4 via tessero
 ```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install -r tools/requirements-replay.txt
-.venv/bin/python tools/replay.py --tessdata /path/to/tessdata --check anchor.webp
+.venv/bin/python tools/replay.py --tessdata /path/to/tessdata --check evidence/pilot/I03.webp
 ```
 
 Provide one or more matching WebPs. Each digest is processed once. The script refuses mismatched bytes, decodes grayscale, uses the fixed tight boxes and resizes each line to 48 pixels high with cubic interpolation. Tesseract uses 12 pixels of white padding, a single-line layout and an alphanumeric whitelist. RapidOCR uses recognition only. No contrast or threshold variants are selected in the baseline.

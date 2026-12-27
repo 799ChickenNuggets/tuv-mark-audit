@@ -1,0 +1,137 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  bdcebb0d27b725c339b26e862e81cbe824b46717663f1bc08290b677f47e8105
+
+Page title
+Electric Wire Rope Gate Hoist for Sluice Gate Operation
+
+Selected text in the captured page
+240V Electric Wire Rope Gate Hoist for Sluice and Radial Gate Operations
+Key attributes
+Other recommendations for your business
+CD1 Electric Wire Rope Hoist 1–25 Ton with Custom Lift Heights for Crane Handling
+Yellow MD1 Double-Speed Electric Wire Rope Hoist, 0.25–20 Ton Capacity
+CD1 Electric Wire Rope Hoist 0.25–20 t with 3–30 m Lifting Height
+10 Ton SH Electric Wire Rope Hoist for Overhead Bridge Cranes, Double Speed
+CD1 2 Ton Electric Wire Rope Hoist with 8 m/min Lifting Speed for Industrial Use
+PA600B Mini Electric Wire Rope Hoist, 600 kg Double Hook, 220/230 V Pendant Control
+JCYC CD1 MD1 Electric Wire Rope Hoist 0.25–50 Ton Custom Color
+CD1 Electric Wire Rope Hoist 5 Ton with 20 m/min Travel Speed for Crane Systems
+CD1 Electric Wire Rope Hoist 1 Ton, 6 m Lift for Single Girder Cranes
+500 kg CD1 MD1 Electric Wire Rope Hoist with Pendant Control and 8 m/min Lift Speed
+Moving Electric Lifting Hoist / Small Electric Hoist 240V for Under-Sluice Radial Gate
+Product Attributes
+Parameter Listed value
+Sling type Wire rope
+Usage Hydraulic engineering
+Place of origin China
+Power source Electric
+Voltage reference 240 V in product title; verify required voltage and electrical configuration before order
+Running mode Moving
+Model number JM
+Brand JCYC
+Lift speed 8–10 m/min listed in product attributes
+Price Negotiable
+Minimum order quantity 1 piece
+Supply ability 500 pieces per month
+Delivery time 25 working days
+Packaging Plywood case
+Color As requested
+Payment terms L/C, T/T, Western Union
+Certification field ISO / CE (confirm the specific document, product scope, and destination-market applicability)
+QPQ Gate-Hoist Reference Model Series
+Lifting points Drive arrangement Model Capacity (kN) Hoist height (m) Speed (m/min) Pulley ratio Point distance (m) Motor model Power (kW) Weight (kg)
+Single Individual drive / central drive listed in source grouping QPQ-50 50 4–7 1.47 2 — Y112M-6 2.2 910
+Single Individual drive / central drive listed in source grouping QPQ-80 80 5–10 2.20 2 — Y-132M1-6 4.0 1,270
+Single Individual drive / central drive listed in source grouping QPQ-100 100 5–10 2.20 2 — Y-132M1-6 4.0 1,280
+Single Individual drive / central drive listed in source grouping QPQ-125 125 5–11 2.57 2 — Y-132M2-6 5.5 1,850
+Single Individual drive / central drive listed in source grouping QPQ-160 160 5–11 5.57 2 — Y-132M2-6 5.5 1,890
+Single Individual drive / central drive listed in source grouping QPQ-250 250 6–12 2.44 2 — Y-160M-6 7.5 2,710
+Single Individual drive / central drive listed in source grouping QPQ-400 400 5–9 1.95 4 — Y-132L-6 11 4,350
+Single Individual drive / central drive listed in source grouping QPQ-630 630 10–13 1.10 6 — Y-200L-8 15 6,470
+Single Individual drive / central drive listed in source grouping QPQ-800 800 10–13 1.47 6 — Y-225M-8 22 8,150
+Single Individual drive / central drive listed in source grouping QPQ-1000 1,000 8–11 1.25 8 — Y-225M-8 26 10,790
+Single Individual drive / central drive listed in source grouping QPQ-1250 1,250 8–15 1.19 8 — Y-250M-8 35 12,630
+Double Individual drive QPQ-2×50 2×50 4–7 1.47 2 2–7 Y-132M-6 4.0 1,715
+Double Individual drive QPQ-2×80 2×80 5–10 2.20 2 2–7 Y-132M-6 5.5 2,105
+Double Individual drive QPQ-2×100 2×100 5–10 2.20 2 2–7 Y-160M-6 7.5 2,230
+Double Individual drive QPQ-2×125 2×125 5–11 2.57 2 2.1–8 Y-160M-6 11 3,503
+Double Individual drive QPQ-2×160 2×160 5–11 5.57 2 2.1–8 Y-160M-6 11 3,585
+Double Individual drive QPQ-2×250 2×250 6–12 2.44 2 2.5–9 Y-180M-6 15 5,050
+Double Individual drive QPQ-2×400 2×400 5–9 1.95 4 3.1–10 Y-225M-6 22 8,125
+Double Individual drive QPQ-2×630 2×630 10–13 1.10 6 4.1–11 Y-200L-8 2×15 12,800
+Double Individual drive QPQ-2×800 2×800 10–13 1.47 6 4.5–11 Y-225M-6 2×22 15,651
+Double Individual drive QPQ-2×1000 2×1,000 8–11 1.25 8 4.5–12 Y-225M-8 2×26 21,030
+Double Individual drive QPQ-2×1250 2×1,250 8–15 1.19 8 4.5–13 Y-250M-8 2×35 23,610
+Gate Hoist Series and Operating Context
+Engineering selection and installation checkpoints
+Manufacturer Overview
+Certificates and Scope Notes
+Export Fulfilment and Global Buyer Markets
+Representative Consolidated Shipment Overview
+Timeframe / period Consolidated product categories and HS codes Target region / markets Consolidated volume / shipment profile
+2018 Q3 Hoist accessories; HS classification not reported in the summarized record. Pakistan / South Asia Compact accessory-oriented shipment.
+2023 Q4 Industrial lifting equipment and manual hoists; HS 842519. Russia / Eastern Europe Heavy industrial-equipment batch.
+2023 Q4 Forged or machined industrial clamp-related component; HS 7326191000. Kazakhstan / Central Asia Heavy component shipment associated with industrial machinery applications.
+Buyer Due-Diligence Checklist
+Supplier Trade Data Disclaimer
+Bulk Procurement FAQ
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+Model Number
+Model reference
+JM listed in product attributes; QPQ models shown in the technical reference table
+Electric; product title specifies 240 V. Confirm phase, frequency, and motor configuration for the destination site.
+Attribute listing: 8–10 m/min; technical reference models specify individual speeds
+Sling type
+Voltage reference
+240 V in product title; verify required voltage and electrical configuration before order
+Model number
+8–10 m/min listed in product attributes
+Certification field
+Model
+Capacity (kN)
+Hoist height (m)
+Motor model
+Y112M-6
+Y-132M1-6
+QPQ-100
+QPQ-125
+Y-132M2-6
+QPQ-160
+QPQ-250
+Y-160M-6
+QPQ-400
+Y-132L-6
+QPQ-630
+Y-200L-8
+QPQ-800
+Y-225M-8
+QPQ-1000
+QPQ-1250
+Y-250M-8
+Y-132M-6
+Y-180M-6
+Y-225M-6
+Size the hoist against the gate’s operating loads, including water pressure, friction, seal resistance, debris or sediment effects, and any required emergency operating case.
+Confirm rated capacity, lifting height, travel, operating speed, reeving ratio, number and spacing of lifting points, and synchronization requirements against the approved gate and hoist drawings.
+Certification records
+The records below are associated with the manufacturer and cover the specific equipment or product scopes stated on each document. They should not be interpreted as blanket certification of this gate-hoist product or every model. Confirm current validity, issuing-body details, applicable standards, and destination-market acceptance against the original certificates and order-specific technical file.
+Certificate TS2450041-2017 · Issuer: Chongqing Municipal Quality and Technical Supervision Bureau · Issued 2014-10-14. Scope: small and light lifting equipment, category B; CD1 and MD1 wire-rope electric hoists up to 16 t, HC hoists up to 32 t, and HB explosion-protected wire-rope hoists (dIIbt4) up to 16 t.
+CE Certificate
+Certificate GB/1067/5542/15 · Issuer: AV Technology Ltd · Issued 2015-08-24 · Standards: EN 14492-2:2006+A1:2009 and EN ISO 12100:2010 · Stated scope: QDH series pneumatic chain hoist.
+Certificate M.2015.103.4838 · Issuer: UDEM International Certification Auditing Training Centre Industry and Trade Co. Ltd. · Issued 2015-07-07 · Directives: 2006/42/EC Machinery and 2014/35/EU Low Voltage · Stated scope: electric chain hoist.
+Special Equipment Type-Test Certificate
+Certificate TX4000-24-12-0158 · Issuer: Jiangsu Special Equipment Safety Supervision Inspection Institute · Issued 2012-11-06 · Standard: type-test rules for small and light lifting equipment · Stated scope: CD1 electric wire-rope hoists from 0.5 t to 16 t, including CD1 models up to 16 t.
+Certificate TX4000-24-12-0158 · Issuer: Jiangsu Special Equipment Safety Supervision Inspection Institute · Issued 2012-01-05 · Standard: type-test rules for small and light lifting equipment · Stated scope: CDi wire-rope electric hoists up to 16 t.
+TÜV Certificate
+Certificate AM 50265397 0001 · Issuer: TÜV Rheinland LGA Products GmbH · Issued 2013-09-17 · Directive: EC Machinery Directive 2006/42/EC · Stated scope: chain hoist (lever hoist).
+Certificate of Conformity for Protection of Electrical Apparatus in Explosive Atmospheres
+Certificate CNEX09.0779 · Issuer: National Quality Supervision and Inspection Center for Explosion-Protected Electrical Products · Issued 2015-05-03 · Standard GB 3836.1-2010 · Stated scope: HBSQ 5 t explosion-protected chain block.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+8d5647ed65c19932  20135935_s-w800xh800.jpg

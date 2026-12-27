@@ -1,0 +1,24 @@
+Public page extract
+Source host  www.hepsa.mx
+Source SHA-256  9ce9200cd05f1782ba7ce587b5d27ed03bb5b2e7610a2b08a8193ec9dd693c35
+
+Page title
+M-01080 GARRUCHA MANUAL 1T 3M LEVANTE WESTON
+
+Selected text in the captured page
+Product Pdf
+Preguntas
+M-01080
+1 TONELADA
+Certificado de calidad :
+Basado en 0 opiniones.
+11.50kg
+Capacidad: 1 tonelada
+Capacidad de quiebre: 1.5 toneladas
+Peso: 11.5 kg
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+2fa3959fab924475  a95f6dd6ef880e284e3e3013106d21dc-CTGarruchaManualC.pdf
+33deeee4a33d6e3b  e818b40b34fd98c77d4d6fecb5314f2a-FTGarruchaManual.pdf

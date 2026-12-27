@@ -1,0 +1,41 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  284f41d0135a42154bc61d0ce88e7a7553e60c1d0238a9861fbd365c767857a6
+
+Page title
+Certificate No. AE 50107428
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+LG Electronics Tianjin
+Appliances Co., Ltd.
+Jinwei Road, Bei Chen District No. 9
+300402 Tianjin
+China (Mainland)
+Certificate Number
+AE 50107428
+Order Number
+133017307
+Certified Product
+Air Conditioner (Duct Split Room Air Conditioner)
+Model Designation:
+TB-C306GSA0
+Fulfilled Standards
+EN 55014-2:1997+A1
+EN 55014-1:2000+A1+A2
+EN 61000-3-2:2000+A2
+EN 61000-3-11:2000
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2007-05-30
+Certificate Type
+Certificate of Conformity EMC
+CoC (Certificate of Conformity)
+Certificate of Conformity
+The certificate of conformity (CoC) refers to the product specified in the certificate. The certificate demonstrates that a product sample was tested and evaluated at a specific time, and found to be in conformity with the assessment requirements specified in the certificate.
+A CoC is relevant to importers and exporters to prove that products comply with local regulations.
+This certificate does not imply an assessment of the product’s production and does not permit the use of a TÜV Rheinland test mark.
+The holder of the certificate is authorized to use this certificate in connection in with the EC declaration of conformity unless the product is altered.
+Further Information

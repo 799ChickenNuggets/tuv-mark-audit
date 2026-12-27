@@ -1,0 +1,148 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  31a52d2387f7d36a356f8b0335251b3f124ecd2d678b5d51ce49be0bc1c65cc2
+
+Page title
+150W IP66 Modular LED Street Light | DUALRAYS
+
+Selected text in the captured page
+150W IP66 Modular LED Street Light with Photocell Control and Meanwell Driver Option
+Key attributes
+Other recommendations for your business
+Dualrays S4 180W LED Street Light, 150 lm/W, IP66 for Roadway Lighting
+30W LED Street Light S4 Series with IP66 IK10 Protection and 100–277V Input
+DUALRAYS S4 Series 120W LED Street Light, IP66 Adjustable Roadway Luminaire
+150W LED Street Light, IP66 Die-Cast Aluminum, 18,000–22,500 lm Output
+DUALRAYS 60W IP66 LED Street Light, 7,200–9,000 lm for Roadway Projects
+SSL5 30W All-in-One Solar LED Street Light IP66 with 160 lm/W Efficiency
+Smart LED Street Light 180W, 140 lm/W, IP66 Dimming for Roadway Lighting
+Dualrays S4 Series 120W IP66 LED Street Light with Dimming and Control Options
+DUALRAYS S4 120W LED Street Light with IP66 Protection and Adjustable Head
+120 W IP66 LED Street Light with Zigbee or DALI Dimming and Roadway Optics
+Professional Meanwell IP66 Modular 150W Intelligent Photocell Controller LED Street Light
+Specification Details
+Product category Modular LED street light with photocell control option
+Model number DR-ST150-DGX
+Rated power 150 W
+Driver Meanwell or SOSEN; confirm selected driver model at order
+Input voltage AC 100–277 V
+Power factor 0.95
+Light efficacy 150 lm/W (supplier-stated product attribute)
+Correlated color temperature 3000 K, 4000 K, 5000 K, or 5700 K ± 200 K
+Ingress protection IP66 (product attribute)
+Impact protection IK08 is stated in the product description; FAQ text separately refers to IK10. Confirm the applicable model configuration and test evidence in the purchase specification.
+Operating temperature −40 °C to +50 °C
+Rated service life More than 50,000 hours (supplier-stated)
+Materials Aluminium alloy 6063 with PC or toughened-glass components; confirm lens option and housing finish
+Warranty 5 years, subject to the supplier’s written warranty terms
+Minimum order quantity 1 piece
+Supply capacity 50,000 pieces per month (supplier-stated capacity)
+Indicative delivery 5–15 business days; confirm quantity, configuration, and delivery schedule
+Packaging Neutral packaging; OEM/ODM packaging available
+Payment terms L/C, T/T, Western Union, or PayPal, subject to order agreement
+Price Request current quotation through the ECER transaction process
+Origin Shenzhen, China
+Brand DUALRAYS
+Supplier-listed certifications CE, RoHS, TUV/GS, LM-79, and LM-80; certification and test scope should be checked against the exact model and configuration.
+Product Description and Applications
+Configuration and engineering notes
+Application areas
+Engineering verification before specification
+Product Images and Technical Illustrations
+Manufacturer Profile and Certifications
+Certification and credential records
+Export Fulfillment Evidence and Market Activity
+Period Product category and HS code Destination market Shipment profile
+2025-08 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial batch; recorded gross weight 120 kg.
+Procurement due-diligence checklist
+Buyer FAQ and Procurement Checklist
+Procurement readiness checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+USD155.68 to USD203.58
+Model DR-ST150-DGX
+150 W
+IP66
+Model number
+DR-ST150-DGX
+Meanwell or SOSEN; confirm selected driver model at order
+Input voltage
+AC 100–277 V
+IP66 (product attribute)
+IK08 is stated in the product description; FAQ text separately refers to IK10. Confirm the applicable model configuration and test evidence in the purchase specification.
+Supply capacity
+50,000 pieces per month (supplier-stated capacity)
+Supplier-listed certifications
+CE, RoHS, TUV/GS, LM-79, and LM-80; certification and test scope should be checked against the exact model and configuration.
+Mounting adjustment described: ±10°/−90° for 30 W and 60 W versions; +15°/−90° for versions above 60 W. Confirm the adjustment range for the quoted 150 W configuration.
+LED source and driver descriptions include LUMILEDS LUXEON and Meanwell ELG/HLG. Confirm the exact component make and model in the approved product schedule.
+CRI is described as Ra >70, with Ra >80 optional. Confirm the selected LED package and supporting test report.
+Model section banner (650 × 29 px)
+30 W and 60 W versions (650 × 290 px)
+90 W, 120 W, 150 W, and 180 W versions (650 × 349 px)
+Technical information banner (650 × 29 px)
+Technical illustration (650 × 242 px)
+Technical detail (650 × 499 px)
+These records represent certificates, test reports, registrations, awards, and memberships associated with the manufacturer. Their stated scopes include LED panel lights, street lights, flood lights, tri-proof lights, high-bay lights, company management systems, trademarks, and intellectual property. They do not collectively establish that every record applies to model DR-ST150-DGX. Product-specific compliance should be verified against the exact model, driver, market, and supplied certificate schedule.
+TUV/GS
+Certificate Z1A 18 06 05099 001; TÜV SÜD Product Service GmbH; issued 2018-06-11. Scope: fixed general-purpose luminaires (LED panel light). Standards include EN 60598 series, EN 62471, EN 62493, and AfPS GS 2014:01 PAK.
+TUV-LVD Certificate
+Certificate N8A 18 06 05099 003; TÜV SÜD; issued 2018-06-11. Scope: fixed general-purpose luminaires (LED panel light).
+Member organization record; dated 2017-09-01, covering the fourth term (September 2017–September 2020).
+Registration 017910734; issued 2018-09-19; registered mark: DUALRAYS.
+Registration 35713246; issued 2019-08-28; Class 35 advertising-related services.
+Registration 35718721; issued 2019-09-07; Class 11 lighting products, including lamps and street lights.
+Registration 5,888,379; issued 2019-10-22; Class 35 services.
+Utility Model Patent
+ZL 2019 2 1558890.2; issued 2020-05-05; infrared-sensing intelligent control system.
+ZL 2019 2 1551169.0; issued 2020-05-26; thyristor-dimming constant-current power supply.
+SAA Certificate
+SAA201781; issued 2020-08-04; LED flood light; AS/NZS 60598.2.5:2018 and AS/NZS 60598.1:2017.
+SAA Certificate of Suitability
+SAA201781; issued 2020-08-04; LED flood light.
+SAA201953; issued 2020-08-13; LED street light; AS/NZS 60598.2.3:2015 and AS/NZS 60598.1:2017.
+SAA201953; issued 2020-08-13; LED street light.
+IK10 Test Report
+LCS180904034BS; Shenzhen Southern LCS Compliance Testing Laboratory; IEC 62262:2002; dated 2018-09-10.
+RoHS Certificate
+DER17121R001; issued 2018-03-15; LED flood light; IEC 62321 test series.
+TUV-EMC Certificate
+E8A 18 06 05099 002; TÜV SÜD; issued 2018-06-15; fixed general-purpose luminaires (LED panel light).
+AE 50327768 0001; TÜV Rheinland; issued 2018-03-24; fixed luminaire (LED tri-proof light).
+AN 50326843 0001; TÜV Rheinland; issued 2018-04-12; fixed luminaire (LED tri-proof light).
+AE 50343218 0001; TÜV Rheinland; issued 2018-03-12; flood light.
+AE 50392264 0001; TÜV Rheinland; issued 2018-03-05; flood light.
+AE 50606998 0001; TÜV Rheinland; issued 2018-04-08; UFO LED high-bay luminaire.
+AE 50486725 0001; TÜV Rheinland; issued 2018-04-02; UFO LED high-bay luminaire.
+UL Certificate
+20151023-E475887; UL LLC; issued 2015-10-23; hazardous-location luminaires, specified Class I, Division 2 models.
+SAA202174; issued 2020-09-08; non-prescribed LED tri-proof light.
+SAA202174; issued 2020-09-08; LED tri-proof light.
+SAA202549; issued 2020-10-12; LED flood light.
+SAA202175; issued 2020-09-07; LED high bay, specified model and electrical ratings.
+SAA202175; issued 2020-09-07; non-prescribed LED high bay.
+SAA201977; issued 2020-09-09; UFO LED high-bay light.
+SAA202022; issued 2020-10-01; LED panel light.
+SAA202022; issued 2020-10-01; LED panel light and specified independent SELV LED driver conditions.
+ISO 9001:2015
+Certificate 130637; NQA; issued 2021-12-14; LED luminaire R&D and production for export. Chinese-language certificate image.
+Certificate 130637; NQA; issued 2021-12-14; R&D and production of LED lamps for export.
+ISO 14001:2015
+Certificate 130638; NQA; issued 2021-12-14; LED luminaire R&D and production for export. Chinese-language certificate image.
+Certificate 130638; NQA; issued 2021-12-14; R&D and production of LED lamps for export.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+6022d3f415af1d12  19454346_s-w800xh800.jpg
+f19dc2005e8902fc  31180057_s-w800xh800.jpg
+30aaac30a572371e  31180075_s-w800xh800.jpg
+d0f73f3013d56723  31180098_s-w800xh800.jpg
+939d06a19115480c  31180105_s-w800xh800.jpg
+9c22116ea29c4174  31180109_s-w800xh800.jpg
+2f0e2dc1ca73843d  31180115_s-w800xh800.jpg
+141636c45201f338  31180123_s-w800xh800.jpg

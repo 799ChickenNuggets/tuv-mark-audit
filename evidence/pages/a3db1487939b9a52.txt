@@ -1,0 +1,125 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  a3db1487939b9a526670d5f4344ec4d912233cd40681c13f22b36ca7d2514925
+
+Page title
+300W LED High Bay Light | DUALRAYS HB5
+
+Selected text in the captured page
+300W LED High Bay Light with Die-Cast Aluminum Housing and 5-Year Warranty
+Key attributes
+Other recommendations for your business
+150W UFO LED High Bay Light, DIP-Switchable, 150 lm/W, IP65, Selectable CCT
+3-in-1 Switchable LED High Bay Light 100–300W IP65 IK08
+300W HB5 LED High Bay Light with DIP Power Selection and IP65 Protection
+100W UFO LED High Bay Light with Selectable Power, Tri-CCT and IP65 Protection
+HB5 UFO LED High Bay Light 200W IP65 IK08 for Industrial Warehouses
+IP65 IK08 UFO LED High Bay Light, 120W to 200W, 100–277V AC
+HB5 Industrial LED High Bay Light 100W to 300W with Selectable Optics and Controls
+100–200W UFO LED High Bay Light with Selectable CCT and IP65 Protection
+6500K UFO LED High Bay Light with IP65 IK08 Protection and 100–277V Input
+Dimmable UFO LED High Bay Light 100W to 150W IP65 IK08 for Industrial Spaces
+Dualrays 300W HB5 LED High Bay Light
+Technical Specifications
+Specification Value
+Product type HB5 LED high-bay luminaire
+Model number DR-HB300-EG2
+Rated power 300 W
+LED brand LUMILEDS
+Housing Die-cast aluminum
+Color rendering index >83 Ra (detailed series data also states CRI >80 Ra; confirm the selected configuration)
+Power factor 0.95
+Power efficiency 95% (as stated in product attributes; confirm measurement definition and test conditions for the ordered configuration)
+Input voltage 100–277 V AC, 50/60 Hz (descriptive product information)
+LED efficacy Up to 160 lm/W stated for the LED component configuration; verify luminaire-level efficacy for the selected build
+Beam angles 60°, 90°, or 120° adjustable ripple-lens optics
+Correlated color temperature 3000 K, 4000 K, 5000 K, 5700 K, or 6500 K options
+System efficiency, reference series data 42,000 lm ±5% stated for the 300 W configuration; confirm photometric report and test conditions
+SDCM, reference series data <6
+Mounting options Loop hanging, ceiling mounting, wall mounting, or pipe mounting
+Minimum order quantity 1 piece
+Supply ability 50,000 pieces per month (manufacturer-stated capacity)
+Price Negotiated
+Delivery time 5–15 business days, subject to order configuration and confirmation
+Payment terms L/C, T/T, Western Union
+Packaging Standard package; OEM and ODM packaging options stated as available
+Origin Shenzhen, China
+Certifications stated in product attributes CE, RoHS, LM79, LM80, TUV/GS, SAA, RCM, CB, and D-Mark available; confirm certificate scope and model coverage for the selected configuration
+Design, Configuration and Applications
+Optical and electrical configuration
+Reference model-series data
+Parameter Reference value or options
+Power range shown in dimensional reference 100 W, 150 W, 200 W, and 240 W series variants
+300 W model data 300 W is stated in the product title and specification; dimensional reference does not list a 300 W column
+Color temperature 3000 K / 4000 K / 5000 K / 5700 K / 6500 K
+Optic configuration 60° / 90° / 120° lens options; confirm the ordered optic
+Reference series dimensions 100 W and 150 W: diameter 350 mm, height 210 mm; 200 W and 240 W: diameter 420 mm, height 220 mm. These values are shown for reference variants, not confirmed dimensions for the 300 W model.
+Typical application environments
+Configuration illustration
+Manufacturer Profile
+Certifications and Compliance Records
+Product Images and Reference Materials
+Manufacturer Export Fulfillment Evidence
+Timeframe Consolidated product categories and HS code Target region / market Consolidated shipment profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial batch; recorded gross weight 120 kg.
+Procurement verification checklist
+Buyer FAQ and Procurement Readiness
+Due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+DR-HB300-EG2 |
+300 W |
+Model number
+DR-HB300-EG2
+300 W
+Input voltage
+100–277 V AC, 50/60 Hz (descriptive product information)
+42,000 lm ±5% stated for the 300 W configuration; confirm photometric report and test conditions
+50,000 pieces per month (manufacturer-stated capacity)
+Certifications stated in product attributes
+CE, RoHS, LM79, LM80, TUV/GS, SAA, RCM, CB, and D-Mark available; confirm certificate scope and model coverage for the selected configuration
+The detailed description references model DR-HB300-EGXP, while the product attributes list DR-HB300-EG2. Confirm the exact model suffix, driver, optic, and approved configuration in the purchase specification before order release.
+Input supply is stated as 100–277 V AC, 50/60 Hz. Verify voltage range, dimming/control interface, and driver configuration against the destination electrical system.
+100 W, 150 W, 200 W, and 240 W series variants
+300 W model data
+300 W is stated in the product title and specification; dimensional reference does not list a 300 W column
+100 W and 150 W: diameter 350 mm, height 210 mm; 200 W and 240 W: diameter 420 mm, height 220 mm. These values are shown for reference variants, not confirmed dimensions for the 300 W model.
+The records below identify the certificate issuer, listed scope, and certificate imagery supplied in the manufacturer profile. Certificate references are not a blanket statement of approval for this specific 300 W model. In particular, several listed certificates apply to LED panel lights, floodlights, streetlights, tri-proof lights, or other high-bay models. Confirm the certificate’s validity, exact model coverage, market applicability, and configuration before procurement.
+TÜV/GS
+Certificate Z1A 18 06 05099 001; TÜV SÜD Product Service GmbH; issued 11 June 2018. Listed scope: fixed general-purpose luminaires (LED panel light).
+TÜV-LVD
+Certificate N8A 18 06 05099 003; TÜV SÜD Product Service GmbH; issued 11 June 2018. Listed scope: fixed general-purpose luminaires (LED panel light).
+TÜV-EMC
+Certificate AE 50606998 0001; TÜV Rheinland; issued 8 April 2018. Listed scope: fixed luminaire (UFO LED high-bay light).
+Certificate AE 50486725 0001; TÜV Rheinland; issued 2 April 2018. Listed scope: fixed luminaire (UFO LED high-bay light).
+SAA Certificate
+Certificate SAA202175; SAA Approvals Pty Ltd; issued 7 September 2020. The listed scope identifies a 200 W LED high-bay model, DR-HB200-CGXP, 100–277 V AC, 50/60 Hz, IP65, Class I. This is not stated as the 300 W model.
+Certificate SAA201977; SAA Approvals Pty Ltd; issued 9 September 2020. Listed scope: UFO LED high-bay light.
+ISO 9001:2015
+Certificate 130637; NQA; issued 14 December 2021. Listed scope: LED lamp research and development and production for export. This is a management-system scope, not product-model certification.
+ISO 14001:2015
+Certificate 130638; NQA; issued 14 December 2021. Listed scope: LED lamp research and development and production for export. This is a management-system scope, not product-model certification.
+RoHS Certificate
+Certificate DER17121R001; Shenzhen DE-Testing Detection Co., Ltd.; issued 15 March 2018. Listed scope: LED flood light.
+IK10 Test Report
+Report LCS180904034BS; Shenzhen Southern LCS Compliance Testing Laboratory Ltd.; issued 10 September 2018. References IEC 62262:2002. Confirm tested product identity and configuration.
+Issued by BST Testing Group. Award record; not a product compliance certification.
+Certificate GR202244203204; issued by the Shenzhen Science and Technology Innovation Commission; dated 19 December 2022.
+These two supplied illustrations are labeled in the source description for a recessed retrofit canopy light. They are retained for completeness and should not be treated as verified product-specific evidence for the 300 W high-bay model.
+120 kg
+One documented commercial batch; recorded gross weight 120 kg.
+Request transaction-specific bills of lading, customs declarations, commercial invoices, packing lists, and product photographs.
+Confirm the destination market’s electrical safety, EMC, energy-efficiency, and restricted-substance requirements.
+Validate exact model, wattage, input range, optic, CCT, CRI, ingress protection, LED efficacy, warranty, and approved configuration.
+The listed minimum order quantity is one piece. For volume orders or custom configurations, establish the exact model, component selections, packaging, order quantity, and price basis in the quotation and purchase contract.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+6022d3f415af1d12  19454346_s-w800xh800.jpg
+2f0e2dc1ca73843d  31180115_s-w800xh800.jpg
+141636c45201f338  31180123_s-w800xh800.jpg

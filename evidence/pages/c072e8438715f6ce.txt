@@ -1,0 +1,113 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  c072e8438715f6ceb98d078458cdc307898e63c683a3c9e354a214d602025147
+
+Page title
+Selectable Wattage UFO LED High Bay Light | HB5
+
+Selected text in the captured page
+Selectable Wattage UFO LED High Bay Light 100W 120W 150W with 3-CCT Options
+Key attributes
+Other recommendations for your business
+150W UFO LED High Bay Light, DIP-Switchable, 150 lm/W, IP65, Selectable CCT
+3-in-1 Switchable LED High Bay Light 100–300W IP65 IK08
+300W HB5 LED High Bay Light with DIP Power Selection and IP65 Protection
+100W UFO LED High Bay Light with Selectable Power, Tri-CCT and IP65 Protection
+HB5 UFO LED High Bay Light 200W IP65 IK08 for Industrial Warehouses
+IP65 IK08 UFO LED High Bay Light, 120W to 200W, 100–277V AC
+HB5 Industrial LED High Bay Light 100W to 300W with Selectable Optics and Controls
+100–200W UFO LED High Bay Light with Selectable CCT and IP65 Protection
+6500K UFO LED High Bay Light with IP65 IK08 Protection and 100–277V Input
+Dimmable UFO LED High Bay Light 100W to 150W IP65 IK08 for Industrial Spaces
+DUALRAYS HB5 Selectable-Wattage UFO LED High Bay Light
+Product at a glance
+Product family HB5 UFO LED high bay light
+Selectable power 100 W / 120 W / 150 W, according to the product title; the broader family documentation also describes DIP-selectable power configurations.
+Model number DR-HB100DNN-8XX-BCP-DHGBX01
+Input AC 100–277 V, 50/60 Hz
+CCT options Selectable variants documented as 3000–4000–5000 K, 3000–4500–6000 K, or 4000–5000–6000 K.
+Color rendering CRI >80 Ra standard; >90 Ra available as an option.
+Power factor 0.98 in supplied product attributes; detailed family specifications state ≥0.97.
+Ingress / impact protection IP65 and IK08 in the detailed family specification. Confirm exact ratings for the ordered model and configuration.
+Rated service life 65,000 hours (L80B10) in photometry data; other family documentation states up to 100,000 hours under stated conditions. Confirm the applicable rating on the model datasheet.
+Warranty 5 years; extension up to 7 years is stated as available. Final coverage is subject to the purchase agreement and application conditions.
+Origin Shenzhen, China
+Order and supply references Minimum order: 1 piece. Stated supply ability: 100,000 pieces per month. Stated delivery time: 5–15 business days, subject to order confirmation and configuration.
+Packaging Neutral packaging; OEM and ODM packaging options stated as available.
+Commercial terms Price by inquiry. Payment terms listed: L/C, T/T and Western Union.
+Engineering Description and Configuration
+Construction and operating specifications
+Housing High-pressure die-cast ADC12 aluminium, powder-coated.
+Optical components Injected polycarbonate lens; optional PC or aluminium reflector. Lens and beam selection vary by configuration.
+Finish and seals Polyester powder coating; silicone foam sealing gasket. Metallic black (RAL 9017) is listed, with other colors stated as optional.
+Thermal management Passive convection through the aluminium luminaire body; no conductive cooling fluid is specified.
+Electrical input 100–277 VAC, 50/60 Hz; family documentation also lists 140–280 VDC.
+Power quality Power factor ≥0.97 in the detailed family data; total harmonic distortion <20%.
+Surge protection DM 6 kV / CM 6 kV stated; optional Type 2, 10 kV / 20 kA surge protection is described.
+Dimming and controls ON/OFF, 1–10 V and DALI-2 listed; Zigbee, PIR or microwave sensing, daylight response and emergency options are also described.
+Installation Loop hanging and bracket mounting listed. Ceiling or wall mounting is described as an option in the product literature; confirm mounting hardware and suitability for the site.
+Recommended mounting height 5–15 m, as stated in the family specification.
+Photometry SMD2835 LEDs; CCT and CRI options as specified above. Family efficacy options are listed at 150, 170 or 190 lm/W for different product lines; confirm the selected line and test report for the ordered unit.
+Electrical connection Standard 0.3 m, 3 × 1.0 mm² cable is stated; alternative wiring and plug options are described. Electrical installation is for a qualified electrician.
+Configuration reference
+Configuration element Documented choices Procurement confirmation
+Power HB5 title: 100 W / 120 W / 150 W. Wider family data describes DIP settings across additional wattages. Confirm rated setting, selectable range and driver part number.
+CCT Three CCT sets are listed: 3000–4000–5000 K; 3000–4500–6000 K; 4000–5000–6000 K. Specify CCT set and switch positions.
+Optics 60° / 90° / 120° beam options; a 60° / 90° / 110° selectable option is noted for a 200 W PROLine version. Confirm optical component and photometric file for the ordered model.
+Driver and controls Driver choices include Mean Well or SOSEN; ON/OFF, 1–10 V, DALI-2 and smart sensor options are referenced. Record driver, dimming protocol, sensor and emergency options on the order.
+Protection ratings IP65 / IK08 are stated in the detailed general system data; other introductory text mentions different ratings. Use the rating supported by the exact model’s marking and test documentation.
+Dimensions and carton references
+Power reference Size A Size B Size C Size D Size E
+100 W Ø250 mm Ø184 mm 125 mm 180 mm 205 mm
+150 W Ø290 mm Ø226 mm 125 mm 180 mm 205 mm
+200 W Ø330 mm Ø265 mm 125 mm 180 mm 205 mm
+240 W Ø360 mm Ø300 mm 125 mm 184 mm 205 mm
+300 W Ø360 mm Ø300 mm 125 mm 184 mm 205 mm
+Power reference Inner box Outer carton Quantity/carton Unit net weight Carton gross weight
+100 W 270 × 270 × 150 mm 790 × 283 × 292 mm 5 pcs 2.4 kg 14.2 kg
+150 W 310 × 310 × 150 mm 790 × 323 × 332 mm 5 pcs 2.6 kg 15.6 kg
+200 W 350 × 350 × 150 mm 790 × 363 × 372 mm 5 pcs 2.8 kg 16.9 kg
+240 W 380 × 380 × 150 mm 790 × 393 × 402 mm 5 pcs 3.1 kg 18.2 kg
+300 W 380 × 380 × 150 mm 790 × 393 × 402 mm 5 pcs 3.2 kg 18.6 kg
+Applications and Installation Considerations
+Installation and configuration procedure
+Product Visual Reference
+Manufacturer Profile
+Certifications and Compliance Records
+Selected records with visible certificate images
+Additional records reported by the manufacturer
+Enterprise Export Fulfillment Evidence
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial batch; recorded gross weight 120 kg.
+Buyer due-diligence checklist
+Bulk Buyer FAQ
+Procurement due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+100–150 W range
+IP65 in product specification
+100 W / 120 W / 150 W, according to the product title; the broader family documentation also describes DIP-selectable power configurations.
+Model number
+DR-HB100DNN-8XX-BCP-DHGBX01
+AC 100–277 V, 50/60 Hz
+IP65 and IK08 in the detailed family specification. Confirm exact ratings for the ordered model and configuration.
+65,000 hours (L80B10) in photometry data; other family documentation states up to 100,000 hours under stated conditions. Confirm the applicable rating on the model datasheet.
+Family-level literature also references 60°/90°/120° beam options and a 60°/90°/110° selectable-lens option for a 200 W PROLine version. Verify lens, driver, output and rating combinations against the exact order code.
+High-pressure die-cast ADC12 aluminium, powder-coated.
+ON/OFF, 1–10 V and DALI-2 listed; Zigbee, PIR or microwave sensing, daylight response and emergency options are also described.
+5–15 m, as stated in the family specification.
+Family documentation states an operating range of −30°C to +60°C and storage from −30°C to +80°C. A separate product headline refers to a high-temperature model; confirm the exact model’s permitted ambient temperature before specifying.
+SMD2835 LEDs; CCT and CRI options as specified above. Family efficacy options are listed at 150, 170 or 190 lm/W for different product lines; confirm the selected line and test report for the ordered unit.
+Standard 0.3 m, 3 × 1.0 mm² cable is stated; alternative wiring and plug options are described. Electrical installation is for a qualified electrician.
+HB5 title: 100 W / 120 W / 150 W. Wider family data describes DIP settings across additional wattages.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+6022d3f415af1d12  19454346_s-w800xh800.jpg
+2f0e2dc1ca73843d  31180115_s-w800xh800.jpg
+141636c45201f338  31180123_s-w800xh800.jpg

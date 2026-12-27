@@ -1,0 +1,40 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  fbb5dc2bd8da80de09f1edecc6853b9be1ee96a1d5d48e72d2a6d745b68025bc
+
+Page title
+Certificate No. AN 50354705
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+Kingsky Electric Deqing Co., Ltd.
+Zhongguan Industrial Park
+Deqing
+313201 Zhejiang
+China (Mainland)
+Certificate Number
+AN 50354705
+Order Number
+154170145
+Certified Product
+Motor (Axial Fan for IT Equipment)
+Model Designation:
+FD8025A2 FD9225A2 FD8038A1
+FD8038A2 FD9238A1 FD9238A2 FD1025A2 FD1225A1
+FD1225A2 FD1238A1 FD1238A2 FD1550A1 FD1550A2
+FD22060A1 FD22060A2 FD1860A2 FD200A2
+Fulfilled Standards
+EN 60950-1:2006+A11+A1+A12+A2
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2016-08-16
+Certificate Type
+Certificate of Conf. Low Voltage D.
+CoC (Certificate of Conformity)
+The certificate of conformity (CoC) refers to the product specified in the certificate. The certificate demonstrates that a product sample was tested and evaluated at a specific time, and found to be in conformity with the assessment requirements specified in the certificate.
+A CoC is relevant to importers and exporters to prove that products comply with local regulations.
+This certificate does not imply an assessment of the product’s production and does not permit the use of a TÜV Rheinland test mark.
+The holder of the certificate is authorized to use this certificate in connection in with the EC declaration of conformity unless the product is altered.
+Further Information

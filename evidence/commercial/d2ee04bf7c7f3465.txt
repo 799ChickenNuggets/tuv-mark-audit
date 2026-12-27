@@ -1,0 +1,57 @@
+Public page extract
+Source host  ara-arbeitsschutz.de
+Source SHA-256  d2ee04bf7c7f3465c42d9ec4d7ae65be52f572b0263e9d3fc7dedefc9fe3b149
+
+Page title
+HASE Oslo, Schweißerhandschuh aus Narbenleder, Typ A, 100500
+
+Selected text in the captured page
+Beschreibung
+HASE Oslo 100500 - Schweißerhandschuh aus Rindnarbenleder mit hohem Tragekomfort
+Produkt-Highlights
+Normen, Zertifizierungen und Schutzklassen
+Technische Daten und Eigenschaften
+Materialaufbau und Beschichtung
+Größen und Verpackungseinheiten
+Branchen und Einsatzbereiche
+Dokumente & Downloads
+Datenblatt (deutsch)
+Datenblatt (englisch)
+Gebrauchsanleitung
+Spezifikationen
+Marken Hase Safety Gloves
+Farbe
+Geschlecht Unisex
+Handschuh-Groessen 7 , 8 , 9 , 10 , 11 , 12
+Eigenschaften (Handschuhe) mechanische Gefahren
+Normen EN 420 , EN 388 , EN 12477
+PSA-Kategorie PSA-Kategorie II
+Angaben zur Produktsicherheit
+Ähnliche Artikel
+HASE Mexico-Z, Schweißerhandschuh aus Nappaleder, Typ B, 403500
+HASE Oslo Super, Schweißerhandschuh aus Narbenleder, hydrophobiert, Typ A, 105100
+HASE Jade, Arbeitshandschuh aus Narben-/Spaltleder, 290820
+HASE Chile, Schweißerhandschuh aus Nappaleder, Kevlar-Nähte, Typ B, 403840
+HASE Ulm Super, Arbeitshandschuh aus Narbenleder, gum. Stulpe, 205200
+HASE Mühlheim I Super, Schweißerhandschuh aus Spaltleder, Typ A, 301010
+HASE Bremen Super, Arbeitshandschuh aus Narbenleder, hydrophobiert, 293000
+HASE Rio-Z Blue, Montagehandschuh aus Nappaleder und Baumwoll-Trikot, 40110B
+HASE Mühlheim Red, Schweißerhandschuh aus Spaltleder, Typ A, 301000
+EN 388: 3143X
+EN 407: 413X4X
+EN 12477: Typ A
+TÜV GS
+- Geprüfte Sicherheit
+Hase Safety Gloves
+EN 420
+EN 388
+EN 12477
+Hase Safety Gloves GmbH
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+af9b6d0d611da748  dat_kon_oslo_100500.pdf
+d63e59735babd5a5  dat_kon_oslo_100500.pdf
+439c9a5f5fe86f35  en_dat_kon_oslo_100500.pdf
+eb1526c71facee8e  en_dat_kon_oslo_100500.pdf

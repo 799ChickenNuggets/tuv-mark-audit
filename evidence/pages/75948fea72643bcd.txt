@@ -1,0 +1,128 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  75948fea72643bcd6186c09072fb03a24620f97ed1960e922aa58c3ced8dbae6
+
+Page title
+JM JK Electric Wire Rope Winch for Lifting and Pulling
+
+Selected text in the captured page
+JM JK Electric Wire Rope Winch for Industrial Lifting, 1 to 80 Ton Capacity
+Key attributes
+Other recommendations for your business
+KCD Electric Wire Rope Winch 380 V, 500 kg to 2,000 kg Capacity Options
+KCD Electric Wire Rope Winch 1 to 2 Ton, 380 V Motor for Construction Lifting
+5 Ton Electric Wire Rope Winch, 9 m/min, JM JK Series, Up to 500 m Rope Capacity
+JCYC KDJ Electric Wire Rope Winch 200 kg to 10,000 kg, Three-Phase 220–440 V
+3 Ton JK Electric Winch with 30 m/min Speed for Marine and Construction Use
+5 Ton JM Electric Wire Rope Winch, 380 V, 15 m/min Speed Option
+KCD Electric Winch with Steel Wire Rope for Heavy-Duty Lifting, 3–10 Ton Capacity
+5 Ton KDJ Electric Wire Rope Winch, 380 V Three-Phase with Electromagnetic Brake
+JM Electric Wire Rope Winch for Mining and Recovery, 2–30 Ton Pull, 6.6–12 m/min
+JM30 Electric Wire Rope Winch, 30 Ton Rated Pull, 8.5 m/min Cable Speed
+Lightweight Industrial Material Lifting Electric Wire Rope Winch
+Product and Procurement Specifications
+Specification Listed value Procurement note
+Product name Industrial Elevator Lifting Electric Wire Rope Winch JM/JK electric winch product family described in the technical content.
+Model number JM JM and JK series have separate reference parameters below.
+Brand JCYC / OEM Brand name listed as JCYC; OEM branding is available as a stated option.
+Capacity 1–80 t Confirm rated line pull, reeving, duty, and configuration for the selected model.
+Rope length 100–500 m or to customer request Series tables contain model-specific reference lengths.
+Control Push-button control box; pendant or wireless remote available Emergency stop is described as part of the standard control box.
+Motor protection IP44 stated for general engineering winches Verify enclosure protection and electrical specification for the selected build and installation environment.
+Supply ability 200 sets per month Production availability is subject to order mix and confirmed schedule.
+Minimum order quantity 1 set Customization and commercial terms are confirmed at order level.
+Price Negotiable Commercial offer depends on configuration and order terms.
+Payment terms L/C, T/T, Western Union Payment instrument and beneficiary details should be verified against the sales contract.
+Delivery time 15–30 working days Confirm the committed lead time in the order documentation.
+Packaging Standard export wooden cases Agree packing method and shipment protection requirements before dispatch.
+Place of origin China Manufacturer location listed in product attributes.
+Certification attribute CE & ISO Review certificate identity, validity, product scope, and destination-market applicability; detailed certificates are scoped below.
+JM and JK Model-Series Reference
+JK Series
+Model Rated cable pull (kg) Rated speed (m/min) Rope diameter (mm) Rope length (m) Drum diameter × width (mm) Motor power (kW)
+JK0.5 500 20 / 30 7.7 50 / 120 140 × 300 2.2
+JK1 1,000 20 / 30 9.3 70 / 120 165 × 415 5.5 / 7.5
+JK1.5 1,500 20 / 30 12.5 80 / 180 219 × 450 11 / 15
+JK2 2,000 20 / 30 12.5 80 / 180 219 × 480 11 / 15
+JK3 3,000 20 / 30 15.5 100 / 200 219 × 525 15 / 18.5
+JK5 5,000 20 / 30 21.5 100 / 200 325 × 620 22 / 30
+JK8 8,000 20 26 300 500 × 900 30
+JK10 10,000 19 30 450 550 × 1,000 45
+JM Series
+JM0.5 500 15 7.7 50 / 120 140 × 300 2.2
+JM1 1,000 15 9.3 70 / 120 165 × 415 5.5
+JM1.5 1,500 15 12.5 80 / 180 219 × 450 7.5
+JM2 2,000 15 12.5 80 / 180 219 × 480 7.5
+JM3 3,000 15 15.5 100 / 200 219 × 525 11
+JM5 5,000 9 19.5 250 325 × 620 11
+JM8 8,000 9 26 300 406 × 808 15
+JM10 10,000 9 30 350 406 × 900 22
+JM16 16,000 9 38 400 550 × 1,000 37
+JM20 20,000 9 42 450 650 × 1,300 45
+JM30 30,000 9 54 450 900 × 1,500 63
+Construction, Configuration and Operating Guidance
+Assembly Product information Engineering consideration
+Electric motor IP44 motor stated for general engineering winches. Confirm voltage, frequency, phase, duty rating, enclosure protection, and site conditions for the ordered unit.
+Rope Wire rope and synthetic rope options are described; capacity depends on rope length and diameter. Match rope construction and diameter to rated pull, drum, reeving, bend ratio, and load-handling requirements.
+Drum Cylindrical drum stores and winds the rope during operation. Confirm winding arrangement, rope anchorage, fleet angle, and minimum retained turns with the equipment documentation.
+Transmission Worm, spur, or planetary gearbox configurations are described. Select transmission against required efficiency, torque, speed, and intended service duty.
+Brake Motor, transmission, or drum brake configurations are described. Confirm brake type, load-holding requirements, and functional test procedure for the final build.
+Control system Control box with up/down push buttons and emergency stop; remote control is available. Verify control voltage, emergency-stop function, limit devices, electrical protection, and safe operator visibility.
+Installation and commissioning sequence
+Product Images
+Manufacturer Profile
+Certificates and Scope
+Manufacture License of Special Equipment, People’s Republic of China
+CE Certificate
+Special Equipment Type-Test Certificate
+TÜV Certificate
+Certificate of Conformity for Electrical Apparatus for Explosive Atmospheres
+Quality Certificate
+Manufacturer Export Fulfillment Evidence and Global Markets
+Representative consolidated shipment activity
+Timeframe / Period Consolidated product categories and HS codes Target region / major markets Consolidated volume / shipment profile
+2011 Q3 Chain blocks, electric hoists, loading chains, hand winches, and related lifting equipment; HS code not reported. Pakistan / South Asia Consolidated machinery consignment containing multiple palletized lifting-equipment items.
+2018 Q3 Hoist accessories; HS code not reported. Pakistan / South Asia Compact accessory-oriented shipment.
+2023 Q4 Industrial lifting equipment and manual hoists; HS 842519. Russia / Eastern Europe Heavy industrial-equipment batch.
+2023 Q4 Forged or machined industrial clamp component; HS 7326191000. Kazakhstan / Central Asia Heavy component shipment associated with industrial machinery applications.
+Buyer due-diligence checklist
+Supplier Trade Data Disclaimer
+Buyer FAQ and Compliance Checklist
+Purchase-order compliance checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+Model Number
+100m to 500m or at your request
+The product information includes JM and JK model-series reference data. Confirm the required operating duty, load path, travel, rope arrangement, power supply, and installation conditions against the final equipment configuration.
+Rated capacity range
+1–80 t listed as a product attribute; model tables below show rated cable pull from 0.5 to 30 t.
+100–500 m, or a specified length, as listed in product attributes. Model-specific lengths are shown in the reference tables.
+15–30 working days, subject to model, customization, order confirmation, and production schedule.
+JM/JK electric winch product family described in the technical content.
+Model number
+Capacity
+1–80 t
+Confirm rated line pull, reeving, duty, and configuration for the selected model.
+100–500 m or to customer request
+Series tables contain model-specific reference lengths.
+IP44 stated for general engineering winches
+Certification attribute
+Review certificate identity, validity, product scope, and destination-market applicability; detailed certificates are scoped below.
+Model
+JK10
+JM10
+JM16
+JM20
+JM30
+Model-series figures are reference specifications, not a substitute for the approved equipment drawing, rated-load documentation, or destination-specific conformity review.
+IP44 motor stated for general engineering winches.
+Confirm voltage, frequency, phase, duty rating, enclosure protection, and site conditions for the ordered unit.
+Wire rope and synthetic rope options are described; capacity depends on rope length and diameter.
+Verify control voltage, emergency-stop function, limit devices, electrical protection, and safe operator visibility.
+Check the winch model, rope specification, drum winding, brake arrangement, power supply, and control configuration against the purchase specification.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+8d5647ed65c19932  20135935_s-w800xh800.jpg

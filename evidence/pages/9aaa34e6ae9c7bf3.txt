@@ -1,0 +1,125 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  9aaa34e6ae9c7bf3626a801f3a8962cff12952e8bcfae26cbf848d3c134f57fb
+
+Page title
+IP65 UFO LED High Bay Light for Industrial Spaces
+
+Selected text in the captured page
+100W 150W 200W IP65 UFO LED High Bay Light for Warehouses and Factories
+Key attributes
+Other recommendations for your business
+150W UFO LED High Bay Light, DIP-Switchable, 150 lm/W, IP65, Selectable CCT
+3-in-1 Switchable LED High Bay Light 100–300W IP65 IK08
+300W HB5 LED High Bay Light with DIP Power Selection and IP65 Protection
+100W UFO LED High Bay Light with Selectable Power, Tri-CCT and IP65 Protection
+HB5 UFO LED High Bay Light 200W IP65 IK08 for Industrial Warehouses
+IP65 IK08 UFO LED High Bay Light, 120W to 200W, 100–277V AC
+HB5 Industrial LED High Bay Light 100W to 300W with Selectable Optics and Controls
+100–200W UFO LED High Bay Light with Selectable CCT and IP65 Protection
+6500K UFO LED High Bay Light with IP65 IK08 Protection and 100–277V Input
+Dimmable UFO LED High Bay Light 100W to 150W IP65 IK08 for Industrial Spaces
+Key Specifications
+Product family HB5 UFO LED high bay light
+Available power options 100W, 150W and 200W; the product description also lists 240W and 300W family configurations. Confirm selected model and availability.
+Model number DR-HB100DNN-8XX-BCP-DHGBX01
+Input voltage Product title: 220–240V. Detailed family specifications: 100–277VAC, 50/60Hz and 140–280VDC. Confirm the exact driver and regional version before ordering.
+Ingress protection IP65
+Impact rating IK08, as stated in the detailed product description
+LED source SMD2835
+Luminous efficacy Series options stated in the description: 150 lm/W (PROLine), 170 lm/W (PRIMELine) and 190 lm/W (ULTRALine). The title states 130 lm/W. Confirm the applicable series-specific value.
+CCT options Single CCT: 3000K, 4000K, 5000K, 5700K or 6500K. Three-step selectable options: 3000/4000/5000K, 3000/4500/6000K or 4000/5000/6000K.
+Beam angle 60°, 90° or 120° options; a separate description identifies a 110° lens option for the 200W PROLine version. Confirm optic for the ordered configuration.
+Power factor / THD PF ≥0.97; THD <20% (family specification)
+Surge protection DM/CM 6kV stated as standard family protection; optional Type 2 SPD configurations are described as 10kV and 20kA. Attribute-level data also lists optional 10kV or 20kV external SPD. Confirm the driver-specific rating.
+Dimming and controls ON/OFF, 1–10V, DALI-2 and Zigbee options; PIR or microwave sensing, daylight threshold/harvesting and emergency options are described.
+Mounting Loop hanging, ceiling/bracket mounting and wall mounting options are described. Confirm compatible mounting accessories.
+Order terms MOQ: 1 piece. Monthly supply ability stated as 100,000 pieces. Delivery time stated as 5–15 business days; confirm schedule against configuration and order quantity.
+Price and payment Price negotiated after inquiry. Listed terms: L/C, T/T and Western Union; the description also references PayPal for certain transactions. Contract terms are subject to order confirmation.
+Packaging / origin Neutral packaging; OEM and ODM packaging available. Place of origin: Shenzhen, China.
+Brand DUALRAYS; OEM, ODM and OBM options are stated.
+Product Description and Technical Details
+Product features and configuration options
+Dimensions by power configuration
+Power Size A Size B Size C Size D Size E
+100W Ø250mm Ø184mm 125mm 180mm 205mm
+150W Ø290mm Ø226mm 125mm 180mm 205mm
+200W Ø330mm Ø265mm 125mm 180mm 205mm
+240W Ø360mm Ø300mm 125mm 184mm 205mm
+300W Ø360mm Ø300mm 125mm 184mm 205mm
+General system
+Housing High-pressure die-cast ADC12 aluminium; alloys listed include EN AC-43000, EN AC-43100, EN AC-43400, EN AC-44100 and EN AC-47100, referenced to UNE EN 1706.
+Diffuser / optics Injected PC diffuser; lens optics, with PC or aluminium reflector options. UV-filter condition is referenced in the source description.
+Finish and seals Electrostatically applied polyester powder coating; silicone foam sealing gaskets. Metallic black RAL 9017 is listed, with other colors optional.
+Thermal management Passive convection through the aluminium luminaire body; the description states no conductive cooling fluid.
+Driver Embedded, pre-wired constant-current driver; selectable output power is available on applicable configurations.
+Maintenance LED module stated as non-replaceable; driver stated as replaceable.
+Cable gland Plastic M20 × 1.5, IP68; optional plastic M25 × 1.5, IP68.
+Electrical class and protection Class I; IP65; IK08.
+Glow-wire rating 750°C, under 30 seconds, as stated in the product description.
+Light output distribution ULOR 0; DLOR 100%, as stated for the listed configuration.
+Electrical, photometric and operating data
+Electrical connection 0.3m, 3 × 1.0mm² standard cable is stated; up to 3 × 2.5mm² plus 2 × 1.5mm² dimming conductors are described. Cable length and plug options require confirmation.
+Supply range 100–277VAC, 50/60Hz; 140–280VDC in the detailed family specification.
+Surge protection DM 6kV and CM 6kV, Criterion B, are stated. Optional Type 2 SPD details are configuration-dependent.
+Flicker / stroboscopic values Flicker factor <1%; Pst <1; SVM <0.4, as stated in the family description.
+Photobiological safety RG0 (exempt group), as stated in the product description.
+Rated power settings 100W family: 60/80/100W; 150W: 100/120/150W; 200W: 120/150/200W; 240W: 150/200/240W; 300W: 180/240/300W, as listed for selectable configurations.
+Operating environment Operating temperature: −30°C to +60°C; humidity 5–85% RH, non-condensing. Storage: −30°C to +80°C; humidity 5–85% RH, non-condensing.
+Packaging reference
+Power Inner box Outer carton Units/carton Unit N.W. Carton G.W.
+100W 270 × 270 × 150mm 790 × 283 × 292mm 5 2.4kg 14.2kg
+150W 310 × 310 × 150mm 790 × 323 × 332mm 5 2.6kg 15.6kg
+200W 350 × 350 × 150mm 790 × 363 × 372mm 5 2.8kg 16.9kg
+240W 380 × 380 × 150mm 790 × 393 × 402mm 5 3.1kg 18.2kg
+300W 380 × 380 × 150mm 790 × 393 × 402mm 5 3.2kg 18.6kg
+Installation and operating guidance
+Product images and technical illustrations
+Manufacturer Profile
+Certifications and Scope
+Manufacturer Export Activity
+Timeframe Product category and HS code Target region Shipment profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial consignment; recorded gross weight 120kg
+Procurement verification checklist
+Buyer FAQ and Due-Diligence Checklist
+Procurement due-diligence checklist
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+3CCT optional (3000-4000-5000K | 3000-4500-6000K | 4000-5000-6000K for choice)
+100W / 150W / 200W HB5 UFO LED High Bay Light
+100W / 150W / 200W variants
+IP65
+100W, 150W and 200W; the product description also lists 240W and 300W family configurations. Confirm selected model and availability.
+Model number
+DR-HB100DNN-8XX-BCP-DHGBX01
+Input voltage
+Product title: 220–240V. Detailed family specifications: 100–277VAC, 50/60Hz and 140–280VDC. Confirm the exact driver and regional version before ordering.
+IK08, as stated in the detailed product description
+SMD2835
+60°, 90° or 120° options; a separate description identifies a 110° lens option for the 200W PROLine version. Confirm optic for the ordered configuration.
+ON/OFF, 1–10V, DALI-2 and Zigbee options; PIR or microwave sensing, daylight threshold/harvesting and emergency options are described.
+ADC12 die-cast aluminium housing with powder-coated, corrosion-resistant finish.
+SMD2835 LED source; DUALRAYS-developed driver or listed alternative driver options.
+IP65 enclosure protection and IK08 impact rating as stated in the product description.
+Selectable 60°, 90° and 120° optics; a 110° option is also identified for a 200W PROLine configuration.
+Optional 1–10V, DALI-2, Zigbee, PIR or microwave sensor, daylight control and emergency functions.
+Recommended mounting height: 5–15m, subject to photometric design and site conditions.
+100W
+150W
+200W
+240W
+300W
+High-pressure die-cast ADC12 aluminium; alloys listed include EN AC-43000, EN AC-43100, EN AC-43400, EN AC-44100 and EN AC-47100, referenced to UNE EN 1706.
+Plastic M20 × 1.5, IP68; optional plastic M25 × 1.5, IP68.
+Class I; IP65; IK08.
+0.3m, 3 × 1.0mm² standard cable is stated; up to 3 × 2.5mm² plus 2 × 1.5mm² dimming conductors are described. Cable length and plug options require confirmation.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+6022d3f415af1d12  19454346_s-w800xh800.jpg
+2f0e2dc1ca73843d  31180115_s-w800xh800.jpg
+141636c45201f338  31180123_s-w800xh800.jpg

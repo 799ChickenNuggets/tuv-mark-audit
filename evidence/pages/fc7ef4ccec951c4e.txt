@@ -1,0 +1,130 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  fc7ef4ccec951c4ef3fa13aa1e274376c9e5d0ca92aacf5de34ff3291da6a37f
+
+Page title
+Pressurized Heat Pipe Solar Water Heater 100–300 L
+
+Selected text in the captured page
+Pressurized Heat Pipe Solar Water Heater 100–300 L with 0.6 MPa Working Pressure
+Key attributes
+Other recommendations for your business
+Integrated Heat Pipe Solar Water Heater 150–300 L with Stainless Steel Tank
+300 L Pressurized Heat Pipe Solar Water Heater with 0.6 MPa Working Pressure
+300 L Pressurized Heat Pipe Solar Water Heater with 0.6 MPa Maximum Working Pressure
+200 L Heat Pipe Solar Water Heater with 6 Bar High-Pressure Tank
+200 L Pressurized Heat Pipe Solar Water Heater with SUS304 Tank, 6 Bar
+200 L Pressurized Heat Pipe Solar Water Heater with 20 Borosilicate Vacuum Tubes
+200 L Pressurized Heat Pipe Solar Water Heater with Stainless Steel Tank and Electric Backup
+200 L Pressurized Heat Pipe Solar Water Heater with SUS304 Stainless Steel Tank
+250L Rooftop Heat Pipe Solar Water Heater with 6 Bar Pressurized Tank
+Integrated Pressurized Stainless Steel Solar Water Heating System
+Technical Specifications
+Parameter Specification
+Model number 300 L / 200 L / 150 L; reference series also lists PT-H-10, PT-H-15, PT-H-18, PT-H-20, PT-H-24, PT-H-25, and PT-H-30
+Capacity 100 L to 300 L across the listed reference model series
+Operating principle Pressurized, integrated heat-pipe solar collector and storage tank
+Working pressure 0.6 MPa (6 bar), stated maximum
+Inner tank Food-grade SUS304-2B stainless steel, 1.2 mm thickness stated in the description; model table also lists SUS304 2B / SUS316L
+Outer tank Product attribute lists Stainless Steel 304 BA. Description and model series also list colored steel and stainless-steel options. Confirm the selected finish and material in the order specification.
+Insulation 55 mm high-density polyurethane foam; stated density 45 kg/m³
+Collector tubes 3.3 borosilicate glass; 58 mm diameter × 1,800 mm length; 1.6 mm glass thickness stated
+Tube coating Selective N/Al coating; reference model table describes a gradual-change SS-AL-Nx/Cu selective absorption coating
+Vacuum level P ≤ 0.005 Pa in the description; model table states P ≤ 5 × 10⁻³ Pa
+Heat-pipe material Red copper TU1 with water working medium; transfer power ≥150 W as stated
+Absorption area 2.125 m² stated for the described 300 L configuration; reference model series varies by model
+300 L tube quantity 30 tubes, 58 × 1,800 mm, with heat pipes
+Tank connections Male G 1/2 and 3/4 inlet/outlet connections
+Bracket 1.5 mm galvanized steel stated in the description; reference options include coated galvanized steel, aluminum alloy, SUS201, SUS304 2B, and SUS316L. Listed tilt angles: 0°, 20°, 30°, and 45°.
+System structure Five openings for air vent, water inlet and outlet, electric heater, and magnesium rod
+Welding Argon arc welding
+Fasteners Stainless-steel screws
+Supply ability 5,000 units per month, as stated
+Minimum order quantity 1 unit, as stated
+Price Negotiable
+Packaging Cartons / plywood case / pallet
+Delivery time 10 working days, as listed in product attributes. Description separately states 7–15 working days after payment receipt; confirm the applicable schedule for the order.
+Payment terms L/C, T/T; description also lists Western Union
+Trade terms FOB, CFR, and CIF, as stated in the description
+Origin China
+Brand / OEM PASSION / OEM; description states logo printing on products and packaging is available for container orders
+Certification listing CE; see the certification section for the stated certificate scopes
+Reference Model Series
+Specification PT-H-10 PT-H-15 PT-H-18 PT-H-20 PT-H-24 PT-H-25 PT-H-30
+Storage tank 100 L 150 L 180 L 200 L 240 L 250 L 300 L
+Tube quantity 10 15 18 20 24 25 30
+Contour aperture area 1.23 m² 1.84 m² 2.22 m² 2.47 m² 2.96 m² 3.08 m² 3.70 m²
+Aperture area 0.95 m² 1.42 m² 1.70 m² 1.89 m² 2.27 m² 2.36 m² 2.83 m²
+Absorption area 0.82 m² 1.22 m² 1.46 m² 1.62 m² 1.96 m² 2.04 m² 2.43 m²
+Daily heat gain 8.5 MJ/m² (listed model-series value)
+Working pressure 0.6 MPa
+Inner tank SUS304 2B / SUS316L
+Outer tank options Colored steel (silver/white), SUS201, SUS304 2B, or SUS316L
+Insulation High-density polyurethane foam
+Evacuated tube 58 mm × 1,800 mm; 3.3 borosilicate glass; vacuum level P ≤ 5 × 10⁻³ Pa
+Heat pipe Copper TU1; stated transfer power ≥150 W
+Bracket options Coated galvanized steel, aluminum alloy, SUS201, SUS304 2B, or SUS316L; 0°, 20°, 30°, or 45°
+Optional accessories and configurations
+Product Description
+System features
+Operating concept and application considerations
+Construction and component details
+Component Listed construction or value
+Tank insulation 55 mm, 45 kg/m³ high-density polyurethane foam
+Solar tube glass 3.3 borosilicate glass with N/Al coating
+Solar tube wall thickness 1.6 mm
+Absorptance α = 0.93–0.96 (AM1.5), as stated
+Emittance εh = 0.04–0.06 at 80°C ± 5°C, as stated
+Idle-sunning parameter Y = 220–260 m²·°C/k, as listed in the source specification
+Average heat-loss coefficient ULT = 0.6–0.7 W/(m²·°C), as stated
+Heat-pipe condenser 14 mm × 70 mm; 0.5 mm thickness, as listed
+Heat-pipe working pressure 4 MPa; welding pressure 4 MPa, as stated for the heat pipe
+Dustproof seal EPDM
+Tank ports Five openings for air vent, inlet, outlet, electric heater, and magnesium rod
+Installation and operation guidance
+Commercial and warranty information
+Product Images and Videos
+Manufacturer
+Certification Records
+CE Certificate
+Buyer FAQ and Procurement Due-Diligence Checklist
+Procurement due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+100 L, 150 L, 180 L, 200 L, 240 L, 250 L, and 300 L model series
+Model number
+Capacity
+100 L to 300 L across the listed reference model series
+Food-grade SUS304-2B stainless steel, 1.2 mm thickness stated in the description; model table also lists SUS304 2B / SUS316L
+Product attribute lists Stainless Steel 304 BA. Description and model series also list colored steel and stainless-steel options. Confirm the selected finish and material in the order specification.
+55 mm high-density polyurethane foam; stated density 45 kg/m³
+Selective N/Al coating; reference model table describes a gradual-change SS-AL-Nx/Cu selective absorption coating
+P ≤ 0.005 Pa in the description; model table states P ≤ 5 × 10⁻³ Pa
+Red copper TU1 with water working medium; transfer power ≥150 W as stated
+2.125 m² stated for the described 300 L configuration; reference model series varies by model
+1.5 mm galvanized steel stated in the description; reference options include coated galvanized steel, aluminum alloy, SUS201, SUS304 2B, and SUS316L. Listed tilt angles: 0°, 20°, 30°, and 45°.
+Certification listing
+CE; see the certification section for the stated certificate scopes
+The following comparison reproduces the listed model-series values. Confirm the selected model and associated configuration before production.
+8.5 MJ/m² (listed model-series value)
+SUS304 2B / SUS316L
+Colored steel (silver/white), SUS201, SUS304 2B, or SUS316L
+Copper TU1; stated transfer power ≥150 W
+Coated galvanized steel, aluminum alloy, SUS201, SUS304 2B, or SUS316L; 0°, 20°, 30°, or 45°
+Electric auxiliary heater: 1,500–2,000 W, 220–230 V.
+SR609 intelligent controller, identified for the integrated pressurized type.
+Reference model table lists a T/P valve, electrical heater, and magnesium bar as optional accessories.
+The inner tank design is stated to withstand 100,000 fatigue-test cycles; confirm the test method and conditions in technical documentation for project qualification.
+55 mm, 45 kg/m³ high-density polyurethane foam
+ULT = 0.6–0.7 W/(m²·°C), as stated
+Confirm roof load capacity, anchoring method, roof waterproofing, wind exposure, and local structural requirements before installation.
+Before commissioning, inspect pipe connections, valves, seals, electrical wiring, and mounting fasteners; fill, vent, and pressure-check the system following the supplier’s model-specific instructions.
+The following certificate details and scopes are reproduced as listed. The certificate scope is product-specific and should not be interpreted as blanket certification of every model, configuration, or product supplied by the manufacturer. Verify validity, model coverage, and applicable destination-market requirements against the certificate and order documentation.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

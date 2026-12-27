@@ -1,0 +1,138 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  35ce6a2e26fe21b2391cbf15f26a248203147abc449d37bc89fcb8667704ef59
+
+Page title
+UFO LED High Bay Light with PIR Sensor | DUALRAYS
+
+Selected text in the captured page
+Loop-Hanging UFO LED High Bay Light with PIR Sensor, 140 lm/W, 100–240 W
+Key attributes
+Other recommendations for your business
+150W UFO LED High Bay Light, DIP-Switchable, 150 lm/W, IP65, Selectable CCT
+3-in-1 Switchable LED High Bay Light 100–300W IP65 IK08
+300W HB5 LED High Bay Light with DIP Power Selection and IP65 Protection
+100W UFO LED High Bay Light with Selectable Power, Tri-CCT and IP65 Protection
+HB5 UFO LED High Bay Light 200W IP65 IK08 for Industrial Warehouses
+IP65 IK08 UFO LED High Bay Light, 120W to 200W, 100–277V AC
+HB5 Industrial LED High Bay Light 100W to 300W with Selectable Optics and Controls
+100–200W UFO LED High Bay Light with Selectable CCT and IP65 Protection
+6500K UFO LED High Bay Light with IP65 IK08 Protection and 100–277V Input
+Dimmable UFO LED High Bay Light 100W to 150W IP65 IK08 for Industrial Spaces
+Loop-Hanging UFO LED High Bay Light with PIR Sensor
+Product specifications
+Product series HB5 Series
+Brand DUALRAYS
+Starting time <0.1 seconds (as stated)
+System efficacy 140 lm/W (as stated)
+Total harmonic distortion <10% (as stated)
+Input voltage AC 90–305 V
+Color temperature options 3000 K, 4000 K, 5000 K, 6000 K; product FAQ also describes 5700 K as a cool-white option. Confirm the selected CCT when ordering.
+LED source LUMILEDS SMD 3030 LEDs are stated in the description; LM-80/TM-21 information is described as available.
+Driver options SOSEN, MEAN WELL and HBG are referenced as driver options. Confirm the selected driver configuration in the purchase specification.
+Control and dimming options PIR, DALI, 1–10 V dimming and built-in daylight sensor are described as options. Confirm whether the required control components are included.
+Installation Bracket mounting or suspension; loop-hanging configuration is referenced in the product title.
+Storage temperature −40 to +85 °C
+Operating environment rating IP65 is stated in the product FAQ; IK08 is stated in the product title. Confirm the applicable model-specific test documentation.
+Warranty 5 years, as stated by the supplier
+Minimum order quantity 2 pieces
+Supply capacity 50,000 pieces per month, as stated by the supplier
+Price Negotiated
+Payment terms L/C, T/T, Western Union
+Indicative delivery time 5–15 business days in the attribute data. The product FAQ separately cites 3–5 business days for samples and 10–15 business days for bulk orders; confirm schedule and order scope contractually.
+Origin Shenzhen, China
+Packaging Neutral packaging; OEM and ODM packaging options are stated as available.
+Certification claims in product attributes CE, RoHS, LM-79, LM-80, TUV/GS, SAA, RCM, CB and D-Mark are listed as available. Availability and applicability should be confirmed for the exact model and destination market.
+Design, Applications and Configuration
+Typical applications
+Power and dimensions
+Dimension 100 W 150 W 200 W 240 W
+A: diameter 350 mm 350 mm 420 mm 420 mm
+B: height 210 mm 210 mm 220 mm 220 mm
+Packaging reference by model
+Model Net weight Outer carton dimensions Gross weight Quantity per carton
+DR-HB100-CG2 5.7 kg 415 × 390 × 205 mm 6.5 kg 1 piece
+DR-HB150-CG2 6.5 kg 415 × 390 × 205 mm 7.6 kg 1 piece
+DR-HB200-CG2 7.2 kg 485 × 460 × 225 mm 8.4 kg 1 piece
+DR-HB240-CG2 7.5 kg 485 × 460 × 225 mm 8.6 kg 1 piece
+Shipping options described by the supplier
+Product Reference Image
+Manufacturer Overview
+Certifications and Supporting Records
+Selected records with stated high-bay relevance
+Record Reference and date Issuer / standard Stated scope and relationship
+TÜV Rheinland EMC certificate AE 50606998 0001 2018-04-08 TÜV Rheinland LGA Products GmbH Fixed luminaire (UFO LED high bay light). Confirm the listed model and current certificate status.
+TÜV Rheinland LVD certificate AE 50486725 0001 2018-04-02 TÜV Rheinland LGA Products GmbH Low Voltage Directive 2014/35/EU Fixed luminaire (UFO LED high bay light). Confirm the listed model and current certificate status.
+SAA certificate SAA201977 2020-09-09 SAA Approvals Pty Ltd UFO LED high bay light; the supplied record includes a certificate of suitability and a related standards document.
+SAA certificate SAA202175 2020-09-07 SAA Approvals Pty Ltd AS/NZS 60598.2.1:2014 and AS/NZS 60598.1:2017, including stated amendments LED high bay listing identifies DUALLRAYS DR-HB200-CGXP, 200 W, 100–277 V AC, IP65, Class I. Confirm correspondence with the offered HB5 configuration.
+IK10 test report LCS180904034BS 2018-09-10 Shenzhen Southern LCS Compliance Testing Laboratory Ltd. IEC 62262:2002 Enclosure impact-protection test report. The supplied scope is general and does not identify the HB5 model; product title separately states IK08.
+ISO 9001:2015 130637 2021-12-14 NQA LED lamp research and development and production for export. This is a quality management system scope, not a product-specific approval.
+ISO 14001:2015 130638 2021-12-14 NQA LED lamp research and development and production for export. This is an environmental management system scope, not a product-specific approval.
+National High-Tech Enterprise certificate GR202244203204 2022-12-19 Shenzhen Science, Technology and Innovation Commission Enterprise recognition; not a product safety or performance certification.
+Selected certificate images
+Additional records supplied
+Company Export Fulfillment Evidence
+Consolidated shipment overview
+Timeframe Consolidated product categories and HS code Target region / market Consolidated volume / shipment profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial batch; recorded gross weight 120 kg.
+Procurement verification points
+Buyer FAQ and Procurement Checklist
+Buyer due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+HB5 Series industrial high bay luminaire with intelligent control options, IK08 stated in the product title, and a five-year warranty stated by the supplier.
+AC 90–305 V
+Input voltage range
+100 / 150 / 200 / 240 W
+Listed model power options
+Input voltage
+PIR, DALI, 1–10 V dimming and built-in daylight sensor are described as options. Confirm whether the required control components are included.
+IP65 is stated in the product FAQ; IK08 is stated in the product title. Confirm the applicable model-specific test documentation.
+Supply capacity
+Certification claims in product attributes
+CE, RoHS, LM-79, LM-80, TUV/GS, SAA, RCM, CB and D-Mark are listed as available. Availability and applicability should be confirmed for the exact model and destination market.
+The listed electrical and photometric values are supplier-stated product data. Confirm final model configuration, test reports and destination-market requirements in the order documentation.
+100 W
+150 W
+200 W
+240 W
+Model
+DR-HB100-CG2
+5.7 kg
+6.5 kg
+DR-HB150-CG2
+7.6 kg
+DR-HB200-CG2
+7.2 kg
+8.4 kg
+DR-HB240-CG2
+7.5 kg
+8.6 kg
+is identified as a manufacturer, distributor/wholesaler, exporter and seller. The company was established in 2010 and reports 50–100 employees. Its supplied product and certification records primarily describe LED lighting products and related control technology.
+Records below are displayed with their stated issuer, scope and identifying information. Certificates covering LED panel lights, flood lights, street lights, tri-proof lights or other listed products are not presented as certification of this HB5 high bay model. Confirm model number, validity, applicable standards and destination-market acceptance against the original certificate and current product configuration.
+TÜV Rheinland EMC certificate
+AE 50606998 0001
+2018-04-08
+TÜV Rheinland LGA Products GmbH
+Fixed luminaire (UFO LED high bay light). Confirm the listed model and current certificate status.
+TÜV Rheinland LVD certificate
+AE 50486725 0001
+2018-04-02
+Low Voltage Directive 2014/35/EU
+SAA certificate
+SAA201977
+2020-09-09
+SAA Approvals Pty Ltd
+UFO LED high bay light; the supplied record includes a certificate of suitability and a related standards document.
+SAA202175
+2020-09-07
+LED high bay listing identifies DUALLRAYS DR-HB200-CGXP, 200 W, 100–277 V AC, IP65, Class I. Confirm correspondence with the offered HB5 configuration.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+2f0e2dc1ca73843d  31180115_s-w800xh800.jpg
+141636c45201f338  31180123_s-w800xh800.jpg

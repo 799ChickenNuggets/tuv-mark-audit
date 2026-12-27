@@ -1,0 +1,38 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  697b02f3db704554155d09c13d332d9143e8608711558526946e8739d92c69f2
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. AE 50486725
+Certificate Holder
+Ningbo Bosheng Electric Co., Ltd.
+Yunhuan Industrial Zone
+Simen Town
+Yuyao City
+315400 Zhejiang
+China (Mainland)
+Certificate Number
+AE 50486725
+Certified Product
+Cooling Box (Electric Cooler)
+Model Designation:
+BS-1016 BS-1022 BS-1016A BS-1022A BS1029
+BS-208A XG-208A BS-208B XG-208B BS-215
+XG-215 BS-230 XG-230 BS-232 XG-232
+BS-1025 BS-1030 BS-1007 BS-1007C BS-1030C
+BS-1025C BS-1030A BS-1025A
+Fulfilled Standards
+EN 55014-1:2017
+EN 55014-2:2015
+EN IEC 61000-3-2:2019
+EN 61000-3-3:2013+A1
+EN 50498:2010
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2020-11-18
+This certificate is no longer valid.

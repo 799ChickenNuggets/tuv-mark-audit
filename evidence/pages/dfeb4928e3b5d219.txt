@@ -1,0 +1,146 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  dfeb4928e3b5d2198be390d59085349cf29946065574c8ce5faa6e9ab49a2d74
+
+Page title
+2 ft 20 W IP65 LED Moisture-Proof Luminaire
+
+Selected text in the captured page
+2 ft 20 W IP65 LED Moisture-Proof Lamp with Optional 4 W Emergency Backup
+Key attributes
+Other recommendations for your business
+D5 IP65 LED Moisture-Proof Light with Selectable CCT and DIP Power, 600–1500 mm
+5 ft 60 W D5 LED Moisture-Proof Light with DIP Power and 3-CCT Selection
+150W LED Outdoor Flood Light, 22,500 lm, IP66, 5-Year Warranty
+900W LED Sports Ground Floodlight with Meanwell Driver for Stadiums and Arenas
+1000W Modular LED Sports Floodlight IP65 for Stadiums and Sports Grounds
+600W LED Basketball Court Floodlight, 96,000 lm, IP65, Meanwell ELG/HLG Driver
+300 W LED Sports Ground Floodlight IP66 with Dimming and Selectable Optics
+200W LED Stadium Floodlight with 25,000 lm Output for Sports Grounds
+600W IP65 LED Sports Ground Floodlight, Aluminum and PC, 96,000 lm Output
+100W Industrial LED Flood Light for Billboard Illumination with Aluminum Housing
+2 ft / 20 W D4 LED Moisture-Proof Lamp with Emergency-Ready Configuration
+Product Specifications
+Parameter Specification
+Model and size D4; 2 ft / approximately 600 mm; model title specifies 20 W
+Brand DUALRAYS; OEM, ODM and OBM arrangements available
+LED source SMD2835
+Luminous efficacy 130 lm/W PROLine or up to 160 lm/W PRIMEline, as stated in the product documentation
+Luminous flux reference At 5000 K and CRI above 80: 2,600 lm PROLine or 3,200 lm PRIMEline for the 20 W configuration
+Color temperature Single CCT options listed: 3000 K, 4000 K, 5000 K, 5700 K or 6500 K. Optional 3-CCT groups: 3000/4000/5000 K; 3000/4500/6000 K; or 4000/5000/6000 K.
+Color rendering CRI greater than 80 Ra standard; greater than 90 Ra available as an option
+Ingress and impact protection IP65 and IK10 stated in product documentation
+Optical characteristics 120° beam angle; RG0 photobiological risk group stated
+Rated life reference 61,000 hours, L80B10, as stated in product documentation
+Input and power quality 220–240 VAC, 50/60 Hz; 180–264 VDC listed. Power factor ≥0.96; THD <10%; flicker factor <1%.
+Output type Non-SELV (non-isolated). Installation and servicing must be performed by qualified personnel with the supply isolated.
+Controls ON/OFF; optional 1–10 V, DALI-2, mesh, Zigbee and Casambi control. PIR or microwave sensors are listed as options.
+Emergency option Product title specifies a ready emergency option rated 4 W for 3 hours; confirm selected configuration and applicable test documentation before order.
+Housing and diffuser Extruded polycarbonate is stated for housing and diffuser; white RAL 9016 standard, other colors optional. Silicone foam sealing gasket.
+Installation Ceiling mounted, suspended or rotatable wall mounted; recommended mounting height 2–8 m.
+Terminal and through-wiring Quick-snap end cap; sliding gear tray optional. Through-wiring options: 3 × 1.5 mm², 5 × 1.5 mm², 3 × 2.5 mm² or 5 × 2.5 mm².
+Operating environment −20°C to +60°C; 5–85% RH, non-condensing, as listed by the manufacturer.
+Warranty 5 years; extension up to 7 years is stated as available.
+Origin Shenzhen, China
+MOQ and packaging 9 pieces per carton; neutral packaging, OEM/ODM/OBM packaging available.
+Supply and delivery Stated capacity: 50,000 pieces per month. Stated lead time: 5–15 business days; confirm schedule against order volume and agreed configuration.
+Payment terms Western Union, T/T and L/C listed; agree terms through the platform order process.
+Price Request current quotation through the ECER procurement workflow.
+Reference Model Series and Dimensions
+Nominal length Approx. product length Size A Size B Size C
+2 ft 605 mm 620 mm 102 mm 54 mm
+4 ft 1205 mm 1220 mm 102 mm 54 mm
+5 ft 1505 mm 1520 mm 102 mm 54 mm
+Series reference Length family Power range listed Flux reference Selection note
+2 ft 600 mm class 20 W; additional 30–42 W options appear in series data 20 W: 2,600 lm PRO / 3,200 lm PRIME at 5000 K, CRI >80 Confirm whether selectable-power driver is required
+4 ft 1200 mm class 30–42 W configurations listed Series data includes PROLine and PRIMEline flux values Confirm exact power and CCT combination
+5 ft 1500 mm class 40–62 W configurations listed Series data includes PROLine and PRIMEline flux values Confirm exact model code and driver setting
+Engineering and Installation Notes
+Construction and thermal design
+Electrical and operating data
+Installation sequence and safety
+Packaging and Logistics Reference
+Length Inner box Outer carton Qty/carton Unit net weight Carton gross weight
+600 mm 670 × 106 × 65 mm 685 × 333 × 220 mm 9 pieces 1.6 kg 16.9 kg
+1200 mm 1270 × 106 × 65 mm 1385 × 333 × 220 mm 9 pieces 2.4 kg 23.9 kg
+1500 mm 1570 × 106 × 65 mm 1685 × 333 × 220 mm 9 pieces 3.4 kg 33.6 kg
+Product Description and Visual Reference
+Product imagery
+Manufacturer Profile
+Certifications and Compliance Evidence
+Manufacturer Export Fulfillment Evidence
+Consolidated shipment overview
+Timeframe / period Consolidated product categories and HS codes Target region / major markets Consolidated volume / shipment profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial batch; 120 kg gross weight
+Procurement due-diligence checklist
+Supplier Trade Data Disclaimer
+Buyer FAQ and Procurement Checklist
+Pre-order due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+IP65 ingress protection
+IK10 impact rating stated in product documentation
+20 W, 2 ft model
+Stated supply capacity: 50,000 pieces per month
+Model and size
+D4; 2 ft / approximately 600 mm; model title specifies 20 W
+SMD2835
+At 5000 K and CRI above 80: 2,600 lm PROLine or 3,200 lm PRIMEline for the 20 W configuration
+IP65 and IK10 stated in product documentation
+ON/OFF; optional 1–10 V, DALI-2, mesh, Zigbee and Casambi control. PIR or microwave sensors are listed as options.
+Product title specifies a ready emergency option rated 4 W for 3 hours; confirm selected configuration and applicable test documentation before order.
+Ceiling mounted, suspended or rotatable wall mounted; recommended mounting height 2–8 m.
+Stated capacity: 50,000 pieces per month. Stated lead time: 5–15 business days; confirm schedule against order volume and agreed configuration.
+20 W; additional 30–42 W options appear in series data
+20 W: 2,600 lm PRO / 3,200 lm PRIME at 5000 K, CRI >80
+30–42 W configurations listed
+40–62 W configurations listed
+Confirm exact model code and driver setting
+Product documentation lists selectable power via DIP switch for certain configurations, 3-CCT selection and several control options. Exact combinations depend on model and driver selection.
+Verify the ordered model, input supply, dimming/control interface, through-wiring arrangement and accessory configuration against approved submittals.
+Isolate the electrical supply and verify absence of voltage before installation or service. Installation must be performed by a qualified electrician in accordance with applicable local electrical codes.
+Mount using the approved ceiling, suspension or wall-mounting method. Maintain the stated 2–8 m recommended mounting-height range where applicable.
+1.6 kg
+16.9 kg
+2.4 kg
+23.9 kg
+3.4 kg
+33.6 kg
+The records below are displayed with their stated issuing body, identifier and scope. Certificate evidence for other luminaire categories or corporate systems is not, by itself, confirmation that the specific D4 model is covered. Buyers should match the ordered model and configuration to the certificate schedule and obtain current documents for the destination market.
+TUV/GS
+Certificate: Z1A 18 06 05099 001
+Issuer: TÜV SÜD Product Service GmbH
+TUV-LVD
+Certificate: N8A 18 06 05099 003
+TUV-EMC
+Certificate: AE 50327768 0001
+Issuer: TÜV Rheinland LGA Products GmbH
+Certificate: AN 50326843 0001
+RoHS Certificate
+Certificate: DER17121R001
+IK10 Test Report
+Report: LCS180904034BS
+Standard: IEC 62262:2002.
+SAA Certificate
+Certificate: SAA201781
+Issuer: SAA Approvals Pty Ltd
+Certificate: SAA202174
+ISO 9001:2015
+Certificate: 130637
+ISO 14001:2015
+Certificate: 130638
+Certificate: AT18240EC200491
+Stated scope: specified D6 tri-proof light model list.
+Certificate: AT18240SC200244
+IP67 Test Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+6022d3f415af1d12  19454346_s-w800xh800.jpg
+30aaac30a572371e  31180075_s-w800xh800.jpg
+d0f73f3013d56723  31180098_s-w800xh800.jpg

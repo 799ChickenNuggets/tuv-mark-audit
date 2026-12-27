@@ -1,0 +1,15 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  038c1e8900dd151601e0b68e8b882270e228f546de527b2df6b49077e4225773
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate Holder:
+iCare Medical Co., Ltd. Room 202, Downtown Paradise
+This certificate is no longer valid.
+
+Link text in the register page
+Certificate No. SX 60076250

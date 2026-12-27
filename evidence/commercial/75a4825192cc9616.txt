@@ -1,0 +1,30 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  75a4825192cc9616eb73af4ebfefcac667af0938a64a185b35c974c34127a82b
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. AN 50100760
+Certificate Holder
+Severin Elektrogeräte GmbH
+Röhre 27
+59846 Sundern
+Germany
+Certificate Number
+AN 50100760
+Certified Product
+Bottle Warmer (Baby Bottle Warmer)
+Model Designation:
+3176
+Fulfilled Standards
+EN 60335-2-15:2002+A1
+EN 60335-1:2002+A1+A11+A12
+EN 50366:2003+A1
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2007-02-05
+This certificate is no longer valid.

@@ -1,0 +1,149 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  70091ee893f1e03571ccb48595ec499921398c38a2d6be7fe32d6ec3fa5f5835
+
+Page title
+100W LED Floodlight for High-Mast Area Lighting
+
+Selected text in the captured page
+100W IP66 LED Floodlight for High-Mast and Industrial Area Lighting
+Key attributes
+Other recommendations for your business
+2 ft 20 W IP65 LED Moisture-Proof Lamp with Optional 4 W Emergency Backup
+D5 IP65 LED Moisture-Proof Light with Selectable CCT and DIP Power, 600–1500 mm
+5 ft 60 W D5 LED Moisture-Proof Light with DIP Power and 3-CCT Selection
+150W LED Outdoor Flood Light, 22,500 lm, IP66, 5-Year Warranty
+900W LED Sports Ground Floodlight with Meanwell Driver for Stadiums and Arenas
+1000W Modular LED Sports Floodlight IP65 for Stadiums and Sports Grounds
+600W LED Basketball Court Floodlight, 96,000 lm, IP65, Meanwell ELG/HLG Driver
+300 W LED Sports Ground Floodlight IP66 with Dimming and Selectable Optics
+200W LED Stadium Floodlight with 25,000 lm Output for Sports Grounds
+600W IP65 LED Sports Ground Floodlight, Aluminum and PC, 96,000 lm Output
+100W High-Mast LED Lighting Fixture, Model DR-FL100-EG1
+Product attributes
+Model number DR-FL100-EG1
+Brand DUALRAYS or OEM
+Origin Shenzhen, China
+Input voltage AC 85–277V, 50/60Hz (listing specification)
+Power 100W
+Efficacy 150 lm/W (listing specification)
+CCT 3000K, 4000K, 5700K, or 6500K ±200K
+CRI >70 Ra; >80 Ra option
+Beam angle 10°, 25°, 45°, 60°, 90°, or 130° × 30° polarized optic; additional series optics are listed in the reference data below
+Ingress protection IP66 in product attributes; the supplied reference series table separately lists IP65
+Power factor >0.95
+LED lifetime >50,000 hours (product attribute); reference series specifies 62,000 hours at Ta=30°C, L70
+Operating temperature −40°C to +50°C (reference series specification)
+Mounting options Ground, wall, ceiling, or pipe mounting
+Supply ability 50,000 pieces per month (manufacturer-stated capacity)
+Minimum order quantity 1 piece
+Price Negotiated after inquiry
+Delivery time 5–15 business days, subject to order confirmation and configuration
+Payment terms L/C, T/T, or Western Union
+Packaging Standard packaging; OEM and ODM packaging options are listed
+Listed certifications CE, RoHS, LM-79, LM-80, TÜV/GS, SAA, RCM, CB, and D-Mark available; verify product model and certificate scope before procurement
+Technical description and configuration options
+Reference model series
+Parameter 50W 100W 150W 200W 300W
+Model DR-FL050-CGXX DR-FL100-CGXX DR-FL150-CGXX DR-FL200-CGXX DR-FL300-CGXX
+System efficacy 120–125 lm/W
+Lumen output 6,500 ±5% 12,500 ±5% 18,750 ±5% 25,000 ±5% 37,500 ±5%
+Dimensions A × B × C 389 × 297 × 57 mm 389 × 297 × 57 mm 437 × 346 × 57 mm 493 × 379 × 57 mm 582 × 444 × 60 mm
+Voltage reference AC 200–240V, 50/60Hz; AC 100–277V optional
+LED source / SDCM SMD3030 / <5
+Standard CCT / CRI 5000K standard; 3000K, 4000K, 5700K, and 6500K optional / CRI >70 Ra, >80 Ra option
+Other reference data THD <10%; UGR <25; IP65; Class I; 100,000 switching cycles; 62,000 hours at Ta=30°C, L70
+Reference packaging data
+Model Net weight Outer carton (mm) Gross weight Quantity/carton
+DR-FL050-CGXX 3.6 kg 355 × 350 × 165 4.5 kg 1 piece
+DR-FL100-CGXX 3.8 kg 355 × 350 × 165 4.7 kg 1 piece
+DR-FL150-CGXX 4.5 kg 415 × 410 × 175 5.8 kg 1 piece
+DR-FL200-CGXX 5.7 kg 475 × 470 × 195 7.3 kg 1 piece
+DR-FL300-CGXX 9.3 kg 475 × 470 × 195 11.5 kg 1 piece
+Applications
+Installation, commissioning, and quality control
+Installation sequence
+Procurement quality-control checkpoints
+Identity and traceability Match model, rated power, serial or batch identification, carton labels, and purchase order documentation.
+Electrical and photometric checks Agree acceptance criteria and test method for input range, power, power factor, efficacy or lumen output, CCT, CRI, and selected beam distribution.
+Mechanical and ingress checks Inspect housing, glass, seals, mounting interface, finish, and cable entries. Request test evidence for the exact model where project requirements call for an IP rating.
+Materials and tolerances The reference identifies an aluminum housing and toughened-glass lens. Confirm alloy, glass specification, critical dimensions, and tolerance limits in the approved drawing or order specification.
+Documents and tests Align any inspection report, LM-79/LM-80 evidence, electrical safety report, EMC report, RoHS documentation, and third-party inspection scope with the supplied model and configuration.
+Manufacturer profile
+Certificates and compliance records
+Export fulfillment evidence and market footprint
+Consolidated shipment overview
+Period Product category and HS code Target region Shipment profile
+August 2025 Metal LED electric luminaires · HS 940549900000 Panama One documented commercial batch; recorded gross weight 120 kg.
+Buyer due-diligence checks
+Buyer FAQ and procurement checklist
+Procurement due-diligence checklist
+Manufacturer information on file
+Department Marketing Department
+Listed representative Cila Zhang, Sales Engineer
+Postal code 518125
+Address 6th Floor, Building 10, Gangzai Industrial Park, Furong Industrial Park, Xinqiao Industrial District, Shajing, Bao'an District, Shenzhen 518125, People's Republic of China
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+100W
+IP66
+Model number
+DR-FL100-EG1
+Input voltage
+AC 85–277V, 50/60Hz (listing specification)
+IP66 in product attributes; the supplied reference series table separately lists IP65
+50,000 pieces per month (manufacturer-stated capacity)
+Listed certifications
+CE, RoHS, LM-79, LM-80, TÜV/GS, SAA, RCM, CB, and D-Mark available; verify product model and certificate scope before procurement
+The listing identifies model DR-FL100-EG1 and IP66, while the supplied series reference uses DR-FL100-CGXX and states IP65. Confirm the exact suffix, optical configuration, voltage, ingress rating, and applicable certificate scope in the purchase specification.
+1–10V, DALI, PWM, or Zigbee
+Aluminum housing with toughened glass; listed electrical protections include open circuit, short circuit, over-voltage, and over-temperature
+The following comparison reproduces the supplied DR-FL…-CGXX family reference. It is not a substitute for confirmation of the listed DR-FL100-EG1 order configuration.
+50W
+150W
+200W
+300W
+Model
+DR-FL050-CGXX
+DR-FL100-CGXX
+DR-FL150-CGXX
+DR-FL200-CGXX
+DR-FL300-CGXX
+Voltage reference
+AC 200–240V, 50/60Hz; AC 100–277V optional
+SMD3030 / <5
+THD <10%; UGR <25; IP65; Class I; 100,000 switching cycles; 62,000 hours at Ta=30°C, L70
+3.6 kg
+4.5 kg
+3.8 kg
+4.7 kg
+5.8 kg
+5.7 kg
+7.3 kg
+9.3 kg
+11.5 kg
+Confirm the model suffix, wattage, input voltage, CCT, CRI, beam optic, ingress rating, driver, dimming interface, and surge-protection configuration against the approved order documents.
+Match model, rated power, serial or batch identification, carton labels, and purchase order documentation.
+Inspect housing, glass, seals, mounting interface, finish, and cable entries. Request test evidence for the exact model where project requirements call for an IP rating.
+Align any inspection report, LM-79/LM-80 evidence, electrical safety report, EMC report, RoHS documentation, and third-party inspection scope with the supplied model and configuration.
+Listed supply capacity
+The records below are displayed as supplied company certification and intellectual-property evidence. Certificate scope varies by product family; a certificate for a panel light, street light, high-bay light, tri-proof light, or other luminaire does not by itself establish conformity of model DR-FL100-EG1. Buyers should match the issuing body, model list, standards, validity, and scope to the ordered product.
+TÜV/GS
+No. Z1A 18 06 05099 001 · TÜV SÜD Product Service GmbH · Issued 2018-06-11 · Scope: fixed general-purpose luminaires (LED panel light).
+TÜV LVD
+No. N8A 18 06 05099 003 · TÜV SÜD Product Service GmbH · Issued 2018-06-11 · Scope: fixed general-purpose luminaires (LED panel light).
+No. SAA201781 · SAA Approvals Pty Ltd · Issued 2020-08-04 · Standards: AS/NZS 60598.2.5:2018 and AS/NZS 60598.1:2017 Inc A1.
+No. SAA201953 · SAA Approvals Pty Ltd · Issued 2020-08-13 · Standards: AS/NZS 60598.2.3:2015 and AS/NZS 60598.1:2017 Inc A1.
+RoHS certificate
+No. DER17121R001 · Shenzhen DE-Testing Detection Co., Ltd. · Issued 2018-03-15 · Scope: LED flood light; listed IEC 62321 series methods.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+6022d3f415af1d12  19454346_s-w800xh800.jpg
+939d06a19115480c  31180105_s-w800xh800.jpg
+9c22116ea29c4174  31180109_s-w800xh800.jpg

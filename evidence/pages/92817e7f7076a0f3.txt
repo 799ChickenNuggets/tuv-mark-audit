@@ -1,0 +1,152 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  92817e7f7076a0f3dc43a2d95ff89f96cd2616f54ed50265ec252a3fa5841a9c
+
+Page title
+60W IP66 LED Street Light for Roadway Projects
+
+Selected text in the captured page
+DUALRAYS 60W IP66 LED Street Light, 7,200–9,000 lm for Roadway Projects
+Key attributes
+Other recommendations for your business
+Dualrays S4 180W LED Street Light, 150 lm/W, IP66 for Roadway Lighting
+30W LED Street Light S4 Series with IP66 IK10 Protection and 100–277V Input
+DUALRAYS S4 Series 120W LED Street Light, IP66 Adjustable Roadway Luminaire
+150W LED Street Light, IP66 Die-Cast Aluminum, 18,000–22,500 lm Output
+SSL5 30W All-in-One Solar LED Street Light IP66 with 160 lm/W Efficiency
+Smart LED Street Light 180W, 140 lm/W, IP66 Dimming for Roadway Lighting
+Dualrays S4 Series 120W IP66 LED Street Light with Dimming and Control Options
+DUALRAYS S4 120W LED Street Light with IP66 Protection and Adjustable Head
+120 W IP66 LED Street Light with Zigbee or DALI Dimming and Roadway Optics
+120 W Integrated Solar LED Street Light with Die-Cast Aluminum Housing
+DUALRAYS S4 60 W LED Street Light
+Product Specifications
+Product model DR-ST060-DG1
+Rated power 60 W
+Lumen output 7,200–9,000 lm ±5%
+Input voltage and frequency AC 100–277 V, 50/60 Hz
+CCT options 3000 K, 4000 K, 5700 K or 6500 K ±200 K
+Color rendering CRI >70 Ra; >80 Ra option listed
+Power factor >0.95
+Power efficiency >92% (as listed in product attributes)
+System efficacy reference 120 lm/W; 150 lm/W optional in the series description
+Materials Aluminum, PC and toughened glass
+Ingress protection IP66
+Service-life statements L80/B10 at 50,000 h in product attributes; series description separately states >50,000 h at L70, Ta = 30°C
+Operating temperature −40°C to +50°C (series reference)
+Storage temperature −40°C to +65°C (series reference)
+Mounting interface Ø60 mm pipe diameter (series reference)
+Protection class Class I (series reference)
+Driver options Mean Well ELG/HLG or Sosen (series reference)
+Dimming options 0–10 V / 1–10 V, PWM, DALI or Zigbee; confirm selected control interface at order stage
+Beam distribution options Type I, Type II (long or medium), Type III (medium), Type IV or Type V (medium); confirm photometric configuration for the project
+Finish options Black RAL 9017 or white RAL 9016
+Origin Shenzhen, China
+Brand DUALRAYS or OEM
+Minimum order quantity 2 pieces
+Monthly supply capacity 50,000 pieces per month (supplier-stated)
+Packaging Standard package; OEM and ODM packaging available
+Payment terms L/C, T/T or Western Union
+Lead time 5–15 business days (listed; confirm against order quantity and configuration)
+Price Negotiated after inquiry
+Certification availability stated for product family CE, RoHS, LM-79, LM-80, TÜV/GS, SAA, RCM, CB and D-Mark listed as available. Verify the exact model, certificate scope and destination-market applicability before procurement.
+Reference Model Series
+Reference model Power Lumen output (±5%) Shared series parameters
+DR-ST060-DGX 60 W 7,200–9,000 lm
+DR-ST090-DGX 90 W 10,800–13,500 lm
+DR-ST120-DGX 120 W 14,400–18,000 lm
+DR-ST150-DGX 150 W 18,000–22,500 lm
+DR-ST180-DGX 180 W 21,600–27,000 lm
+Product Details and Technical Reference Images
+Installation and Operation Notes
+Manufacturer Profile
+Established 2010
+Employee range 50–100
+Business roles Manufacturer, distributor/wholesaler, exporter and seller
+Product context LED lighting, including street-lighting products and other luminaire categories represented in the supplied company documentation
+Certifications and Compliance Records
+SAA — LED Street Light
+SAA Certificate of Suitability
+IK10 Test Report
+RoHS Certificate
+ISO 9001:2015
+ISO 14001:2015
+TÜV/GS
+TÜV LVD
+TÜV EMC
+SAA Street-Light Record
+UL Certificate
+SAA Certificate
+CE EMC
+CE LVD
+IP67 Test Report
+IP69K Test Report
+National High-Tech Enterprise
+Utility Model Patent
+DUALRAYS EU Trademark
+DUALRAYS China Trademark
+Export Fulfillment Evidence and Recorded Market Activity
+Timeframe Consolidated product category and HS code Target region / market Consolidated shipment profile
+Aug 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial batch; recorded gross weight 120 kg.
+Procurement Due-Diligence Checklist
+Bulk Buyer FAQ
+Procurement Readiness Checklist
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+Input Voltage
+AC100～277V 50/60Hz
+USD155.68 to USD203.58
+60 W
+IP66
+Product model
+DR-ST060-DG1
+Input voltage and frequency
+AC 100–277 V, 50/60 Hz
+L80/B10 at 50,000 h in product attributes; series description separately states >50,000 h at L70, Ta = 30°C
+0–10 V / 1–10 V, PWM, DALI or Zigbee; confirm selected control interface at order stage
+Monthly supply capacity
+Certification availability stated for product family
+CE, RoHS, LM-79, LM-80, TÜV/GS, SAA, RCM, CB and D-Mark listed as available. Verify the exact model, certificate scope and destination-market applicability before procurement.
+The 60 W model identifier and attribute values are shown as supplied. The detailed series material uses the related designation DR-ST060-DGX; confirm the exact model suffix and approved configuration in the purchase specification.
+The manufacturer's series description lists the following wattage variants. Values are reference-series data and should be confirmed against the exact ordered model.
+Reference model
+DR-ST030-DGX
+30 W
+AC 100–277 V, 50/60 Hz; system efficacy 120 lm/W with 150 lm/W option; optional dimming and beam distributions; Ø60 mm pipe interface; Class I. Confirm detailed optical and electrical configuration per model.
+DR-ST060-DGX
+DR-ST090-DGX
+90 W
+DR-ST120-DGX
+120 W
+DR-ST150-DGX
+150 W
+DR-ST180-DGX
+180 W
+The following images are reproduced from the product detail material to support configuration review. Confirm final optical, control and installation details against the approved submittal for the ordered model.
+30 W and 60 W version reference.
+90 W, 120 W, 150 W and 180 W version reference.
+Product technical reference image.
+Technical reference illustration.
+Confirm the ordered luminaire model, input supply, wattage, CCT, beam distribution, dimming interface and mounting arrangement against the project schedule before installation.
+Maintain cable glands, seals and enclosure interfaces as designed to preserve the stated IP66 rating. Do not energize a unit with damaged seals, housing or wiring.
+Certificates and reports below are displayed as company-provided records. Scope is product-specific: several records concern LED street lights, while others apply to panel lights, flood lights, tri-proof lights, high-bay lights, trademarks, intellectual property or the company management system. Inclusion does not establish that every certificate applies to the DR-ST060-DG1. Verify certificate validity, model coverage, issuing-body records and destination-market requirements for the exact order.
+Certificate SAA201953; SAA Approvals Pty Ltd; issued 13 Aug 2020. Scope: LED Street Light. Standard listed: AS/NZS 60598.2.3:2015 and AS/NZS 60598.1:2017 Inc A1.
+Certificate SAA201953; SAA Approvals Pty Ltd; issued 13 Aug 2020. Scope: LED Street Light. Confirm model coverage with the certificate issuer.
+DER17121R001; Shenzhen DE-Testing Detection Co., Ltd.; issued 15 Mar 2018. Scope stated: LED Flood Light. Verify applicability to the ordered street-light model.
+Certificate 130637; NQA; issued 14 Dec 2021. Scope: R&D and production of LED lamps for export. Management-system certification; not a product approval.
+Certificate 130638; NQA; issued 14 Dec 2021. Scope: R&D and production of LED lamps for export. Management-system certification; not a product approval.
+Z1A 18 06 05099 001; TÜV SÜD Product Service GmbH; issued 11 Jun 2018. Scope: fixed general-purpose luminaires (LED Panel Light), not identified as the street-light model.
+N8A 18 06 05099 003; TÜV SÜD Product Service GmbH; issued 11 Jun 2018. Scope: fixed general-purpose luminaires (LED Panel Light).
+E8A 18 06 05099 002; TÜV SÜD Product Service GmbH; issued 15 Jun 2018. Scope: fixed general-purpose luminaires (LED Panel Light).
+Certificate SAA201953; SAA Approvals Pty Ltd. Product-specific street-light scope is stated; confirm current status and model listing with the issuing body.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+6022d3f415af1d12  19454346_s-w800xh800.jpg
+f19dc2005e8902fc  31180057_s-w800xh800.jpg
+939d06a19115480c  31180105_s-w800xh800.jpg
+9c22116ea29c4174  31180109_s-w800xh800.jpg

@@ -1,0 +1,53 @@
+Public page extract
+Source host  echucable-com.sell.everychina.com
+Source SHA-256  8a13a2a144797f137c75f394c11820c32245cebe59cd8581b8a635da3f2446b0
+
+Page title
+Shanghai Echu Wire & Cable Co.,Ltd - Quality
+
+Selected text in the captured page
+Quality
+Flat cable
+Elevator cable
+Pendant Cable
+Crane cable
+Single Core Wire
+Multicore Cable
+Electrical Cable
+Power Cable
+Solar Cable
+Control Cable
+Industrial Cable
+Computer Cable
+Drag Chain Cable
+Robot Cable
+Flexible Cable
+Shielded Cable
+UL1283 UL1284
+UL2464 UL2507 UL2570 UL2586
+LIYCY LIYY LIHH LIHCH Cable
+KV KIV VCT VCTF Cable
+High Temp. Cable
+Oil Resistance Cable
+UL1283 UL1284 (18)
+UL2464 UL2507 UL2570 UL2586 (81)
+Certifications
+R 50366983
+2017-01-16
+TUV RHeinland LGA Products GmBH
+ISO9001-2015(1)
+00117Q39178R0M/3200
+2017-10-30
+2020-10-30
+ISO9001-2015(2)
+ISO9001-2015(3)
+ISO9001-2015(4)
+ISO9001-2015(5)
+2018-03-06
+UL2464 UL1015 UL1007 UL1283 UL1284 UL2586 UL2587 UL2501 UL2570...
+2017-11-10
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+be5d564eeca63f1b  shanghai_echu_wire_cable_co_ltd.jpg

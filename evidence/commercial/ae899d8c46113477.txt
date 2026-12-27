@@ -1,0 +1,75 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  ae899d8c46113477b007b1235ca552cea228cb389c8867be1329c489efb5f12a
+
+Page title
+Product attestations matching "SMART 97"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "SMART 97" found 322 results.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+Ferrero Deutschland GmbH
+Germany
+TÜV PROOF, Spielzeug
+Entertainment Toy
+kinder ÜBERRASCHUNG T00 und kinder J...
+0000001974
+kinder ÜBERRASCHUNG T00 and kinder J...
+kinder ÜBERRASCHUNG T00 Crown Pets 2...
+kinder ÜBERRASCHUNG T00 Shipy Shapy ...
+kinder JOY Ugly Dolls European Gadge...
+kinder ÜBERRASCHUNG und kinder JOY T...
+kinder ÜBERRASCHUNG T00" und "kinder...
+Technical Toy
+kinder ÜBERRASCHUNG T00 Sea Action Game
+0000002006
+Hisense Visual Technology Co., Ltd.
+China (Mainland)
+License
+IoT Product
+aA8bcde, aU7bcd, aE8bcd, aU8bcd, aE7...
+1111303425
+Loewe Technology GmbH
+We. SEE 48 oled, We. SEE 55 oled, We...
+1111306220
+JIANGXI AVONFLOW HVAC TECH CO.,LTD.
+Certificate of Conformity
+Temperature Control
+TRCD35WT
+50596086
+TRCD39 The test standards are for co...
+50635461
+TRCH CoC w/o CNAS Logo
+TV-Set
+/ We. SEE 32, We. SEE 43, We. SEE 48...
+50675841
+PHEATON ASIA GROUP LIMITED
+Hong Kong
+Electrical Equipment
+PSD250-1U7-10V (PHEATON)
+50683075
+TRIC NB EU-Type Ex. Cert. 2014/53/EU
+Radio Equipment
+32A72KQ PRO, 42A88KQ PRO, 97A88KQ PR...
+69267980
+We. SEE 32, We. SEE 42, We. SEE 43, ...
+69268049
+PVG Holding B.V.
+Stufa a pellets di legna / Wood pellet stove
+Marchio commerciale / Trademark: QLI...
+K 3253 2022 C 06
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

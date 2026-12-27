@@ -1,0 +1,37 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  b0acd449f4b2fe884ba79d709adeb1b3c4280f7c3a2958baea9af68677ed9da1
+
+Page title
+Certificate No. AK 50686082
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+QINGDAO EVERUN MACHINERY
+CO., LTD
+NO. 101 SHENZHEN ROAD
+QINGDAO
+Shandong
+China (Mainland)
+Certificate Number
+AK 50686082
+Order Number
+178223040
+Certified Product
+Wheel Loader
+Model Designation:
+ER20 ER420+ ER420T+ Mtech5.5
+ER2500 ER2500F+ ER2500T+ Mtech5.5T
+Fulfilled Standards
+EN ISO 13766-1:2018
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2025-07-21
+Certificate Type
+Certificate of Conformity
+The certificate of conformity (CoC) refers to the product specified in the certificate. The certificate demonstrates that a product sample was tested and evaluated at a specific time, and found to be in conformity with the assessment requirements specified in the certificate.
+A CoC is relevant to importers and exporters to prove that products comply with local regulations.
+This certificate does not imply an assessment of the product’s production and does not permit the use of a TÜV Rheinland test mark.
+Further Information

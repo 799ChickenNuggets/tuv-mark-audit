@@ -1,0 +1,31 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  1b563e0e9458d3e1a03bb51f35772f0444b094d81b1cff6475243831de973344
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. S 50374951
+Certificate Holder
+Sunrise Rigging (Yancheng) Co.,Ltd
+No.38, Cao Yankou Industrial Park,
+Shanggang Town, Jianhu County,
+Yancheng City
+224700 Jiangsu
+China (Mainland)
+Certificate Number
+S 50374951
+Certified Product
+Ratchet Tie Down
+Model Designation:
+HSL05206
+Fulfilled Standards
+EN 12195-2:2000
+AfPS GS 2014:01 Par. 3.1
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2018-01-24
+This certificate is no longer valid.

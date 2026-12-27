@@ -1,0 +1,32 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  730b7057d0cc2736162a1ccd690647a8aec344a6ce98abad47ebf012a45baeb6
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. R 50555999
+Certificate Holder
+Huawei Solar limited
+No. 5, 17/F, Strand 50,
+Bonham Strand, Sheung Wan
+Hong Kong
+China (Mainland)
+Certificate Number
+R 50555999
+Certified Product
+PV-Inverter (Grid-connected PV Inverter)
+Model Designation:
+FU-SUN-3K-G05-1 FU-SUN-12K-G05 FU-SUN-15K-G05
+Fulfilled Standards
+IEC 62109-1:2010
+IEC 62109-2:2011
+EN 62109-1:2010
+EN 62109-2:2011
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2022-12-05
+This certificate is no longer valid.

@@ -1,0 +1,15 @@
+Public page extract
+Source host  www.gesetze-im-internet.de
+Source SHA-256  c5b3979c9bc09b6c505e548497b5cc17fb6fb05550601fa55b321c5df72965ec
+
+Page title
+§ 24 ProdSG - Einzelnorm
+
+Selected text in the captured page
+Gesetz über die Bereitstellung von Produkten auf dem Markt * (Produktsicherheitsgesetz - ProdSG) § 24 Pflichten des Herstellers und des Einführers
+Pflichten des Herstellers und des Einführers
+(1) Der Hersteller hat dafür Sorge zu tragen, dass die von ihm hergestellten verwendungsfertigen Produkte mit dem geprüften Baumuster übereinstimmen.
+(3) Der Hersteller hat bei der Gestaltung des GS-Zeichens die Vorgaben der Anlage und die vom Ausschuss für Produktsicherheit ermittelten Spezifikationen zu beachten.
+(4) Der Hersteller darf kein Zeichen verwenden und mit keinem Zeichen werben, das mit dem GS-Zeichen verwechselt werden kann.
+das Datum der Prüfung nach Satz 1,
+Barrierefreiheitserklärung

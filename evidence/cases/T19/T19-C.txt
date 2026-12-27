@@ -1,0 +1,42 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  114e5c136f0c0c9151aadd6c16f2467af7de895de1fe442a77a8331c3098023e
+
+Page title
+Certificate No. AM 50257603
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+QINGDAO EVERUN MACHINERY
+CO., LTD
+NO. 101 SHENZHEN ROAD
+QINGDAO
+Shandong
+China (Mainland)
+Certificate Number
+AM 50257603
+Order Number
+1150001416
+Certified Product
+Wheel Loader
+Model Designation:
+ER06 ER12 ER16 ER20
+Fulfilled Standards
+2006/42/EC - Annex I/05.2006
+EN 474-3:2006+A1
+EN 474-1:2006+A4
+EN 474-1:2006+A4/AC
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2015-05-28
+Certificate Type
+Certificate of Conformity (Module A)
+CoC (Certificate of Conformity)
+Certificate of Conformity
+The certificate of conformity (CoC) refers to the product specified in the certificate. The certificate demonstrates that a product sample was tested and evaluated at a specific time, and found to be in conformity with the assessment requirements specified in the certificate.
+A CoC is relevant to importers and exporters to prove that products comply with local regulations.
+This certificate does not imply an assessment of the product’s production and does not permit the use of a TÜV Rheinland test mark.
+The holder of the certificate is authorized to use this certificate in connection in with the EC declaration of conformity unless the product is altered.
+Further Information

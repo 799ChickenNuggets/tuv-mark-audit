@@ -1,0 +1,115 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  c82729f361409e06e9572cfeba2dfb3e75f3d8489fcaf0a749ea184536d473fb
+
+Page title
+Refrigerated Bakery Display Case with Ventilated Cooling
+
+Selected text in the captured page
+2100 mm Refrigerated Bakery Display Case with Ventilated Cooling and LED Lighting
+Key attributes
+Other recommendations for your business
+R290 Refrigerated Cake Display Case 410 L, 1200 × 700 × 1400 mm
+R290 Countertop Refrigerated Bakery Display Case 900 mm Wide, 120 L, +2 to +8°C
+HGG-B05 Refrigerated Bakery Display Case 1500 mm, 890 L, +2 to +8 °C
+LISA 66C Refrigerated Bakery Display Case 85 L, 660 × 530 × 730 mm
+I7 ROSA Curved Glass Cake Refrigerator Showcase, +2°C to +8°C with LED Shelves
+VERA 120TS Refrigerated Bakery Display Case, 600 L, 1200 mm, 2 to 8°C
+700L Refrigerated Bakery Display Case with Heated Glass and Stainless Steel Base
+HGG-B07 Refrigerated Cake Display Case, 1260 L, 2100 × 730 × 1370 mm
+Stainless Steel Refrigerated Bakery Display Case 814 L, 1800 mm, +2 to +8°C
+1500 mm Refrigerated Bakery Display Case with 500 L Capacity and White Marble Base
+Product Overview
+Key Product Features
+Product Specifications
+Product type Refrigerated bakery display case / dessert chiller
+Brand KOLDBLUE
+Model VERA DS; detailed description identifies VERA 210 DS
+Cabinet length 2100 mm
+Depth 700 mm
+Height options 1200 mm / 1400 mm
+Operating temperature -1°C to +10°C
+Temperature class 3M0, 3M1, 3M2, 3H1, as specified in the detailed description
+Cooling system Ventilated forced-air cooling system
+Refrigerant R290, as specified in the detailed description; confirm the final refrigerant configuration for the order
+Compressor Self-contained plug-in compressor
+Temperature controller Dixell digital thermostat, as specified in the detailed description
+Front glazing Double-glazed anti-fog front glass
+Shelf arrangement Base plus two glass shelves
+Shelf depth options 302 mm / 362 mm / 453 mm
+Loading capacity 80 kg/m²
+Lighting LED lighting below each shelf and in the top section
+Water management Built-in self-evaporation water tray
+Base material options Stainless steel or powder-coated galvanized steel
+Optional finish Multiple marble color selections
+Installation format Plug-and-play; remote condenser not required, according to the detailed description
+Application Refrigerated display of pastries, cakes and desserts
+Origin China
+Packaging Wooden crate
+Supply capacity 100 units per month
+Minimum order quantity 5 units
+Indicative lead time 25 days; confirm schedule against order configuration and shipment terms
+Price basis Negotiable
+Payment terms listed L/C, D/P, T/T, Western Union and ; agree the applicable method in the sales contract
+Certifications listed in product attributes CE, CB, SABER and GEMS; request applicable model- and destination-specific supporting documents
+Product Description
+Manufacturer Profile
+Certifications and Scope
+Export Fulfillment and Buyer Network
+Consolidated Shipment Overview
+Timeframe / Period Consolidated Product Categories and HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+2026 Q3 Display chiller showcases; HS 84185000 Pakistan Reported project-scale shipment comprising multiple display chiller units, with aggregate declared net weight of approximately 8.2 metric tonnes.
+Procurement Due-Diligence Checklist
+Buyer FAQ
+Pre-Order Due-Diligence Checklist
+Supplier's popular products
+Trade Alert - Delivery new products to you
+5000000-6000000
+Model Number
+Loading Capacity
+80 kg/m²
+Model
+Loading capacity
+Supply capacity
+Certifications listed in product attributes
+CE, CB, SABER and GEMS; request applicable model- and destination-specific supporting documents
+The product attributes identify the model as “VERA DS,” while the detailed description specifies “VERA 210 DS.” Confirm the exact model code and selected cabinet options on the quotation, drawings and order confirmation.
+The following certificate records are presented with their stated issuers, standards, dates and scopes. A certificate’s stated scope applies as recorded and should not be interpreted as blanket certification of every product model or configuration. Request current, destination-appropriate documents and verify model coverage before procurement.
+Certificate:
+TÜV SÜD Product Service GmbH
+EN 60335-2/A2:2006
+AE 50204847 0001
+TÜV Rheinland LGA Products GmbH
+EC Council Directive 2004/108/EC
+AE 50204847 0002
+AE 50204847 0003
+ISO 9001
+AMT-CN-171165
+ISO 9001:2008
+Certificate records are historical entries dated 2017–2018. The listed ISO 9001 certificate states the 2008 edition and a management-system scope; it is not product-level certification. The CE-EMC certificate scopes name refrigerated cabinets, upright refrigerators or counter refrigerators as applicable. Verify current validity, amendments and specific model coverage directly against original documentation and destination-market requirements.
+Reported project-scale shipment comprising multiple display chiller units, with aggregate declared net weight of approximately 8.2 metric tonnes.
+Reported consolidated showcase shipment exceeding 5 metric tonnes, accompanied by a small spare-parts component including condenser- and valve-related items.
+Recurring reported market activity combining standard commercial refrigeration units with model-specific configurations.
+Request recent bills of lading, commercial invoices, packing lists and product photographs for the intended model and shipment configuration.
+Confirm that the manufacturer, contracting party, invoice issuer, manufacturing address and customs-declaration entity are consistent or properly documented.
+Verify experience shipping to the intended destination and confirm applicable import, electrical-safety, refrigerant, environmental, energy-efficiency and labeling requirements.
+Approve the model code, cabinet dimensions, voltage, frequency, refrigerant, compressor arrangement, glass construction, temperature range and options in writing.
+Can the supplier provide inspection reports, material certificates or third-party test reports?
+Specify the documents required for the order, such as a factory inspection report, functional test record, temperature performance record, material test certificate where applicable, and destination-specific third-party testing or compliance documentation. The certificate records shown on this page have defined historical scopes; request current originals and verify relevance to the exact model and market.
+How should the stated 25-day delivery time be treated?
+What after-sales and technical support details should be agreed?
+Approve model code, drawings, options, dimensions and electrical configuration.
+Review certificate validity, stated scope and destination-market applicability.
+Document warranty, spare parts, technical support and after-sales responsibilities.
+PRIMA 1DF Upright Glass Door Freezer with 400 L Capacity and Dixell Control
+3.75 m Remote Multideck Display Fridge with 6 Heated Glass Doors
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+efea2d1ce5471c1f  22127060_s-w800xh800.jpg
+59e62ad8d75b166a  22127247_s-w800xh800.jpg
+15a362adcf291cd4  22127377_s-w800xh800.jpg
+e6e9d9dd48a18c17  22127487_s-w800xh800.jpg

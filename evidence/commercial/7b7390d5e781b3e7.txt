@@ -1,0 +1,137 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  7b7390d5e781b3e7d83f9054b7fed9136e2fd114948f0b096124086098240086
+
+Page title
+NBSB1-63 Miniature Circuit Breaker for AC Protection
+
+Selected text in the captured page
+NBSB1-63 Miniature Circuit Breaker 6 kA, 1–4 Pole AC Protection
+Key attributes
+Other recommendations for your business
+BM60 20A Type C Miniature Circuit Breaker, DIN Rail Mount, 50/60 Hz
+NBSe N30-32 1P+N Miniature Circuit Breaker 32A 230V Type C
+NBSB1-63 1P 40A Miniature Circuit Breaker, 6kA AC 50/60Hz Overload Protection
+BN60 Miniature Circuit Breaker 1–63 A, 10 kA, DIN Rail Mounted
+NB 10000 10 kA Miniature Circuit Breaker for Industrial AC Protection
+BN60 DC Miniature Circuit Breaker, 1000V, 35 mm DIN Rail, 1–4 Pole
+DZ47-63 Low Voltage Micro Circuit Breaker 1–63A, 230/400V, 35mm DIN Rail
+1P+N Miniature Circuit Breaker 230V 32A Type C, 3kA Breaking Capacity
+BM60 Type C Miniature Circuit Breaker 6kA 1P to 4P 220/415V for AC Protection
+NBSX1-63 Miniature Circuit Breaker 4-Pole 6 kA DIN Rail AC Protection
+NBSB1 Thermal Miniature Circuit Breaker
+Product Specifications
+Specification Value
+Product type Miniature circuit breaker; thermal/electrical circuit breaker
+Model number NBSB1-63
+Rated voltage 220 V / 440 V (attribute listing); series description specifies 230 V single-pole and 400 V for two-, three- and four-pole configurations
+Rated frequency 50/60 Hz
+Rated current range 1–63 A series range; manufacturer technical description lists standard trip-current options, subject to configuration confirmation
+Poles 1P, 2P, 3P and 4P
+Breaking capacity 6 kA
+Mechanical endurance More than 6,000 cycles per product attributes; detailed description states mechanical endurance below 10,000 cycles
+Electrical endurance Not less than 6,000 operations, as stated in the manufacturer description
+Applicable standards IEC/EN 60898; manufacturer description also references IEC 60898 and GB 10963
+Certification listed in product attributes CE, CCC
+Brand NBSe / OEM
+Place of origin China
+Packaging 240 pieces per carton
+Minimum order quantity 100 pieces
+Supply capability 400,000 pieces per month
+Price Negotiable
+Listed delivery time 10–20 days
+Payment terms Western Union, L/C, T/T
+Application and Performance
+Application environments
+Series operating data stated by the manufacturer
+Test condition Test current Operating time Expected response
+30 ± 2 °C, cold state 1.13 × In At least 1 hour No release
+Immediately after the preceding test 1.45 × In Less than 1 hour Release
+Cold state; In ≥ 32 A 2.55 × In 1–60 seconds Release
+Cold state; In > 32 A 2.55 × In 1–120 seconds Release
+−5 to +40 °C; Type B 3 × In / 5 × In 0.1 seconds or longer / less than 0.1 seconds No release / release, respectively
+−5 to +40 °C; Type C 5 × In / 10 × In 0.1 seconds or longer / less than 0.1 seconds No release / release, respectively
+−5 to +40 °C; Type D 10 × In / 20 × In 0.1 seconds or longer / less than 0.1 seconds No release / release, respectively
+Construction and Product Details
+Installation and operation considerations
+Manufacturer Profile
+Certification and Test Documentation
+RCCB CB Testing Report
+BN60 10 kA CB Testing Report
+ISO 9001:2015
+RCCB NBSL1-100 CE
+MCB NBSB1-63 CE
+RCCB BF62 CE
+Manufacturer Export and Fulfillment Profile
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+2026-06-04 MCB components and mechanical parts (85389019, 73209090, 73181510, 73182310, 73182400, 39269099); corrugated paperboard packaging (48191000) Vietnam Approximately 227,000 component pieces and 892 packaging pieces
+Bulk-buyer due-diligence checklist
+Bulk Procurement FAQ
+Procurement team checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+1000000-1200000
+Model Number
+10-20days
+Model
+Breaking capacity
+Commercial and technical parameters consolidated from the product attributes and manufacturer description.
+Model number
+Rated voltage
+220 V / 440 V (attribute listing); series description specifies 230 V single-pole and 400 V for two-, three- and four-pole configurations
+1–63 A series range; manufacturer technical description lists standard trip-current options, subject to configuration confirmation
+IEC/EN 60898; manufacturer description also references IEC 60898 and GB 10963
+Certification listed in product attributes
+Voltage and current selections depend on the pole count and product configuration. Confirm the required rated current, trip curve, rated voltage and applicable market standard against the selected part number before order approval.
+Cold state; In ≥ 32 A
+Cold state; In > 32 A
+Match pole count, rated voltage, rated current and trip characteristic to the circuit design and applicable local requirements.
+The manufacturer identifies NBSe as its registered trademark and describes its business focus as low-voltage appliances, power distribution, electrical equipment and industrial automation equipment. Its company profile references ISO 9001:2008 and product standards and approvals including IEC 60947, IEC 60898, CB, SAA, TÜV, CE, NOM, RoHS, PCT and CCC.
+Company-level statements describe the manufacturer’s broader operations. Product specifications and approvals should be verified against the exact NBSB1-63 configuration and shipment documentation.
+The records below are presented by certificate name, issuing body, standard and stated scope. The listed certificates cover defined products or activities; they do not establish blanket certification for every NBSB1-63 configuration. Confirm model, ratings, certificate validity and destination-market requirements against the original documents.
+Certificate no.:
+HU-001389-M1
+TÜV Rheinland InterCert Kft.
+IEC 60898-1:2002, Edition 1, with A1/A2 EU Group Differences
+2016-01-25
+1317GQ10005R1M
+Design, development, production and service of miniature circuit breakers, earth-leakage circuit breakers and molded-case circuit breakers within the qualification certificate scope
+2017-12-01
+AN 50285263 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+2015-04-16
+AN 50293384 0001
+2015-04-01
+AN 50282314 0001
+2015-05-15
+2026-05-05 to 2026-05-06
+2026-06-04
+2026-06-23
+2026-07-08
+What after-sales and technical support terms are stated?
+Validate product approvals and destination compliance for the exact model and configuration.
+Specifications, performance metrics, certification details and export records are synthesized from manufacturer documentation, third-party databases and customs data. This information is for reference only and is not a guarantee of absolute accuracy or timeliness. Buyers should independently verify product and supplier details before placing orders or transferring payments. ECER and its affiliates do not endorse, certify or guarantee any supplier, product or supplier conduct, and assume no liability for the accuracy of supplier-provided information.
+ABN103C 3-Pole Magnetic Molded Case Circuit Breaker 15–100 A IEC 60947-2
+BF62 Residual Current Circuit Breaker 2P 4P 6 to 63 A for Electrical Protection
+NBSM30-125 Industrial Miniature Circuit Breaker 100A 230/400V AC 6kA DIN Rail
+NBSe ABN203C Three Pole MCCB, 100–250 A, 750 V Insulation Rating
+GV2-ME32C Motor Protection Circuit Breaker 24–32 A Thermal Magnetic Trip
+BF62 Residual Current Circuit Breaker 6–63 A, 6 kA RCCB for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 2P or 4P, 240/415 V
+ABN 400A Three-Pole Molded Case Circuit Breaker for Power Distribution
+BM60 2P Miniature Circuit Breaker 20A, 4.5kA or 6kA Breaking Capacity
+NBX1-80 2-Pole Miniature Circuit Breaker, 6 kA, 220V/440V AC
+BM60 Miniature Circuit Breaker 2 Pole 12A with 6kA Breaking Capacity
+DZ47-63 Type B Miniature Circuit Breaker 1–63 A, 3 kA, 1P to 4P
+NBSX1-63 3-Pole 63A Type C Miniature Circuit Breaker 6kA
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+856d8acc6d380c60  24593756_s-w800xh800.jpg
+22eca76bf9426c60  24594248_s-w800xh800.jpg
+652afa0c7bff1cb9  24594455_s-w800xh800.jpg

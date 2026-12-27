@@ -1,0 +1,16 @@
+Public health authority notice · text extract
+Source host  www.aemps.gob.es
+Source SHA-256  b679cb6dedbe8a6283a095db13863ac1c5dd0cf825640779dd43e9649e5cf78f
+
+La AEMPS informa sobre la detección de un certificado de marcado CE falsificado de la empresa Guangzhou Mecan Medical Limited | AEMPS
+
+Formato pdf
+Fecha de publicación: 30 de septiembre de 2021
+Categoría: productos sanitarios, certificado CE falso
+Referencia: PS, 30/2021
+La Agencia ha recibido una comunicación de las autoridades sanitarias alemanas, relativa a la detección de un certificado de marcado CE falsificado
+Los productos afectados son electrocardiógrafos, detectores de ictericia transcutánea, espirómetros y desfibriladores externos automáticos, del fabricante chino Guangzhou Mecan Medical Limited
+Las autoridades sanitarias alemanas han notificado a la Agencia Española de Medicamentos y Productos Sanitarios (AEMPS) la detección de un certificado de marcado CE falsificado.
+De acuerdo con la información facilitada, se ha detectado un certificado de marcado CE falsificado con número 0123/G1.067514.0018 del Organismo Notificado TÜV SÜD Product Service GmbH Zertifizierung Medizinprodukte cuyo número de identificación es el 0123, para los productos electrocardiógrafos, detectores de ictericia transcutánea, espirómetros y desfibriladores externos automáticos, en el que aparece como fabricante la empresa Guangzhou Mecan Medical Limited, China.
+Asimismo, se informa de que TÜV SÜD Product Service GmbH Zertifizierung Medizinprodukte ha emitido un certificado de marcado CE con el mismo número 0123/G1.067514.0018 para el fabricante Beijing M&B Electronic Instruments CO. Ltd, China, y no para el fabricante Guangzhou Mecan Medical Limited, China, tal y como parece indicado en el documento falsificado.
+Lo que se comunica a efectos de control de mercado.

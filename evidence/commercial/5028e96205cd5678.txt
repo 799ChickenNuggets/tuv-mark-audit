@@ -1,0 +1,42 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  5028e96205cd567828714c65afc6a10aa6d73aad9ccbcfa0d14fc05c15dfc523
+
+Page title
+证书号码 AN 50313305
+
+Selected text in the captured page
+联系我们
+有效证书
+证书持有人
+INTEX DEVELOPMENT COMPANY LIMITED
+9th Floor, Everbright Centre,
+108 Gloucester Road,
+Wanchai,
+中国香港特别行政区
+证书号码
+AN 50313305
+订单号
+154049253
+获证产品
+漩涡温水浴装置 (Spa)
+型号:
+SPJ-HS-20-1 SPJ-HS-20-2
+测试标准
+Council Directive 2006/95/EC - Annex I
+EN 62233:2008
+EN 60335-2-60:2003+A1+A2+A11+A12
+EN 60335-1:2012+A11
+此处所列之标准显示此证书签发时的状态。
+签发日期
+2015-06-26
+证书类型
+Certificate of Conf. Low Voltage D.
+CoC (Certificate of Conformity)
+The certificate of conformity (CoC) refers to the product specified in the certificate. The certificate demonstrates that a product sample was tested and evaluated at a specific time, and found to be in conformity with the assessment requirements specified in the certificate.
+A CoC is relevant to importers and exporters to prove that products comply with local regulations.
+This certificate does not imply an assessment of the product’s production and does not permit the use of a TÜV Rheinland test mark.
+The holder of the certificate is authorized to use this certificate in connection in with the EC declaration of conformity unless the product is altered.
+更多信息
+INTEX DEVELOPMENT COMPANY LIMITED的详细信息
+All product attestations of INTEX DEVELOPMENT COMPANY LIMITED

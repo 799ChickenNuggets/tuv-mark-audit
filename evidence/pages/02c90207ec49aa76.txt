@@ -1,0 +1,118 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  02c90207ec49aa76e61066c37d2ff7c4886ce057f0d9eb4a85d223aa24da0518
+
+Page title
+1200 mm Refrigerated Bakery Display Case | KOLDBLUE
+
+Selected text in the captured page
+1200 mm Plug-In Refrigerated Bakery Display Case with Curved Glass and LED Lighting
+Key attributes
+Other recommendations for your business
+R290 Refrigerated Cake Display Case 410 L, 1200 × 700 × 1400 mm
+R290 Countertop Refrigerated Bakery Display Case 900 mm Wide, 120 L, +2 to +8°C
+HGG-B05 Refrigerated Bakery Display Case 1500 mm, 890 L, +2 to +8 °C
+LISA 66C Refrigerated Bakery Display Case 85 L, 660 × 530 × 730 mm
+I7 ROSA Curved Glass Cake Refrigerator Showcase, +2°C to +8°C with LED Shelves
+VERA 120TS Refrigerated Bakery Display Case, 600 L, 1200 mm, 2 to 8°C
+700L Refrigerated Bakery Display Case with Heated Glass and Stainless Steel Base
+HGG-B07 Refrigerated Cake Display Case, 1260 L, 2100 × 730 × 1370 mm
+Stainless Steel Refrigerated Bakery Display Case 814 L, 1800 mm, +2 to +8°C
+1500 mm Refrigerated Bakery Display Case with 500 L Capacity and White Marble Base
+1200 mm Plug-In Refrigerated Bakery Display Case
+Product Specifications
+Specification Details
+Brand KOLDBLUE
+Model LISA 120R
+Cabinet length 1200 mm
+Depth 530 mm
+Height 730 mm
+Shelf depth 160 mm / 240 mm, optional
+Loading capacity 80 kg/m²
+Temperature classes 3M0, 3M1, 3M2 and 3H1
+Cooling system Ventilated air cooling
+Refrigerant R290, as stated in product documentation
+Temperature controller Dixell thermostat; described as a digital thermostat in the product details
+Front glass Curved, double-glazed tempered glass in the technical specifications
+Lighting Interior top-mounted LED light
+Condensate management Self-evaporation water tray
+Base Stainless steel
+Installation format Self-contained plug-in
+Optional accessory Display warmer; stated temperature range +35°C to +70°C
+Origin China
+Minimum order quantity 5 units
+Indicative supply capacity 100 units per month
+Indicative delivery time 25 days; confirm against order configuration and agreed schedule
+Packaging Wood crate
+Price basis Negotiation
+Payment terms listed L/C, D/P, T/T, Western Union and ; mutually agreed contract terms apply
+Product attribute certification listing CE, CB, SABER and GEMS; confirm certificate numbers, model coverage and destination applicability for the ordered configuration
+Manufacturer Profile
+Company Information Profile
+Company ANHUI SOCOOL REFRIGERATION CO., LTD.
+Established 2017
+Employee range 100–150
+Business roles Manufacturer, distributor/wholesaler and exporter
+Product focus Refrigerated and frozen display cabinets for commercial retail environments
+Certification Records
+CE-EMC — Refrigerated Cabinets
+CE-EMC — Upright Refrigerator
+CE-EMC — Counter Refrigerator
+ISO 9001 — Quality Management System
+Company Export Fulfillment and Global Buyer Network
+Representative Consolidated Shipment Overview
+Period Consolidated product categories and HS codes Target region / markets Consolidated volume / shipment profile
+2026 Q3 Display chiller showcases; HS 84185000 Pakistan Project-scale consignment of multiple display chiller units, with reported aggregate declared net weight of approximately 8.2 metric tonnes.
+2026 Q3 Refrigerated display cabinets and spare parts; HS 8418500090 and 8418999000 Ecuador Consolidated showcase shipment exceeding 5 metric tonnes, accompanied by a small spare-parts component including condenser- and valve-related items.
+Procurement Due-Diligence Checklist
+Bulk Buyer FAQ
+Product Details
+Installation and Operating Considerations
+Supplier's popular products
+Trade Alert - Delivery new products to you
+5000000-6000000
+Model Number
+Model
+Loading capacity
+80 kg/m²
+Curved, double-glazed tempered glass in the technical specifications
+Indicative supply capacity
+Product attribute certification listing
+CE, CB, SABER and GEMS; confirm certificate numbers, model coverage and destination applicability for the ordered configuration
+Confirm the final glass profile, temperature class, shelf selection, electrical rating, refrigerant configuration and any warmer accessory in the signed technical specification and order documents.
+The records below identify the certificate names, issuing bodies, stated standards, dates and documented scopes. Scope is shown as stated on each record; a certificate for a particular cabinet category or a management system should not be interpreted as blanket certification of every product, model or destination-market configuration. Verify current validity and the exact model coverage with the supplier and relevant certification body as part of procurement review.
+Certificate number:
+TÜV SÜD Product Service GmbH
+EN 60335-2/A2:2006
+AE 50204847 0001
+TÜV Rheinland LGA Products GmbH
+EC Council Directive 2004/108/EC
+AE 50204847 0002
+AE 50204847 0003
+AMT-CN-171165
+ISO 9001:2008
+Project-scale consignment of multiple display chiller units, with reported aggregate declared net weight of approximately 8.2 metric tonnes.
+Consolidated showcase shipment exceeding 5 metric tonnes, accompanied by a small spare-parts component including condenser- and valve-related items.
+Recurring regional activity combining standard commercial refrigeration units with model-specific configurations.
+Request recent bills of lading, commercial invoices, packing lists and product photographs that correspond to the intended model and shipment configuration.
+Cross-check the supplier, manufacturer, contracting, invoicing and customs-declaration entities, including the manufacturing address and any documented aliases.
+Confirm experience shipping to the destination country and check applicable import, electrical-safety, refrigerant, environmental, energy-efficiency and labeling requirements.
+Record the agreed model, dimensions, refrigerant, voltage and frequency, temperature class, compressor arrangement, glass construction, warranty and spare-parts terms in the purchase contract.
+Verify certificates against the issuing body and confirm that the scope and model identifiers match the ordered equipment and destination-market requirements.
+Can inspection records, material certificates or third-party test reports be provided?
+Define the required inspection plan before order confirmation. For applicable components, buyers may request material certificates (MTCs), incoming inspection records, production inspection results, electrical safety checks, operating-temperature verification and an independent pre-shipment inspection. Confirm the report format, sampling basis, acceptance criteria, responsible laboratory or inspector, costs and release conditions in writing.
+How should the stated 25-day delivery time be treated?
+What after-sales and technical support terms should bulk purchasers secure?
+Load products without blocking the designed airflow paths and observe the stated loading capacity of 80 kg/m².
+PRIMA 1DF Upright Glass Door Freezer with 400 L Capacity and Dixell Control
+3.75 m Remote Multideck Display Fridge with 6 Heated Glass Doors
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+efea2d1ce5471c1f  22127060_s-w800xh800.jpg
+59e62ad8d75b166a  22127247_s-w800xh800.jpg
+15a362adcf291cd4  22127377_s-w800xh800.jpg
+e6e9d9dd48a18c17  22127487_s-w800xh800.jpg

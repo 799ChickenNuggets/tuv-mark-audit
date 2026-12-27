@@ -1,0 +1,43 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  f8919bbcb5f689b43de8d5cb32952bf3884c4f58d1c587bb316c4e34fd345262
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. AN 50619202
+Certificate Holder
+Xiamen Eahunt Electronics Co.,Ltd.
+Room 755, Venture Building,
+Venture Park, Torch High-tech Zone,
+Xiamen,
+Fujian
+China (Mainland)
+Certificate Number
+AN 50619202
+Certified Product
+Power Supply (SWITCHING POWER SUPPLY)
+Model Designation:
+EA012-xxxx-yyyywG; EA012-xxxx-yyyylG;
+EA012-xxxx-yyyywE; EA012-xxxx-yyyylE;
+EB012-xxxx-yyyywG; EB012-xxxx-yyyylG;
+EB012-xxxx-yyyywE; EB012-xxxx-yyyylE;
+EA018-xxxx-yyyyWG; EA018-xxxx-yyyyLG;
+EA018-xxxx-yyyyWE; EA018-xxxx-yyyyLE;
+EB018-xxxx-yyyyWG; EB018-xxxx-yyyyLG;
+EB018-xxxx-yyyyWE; EB018-xxxx-yyyyLE;
+EA024-xxxx-yyyyPG; EA024-xxxx-yyyyPE;
+EB024-xxxx-yyyyPG; EB024-xxxx-yyyyPE
+Fulfilled Standards
+EN IEC 61558-1:2019
+EN 61558-1:2005+A1
+EN 61558-2-16:2009+A1
+EK1 527-12 Rev. 2
+EK1 557-13
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2024-02-02
+This certificate is no longer valid.

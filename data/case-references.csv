@@ -1,0 +1,35 @@
+case,reference,report_model_or_date,location,link_level
+T01,AN 50313305 0001,15077277 001,Visible face,base
+T02,AE 50486725 0001,50100864 001,Visible face,base
+T03,AE 50392264 0001,50100760 001,Visible face,base
+T04,AE 50606998 0001,50053848 001,Visible face,digits
+T05,AE 50343218 0001,50107428 001,Visible face,digits
+T06,AN 50326843 0001,17048236 001,Visible face,digits
+T07,AE 50204847 0001,15043932 001,Visible face,digits
+T07,AE 50204847 0002,15043932 002,Visible face,digits
+T07,AE 50204847 0003,15043932 003,Visible face,digits
+T08,R 50557065 0001–0003,01-ZYF-CN223PIA 001,"Constructional Data Form, appendix 1.0, comparison PDF p. 1",base
+T09,AM 50333074 0001,17707013 001,"Gallery composite, certificate and report cover",base
+T10,AM 50265397 0001,15050425 003,Face and licence line,base
+T11,AM 50484233 0001,15020069 020,PDF p. 1,base
+T11,S 50477665 0001,01-WM-15020069 020,PDF p. 2,base
+T12,S 50441636 0001,01-TT-15061976 005,PDF p. 1,base
+T12,AM 50445374 0001,15061976 005,PDF p. 2,base
+T13,AM 50208418 0001,15041948 001,PDF p. 1,base
+T14,S 50322594 0001,01-SCJ-15088313 001,PDF p. 2,base
+T14,AM 50322598 0001,15088313 001,PDF p. 4,base
+T15,AM 50400384 0001,50121692 001,PDF p. 1,base
+T16,M8A 119720 0002 Rev. 00,704352301001-00,PDF p. 1–3,version
+T17,BP 60174154 0001,Variant 3211060,Declaration on datasheet p. 1,base
+T18,BP 60172944 0001,Variant 100336,Declaration on datasheet p. 1,base
+T19,AM 50257603 0001,ER08 4WD,Published product text plus sales PDF p. 2,base
+T19,AM 50257603 0001,ER25 4WD,Published product text plus sales PDF p. 1,base
+T20,R 50692707 0001,CN25M8UE 001,Safety document p. 2,base
+T20,AN 50692708 0001,CN25M8UE 001,Safety document p. 5,base
+T21,S 50638719 0001,15084780 005,PDF p. 1–2,base
+T22,S 50374951 0001 (unclear),2018-01-24,"Second panel, low resolution",base
+T23,AM 50189678 0001,16800012 002,"Individual image and 2024 catalogue, p. 30",base
+T24,S 50423320 0001,01-TT-50201889 001,"Individual image and 2024 catalogue, p. 30",base
+T25,S 50423317 0001,01-TT-50201888 001,"Individual image and 2024 catalogue, p. 30",base
+T26,CN21OJTA 006,Order 244469877 in the comparison copy,"Both reports, p. 1 and label plates. Supporting letter, pp. 3–4.",linked_order
+T27,S 50280090 0001,01-SCJ-15069435 001,"Type and load columns, second model",base

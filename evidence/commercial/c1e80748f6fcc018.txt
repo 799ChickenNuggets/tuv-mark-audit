@@ -1,0 +1,149 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  c1e80748f6fcc01840a9f8e022dc5dc16d91014240ab72f92292df939272c59d
+
+Page title
+NBSL1-100 RCCB Residual Current Circuit Breaker
+
+Selected text in the captured page
+NBSL1-100 RCCB Residual Current Circuit Breaker, 2-Pole or 4-Pole, Up to 100 A
+Key attributes
+Other recommendations for your business
+BF62 Residual Current Circuit Breaker 2P 4P 6 to 63 A for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 6 kA RCCB for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 2P or 4P, 240/415 V
+4 Pole RCCB Circuit Breaker 40A 30mA for 400V Three-Phase Systems
+BF62 Double Pole RCCB 40 A 30 mA Residual Current Circuit Breaker
+BF62 RCCB Residual Current Circuit Breaker 6–63 A 10–300 mA DIN Rail
+NBSL1-100 100 A 4P Residual Current Circuit Breaker, 30–300 mA, 50/60 Hz
+BF62 40A Residual Current Circuit Breaker, 230V 1P+N, Flame-Resistant Housing
+NBSL1-100 Residual Current Circuit Breaker 100 A 230/415 V Type A or AC
+4-Pole 25A 30mA Type A RCCB Residual Current Circuit Breaker 50/60Hz
+100 A RCCB Residual Current Circuit Breaker for Civil Housing
+Technical Specifications
+Parameter Specified value
+Model number NBSL1-100
+Product type Residual Current Circuit Breaker (RCCB)
+Rated current 16 A–100 A product attribute range; the application description states up to 63 A. Confirm the exact model rating before purchase.
+Rated voltage 400 V product attribute; description references 240 V for 2-pole and 415 V for 4-pole configurations
+Rated frequency 50/60 Hz product attribute; detailed technical parameter lists 50 Hz
+Residual-current trip settings 30 mA, 100 mA, and 300 mA listed as product attributes; detailed description lists 30 mA and 100 mA
+Pole configurations 2-pole and 4-pole
+Modular size 4 modules per way, as stated for the referenced 4-pole technical configuration
+Electrical standard references IEC/EN 61008-1 and GB 16916.1 cited in product description; IEC 61008-1 listed in product attributes
+Mechanical life 8,000 operations (manufacturer-listed attribute)
+Origin China
+Warranty 2 years, as listed in product attributes; confirm terms for the purchase order
+Minimum order quantity 100 pieces
+Supply ability 30,000 pieces per month in product attributes
+Packaging Export carton
+Indicative delivery time 10–20 days in product attributes; delivery timing is order- and configuration-dependent
+Payment terms L/C, T/T, or Western Union listed in product attributes; agree final terms in the order contract
+Price Negotiable
+Brand NBSE or OEM
+Operating Principle and Application
+Installation and commissioning checks
+Reference Model Series
+Reference model Type Poles Rating
+RCD4/AC-1630 Type AC RCD 4-pole 16 A, 30 mA
+RCD4/AC-2530 Type AC RCD 4-pole 25 A, 30 mA
+RCD4/AC-4030 Type AC RCD 4-pole 40 A, 30 mA
+RCD4/AC-6330 Type AC RCD 4-pole 63 A, 30 mA
+RCD4/AC-63100 Type AC RCD 4-pole 63 A, 100 mA
+RCD4/AC-8030 Type AC RCD 4-pole 80 A, 30 mA
+RCD4/AC-80100 Type AC RCD 4-pole 80 A, 100 mA
+Manufacturer Profile
+Certificates and Compliance Records
+Record Certificate number Issuer and date Standard and stated scope
+RCCB CB testing report HU-001389-M1 TÜV Rheinland InterCert Kft. 2016-01-25 IEC 60898-1:2002 (Ed. 1) + A1 + A2, EU Group Differences. Stated scope: circuit breakers for overcurrent protection.
+BN60 10 kA CB testing report HU-001389-M1 TÜV Rheinland InterCert Kft. 2016-01-25 IEC 60898-1:2002 (Ed. 1) + A1 + A2, EU Group Differences. Stated scope: circuit breakers for overcurrent protection.
+ISO 9001:2015 1317GQ10005R1M Zhejiang Gainshine Assessment Co., Ltd. 2017-12-01 Quality-management scope stated for design, development, production, and service of miniature circuit breakers, earth-leakage circuit breakers, and molded-case circuit breaker products within the qualification certificate scope.
+RCCB NBSL1-100 CE AN 50285263 0001 TÜV Rheinland LGA Products GmbH 2015-04-16 Low Voltage Directive 2006/95/EC. Stated scope: residual current circuit breaker.
+MCB NBSB1-63 CE AN 50293384 0001 TÜV Rheinland LGA Products GmbH 2015-04-01 Low Voltage Directive 2006/95/EC. Stated scope: miniature circuit breaker.
+RCCB BF62 CE AN 50282314 0001 TÜV Rheinland LGA Products GmbH 2015-05-15 Low Voltage Directive 2006/95/EC. Stated scope: residual current circuit breaker.
+Manufacturer Export and Fulfillment Profile
+Consolidated shipment overview
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+2026-06-04 Miniature circuit breaker production components and mechanical parts (85389019, 73209090, 73181510, 73182310, 73182400, 39269099); packaging (48191000) Vietnam Approximately 227,000 component pieces and 892 packaging pieces
+Bulk-buyer due diligence
+Buyer FAQ
+Procurement due-diligence checklist
+Product Description
+Application
+Main features stated in the product documentation
+Technical parameters stated for a referenced configuration
+Earth-leakage sensing concepts
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+1000000-1200000
+Model Number
+10-20days
+Model
+16 A–100 A, subject to model configuration
+Rated voltage
+400 V listed in product attributes; description also references 240 V (2-pole) and 415 V (4-pole)
+Voltage, current, pole count, and residual-current rating are configuration-dependent. Reconcile the order specification with the selected model, product label, applicable wiring system, and local electrical code before installation.
+Model number
+16 A–100 A product attribute range; the application description states up to 63 A. Confirm the exact model rating before purchase.
+400 V product attribute; description references 240 V for 2-pole and 415 V for 4-pole configurations
+50/60 Hz product attribute; detailed technical parameter lists 50 Hz
+4 modules per way, as stated for the referenced 4-pole technical configuration
+IEC/EN 61008-1 and GB 16916.1 cited in product description; IEC 61008-1 listed in product attributes
+Verify the product model, pole count, voltage, current rating, frequency, and residual-current setting against the circuit design.
+The following model codes and ratings are reproduced as reference configurations from the product description. They are presented separately from the NBSL1-100 model attributes and should not be assumed to be interchangeable.
+Reference model
+RCD4/AC-1630
+16 A, 30 mA
+RCD4/AC-2530
+25 A, 30 mA
+RCD4/AC-4030
+40 A, 30 mA
+RCD4/AC-6330
+63 A, 30 mA
+RCD4/AC-63100
+63 A, 100 mA
+RCD4/AC-8030
+80 A, 30 mA
+RCD4/AC-80100
+80 A, 100 mA
+The description also references “BFL02404003 RCCB ‘A’ Type FP 30 mA – 40 A.” This is a separate reference designation; confirm its product identity and technical documentation independently before specifying it.
+The records below relate to the named products, standards, or quality-management scope shown in each certificate entry. They do not establish that every certificate applies to the NBSL1-100 configuration. Buyers should match the exact model, rating, production site, validity, and applicable market requirements to the original certificate and supporting test documentation.
+Certificate number
+HU-001389-M1
+TÜV Rheinland InterCert Kft.
+2016-01-25
+IEC 60898-1:2002 (Ed. 1) + A1 + A2, EU Group Differences. Stated scope: circuit breakers for overcurrent protection.
+BN60 10 kA CB testing report
+ISO 9001:2015
+1317GQ10005R1M
+2017-12-01
+Quality-management scope stated for design, development, production, and service of miniature circuit breakers, earth-leakage circuit breakers, and molded-case circuit breaker products within the qualification certificate scope.
+AN 50285263 0001
+TÜV Rheinland LGA Products GmbH
+2015-04-16
+Low Voltage Directive 2006/95/EC. Stated scope: residual current circuit breaker.
+AN 50293384 0001
+2015-04-01
+Low Voltage Directive 2006/95/EC. Stated scope: miniature circuit breaker.
+RCCB BF62 CE
+AN 50282314 0001
+2015-05-15
+Certificate HU-001389-M1
+Certificate 1317GQ10005R1M
+Certificate AN 50285263 0001
+Certificate AN 50293384 0001
+Certificate AN 50282314 0001
+2026-05-05 to 2026-05-06
+2026-06-04
+2026-06-23
+2026-07-08
+Confirm the exact RCCB model, pole count, rated current, rated voltage, residual-current setting, and product drawings before order release.
+Agree sample approval or first-article inspection criteria, test methods, acceptance limits, and lot traceability requirements.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+856d8acc6d380c60  24593756_s-w800xh800.jpg
+22eca76bf9426c60  24594248_s-w800xh800.jpg
+652afa0c7bff1cb9  24594455_s-w800xh800.jpg

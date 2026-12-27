@@ -1,0 +1,126 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  54f3598d0fd536071f6eacfc20bb87b79409fc676964264337f3789ba91e6b68
+
+Page title
+2 m² Flat Plate Solar Thermal Collector with Copper Absorber
+
+Selected text in the captured page
+2 m² Flat Plate Solar Thermal Collector with Copper Absorber and Aluminum Frame
+Key attributes
+Other recommendations for your business
+Blue Titanium Flat Plate Solar Collector 0.6 MPa for Commercial Water Heating
+2 m² Blue Film Flat Plate Solar Collector with Black Aluminum Frame
+Blue Titanium Flat Plate Solar Collector, 2.0–3.0 m², 0.6 MPa Working Pressure
+2 m² Natural Circulation Flat Plate Solar Collector with Blue Titanium Absorber
+2 m² Flat Plate Solar Collector with Copper Tubes and 3.2 mm Tempered Glass
+2 m² Blue Titanium Flat Plate Solar Collector with Copper Pipes and Tempered Glass
+Flat Plate Solar Collector, 2.00 to 3.00 m², Blue Titanium Aluminium Absorber
+Flat Plate Solar Thermal Collector 2.00 to 3.00 m² with Copper Tubes
+Flat Plate Solar Thermal Collector with Copper Tubes, 2.0–3.0 m², 0.6 MPa
+Pressurized Flat Plate Solar Collector for Commercial Water Heating 0.6 MPa 3 m²
+Solar Thermal Collector Flat Plate Solar Water Collectors Popular Flat Panel Solar Water Heater
+Commercial and Product Specifications
+Specification Listed value
+Product type Flat-plate solar thermal collector
+Model / gross area 2 sqm / 2 m²
+Collector absorber Copper (listed product attribute); technical description also references copper or aluminum absorber plate configurations
+Absorber coating Blue Titanium (listed product attribute); technical description identifies additional coating options
+Frame Aluminum alloy
+Test pressure 1.2 MPa (listed attribute)
+Work pressure 0.6 MPa (listed attribute); technical description separately states 6.0 bar and maximum 10 bar
+Insulation material Glass wool (listed product attribute)
+Certification attribute CE (see certificate scope details below)
+Brand PASSION / OEM
+Minimum order quantity 1 unit
+Supply ability 5,000 units per month
+Price Negotiable
+Payment terms L/C, T/T
+Listed delivery time 10 working days
+Packaging Cartons, plywood cases or pallets
+Place of origin China
+Technical Data and Construction
+Assembly Parameter Documented value / configuration
+Overall Dimensions 2,000 × 1,060 × 82 mm or 2,000 × 1,060 × 95 mm
+Overall Net weight 34 kg or 36 kg, corresponding to the listed configurations
+Absorber Header Copper pipe, Ø22 mm or Ø25 mm
+Absorber Riser Copper pipe, Ø10 mm
+Absorber Welding Ultrasonic welding
+Absorber Plate material Copper or aluminum plate
+Absorber Coating process Selective anodic oxidation is specified in the technical data
+Absorber Absorption ≥ 92 ± 2%
+Absorber Emittance ≤ 15 ± 2%
+Insulation Material Fiberglass and polyurethane foam in technical data; glass wool is listed as a product attribute
+Insulation Thickness 40 mm at back; 25 mm at sides
+Glazing Material Low-iron, tempered, textured glass
+Glazing Transmittance ≥ 91 ± 2%
+Casing Frame Anodized aluminum alloy
+Casing Back plate Embossed aluminum or galvanized steel
+Casing Frame colors Brown, silver or black
+Casing Sealing gasket Anti-aging EPDM
+System fluid Heat-transfer liquid Pure water or a propylene-glycol and water mixture
+System fluid Freeze protection To −40°C with a propylene-glycol and water mixture
+Service life Working life More than 25 years, as stated in product documentation
+Pressure Working pressure 6.0 bar; maximum 10 bar, as stated in technical data
+Configuration and coating references
+Reference option Absorptance Emittance
+Ordinary coating 93% 45%–50%
+Chrome-plated coating 95%–96% 10%
+Germany blue coating 96% 6%
+Blue Titanium Named as the listed product attribute; confirm its corresponding measured optical values for the ordered configuration.
+Product Description and Engineering Notes
+Design and fabrication
+Application and installation considerations
+Packaging and shipment handling
+Service and OEM arrangements
+Product image
+Manufacturer Profile
+Certification Records and Scope
+Bulk Buyer FAQ
+Procurement due-diligence checklist
+Supplier Trade Data
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Model / gross area
+Copper (listed product attribute); technical description also references copper or aluminum absorber plate configurations
+Blue Titanium (listed product attribute); technical description identifies additional coating options
+0.6 MPa (listed attribute); technical description separately states 6.0 bar and maximum 10 bar
+Certification attribute
+CE (see certificate scope details below)
+Pressure figures and construction details differ across the supplied product attribute list and technical description. Confirm the governing rated and test pressures for the selected model in the approved technical specification.
+34 kg or 36 kg, corresponding to the listed configurations
+Selective anodic oxidation is specified in the technical data
+Fiberglass and polyurethane foam in technical data; glass wool is listed as a product attribute
+6.0 bar; maximum 10 bar, as stated in technical data
+Verify collector pressure rating, connections, expansion provisions and safety devices against the complete solar thermal system design.
+The supplied certification records are presented with their stated product scopes. A certificate’s presence does not establish that every collector configuration or product variant is covered; verify the exact model and applicable requirements against the certificate and purchase specification.
+Certificate number:
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+AN 50313305 T0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+The first record states a solar water heater scope. The second identifies an electrically operated water-heating device, specifically an electric auxiliary heating solar water storage tank. Neither record should be interpreted as blanket certification of every flat-plate collector model or configuration without model-level scope confirmation.
+The listed minimum order quantity is one unit. Confirm the requested model, configuration, sample availability and any quantity-dependent pricing directly in the ECER order discussion before commitment.
+Can inspection reports or material test certificates be provided?
+Agree before production whether the order requires factory inspection records, pressure-test documentation, material certificates, coating or optical test results, or independent third-party inspection. The supplied product information does not define a standard report package, so document the required report names, acceptance criteria and delivery timing in the order.
+What after-sales and technical support is described?
+Approve model, gross area, dimensions, weight, absorber material, coating, glazing and frame configuration.
+Confirm applicable certification scope for the exact product and destination-market requirements.
+30-Tube Heat Pipe Solar Collector with 58 mm by 1800 mm Evacuated Tubes
+3LSIS 24V Solar Water Pump with Screw Impeller and Integrated MPPT Controller
+USD10/UNIT
+SR609C Solar Water Heater Controller, 220 V or 110 V, 0–99°C Temperature Range
+Solar Water Heater Circulating Pump RS15/6, 10 Bar, Three-Speed Control
+USD60/UNIT
+LSPS DC Brush Solar Deep Well Pump with 20 m Cable for Clean Water
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

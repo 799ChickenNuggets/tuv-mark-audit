@@ -1,0 +1,34 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  a86bbb2e96f05b1f29c9b75024c11ab3cb8cfeb821cad7ee8e5a91b1feb26b06
+
+Page title
+Certificate No. A3 50565357
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+Zhejiang Benyi New Energy Co.,Ltd.
+Shuanghuanglou Industrial
+Zone, Beibaixiang
+Yueqing,
+325603 Zhejiang
+China (Mainland)
+Certificate Number
+A3 50565357
+Order Number
+244437403
+Certified Product
+PV-Inverter (Grid-Connected PV Inverter)
+Model Designation:
+BYM500 BYM550 BYM600
+Fulfilled Standards
+VDE-AR-N 4105/11.2018
+DIN VDE V 0124-100/06.2020
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2022-11-22
+Certificate Type
+Grid Code Certificate
+Further Information

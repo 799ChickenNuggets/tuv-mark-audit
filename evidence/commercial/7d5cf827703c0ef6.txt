@@ -1,0 +1,37 @@
+Public page extract
+Source host  multilineaperu.com
+Source SHA-256  7d5cf827703c0ef6be2f3171f04712700d1ead697d17093e3a2fd99677012fcf
+
+Page title
+Multilinea | 1019 - ESCALERA ALUMINIO TELESCOPICA 16 PASOS 102KG 4.05m ATT102-16II AMERICAN BULL
+
+Selected text in the captured page
+eslingas, cadenas y cables
+eslingas
+boa 6x19 a/a
+cobra 6x19 a/f
+galvanizado 6x19 a/c
+cascabel 6x36 a/a
+superflex 6x36 a/f
+especiales (eslinga cadena cable)
+para eslinga 5:1
+para eslinga 7:1
+ESCALERA ALUMINIO TELESCOPICA 20 PASOS 102KG 5.28m ATT102-20II AMERICAN BULL
+ESCALERA ALUMINIO TELESCOPICA 24 PASOS 102KG 6.56m ATT102-24II AMERICAN BULL
+ESCALERA ALUMINIO TELESCOPICA 28 PASOS 102KG 7.72m ATT102-28II AMERICAN BULL
+ESCALERA ALUMINIO TELESCOPICA 32 PASOS 102KG 8.94m ATT102-32II AMERICAN BULL
+ESCALERA ALUMINIO TELESCOPICA 36 PASOS 102KG 9.70m ATT102-36II AMERICAN BULL
+ESCALERA ALUMINIO TELESCOPICA 40 PASOS 102KG 10.93m ATT102-40II AMERICAN BULL
+ALUMINIO ESCALERA EXTENSION 4.05m GATT16-III GORILLAZ 90KG
+ALUMINIO ESCALERA EXTENSION 5.28m GATT20-III GORILLAZ 90KG
+ALUMINIO ESCALERA EXTENSION 6.56m GATT24-III GORILLAZ 90KG
+ALUMINIO ESCALERA EXTENSION 7.72m GATT28-II GORILLAZ 102KG
+Certificaciones
+Lunes a viernes: 9:00 a.m. a 12:30 p.m.
+Sábados: 9:00 a.m. a 12:30 p.m.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+778335b316f7fda4  FT-BULL-ESCALERA-ALUMINIO-TELESCOPICA-102KG.pdf
+1ce2d2f2f843f146  certificado-escalera-bull-aluminio.pdf

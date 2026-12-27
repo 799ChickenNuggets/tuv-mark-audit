@@ -1,0 +1,119 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  3f44505b75370a80cb77604218ab8cbafad8b1f0ff0838d82c474d557f5673fe
+
+Page title
+300 L Flat Plate Solar Water Heater with Electric Booster
+
+Selected text in the captured page
+300 L Pressurized Flat Plate Solar Water Heater with 3 kW Electric Booster
+Key attributes
+Other recommendations for your business
+Centralized Pressurized Flat Plate Solar Water Heater 3000L and 5000L Systems
+300 L Pressurized Flat Plate Solar Water Heater with Blue Titanium Collector
+200L Blue Titanium Flat Plate Solar Water Heater with 2 kW Electric Booster
+100L and 150L Flat Plate Solar Water Heater with Blue-Coated Collector
+300L Pressurized Flat Plate Solar Water Heater with 6 Bar Tank Pressure
+250 L Pressurized Flat Plate Solar Water Heater with 2 kW Electric Booster
+150L 200L Pressurized Flat Plate Solar Water Heater with Blue Titanium Collector
+Integrated Flat Plate Solar Water Heater with 100 to 300 L Stainless Steel Tank
+150L–300L Flat Plate Solar Water Heater with Copper Collector and Steel Tank
+300 L Flat Plate Solar Water Heater with 2 m² Collector for Kitchen Use
+300 L Flat-Plate Solar Water Heater
+Product Specifications
+Specification Listed value
+Model / capacity 200 L / 300 L listed; reference system range also includes 150 L, 250 L and 350 L
+Collector Flat plate
+Absorber coating Blue Titanium; Anode Oxidation and Black Chrome are also shown as reference-series options
+Absorber and heat-transfer materials Aluminium absorber plate; copper headers and risers
+Inner tank Stainless steel 304/316 in product attributes; the technical table specifies SUS304-2B, 1.2 mm
+Working pressure Tank-series table: 6 bar (0.6 MPa). The collector table lists 0.6 MPa working pressure. Verify the ordered system rating against the title's 0.7 MPa reference.
+Test pressure Tank-series table: 12 bar; collector table: 1.2 MPa
+Electric booster 2 kW for 150 L, 200 L and 250 L; 3 kW for 300 L and 350 L reference models
+Structure Integrated system; indirect/closed circulation
+Mounting bracket Stainless Steel 201 in product attributes; the system technical table describes galvanized steel plate with plastic coating, 1.4 mm. Confirm configuration at ordering.
+Bracket angle options Listed as 0°, 20°, 30° and 45°; applicability depends on roof and bracket style
+Origin / brand China / PASSION or OEM
+Packaging Cartons, plywood cases or pallets; packing format varies by shipment type
+Minimum order / delivery MOQ: 1 unit; stated delivery: 10 working days after deposit or receipt of original L/C, subject to order confirmation
+Flat-Plate Collector Reference Data
+Parameter Reference specification
+Reference models PT-F-AO, PT-F-BC and PT-F-BT
+Dimensions (L × W × H) 2,000 × 1,000 × 80 mm; 2,000 × 1,250 × 80 mm; or 2,000 × 1,500 × 80 mm
+Gross / absorber area 2.00 m² gross area; 1.9 m² absorber area listed
+Cover Single cover; low-iron tempered textured glass; 3.2 mm thickness; transmission greater than 91.7%
+Collector weight 29 kg
+Absorber construction Aluminium plate; grid construction; laser or ultrasonic welding
+Coating variants Anode Oxidation (PT-F-AO), Black Chrome (PT-F-BC), Blue Titanium (PT-F-BT)
+Header TP2 copper; red copper pipe, Ø22 × 0.6 mm, 2 pieces
+Riser Copper TP2 / CA1220; red copper pipe, Ø8 × 0.5 mm × 7 or Ø10 × 0.5 mm × 7
+Pressure Working pressure: 0.6 MPa; test pressure: 1.2 MPa
+Insulation Collector table: fiberglass, 40 mm; system table: glass wool
+Frame / back plate / seal Aluminium-alloy frame, silver or black; galvanized-steel back plate; EPDM sealing gasket
+Reference Tank and System Model Series
+Parameter Configuration PTP-BT-15 PTP-BT-20 PTP-BT-25 PTP-BT-30 PTP-BT-35
+Tank capacity Standard series 150 L 200 L 250 L 300 L 350 L
+Inner tank Listed construction SUS304-2B stainless steel, 1.2 mm
+Working pressure Tank 6 bar
+Test pressure Tank 12 bar
+Electric booster Rated power 2 kW 2 kW 2 kW 3 kW 3 kW
+Collector area Overall area 2 m² × 1 2 m² × 1 2 m² × 2 2 m² × 2 2 m² × 2
+Outer tank Listed construction 0.4 mm color steel plate; enamel white or silver
+Collector cover Material Low-iron tempered textured glass
+Mounting bracket Reference options Flat roof: 20°, 30° or 45°; tilted-roof style: 0°
+System Design and Operating Information
+Product Images and Media
+Packaging and Delivery
+Manufacturer Profile
+Certification Records and Scope
+CE — Solar Water Heater
+CE — Electrically Operated Water Heating Device
+Buyer FAQ and Procurement Due-Diligence Checklist
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+150 L, 200 L, 250 L, 300 L and 350 L in the reference model series.
+Model / capacity
+Stainless steel 304/316 in product attributes; the technical table specifies SUS304-2B, 1.2 mm
+2 kW for 150 L, 200 L and 250 L; 3 kW for 300 L and 350 L reference models
+Stainless Steel 201 in product attributes; the system technical table describes galvanized steel plate with plastic coating, 1.4 mm. Confirm configuration at ordering.
+Reference models
+29 kg
+Copper TP2 / CA1220; red copper pipe, Ø8 × 0.5 mm × 7 or Ø10 × 0.5 mm × 7
+Tank capacity
+SUS304-2B stainless steel, 1.2 mm
+2 kW
+3 kW
+Collector dimensions and system collector count should be selected for the tank capacity, site solar conditions, roof area, and expected draw profile.
+Inspect seals, pipe connections, mounting fasteners, and safety devices during routine maintenance. Electrical installation and testing should be performed by qualified personnel.
+The supplied certificate records are presented with their stated product scopes and issue details. Buyers should match the certificate, model, manufacturing entity, and applicable market requirements to the exact order.
+Certificate number:
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+This record identifies a solar water-heater scope. Confirm certificate validity, model coverage, and applicability for the intended destination and configuration.
+AN 50313305 T0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+This certificate record is scoped to the stated electrically operated device; it should not be interpreted as blanket certification of every solar water-heater model or configuration.
+The technical tables list collector working and test pressures and tank working and test pressures. Before order placement, agree the inspection plan and the required inspection records, such as pressure-test results, electrical checks for booster-equipped units, dimensional inspection, material certificates where available, and any buyer-appointed third-party inspection. Do not assume a particular MTC or third-party report is included unless confirmed in writing.
+What technical support and after-sales provisions should be confirmed?
+Which pressure and capacity should be treated as the final rating?
+Confirm tank capacity, collector count and area, absorber coating, material grades, pressure rating, booster power, and bracket geometry.
+Review destination-market regulatory requirements and verify certificate validity and model scope with the issuing body where required.
+30-Tube Heat Pipe Solar Collector with 58 mm by 1800 mm Evacuated Tubes
+3LSIS 24V Solar Water Pump with Screw Impeller and Integrated MPPT Controller
+USD10/UNIT
+SR609C Solar Water Heater Controller, 220 V or 110 V, 0–99°C Temperature Range
+Solar Water Heater Circulating Pump RS15/6, 10 Bar, Three-Speed Control
+USD60/UNIT
+LSPS DC Brush Solar Deep Well Pump with 20 m Cable for Clean Water
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

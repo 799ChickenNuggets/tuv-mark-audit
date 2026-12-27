@@ -1,0 +1,31 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  28ee749c6a8de2153771ee08c31bce8b2d9be582bb20b66d3f573b3dbfce2bc9
+
+Page title
+Ungültiges Zertifikat
+
+Selected text in the captured page
+Kontakt
+Zertifikatsnr. S 50236116
+Zertifikatsinhaber
+VITALI (HANGZHOU) MACHINERY
+CO., LTD.
+No. 109 Changda Road,
+Economic Development Zone, Yuhang Town,
+Hangzhou City,
+Zhejiang
+China
+Zertifikatsnummer
+S 50236116
+Zertifiziertes Produkt
+Kettenzug (Lever Hoist)
+Produktspezifikation:
+HSH-0.75t HSH-1.5t HSH-3t HSH-6t
+Prüfgrundlage(n)
+EN 13157+A1:2009
+Diese Standards geben den Status zum Zeitpunkt der Erstellung des Zertifikates wieder.
+Für mehr Standards und/oder Änderungen vergleichen Sie bitte die letzte Seite des Zertifikats.
+Ausstellungsdatum
+2012-09-05
+Dieses Zertifikat ist nicht mehr gültig.

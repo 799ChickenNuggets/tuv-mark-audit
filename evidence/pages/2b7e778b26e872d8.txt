@@ -1,0 +1,117 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  2b7e778b26e872d897e49343f6686a85243cce5cb31600feed45ea073bc0dc92
+
+Page title
+Deli Display Fridge with Danfoss Compressor | SINCOOL
+
+Selected text in the captured page
+Deli Display Fridge with Danfoss Compressor, 1935 mm, 0 to +8°C
+Key attributes
+Other recommendations for your business
+1500 mm Refrigerated Deli Display Case with Lift-Up Glass and Under-Storage
+Curved Glass Meat Display Refrigerator 2000 mm with Fan Cooling and Automatic Defrost
+I7 THEA Fresh Meat Serve-Over Display Fridge 0 to +6°C, 2500 mm
+1500 mm Deli Display Fridge with Rear Storage and Fan Cooling, 0 to +6°C
+I7 THEA Deli Display Fridge with Sliding Glass and 90-Degree Corner Design
+Fan-Cooled Deli Display Fridge with -2 to +8°C Range and Custom Lengths
+Serve Over Deli Display Fridge with Rear Storage, LED Lighting, 1935 mm
+Fan-Cooled Deli Display Fridge 2000 mm, 175 L, 0 to +6°C
+PHEA 375R Meat Display Counter Chiller with SS 304 Interior, 0 to +6°C
+I7 THEA 250 Serve-Over Display Cooler with Digital Temperature Controller
+Danfoss Compressor Delicatessen Display Fridge for Fresh Meat
+Product Specifications
+Specification Details
+Model number I7 THEA 194S
+Brand name SINCOOL
+Compressor Danfoss compressor (product attributes); model-series comparison lists Embraco or Danfoss options
+Refrigeration system Fan cooling
+Temperature controller Carel digital controller
+Operating temperature range 0 to +8 °C for listed I7 THEA model series
+Refrigerant R404A; described in the source specification as CFC-free
+Front glass Sliding glass door per product attributes; fixed, sliding or lift-up formats are listed for the series
+Defrost Automatic off-cycle defrost; collected water is described as evaporating via heat from the compressor hot-gas pipe
+Rear storage Refrigerated back-storage cabinet
+Color Black; custom color is listed as an available feature
+Voltage / frequency 220 V / 50 Hz or 220 V / 60 Hz
+Place of origin China
+Certification stated for product CE, CB, SASO (as declared in product attributes)
+Minimum order quantity 5 units
+Supply capacity 300 units per month
+Indicative delivery time 25 days
+Packaging Wooden crate
+Payment terms L/C, D/P, T/T, Western Union
+Price Negotiable
+I7 THEA S Model Series Reference
+Model Dimensions (L × D × H, mm) Temperature range Compressor option Cooling type 40HQ loading reference
+I7 THEA 131S 1310 × 1050 × 1200 0 to +8 °C Embraco / Danfoss Fan cooling 36 pieces
+I7 THEA 194S 1935 × 1050 × 1200 0 to +8 °C Embraco / Danfoss Fan cooling 22 pieces
+I7 THEA 256S 2560 × 1050 × 1200 0 to +8 °C Embraco / Danfoss Fan cooling 16 pieces
+I7 THEA 381S 3810 × 1050 × 1200 0 to +8 °C Embraco / Danfoss Fan cooling 12 pieces
+Design and Operating Characteristics
+Handling and Installation Considerations
+Detailed Product Description
+Principal Features
+Manufacturer Profile and Certifications
+Certification Records
+Export Fulfillment Evidence and Global Buyer Markets
+Timeframe / period Consolidated product categories and HS codes Target region / major markets Consolidated volume / shipment profile
+2026 Q3 Refrigeration spare parts, including valves, condensers and baskets; HS 8418999000 Ecuador Small supporting parts shipment reported alongside commercial refrigeration equipment
+2026 Q3 Display chiller showcases; HS 84185000 Pakistan One consolidated commercial equipment shipment of approximately 17 display chiller units and approximately 8.2 metric tonnes net weight
+Buyer Due-Diligence Checklist
+Bulk Buyer FAQ and Compliance Checklist
+Pre-Order Compliance Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+5000000-6000000
+Model Number
+R404a CFC Free
+Model number
+Danfoss compressor (product attributes); model-series comparison lists Embraco or Danfoss options
+0 to +8 °C for listed I7 THEA model series
+R404A; described in the source specification as CFC-free
+Voltage / frequency
+220 V / 50 Hz or 220 V / 60 Hz
+Certification stated for product
+Supply capacity
+Confirm the final cabinet configuration, refrigerant, electrical rating, delivery schedule and destination-market compliance documents in the purchase specification before order confirmation. Product-level certification claims should be matched to the exact model and applicable certificate scope.
+The following series data is presented as a configuration reference. Verify the selected model and compressor option against the final quotation and technical drawing.
+Model
+Rear refrigerated storage cabinet for additional product holding capacity
+Connect only to the ordered voltage and frequency, using a correctly rated, grounded circuit installed in accordance with local electrical requirements.
+The records below identify certificates by name, number and issuing organization. The supplied information does not define certificate product scope or establish that each certificate applies to the I7 THEA 194S finished unit. Buyers should match each certificate’s scope, model coverage, validity and legal entity to the ordered configuration.
+Certificate no. N8081268837001
+Issuing body: TUV SUD
+Certificate no. AE502048470001
+Issuing body: TUV Rheinland
+Certificate no. AE502048470002
+Certificate no. AE502048470003
+ISO 9001
+Certificate no. AMT-CN-171165
+Consolidated multi-batch activity exceeding 10 metric tonnes across display cases, vertical coolers and open-front refrigerated cabinets
+One consolidated commercial equipment shipment of approximately 17 display chiller units and approximately 8.2 metric tonnes net weight
+Commercial refrigerated showcases and related refrigeration equipment; HS 84185000-series and HS 84189999
+Cross-check the seller’s legal name, manufacturing address and contracting entity across quotation, contract, invoice, certificate of origin and shipping documents.
+Confirm model, dimensions, voltage/frequency, refrigerant, compressor, temperature range, glass configuration and warranty terms on the approved order specification.
+Verify destination-market requirements for electrical safety, EMC, refrigerants, energy performance, environmental compliance and product labeling.
+The listed minimum order quantity is 5 units. Requests for a different quantity, mixed models or staged deliveries should be evaluated against production scheduling, packaging, freight economics and the supplier’s written quotation.
+How should model dimensions and configuration be controlled before production?
+Can inspection records or test reports be supplied?
+Set the required factory inspection and functional checks in the contract, including cabinet temperature operation, controller functions, refrigeration-system operation, electrical safety checks and visual/packing inspection. Request the relevant inspection report and any applicable material test certificates or independent laboratory reports; confirm scope, model coverage and report issuer before approval.
+How should the stated 25-day delivery time be interpreted?
+What after-sales and technical support arrangements should buyers confirm?
+Match certificate issuer, certificate number, scope, validity and model applicability to the exact product and destination market.
+Specifications, performance information, certification records and export activity shown here are synthesized from manufacturer documentation, third-party databases and customs data. This content is for reference only and carries no guarantee of absolute accuracy or timeliness; buyers should independently verify product and supplier details before placing orders or transferring payments. ECER and its affiliates do not endorse, certify or guarantee any supplier, product or supplier conduct, and assume no liability for the accuracy of supplier-provided information.
+PRIMA 1DF Upright Glass Door Freezer with 400 L Capacity and Dixell Control
+3.75 m Remote Multideck Display Fridge with 6 Heated Glass Doors
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+efea2d1ce5471c1f  22127060_s-w800xh800.jpg
+59e62ad8d75b166a  22127247_s-w800xh800.jpg
+15a362adcf291cd4  22127377_s-w800xh800.jpg
+e6e9d9dd48a18c17  22127487_s-w800xh800.jpg

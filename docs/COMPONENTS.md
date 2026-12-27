@@ -26,7 +26,7 @@ These examples came from a separate targeted search of retail and trade document
 
 ## Verify the files
 
-The [five-row ledger](../data/component-examples.csv) includes the URLs, times, PDF page numbers and SHA-256 digests. The PDFs themselves are third-party material. They are not redistributed here.
+The [five-row ledger](../data/component-examples.csv) includes URLs, times, PDF page numbers and SHA-256 digests. [Open all five saved PDFs](../evidence/earlier.md#the-adapter-in-the-bed-manuals). The archive checker verifies them against those hashes.
 
 ```sh
 python3 tools/check_components.py

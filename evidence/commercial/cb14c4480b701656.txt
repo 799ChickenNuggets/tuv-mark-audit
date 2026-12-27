@@ -1,0 +1,31 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  cb14c4480b70165622f0cac315c75907cadc6006fa2a8c92d2e2fbd489d023f9
+
+Page title
+无效证书
+
+Selected text in the captured page
+联系我们
+证书号码 S 50280090
+证书持有人
+Hangzhou Apollo Lifting Equipment
+Co.,Ltd.
+No.493 Linping Road ,
+Hangzhou
+311100 浙江省
+中国
+证书号码
+S 50280090
+获证产品
+Chain Hoist (Hand Chain Block)
+型号:
+HSZ-1T HSZ-3T HSZ-5T
+测试标准
+EN 13157+A1:2009
+ZEK 01.4-08/11.2011
+此处所列之标准显示此证书签发时的状态。
+请点击此证书号的新增页码，查阅更多测试标准及/或更新内容。
+签发日期
+2014-05-27
+此证书已失效。

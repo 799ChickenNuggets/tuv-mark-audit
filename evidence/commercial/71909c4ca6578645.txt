@@ -1,0 +1,38 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  71909c4ca65786452f1c06e9262472e39ca1df46a81014ab6d530e1075dddd75
+
+Page title
+Certificate No. GO 60179882
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+QINGDAO EVERUN MACHINERY
+CO., LTD
+NO. 101 SHENZHEN ROAD
+QINGDAO
+Shandong
+China (Mainland)
+Certificate Number
+GO 60179882
+Order Number
+0001182135
+Certified Product
+Wheel Loader
+Model Designation:
+ER08
+Category: Article 12, Annex III item 37
+Serial no.: 240464
+Engine: CHANGCHAI – 390BT-25B, 18.4kW, 2400rpm
+95.6 dB(A)
+Fulfilled Standards
+00/14/EC
+05/88/EC
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2025-03-06
+Certificate Type
+EG-Konformität OUTDOOR
+Further Information

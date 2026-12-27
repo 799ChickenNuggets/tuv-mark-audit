@@ -1,0 +1,37 @@
+Public page extract
+Source host  thermalsolarwaterheater.sell.everychina.com
+Source SHA-256  1709982d4f811576149f597e41a8ddd3548f291945e182b6ad23525c2ca260a8
+
+Page title
+JIAXING PASSION NEW ENERGY TECHNOLOGY CO., LTD. - Quality
+
+Selected text in the captured page
+Quality
+Thermal Solar Water Heater
+Flat Plate Solar Water Heater
+Heat Pipe Solar Water Heater
+Flat Plate Solar Collector
+Heat Pipe Solar Collector
+Vacuum Tube Solar Water Heater
+Split Solar Water Heater
+Pre Heated Solar Water Heater
+U Pipe Solar Collector
+Vacuum Tube Solar Collector
+Thermal Solar Collector
+Solar Water Heater Controller
+Solar Pump Station
+Solar Water Heater Accessories
+Solar Water Pumping System
+Our company through ISO9001:2008 certified.
+The products certified with CE, Solar Keymark EN12975 and SRCC OG-100 and have a good quality reputation throughout Europe, South America, South Africa and Middle-East countries.
+Certifications
+IT041148PS170410
+AN50313305
+2016-06-02
+2017-06-01
+TUV
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+d48f1bf923cc07c5  jiaxing_passion_new_energy_technology_co_ltd.jpg

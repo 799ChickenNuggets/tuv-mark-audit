@@ -1,0 +1,123 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  f3dfdc2269e9cad060e3ad4c74967dd8ee5a740aaaf6863923202dedc534570a
+
+Page title
+DZ47LE RCBO Breaker for Leakage and Overcurrent Protection
+
+Selected text in the captured page
+DZ47LE RCBO Breaker 6 kA 230/400 V Residual Current and Overcurrent Protection
+Key attributes
+Other recommendations for your business
+Adjustable Single-Phase RCBO Breaker 5–90 A with Fire-Resistant ABS Shell
+NBSe DZ30LE-32 Electronic RCBO Breaker, 1P+N 32A, 230V DIN Rail Mount
+Adjustable RCBO Breaker 2P 4P 300 mA or 500 mA Residual Current Protection
+NBSE 4-Pole Adjustable RCBO Breaker, 30–60 A, 500 mA, 3 kA
+1P+N RCBO Breaker 6–32 A, 230 V, 30 mA Overload and Leakage Protection
+NBSB6-63LM 4-Pole RCBO Breaker 63A 400/415V AC Residual Current Protection
+NBSE BNM Series 2 Pole RCBO Breaker 30 mA 6 kA for Single-Phase Circuits
+N30LE 1P+N RCBO Breaker 230 V AC with 30 mA Residual Current Protection
+Adjustable Current RCBO Breaker 5–90 A with 300 or 500 mA Leakage Settings
+DZ47LE RCBO Circuit Breaker 6kA 230/400V with Residual Current Protection
+6 kA 400 V Earth Leakage RCCB / RCBO Main Switch
+Technical Specifications
+Parameter Specification
+Model number DZ47LE
+Product type Residual-current circuit breaker; described as a main switch earth-leakage breaker and RCCB/RCBO series
+Rated voltage 230/400 V in product attributes. Detailed description states AC 220–250 V and notes 110–127 V as a customized configuration.
+Rated frequency 50/60 Hz
+Rated current 6–63 A in product attributes; detailed series values: 10 A, 16 A, 20 A, 25 A, 32 A, 40 A, 50 A and 63 A
+Residual operating current 30 mA standard default; 15 mA, 50 mA, 100 mA and 300 mA identified as customized options
+Poles Product attributes list 1P+N, 2P, 2P+N and 3P+N. Detailed technical data specifies a 2P, single-phase, two-wire configuration.
+Short-circuit capability 6 kA
+Trip characteristic Type C, 5–10 × In, stated as standard default; Type D, 10–16 × In, stated as customized
+Rated isolation voltage 500 V
+Impulse withstand voltage 8 kV
+Electrical / mechanical life 10,000 / 20,000 operations as stated in the detailed product description
+Standards cited IEC 61008-1 in product attributes; IEC 61009-1 in the detailed technical data. Confirm the applicable standard for the selected device and configuration.
+Warranty 2 years in product attributes; detailed description states an 18-month warranty. Confirm the applicable warranty terms in the purchase contract.
+Brand NBSE / OEM
+Origin China
+Packaging Export carton; carton, color box or white box options are described
+Delivery and payment Listed lead time: 10–20 days. Payment terms: L/C, T/T and Western Union. Final schedule and terms are order-specific.
+Application Residual-current, overload and short-circuit protection in compatible electrical circuits; may be used for infrequent switching under normal conditions as described by the manufacturer.
+Operating Description
+Trip and reset behavior stated for the series
+Manufacturer-supplied product and facility images
+Manufacturer and Certification Information
+Wenzhou New Blue Sky Electrical Co.,Ltd
+Certificates and test documentation
+RCCB CB testing report
+BN60 10 kA CB testing report
+ISO 9001:2015
+RCCB NBSL1-100 CE
+MCB NBSB1-63 CE
+RCCB BF62 CE
+Manufacturer Export and Fulfillment Profile
+Consolidated shipment overview
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+June 4, 2026 MCB components and mechanical parts (85389019, 73209090, 73181510, 73182310, 73182400, 39269099); packaging (48191000) Vietnam Approx. 227,000 component pieces and 892 packaging pieces
+Buyer due-diligence checklist
+Bulk Procurement FAQ
+Procurement compliance checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+1000000-1200000
+Model Number
+10-20days
+Rated voltage
+230/400 V listed; detailed description also references 220–250 V AC for a stated configuration
+6–63 A listed; detailed series data specifies 10, 16, 20, 25, 32, 40, 50 and 63 A
+Model number
+DZ47LE
+230/400 V in product attributes. Detailed description states AC 220–250 V and notes 110–127 V as a customized configuration.
+6–63 A in product attributes; detailed series values: 10 A, 16 A, 20 A, 25 A, 32 A, 40 A, 50 A and 63 A
+Product attributes list 1P+N, 2P, 2P+N and 3P+N. Detailed technical data specifies a 2P, single-phase, two-wire configuration.
+Rated isolation voltage
+500 V
+Impulse withstand voltage
+IEC 61008-1 in product attributes; IEC 61009-1 in the detailed technical data. Confirm the applicable standard for the selected device and configuration.
+2 years in product attributes; detailed description states an 18-month warranty. Confirm the applicable warranty terms in the purchase contract.
+Certificate scope is shown as stated in the supplied records. These documents refer to the named product families or activities within each certificate scope; they should not be interpreted as blanket approval of every DZ47LE configuration. Buyers should verify validity, model coverage and applicable standards with the relevant documentation for the ordered item.
+HU-001389-M1
+TÜV Rheinland InterCert Kft.
+IEC 60898-1:2002, Edition 1, with A1/A2 EU group differences
+1317GQ10005R1M
+AN 50285263 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+AN 50293384 0001
+AN 50282314 0001
+Confirm the exact model, pole arrangement, rated voltage, current, residual-current setting and trip characteristic against approved drawings and the purchase specification.
+Define sample approval, first-article inspection, routine test evidence and any independent laboratory testing before bulk production.
+The listed minimum order quantity is 100 pieces. Confirm whether the requested model, pole configuration, trip setting, branding and packaging can be combined within that quantity before order placement.
+Can inspection records or independent test reports be arranged?
+The manufacturer’s supplied FAQ states that its QC department inspects product steps before shipment, and the certification records include named test reports and certificates. Agree the inspection plan, product-specific routine test results, report format and any independent third-party inspection before production or dispatch.
+What after-sales and technical support should be agreed?
+Match the ordered model and ratings to the approved datasheet, drawings and destination-market requirements.
+Check certification scope and validity against the exact device family and configuration being purchased.
+Confirm the agreed inspection plan, acceptance criteria, sample approval and shipment release documentation.
+Specifications, performance metrics, certifications and export records presented here are synthesized from manufacturer documentation, third-party databases and customs data. Content is for reference only and does not guarantee absolute accuracy or timeliness. Buyers should independently verify product and supplier details before placing orders or transferring payments. ECER and its affiliates do not endorse, certify or guarantee any supplier, product or supplier conduct, and assume no liability for the accuracy of supplier-provided information.
+ABN103C 3-Pole Magnetic Molded Case Circuit Breaker 15–100 A IEC 60947-2
+BM60 20A Type C Miniature Circuit Breaker, DIN Rail Mount, 50/60 Hz
+NBSe N30-32 1P+N Miniature Circuit Breaker 32A 230V Type C
+NBSB1-63 1P 40A Miniature Circuit Breaker, 6kA AC 50/60Hz Overload Protection
+BF62 Residual Current Circuit Breaker 2P 4P 6 to 63 A for Electrical Protection
+NBSM30-125 Industrial Miniature Circuit Breaker 100A 230/400V AC 6kA DIN Rail
+NBSe ABN203C Three Pole MCCB, 100–250 A, 750 V Insulation Rating
+GV2-ME32C Motor Protection Circuit Breaker 24–32 A Thermal Magnetic Trip
+BN60 Miniature Circuit Breaker 1–63 A, 10 kA, DIN Rail Mounted
+BF62 Residual Current Circuit Breaker 6–63 A, 6 kA RCCB for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 2P or 4P, 240/415 V
+BN60 DC Miniature Circuit Breaker, 1000V, 35 mm DIN Rail, 1–4 Pole
+DZ47-63 Low Voltage Micro Circuit Breaker 1–63A, 230/400V, 35mm DIN Rail
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+856d8acc6d380c60  24593756_s-w800xh800.jpg
+22eca76bf9426c60  24594248_s-w800xh800.jpg
+652afa0c7bff1cb9  24594455_s-w800xh800.jpg

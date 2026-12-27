@@ -1,0 +1,143 @@
+Public page extract
+Source host  cihs.com.cn
+Source SHA-256  e09585503087e8c5ae77726a608804a7cd7344ef5ded812f1ba2d48f8514c6b3
+
+Page title
+CIHS'16展商名录
+
+Selected text in the captured page
+观众服务
+企业名称 英文名称 展位号
+庆琏金属制品有限公司 GreenGuard 5.2A030
+平湖市陈达仓储办公设备有限公司 Pinghu Chenda Storage & Office Equipment Co., Ltd. 5.2A036
+浙江稳可磨具有限公司 Winking Abrasives Co., Ltd. 5.2A050
+温岭阿凡达机电有限公司 OT-AWT (Wenling) Machinery Co., Ltd. 5.2A052/B051
+上海太古工具有限公司 Tech Tool Sourcing Co., Ltd. 5.2A054/B053
+上海川岛金属冷弯制造有限公司 Shanghai Chuandao Metal Cold-Rolled Co., Ltd. 5.2A058
+青岛赛克赛斯机械有限公司 Qingdao Success Machinery Co., Ltd. 5.2A060
+上海劲轩商务有限公司 Shanghai Jin Xuan Business Co., Ltd. 5.2A117
+深圳市网富科技有限公司 5.2A118
+紧固件工厂网 Fastener Factory Network 5.2A119
+杭州美新信息技术有限公司 5.2A120
+沙河市风尚传媒广告有限公司 China Fastener & Machinery 5.2A121
+中国五金品牌联盟 5.2A122
+《现代园林》杂志 Modern Landscape Architecture 5.2A123
+《机床制造》 Machine Tool Manufacturing Industry 5.2A124
+中国 - 东盟自由贸易网 Chinaaseantrade.com 5.2A125
+江苏耀峰工具有限公司 Jiangsu Yaofeng Tools Co., Ltd. 5.2B026
+丹阳市毅德达工工具制造有限公司 Danyang Ito Diaku Tools Manufactory Limited 5.2B030
+上海金山行五金有限公司 Shanghai King Mount Enterprise Co., Ltd. 5.2B042/B044
+基龙国际有限公司 Geelong Sales Company International Limited 5.2B043
+金华市金顺工具有限公司 Jinhua Jinshun Tools Co., Ltd. 5.2B046
+保定永泰兴鬃刷制造有限公司 Baoding Yongtaishing Brislte and Brush Making Co., Ltd. 5.2B052/B054
+江苏峰伟工具有限公司 Jiangsu Fengwei Tools Co., Ltd. 5.2B056
+英属维尔京群岛国际全球有限公司 International Global Ltd. 5.2B057
+中山黑迪箭牌锁业有限公司 Zhongshan Hydi Ainuo Lock Co., Ltd. 5.2B059
+苏州富锦欣进出口有限公司 Suzhou Full Jinxin Import and Export Co., Ltd. 5.2B060
+河北建支铸造集团有限公司 5.2B096
+济南玫德铸造有限公司 JINAN MEIDE CASTING CO.,LTD 5.2B101
+临沂宏盛铸业有限公司 Linyi Hongsheng Foundry Co.,Ltd 5.2B102
+青岛华宝专用车辆有限公司 Qingdao Huabao Special Vehicle Co., Ltd. 5.2B105
+浙江武义泉福五金工具厂 Wuyi Quanfu Hardware Tools Co., Ltd. 5.2B106
+常州市万年工具有限公司 Changzhou Wangnian Tools Co., Ltd. 5.2B108
+浙江盛世嘉实业有限公司 Sansega Industry Co., Ltd. 5.2B110
+东莞鲁伟实业有限公司 Dongguan Lu Wei Industrial Co., Ltd. 5.2B113
+胶南市天和车辆有限公司 Jiaonan Tianhe Hand Truck Co., Ltd. 5.2B117
+江门市新会区家家家居制品有限公司 The Home and Bathroom Co., Ltd. 5.2B118
+浙江航龙工贸有限公司 Zhejiang Hanglong Industry & Trade Co., Ltd. 5.2B122
+天津兴欧测绘仪器制造有限公司 Tianjin Xing Ou Surveying Instrument Manufacture Co., Ltd. 5.2B125
+融盛国际贸易（天津）有限公司 RS International Trading (Tianjin) Inc. 5.2B126
+上海绿力工具工业有限公司 Green Power Tools Industrial Co., Ltd. 5.2C026/D029
+百昂刷业有限公司 Pioneer Brush Company Limited 5.2C029
+隆钢五金制品有限公司 Win Features Industry Co., Ltd. 5.2C032/D033
+江苏友和工具有限公司 Jiangsu Youhe Tool Manufacturer Co., Ltd. 5.2C034
+浙江野牛工具有限公司 Zhejiang Urus Tools Co., Ltd. 5.2C038
+河南凯捷磨具有限公司 Henan KAIJIE Abrasives Co., Ltd. 5.2C041/C043
+方大控股有限公司 Fangda Holding Co., Ltd. 5.2C044/D039
+山东威达机械股份有限公司 Shandong Weida Machinery Co., Ltd. 5.2C046/D047
+浙江奇剑工具有限公司 Zhejiang Mgs Level Industry Co., Ltd. 5.2C050/D049
+杭州万通五金工具制造有限公司 Hangzhou Wantong Tools Manufacture Co., Ltd. 5.2C051/C053
+深圳市恒辉达实业有限公司 Ever King International Industrial Limited 5.2C052/C054
+宁波美格磁制品有限公司 Ningbo Magnetics Factory Ltd. 5.2C057
+郑州佳研磨具有限公司 Zhengzhou Kingshark Abrasives Co., Ltd. 5.2C058/C060
+江门市力鑫科技有限公司 Riclex Technology Company Ltd. 5.2C059
+青岛朗威机械有限公司 Qingdao Longwin Industry Co., Ltd. 5.2C061
+Deeps Tools Pvt. Ltd. 5.2C062
+南京澳微客贸易有限公司 AWK Co., Ltd. 5.2C068
+广东大族粤铭激光集团股份有限公司 GD Han's Yueming Laser Group Co., Ltd. 5.2C070
+青岛泰贝利工贸有限公司 QINGDAO TBL TRADE CO.,LTD. 5.2C089
+嘉兴正英五金有限公司 JIAXING ZHENGYING HARDWARE CO.,LTD 5.2C091
+常州嘉超刷具有限公司 Changzhou Jiaochao Brush Co., Ltd. 5.2C092
+青岛盛唐金属制品有限公司 Qingdao Shengtang Metal Products Co., Ltd. 5.2C095
+青岛时利通橡胶制品有限公司 Qingdao Stone Rubber Products Co., Ltd. 5.2C096
+中山市世通脚轮厂 Sistom Caster Inc. 5.2C097
+上海溥臣国际贸易有限公司 Shanghai Phochen International Co.,Ltd 5.2C098
+诺万五金制造（上海）有限公司 Nova Hardware Mfg (Shanghai) Co., Ltd. 5.2C102
+北京麦士特国际贸易有限公司 M&M INDUSTRIES CO.,LTD. 5.2C106
+山东省五金与衡器行业协会 China Shandong Hardware & Weighing Instrument Association 5.2C107
+金华市久顺科技有限公司 Jinhua Jiushun Technology Co., Ltd. 5.2C108
+武义云林日用金属制品有限公司 WUYI YUNLIN STEEL PRODUCTS CO.,LTD 5.2C109
+安平县圣达五金网业有限公司 ANPING SHENGDA HARDWARE WIRE MESH CO.,LTD 5.2C114
+河北聚恒丝网制品有限公司 Hebei Juheng Wire Mesh Products Co., Ltd. 5.2C117
+安平县赫鹏五金网业有限公司 Anping County Hepeng Metal Fence Co.,Ltd. 5.2C118
+河北合增金属丝网制品有限公司 5.2C119
+安平县索博金属丝网制造有限公司 Anping Suobo Metal Wire Mesh Manufacture Co.,Ltd. 5.2C120
+河北安平永盛丝网制造有限公司 HEBEI ANPING YONG SHENG WIRE AND NETTING MAKING CO.,LTD. 5.2C121
+安平县技能金属丝网制品有限公司 Anping County Jineng Metal Wire Mesh Products Co.,Ltd. 5.2C122
+安平县顺威丝网机械设备有限公司 Anping County Shunwei Wire Mesh Machine Manufacture Co., Ltd. 5.2C123/125
+河北钦霏丝网制品有限公司 Hebei Qinfei Wire Mesh Products Co.,Ltd. 5.2C124
+安平县汇金网业有限公司 Anping County Huijin Wire Mesh.,Ltd. 5.2C126
+安平县海润丝网织造有限公司 Anping Ocean-Wire Mesh Making Co.,Ltd 5.2C129/130
+安平县森喆金属制品有限公司 Anping Senzhe Metal Product CO.,Ltd 5.2C131/132
+安平县凯业丝网设备有限公司 KaiYe Wire Mesh Machinery Co., Ltd. 5.2C133
+安平金德隆网业有限公司 Anping KINGDELONG Wire Mesh Co.,Ltd. 5.2C134
+安平安华五金网类制品有限公司 ANPING ANHUA HARDWARE & MESH PRODUCT CO.,LTD 5.2C135/136
+中国制造网 Made-in-China.com 5.2C139
+亚柏士气动工具股份有限公司 Airboss Air Tools Co., Ltd. 5.2D020
+英发企业股份有限公司 Infar Industrial Co., Ltd. 5.2D026/E029
+界升工业股份有限公司 Jaco International Corporation 5.2D026/E029
+幸记工业股份有限公司 Lucky-Brand Industrial Co., Ltd. 5.2D026/E029
+防震力兴业股份有限公司 SAVCO Corporation 5.2D032
+爱烙达股份有限公司 Pro-Iroda Industries, Inc. 5.2D036
+展仪工业股份有限公司 Jann Yei Industry Co., Ltd. 5.2D040
+自佑有限公司 DTC Industries, Inc. / Brutex Industries, Inc. 5.2D042/E041
+大连托福科技发展有限公司 Cortool Manufacturing Group 5.2D046/E049
+兴化东方工具有限公司 Xinghua East Tools Co., Ltd. 5.2D051
+加铭金属制品（上海）有限公司 Apsu Valve & Metal Works (Shanghai) Co., Ltd. 5.2D052/D054
+上海三泰铜管道配件有限公司 Shanghai Sunfittings Co., Ltd. 5.2D055
+丹阳市华明工具有限公司 Danyang Huaming Tools Co., Ltd. 5.2D057
+丹阳市恬恬工具有限公司 Danyang Tiantian Tools Co., Ltd. 5.2D059
+高碑店市三园工业有限责任公司 Gaobeidian Sanyuan Industry Co., Ltd. 5.2D060
+永康市克罗德工贸有限公司 Yongkang Cloud Industrial & Trading Co., Ltd. 5.2D061
+金华市跨耀工具制造有限公司 Jinhua Glarystep Tools Manufacture Co., Ltd. 5.2D062
+宁波市鄞州路安索具有限公司 Ningbo Yinzhou LuAn Rigging Co., Ltd. 5.2D063
+金华市帅达工具厂 Jinhua Shuaida Tools Co., Ltd. 5.2D064
+深圳市云泰五金机电有限公司 Yun Tai Hardware & Electrical Co. Ltd. 5.2D067
+深圳市新华谊仪表有限公司 Shenzhen New Huayi Instrument Co., Ltd. 5.2D069
+青岛心之翼箱包有限公司 Qingdao Heart Wings Bags Co., Ltd. 5.2D070
+上海心之冀箱包厂 / 上海陶雅工贸有限公司 Qingdao Wing by Heart Co., Ltd. 5.2D070
+宁波双水金属制品有限公司 5.2D086
+东台市华威标准件有限公司 Dongtai City Huawei Standard Component Company Ltd. 5.2D089
+嘉兴欣瑞五金塑料有限公司 Jiaxing Surrey Hardware & Plastic Products Co., Ltd 5.2D090
+常州远大新星聚氨酯制品有限公司 Changzhou Broad & Star Polyurethane Product Co.,Ltd. 5.2D091/092
+宁波妙赢脚轮有限公司 Ningbo Mywin Caster Co.,Ltd 5.2D095
+宁波市镇海锐兴机械厂 Ningbo Ruixing Die-casting Co., Ltd 5.2D096
+象山维多利五金有限公司 Xiangshan Victor Hardware Co., Ltd. 5.2D097
+上海百固金属制品有限公司 SHANGHAI PAN GLORY INDUSTRY CO.,LTD 5.2D099
+温州统泰塑料有限公司 Wenzhou Tongtai Plastics Co.,Ltd. 5.2D100
+上海梵菲紧固件有限公司 SHANGHAI FINEFIX FASTENERS CO.,LTD 5.2D101
+沧州华晟五金制造有限公司 Cangzhou Huasheng Hardware Manufacturing Co.,Ltd 5.2D102
+金全益有限公司 Masterpiece Hardware Industrial Co., Ltd. 5.2D106
+宁波市镇海山多士金属制品有限公司 NINGBO ZHENHAI SHANDOS METAL PRODUCTS CO.,LTD 5.2D111
+绍兴飞达钉业有限公司 SHAOXING FEIDA NAIL INDUSTRY CO.,LTD 5.2D112
+海盐新盛达标准件有限公司 HAIYAN NEW SHENGDA FASTENER CO., LTD. 5.2D113
+上海宝章实业有限公司 SHANGHAI BAO ZHANG INDUSTRY CO.,LTD 5.2D116
+河北贵茂丝网制造有限公司 Hebei Guimao Wire Mesh Manufacture Co., Ltd. 5.2D117
+安平县德明金属网业有限公司 Anping Deming Metal Net Co.,Ltd. 5.2D118
+河北骄阳丝网设备有限责任公司 Hebei Jiaoyang Wire Mesh Machine Co.,Ltd. 5.2D119/121/123
+河北联嵘金属网类制品有限公司 Hebei Lian Rong Metal Mesh Products Co. Ltd. 5.2D120
+安平县金田金属制品有限公司 ANPING COUNTY JINTIAN METAL PRODUCTS CO.,LTD. 5.2D122
+安平县鸿九丝网有限公司 Anping County Hong Jiu Wire Mesh Co.,ltd. 5.2D124
+河北大烨金属丝网制品有限公司 Hebei Daye Wire Mesh Products Co., Ltd. 5.2D125
+安平县亿利达金属网业有限公司 Anping Yilida Metal Wire Mesh Co.,Ltd. 5.2D126
+河北海特克焊接设备制造有限公司 HTK Company Profile 5.2D129

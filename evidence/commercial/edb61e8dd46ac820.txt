@@ -1,0 +1,34 @@
+Public page extract
+Source host  multilineaperu.com
+Source SHA-256  edb61e8dd46ac82086f31c9121c83b219abc4225c1e15496c1faa8fb104576fe
+
+Page title
+Multilinea | 1226 - ESCALERA FIBRA TIPO AVION 8 PASOS 180KG ALT PLAT 2.00 FTA180-8IAA AMERICAN BULL
+
+Selected text in the captured page
+eslingas, cadenas y cables
+eslingas
+boa 6x19 a/a
+cobra 6x19 a/f
+galvanizado 6x19 a/c
+cascabel 6x36 a/a
+superflex 6x36 a/f
+especiales (eslinga cadena cable)
+para eslinga 5:1
+para eslinga 7:1
+ESCALERA FIBRA TIPO AVION 4 PASOS 180KG ALT PLAT 1.00 FTA180-4IAA AMERICAN BULL
+ESCALERA FIBRA TIPO AVION 5 PASOS 180KG ALT PLAT 1.25 FTA180-5IAA AMERICAN BULL
+ESCALERA FIBRA TIPO AVION 6 PASOS 180KG ALT PLAT 1.50 FTA180-6IAA AMERICAN BULL
+ESCALERA FIBRA TIPO AVION 7 PASOS 180KG ALT PLAT 1.75 FTA180-7IAA AMERICAN BULL
+ESCALERA FIBRA TIPO AVION 10 PASOS 180KG ALT PLAT 2.50 FTA180-10IAA AMERICAN BULL
+ESCALERA FIBRA TIPO AVION 12 PASOS 180KG ALT PLAT 3.00 FTA180-12IAA AMERICAN BULL
+ESCALERA FIBRA TIPO AVION 14 PASOS 180KG ALT PLAT 3.50 FTA180-14IAA AMERICAN BULL
+Certificaciones
+Lunes a viernes: 9:00 a.m. a 12:30 p.m.
+Sábados: 9:00 a.m. a 12:30 p.m.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+49014e256db6690c  certificado-escalera-bull-fibra-de-vidrio-tipo-avion-plataforma.pdf
+ab423fdb0fef99b6  ft-bull-escalera-fibra-tipo-avion-180kg-012.pdf

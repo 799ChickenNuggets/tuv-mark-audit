@@ -1,0 +1,25 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  c3706ce13a0145a8fd8ef85cddcb288d6c1d5478338af2b7365f5e352a706714
+
+Page title
+Certificate No. DD 60139107 0001
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Number
+DD 60139107 0001
+Certificate Holder
+Xiantao Zhongtai Protective Products
+Co., Ltd.
+3#, Taizi Lake Industry Park,
+Pengchang Town,
+Xiantao City
+433018 Hubei
+China (Mainland)
+Scope
+Aspects of manufacture concerned with securing and maintaining sterile conditions: Face Masks, Surgical Gowns, Surgical Caps, Surgical Drapes, Surgical Kits
+Certificate Type
+MDD Annex V
+Further Information

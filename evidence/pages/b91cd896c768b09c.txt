@@ -1,0 +1,98 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  b91cd896c768b09ce03d728400ad2524b5661c0cb74b0588afd270a6fe206497
+
+Page title
+PT-SP Solar Pump Station Controller and WILO Pump
+
+Selected text in the captured page
+PT-SP Solar Pump Station Controller with WILO Pump for 220 V or 110 V Systems
+Key attributes
+Other recommendations for your business
+Solar Pump Station for Split Water Heaters, 6 Bar, 120°C, WILO Pump
+SR982P Solar Pump Station with WILO Pump for Split Water Heaters 420 × 280 × 155 mm
+SR881 Solar Thermal Pump Station with Wilo Pump and 220–240 V AC Controller
+SR11L Solar Pump Station with SR258 Controller for Split Water Heaters 220 V
+SR21H-1568 Solar Thermal Pump Station for Water Heaters, 6 Bar, 120°C
+SR11L-258 Solar Pump Station with SR258 Controller, 6 Bar, 1–20 L/min Flow
+SR21H Solar Pump Station with Controller and Pump, 6 Bar, 120°C
+SR961S Solar Pump Station with WILO Pump, IP42 Controller and 220V/110V Options
+SR962P Solar Pump Station with WILO Pump and 220 V or 110 V Supply
+SR11L-258 Solar Hot Water Pump Station with SR258 Controller, 6 Bar Pressure
+Product at a glance
+Model PT-SP
+Application Solar pump station; centralized solar water heating system
+Listed accessories Controller and pump
+Pump brand WILO
+Rated voltage 220 V / 110 V
+Colour Silver
+Brand PASSION / OEM
+Pipe material Copper
+Certification stated for product CE (refer to certification scope details below)
+Commercial and supply details
+Minimum order quantity 1 unit
+Price Negotiable
+Delivery time 7 working days
+Supply ability 10,000 units per month
+Payment terms L/C, T/T
+Packaging Cartons / plywood case / pallet
+Place of origin China
+Controller Operating Functions
+Water-shortage protection
+Collector-to-tank heat exchange
+Collector-pipeline freeze protection
+Terminal-water circulation
+Terminal-pipeline freeze protection
+Auxiliary electric heating
+Automatic water supply
+Factory reset
+Manufacturer
+JIAXING PASSION NEW ENERGY TECHNOLOGY CO., LTD.
+Established 1996
+Employee count 100–150
+Business type Manufacturer and exporter
+Company identification
+Certification Records and Scope
+CE certificate
+Buyer FAQ and Due-Diligence Checklist
+Procurement due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Model PT-SP · Solar pump station controller and pump assembly for centralized solar water heating applications.
+Model
+Rated voltage
+220 V / 110 V
+Certification stated for product
+CE (refer to certification scope details below)
+The following records are presented with their stated certificate scopes. Scope wording should be checked against the certificate document for the exact equipment and configuration under procurement.
+Certificate number:
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+The stated scope is solar water heater. This record is not presented as a blanket certification of every controller or pump-station configuration.
+AN 50313305 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+The stated scope concerns the described water-heating device and auxiliary heating arrangement; it should not be interpreted as certification of unrelated product configurations.
+Copper is listed as the pipe material, and the pump brand is listed as WILO. The source information does not state dimensional tolerances, copper grade, component material certificates, or assembly acceptance limits. Request the approved drawing, bill of materials, and applicable inspection criteria for the exact model.
+Can inspection records, test reports, or third-party testing be supplied?
+What technical information should be confirmed before installation?
+Confirm the warranty terms, technical support channel, response expectations, troubleshooting documentation, spare-parts availability, replacement procedure, and responsibility for shipping or service costs in writing before purchase.
+Confirm model PT-SP, electrical rating, pump and accessory configuration, brand, and approved drawings.
+Review the original certificates and verify that their stated scope matches the ordered equipment.
+30-Tube Heat Pipe Solar Collector with 58 mm by 1800 mm Evacuated Tubes
+3LSIS 24V Solar Water Pump with Screw Impeller and Integrated MPPT Controller
+USD10/UNIT
+SR609C Solar Water Heater Controller, 220 V or 110 V, 0–99°C Temperature Range
+Solar Water Heater Circulating Pump RS15/6, 10 Bar, Three-Speed Control
+USD60/UNIT
+LSPS DC Brush Solar Deep Well Pump with 20 m Cable for Clean Water
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

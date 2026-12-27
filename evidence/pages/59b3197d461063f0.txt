@@ -1,0 +1,127 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  59b3197d461063f058d11910a6d7eb75386047a1998a07f63ad9de69758b876a
+
+Page title
+12-Tube Heat Pipe Solar Collector for Water Heating
+
+Selected text in the captured page
+12-Tube Heat Pipe Solar Collector with 58 × 1800 mm Evacuated Tubes
+Key attributes
+Other recommendations for your business
+30-Tube Heat Pipe Solar Collector with 58 mm by 1800 mm Evacuated Tubes
+Copper Heat Pipe Solar Collector with 15 to 30 Vacuum Tubes for Hot Water Systems
+Heat Pipe Solar Vacuum Tube Collector with 15 to 30 Tubes and 0.6 MPa Working Pressure
+14 mm Copper Heat Pipe Solar Collector, 10–30 Tubes, 6 Bar Pressurized System
+25-Tube Heat Pipe Solar Collector with 58 × 1,800 mm Borosilicate Glass Tubes
+30-Tube Heat Pipe Solar Collector, 300 L Indirect Thermosiphon Water Heater
+20 Tube Heat Pipe Solar Collector with 58 × 1800 mm Evacuated Tubes
+20-Tube Heat Pipe Solar Collector with 14 mm Copper Condenser for Home Hot Water
+Heat Pipe Solar Collector with 58 mm Evacuated Tubes and 10 to 30 Tube Options
+Aluminum Alloy Heat Pipe Solar Collector with 58 mm Evacuated Tubes
+Professional Solar Heat Pipe Collector, 20-Year Service-Life Design
+Procurement specification Product information
+Model 12tubes
+Tube configuration 12 tubes
+Operating principle Solar thermal, heat-pipe collector
+Application Heating a water tank
+Installation Pitched roof
+Manifold housing / color Aluminum alloy / silver
+Insulation Rock wool
+Heat-pipe condenser 14 mm copper, as listed for the product
+Brand PASSION / OEM
+Origin China
+Minimum order quantity 1 unit
+Supply capacity 5,000 units per month
+Indicative lead time 10 working days; confirm against order quantity, configuration and destination
+Payment terms L/C, T/T
+Price Negotiable
+Packaging Cartons, plywood cases or pallets
+Listed certification CE; review certificate scope and identification details in the certification section
+Engineering Specifications
+Assembly / parameter Specification
+Vacuum tube structure All-glass, double-wall coaxial structure
+Glass material High-borosilicate 3.3 glass
+Outer tube diameter / wall thickness 58 ± 0.7 mm / 1.6 ± 0.15 mm
+Inner tube diameter / wall thickness 47 ± 0.7 mm / 1.6 ± 0.15 mm
+Tube dimensions 58 × 1,800 mm
+Absorber coating CU/SS-ALN(H)/SS-ALN(L)/ALN; three-target magnetron sputtering
+Solar absorptance α = 0.92–0.96 (AM1.5), as stated in source specification
+Emittance ε = 0.04–0.06 at 80°C ± 5°C
+Vacuum degree P ≤ 5.0 × 10⁻³ Pa
+Tube stagnation temperature 260–300°C; source describes this as temperature inside an empty evacuated tube
+Average heat-loss coefficient ULT 0.4–0.6 W/(m²·°C)
+Tube hail-resistance reference 25 mm diameter, as stated in source specification
+Heat-pipe material Oxygen-free copper (TU1); source lists Cu + Ag > 99.99% and O₂ < 16 ppm
+Condenser / heat-pipe dimensions Condenser top: Ø24 × 65 mm; body: Ø8 × 0.6 mm; length: 1,750 ± 10 mm
+Heat-transfer fins Aluminum, 0.3 mm thick, 1,630 mm length
+Heat-pipe start-up time 30 seconds, as stated in source specification
+Maximum operating / test pressure 6 bar / 12 bar
+Heat-pipe stagnation temperature 236°C
+Manifold header TU2 copper
+Manifold casing Anodized aluminum alloy, 6063-T5/T6
+Manifold insulation Compressed rock wool
+Bracket material Iron with spray-plastic finish; aluminum alloy and stainless steel listed as optional
+Bracket installation angle Source states “20-700”; confirm intended angular range with the supplier before installation
+Other listed components Silicone-rubber seals, nylon 1013-(B) tube holders and manifold end components
+Conversion factor Top conversion factor: 0.73209, as stated in product description
+Service-life statement 20 years, as stated by the product documentation; service life is application- and maintenance-dependent
+Operating Principle and Application
+Installation and operating considerations
+12-Tube Silver Heat-Pipe Solar Collector
+Listed design characteristics
+Manufacturer Profile
+JIAXING PASSION NEW ENERGY TECHNOLOGY CO., LTD.
+Manufacturer details
+Company logo
+Certifications and Scope
+CE — Solar Water Heater
+CE — Electric Auxiliary Heating Solar Water Storage Tank
+Buyer FAQ
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Model
+Supply capacity
+Listed certification
+CE; review certificate scope and identification details in the certification section
+Technical reference
+ULT 0.4–0.6 W/(m²·°C)
+Anodized aluminum alloy, 6063-T5/T6
+Source states “20-700”; confirm intended angular range with the supplier before installation
+The description references CE and Solar Keymark / EN 12975. Certificate evidence displayed here is limited to the two CE documents listed below; the supplied certificate records do not establish Solar Keymark certification for this product.
+Documented certification records
+The records below are presented with their stated product scopes. They do not establish that every product configuration, model or shipment is covered. Buyers should match certificate holder, model, standards, validity and scope against the exact goods being procured.
+Certificate number:
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+AN 50313305 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+Water-heating device (electrically operated), specifically an electric auxiliary heating solar water storage tank. This scope is not stated as a general certificate for the heat-pipe collector.
+Can the minimum order quantity or 12-tube configuration be customized?
+Can inspection reports, material certificates or third-party testing be supplied?
+Agree required documents before purchase, such as inspection records, material certificates where applicable, pressure-test evidence for relevant components, and independent inspection or laboratory testing. Define the test method, sample size, acceptance criteria, reporting format, responsible party and cost allocation in the contract.
+How should the stated 10-working-day lead time be interpreted?
+What technical support and after-sales arrangements should be confirmed?
+Are all stated standards and certificates applicable to this collector?
+The supplied records include a CE certificate whose stated scope is Solar Water Heater and another whose scope is an electrically operated auxiliary-heating solar water storage tank. Verify the exact model and intended application against the certificate documents. Solar Keymark / EN 12975 is referenced in the product description, but the certificate records shown here do not document that certification.
+Approve the product model, tube count, dimensions, materials, connection details, bracket configuration, finish and any OEM branding in a controlled specification.
+Confirm certificate holder, certificate scope, applicable standards, model identification and current acceptability for the destination market.
+Agree inspection criteria, sampling, test documentation, non-conformance handling and any third-party inspection before production.
+3LSIS 24V Solar Water Pump with Screw Impeller and Integrated MPPT Controller
+USD10/UNIT
+SR609C Solar Water Heater Controller, 220 V or 110 V, 0–99°C Temperature Range
+Solar Water Heater Circulating Pump RS15/6, 10 Bar, Three-Speed Control
+USD60/UNIT
+LSPS DC Brush Solar Deep Well Pump with 20 m Cable for Clean Water
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

@@ -1,0 +1,103 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  5404625348b2fe3ee07debead52c72a6a164f03ec135d0bffc80cfa987655151
+
+Page title
+2 Sqm Flat Plate Solar Thermal Collector
+
+Selected text in the captured page
+2 Sqm Flat Plate Solar Collector with Tempered Glass and Copper Tubes
+Key attributes
+Other recommendations for your business
+Blue Titanium Flat Plate Solar Collector 0.6 MPa for Commercial Water Heating
+2 m² Blue Film Flat Plate Solar Collector with Black Aluminum Frame
+Blue Titanium Flat Plate Solar Collector, 2.0–3.0 m², 0.6 MPa Working Pressure
+2 m² Natural Circulation Flat Plate Solar Collector with Blue Titanium Absorber
+2 m² Flat Plate Solar Collector with Copper Tubes and 3.2 mm Tempered Glass
+2 m² Blue Titanium Flat Plate Solar Collector with Copper Pipes and Tempered Glass
+Flat Plate Solar Collector, 2.00 to 3.00 m², Blue Titanium Aluminium Absorber
+Flat Plate Solar Thermal Collector 2.00 to 3.00 m² with Copper Tubes
+Flat Plate Solar Thermal Collector with Copper Tubes, 2.0–3.0 m², 0.6 MPa
+Pressurized Flat Plate Solar Collector for Commercial Water Heating 0.6 MPa 3 m²
+Parameter Specification
+Product type Flat-plate solar thermal collector
+Model number 2 sqm; technical reference models: PT-F-AO, PT-F-BC and PT-F-BT
+Gross area 2.00 m²
+Absorber area 1.9 m²
+Dimensions in product attributes 2000 × 1000 × 100 mm
+Technical-series dimensions 2000 × 1000 × 80 mm; 2000 × 1250 × 80 mm; or 2000 × 1500 × 80 mm
+Cover One cover; low-iron tempered textured glass; 3.2 mm thickness; stated transmission greater than 91.7%
+Absorber Aluminium plate; coating varies by model series
+Header material and pipe Copper TP2; red copper, Ø22 × 0.6 mm, 2 pieces
+Riser material and pipe Copper TP2 / CA1220; red copper, Ø8 × 0.5 mm, 7 pieces or Ø10 × 0.5 mm, 7 pieces
+Absorber construction Grid type; laser or ultrasonic welding
+Working pressure 0.6 MPa
+Test pressure 1.2 MPa
+Thermal insulation Fiberglass, 40 mm thickness; product attributes also identify glass wool
+Frame and casing Aluminium-alloy frame; silver or black; galvanized-steel back plate; EPDM sealing gasket
+Weight 29 kg (technical-series reference)
+Absorber coating options Anode oxidation (PT-F-AO); black chrome (PT-F-BC); blue titanium (PT-F-BT)
+Origin China
+Brand PASSION / OEM
+Mounting Aluminium-alloy mounting configuration
+Application Heating, including solar hot-water systems, pool heating and space or floor heating applications
+Packaging stated in product attributes Cartons, plywood case or pallet
+Minimum order quantity stated in product attributes 1 unit
+Price Negotiable
+Payment terms L/C or T/T
+Supply capacity stated in product attributes 5,000 units per month
+Delivery time stated in product attributes 10 working days
+Parameter PT-F-AO PT-F-BC PT-F-BT
+Absorber coating Anode oxidation Black chrome Blue titanium
+Dimensions 2000 × 1000 × 80 mm; 2000 × 1250 × 80 mm; or 2000 × 1500 × 80 mm
+Construction Grid type; aluminium plate absorber; copper TP2 headers
+Welding Laser welding or ultrasonic welding
+Item Information stated in product documentation
+Payment terms L/C or T/T in product attributes. Detailed trade terms also state a 30% T/T deposit, with balance against bill of lading by T/T or L/C.
+Minimum order quantity Product attributes state 1 unit; detailed trade terms state 20-foot GP container quantity, with samples available. Confirm the applicable MOQ for the chosen model and order type.
+Lead time Product attributes state 10 working days. Detailed description states 7–10 days for container orders after invoice or sales contract confirmation, and elsewhere 7–15 days after confirmation.
+Packaging Product attributes list cartons, plywood case or pallet; detailed description also states strong export corrugated cartons and standard export cartons.
+Listed departure ports Shanghai or Ningbo
+Supply capacity Product attributes state 5,000 units per month; detailed trade terms state 8,000 sets per month. Confirm the applicable product basis and current allocation.
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+2000 × 1000 × 100 mm in product attributes; technical-series dimensions are listed separately below
+Model number
+2 sqm; technical reference models: PT-F-AO, PT-F-BC and PT-F-BT
+Technical-series dimensions
+Aluminium plate; coating varies by model series
+Copper TP2 / CA1220; red copper, Ø8 × 0.5 mm, 7 pieces or Ø10 × 0.5 mm, 7 pieces
+29 kg (technical-series reference)
+Supply capacity stated in product attributes
+Technical Reference by Model Series
+Technical-series values are presented as reference configurations from the product documentation. Confirm the applicable model, dimensions, materials and acceptance criteria in the purchase specification and approved technical documents.
+Verify the copper pipe connection dimensions, sealing method, flow arrangement and hydraulic balancing against the selected model and system drawings before installation.
+Aluminium-alloy frame and the documented model-specific absorber coatings provide configuration choices.
+Certification Records and Scope
+The supplied documentation lists the following CE certificates. Certificate scope is stated individually below; it should not be interpreted as blanket certification of every product or configuration offered by the manufacturer.
+CE — Certificate IT041448PS170410
+Standards cited: Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+CE — Certificate AN 50313305 T0001
+Issuing body: TÜV Rheinland LGA Products GmbH
+Standard cited: Low Voltage Directive 2006/95/EC
+The second certificate scope identifies an electrically operated water-heating device / electric auxiliary heating solar water storage tank. Confirm certificate validity, applicable model identifiers, current regulatory requirements and conformity documentation for the exact goods being procured.
+Product attributes state 1 unit; detailed trade terms state 20-foot GP container quantity, with samples available. Confirm the applicable MOQ for the chosen model and order type.
+Supply capacity
+Product description states 10 years for the flat-plate collector against original quality problems and separately refers to a 10-year whole-system warranty. Confirm coverage, exclusions, remedy and claim process in the sales contract.
+The documentation identifies an aluminium absorber plate, copper TP2 headers, red copper pipes, tempered textured glass, fiberglass insulation, an aluminium-alloy frame and an EPDM gasket. It does not state manufacturing tolerances. Define dimensional tolerances, material grades, pipe dimensions, glass thickness, coating type and acceptance criteria on the approved drawing and purchase specification; request relevant material certificates where applicable.
+Agree an inspection and test plan covering incoming materials, dimensions, workmanship, leak or pressure testing, packaging and final quantity verification. The source lists a 0.6 MPa working pressure and 1.2 MPa test pressure. Request the applicable production test records and clarify whether material test certificates (MTCs), factory inspection records or independent third-party inspection are available for the ordered batch.
+What after-sales and technical support terms should be documented?
+Do the listed certificates automatically cover this collector configuration?
+No. The supplied certificate scopes identify a solar water heater and an electrically operated water-heating device / electric auxiliary heating solar water storage tank. Verify the certificate’s current validity, exact model and product scope, applicable directives and required conformity documents for the specific collector and any system components being purchased.
+Confirm the contracting, manufacturing and beneficiary entities match the pro forma invoice, contract, certificate records and shipping documents.
+Approve the exact model code, absorber coating, dimensions, cover material, connection details, quantity and drawing revision.
+Resolve the applicable MOQ, lead time, monthly capacity basis, Incoterms, departure port and payment milestones in writing.
+Review certificate scope and current regulatory documentation against the goods and destination-market requirements.
+Define warranty coverage, claim workflow, technical support, spare parts and responsibilities for freight or replacement.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

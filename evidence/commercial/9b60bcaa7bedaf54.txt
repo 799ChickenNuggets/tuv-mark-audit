@@ -1,0 +1,51 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  9b60bcaa7bedaf546f5071f925f5102aeafb91d9f6676fb9b7c4d4840a9a0447
+
+Page title
+Zertifikatsnr. R 50692707
+
+Selected text in the captured page
+Kontakt
+Gültiges Zertifikat
+Zertifikatsinhaber
+Sunshare Technology Co.,Ltd.
+Building A, No.2999 Jiyin Avenue,
+Jiangning District,
+Nanjing,
+211100 Jiangsu
+China
+Zertifikatsnummer
+R 50692707
+Auftragsnummer
+168555502
+Zertifiziertes Produkt
+Energiespeichersystem (Sunshare Glory E1500)
+Produktspezifikation:
+SR-S1K2EEU-x
+(x = Battery number/Rated Capacity/Rated Energy,
+x = 1/53Ah/1526.4Wh, 2/106Ah/3052.8Wh
+or 3/159Ah/4579.2Wh)
+Prüfgrundlage(n)
+EN 62109-1:2010
+IEC 62109-1:2010
+EN 62109-2:2011
+IEC 62109-2:2011
+IEC 62619:2022
+Diese Standards geben den Status zum Zeitpunkt der Erstellung des Zertifikates wieder.
+Ausstellungsdatum
+2025-10-13
+Zertifikatstyp
+TÜV-Bauart-Zeichen o. Akkred. Nr.
+Typ-Prüfung
+Das Bauartprüfzeichen von TÜV Rheinland wird in der Regel vergeben für nicht verwendungsfertige Komponenten sowie gelegentlich für Fertigprodukte.
+Die Komponenten sind für sich genommen nicht verwendungsfertig, sondern zum Einbau in Fertigprodukte bestimmt.
+Im Zentrum der Prüfung steht die Sicherheit der jeweiligen Komponente. Die Bauartprüfung ist eine freiwillige Prüfung, bei der TÜV Rheinland bestätigt, dass ein Produktmuster den einschlägigen Anforderungen an ein sicheres Produkt entspricht.
+Die Herstellung der Produkte, denen dieses Prüfzeichen erteilt wurde, wird regelmäßig überwacht. Das Prüfzeichen gilt, solange die Prüfgrundlagen noch aktuell sind und das Zertifikat weder vom Kunden noch vom TÜV Rheinland gekündigt wird. Die Gültigkeit des Zertifikates erlischt, wenn das Produkt verändert wird.
+Zertifizierte Produkte dürfen mit einem Prüfzeichen gekennzeichnet werden.
+Mehr Informationen finden Sie
+hier
+Weiterführende Links
+Weitere Informationen zu diesem Produkt
+Mehr Informationen zu Sunshare Technology Co.,Ltd. anfordern
+Alle Bescheinigungen für Produkte von Sunshare Technology Co.,Ltd.

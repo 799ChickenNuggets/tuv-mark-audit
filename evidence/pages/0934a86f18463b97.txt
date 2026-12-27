@@ -1,0 +1,23 @@
+Public page extract
+Source host  www.hepsa.mx
+Source SHA-256  0934a86f18463b979d751be09fc17037139e626c48a7762a9a8e2ec52c917a83
+
+Page title
+ME-1100 ESLINGA OJO A OJO POLIÉSTER VERDE 2"X3M 2 CAPAS 2T WESTON
+
+Selected text in the captured page
+Product Pdf
+Preguntas
+ME-1100
+ESLINGA
+2 TONELADAS
+Certificado de calidad :
+Basado en 0 opiniones.
+0.87kg
+Capacidad: 2 toneladas
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+3efac29a1c3cd3d8  9c1008d0db624c053c097f9f98840887-CTEslingaOjoAOjoC.pdf
+33d8c513c5e840e7  b934c86ba3106e9ef82a6fd836ccef0d-FTEslingasPlanaOjoOJO.pdf

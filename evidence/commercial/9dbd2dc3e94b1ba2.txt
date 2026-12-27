@@ -1,0 +1,31 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  9dbd2dc3e94b1ba213ed906e2eb742bce8d6f3f629d4f474d62d7dc57d1ada05
+
+Page title
+Ungültiges Zertifikat
+
+Selected text in the captured page
+Kontakt
+Zertifikatsnr. S 50280090
+Zertifikatsinhaber
+Hangzhou Apollo Lifting Equipment
+Co.,Ltd.
+No.493 Linping Road ,
+Hangzhou
+311100 Zhejiang
+China
+Zertifikatsnummer
+S 50280090
+Zertifiziertes Produkt
+Kettenzug (Hand Chain Block)
+Produktspezifikation:
+HSZ-1T HSZ-3T HSZ-5T
+Prüfgrundlage(n)
+EN 13157+A1:2009
+ZEK 01.4-08/11.2011
+Diese Standards geben den Status zum Zeitpunkt der Erstellung des Zertifikates wieder.
+Für mehr Standards und/oder Änderungen vergleichen Sie bitte die letzte Seite des Zertifikats.
+Ausstellungsdatum
+2014-05-27
+Dieses Zertifikat ist nicht mehr gültig.

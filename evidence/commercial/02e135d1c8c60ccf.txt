@@ -1,0 +1,33 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  02e135d1c8c60ccf77a6e4e7e4988eb626ca089d0263aa4a69a98a868e8b1f79
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. AE 50121692
+Certificate Holder
+Yangzhou Triple Harvest Power Tools
+Limited
+No. 3, North Jinqiao Road
+Gaoyou Economic Development Zone
+225600 Jiangsu
+China (Mainland)
+Certificate Number
+AE 50121692
+Certified Product
+Circular saw (Circular Saw for Firewood)
+Model Designation:
+LS-400
+Fulfilled Standards
+EN 61000-3-11:2000
+EN 55014-2:1997+A1
+EN 61000-3-2:2006
+EN 55014-1:2006
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2008-01-02
+This certificate is no longer valid.

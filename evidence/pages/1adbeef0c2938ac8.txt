@@ -1,0 +1,120 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  1adbeef0c2938ac82cb84cc207099546aedf1433b5d1e666b7127ef88a4ecd9a
+
+Page title
+240W UFO LED High Bay Light with DALI Control
+
+Selected text in the captured page
+240W UFO LED High Bay Light with Mean Well Driver and DALI Control
+Key attributes
+Other recommendations for your business
+150W UFO LED High Bay Light, DIP-Switchable, 150 lm/W, IP65, Selectable CCT
+3-in-1 Switchable LED High Bay Light 100–300W IP65 IK08
+300W HB5 LED High Bay Light with DIP Power Selection and IP65 Protection
+100W UFO LED High Bay Light with Selectable Power, Tri-CCT and IP65 Protection
+HB5 UFO LED High Bay Light 200W IP65 IK08 for Industrial Warehouses
+IP65 IK08 UFO LED High Bay Light, 120W to 200W, 100–277V AC
+HB5 Industrial LED High Bay Light 100W to 300W with Selectable Optics and Controls
+100–200W UFO LED High Bay Light with Selectable CCT and IP65 Protection
+6500K UFO LED High Bay Light with IP65 IK08 Protection and 100–277V Input
+Dimmable UFO LED High Bay Light 100W to 150W IP65 IK08 for Industrial Spaces
+240W Meanwell UFO High Bay Light with DALI Control for Large Warehouses
+Technical Specifications
+Parameter Specification
+Product type UFO LED high-bay light
+Model number DR-HB240-EGXP
+Brand DUALRAYS
+Rated power 240 W
+Input voltage and frequency AC 90–305 V, 50/60 Hz
+Housing material Aluminum
+System efficacy 140 lm/W, manufacturer-stated
+Ingress protection IP65, manufacturer-stated
+Impact rating IK08 in the technical table; IK10 is stated in the feature text. Confirm the applicable rating for the ordered configuration.
+Service life More than 50,000 hours; L80/B10 at 50,000 hours stated
+Operating temperature −40°C to +60°C, manufacturer-stated
+Beam angles 60°, 90° or 120° adjustable ripple-lens optic options
+Optional sensors Daylight sensor; pluggable motion sensor
+Dimming and controls DALI, 1–10 V and Zigbee options; confirm selected driver and control compatibility
+Driver options Mean Well HBG round series, ELG/HLG rectangular series, or Sosen; final driver depends on configuration
+Reflector options PC reflector with or without cover; pipe-mounting option stated
+Origin Shenzhen, China
+Supply capacity 100,000 pieces per month, supplier-stated
+Minimum order quantity 2 pieces
+Lead time 5–15 business days, supplier-stated; confirm against quantity and configuration
+Packaging Standard package; OEM and ODM packaging options stated
+Payment terms L/C, T/T or Western Union, subject to agreed contract terms
+Price basis Supplier indicates competitive pricing from its European warehouse; request a dated quotation and delivery basis
+Certifications stated for product offering CE, RoHS, LM79, LM80, TUV/GS, SAA, RCM, CB and D-Mark are listed as available. Verify the specific model, configuration, market, certificate validity and scope before procurement.
+Product Description and Application
+Design and stated features
+Typical applications
+Electrical and lighting terminology
+Power factor Active power divided by apparent power, calculated from RMS input voltage and RMS input current.
+Smart lighting Lighting controlled automatically using sensors, schedules or control switches.
+Watt The unit of electrical power consumed or delivered during operation.
+Zigbee A low-power, low-data-rate wireless networking protocol used in control applications.
+Lumen output Total visible luminous flux emitted by a source or lighting system.
+Luminous efficacy Luminous flux divided by electrical power, expressed in lumens per watt (lm/W).
+Product image
+Reference dimensions by power variant
+Dimension 100 W 150 W 200 W 240 W
+A (diameter) Ø350 mm Ø350 mm Ø420 mm Ø420 mm
+B 210 mm 210 mm 220 mm 220 mm
+Manufacturer Profile
+Certifications and Compliance Records
+Records with stated relevance to high-bay luminaires
+Additional company records and certificates
+Record Issuer / reference Stated scope or standard
+TÜV/GS TÜV SÜD Product Service GmbH No. Z1A 18 06 05099 001 Fixed general-purpose luminaires (LED panel light); EN 60598 series, EN 62471, EN 62493 and AfPS GS 2014:01 PAK; issued 2018-06-11.
+TÜV LVD TÜV SÜD Product Service GmbH No. N8A 18 06 05099 003 Fixed general-purpose luminaires (LED panel light); EN 60598 series, EN 62471 and EN 62493; issued 2018-06-11.
+TÜV EMC TÜV SÜD Product Service GmbH No. E8A 18 06 05099 002 Fixed general-purpose luminaires (LED panel light); EN 55015, EN 61547 and EN 61000-3 series; issued 2018-06-15.
+TÜV Rheinland EMC / LVD Nos. AE 50327768 0001; AN 50326843 0001 Records state fixed LED tri-proof luminaire scope; EMC and Low Voltage Directive references; issued 2018.
+TÜV Rheinland EMC / LVD Nos. AE 50343218 0001; AE 50392264 0001 Records state LED flood-light scope and relevant EMC / Low Voltage Directive references; issued 2018.
+UL certificate UL LLC No. 20151023-E475887 Hazardous-location luminaires; UL 844 and CSA C22.2 No. 137-M1981. Listed model scope includes DR-EXHB50-CG1, DR-EXHB80-CG1 and DR-EXHB200-CG1; issued 2015-10-23.
+SAA certificates SAA Approvals Pty Ltd Multiple references Records include LED flood lights, street lights, tri-proof lights, panel lights and high-bay models, each with its own listed scope. A certificate for another product family does not establish compliance for this model.
+RoHS certificate Shenzhen DE-Testing Detection Co., Ltd. No. DER17121R001 Scope stated: LED flood light; IEC 62321 test methods; issued 2018-03-15.
+IK10 test report Shenzhen Southern LCS Compliance Testing Laboratory Ltd. No. LCS180904034BS IEC 62262:2002 impact-protection test record; confirm tested product and configuration.
+ISO 9001:2015 NQA No. 130637 Scope stated: research and development and production of LED lamps for export; issued 2021-12-14. Management-system certification, not product certification.
+ISO 14001:2015 NQA No. 130638 Scope stated: research and development and production of LED lamps for export; issued 2021-12-14. Management-system certification, not product certification.
+CE EMC / LVD records Shenzhen Anbotek Compliance Laboratory Limited 2022 records Listed scopes include D6 tri-proof light and model lists for tri-proof luminaires; they do not establish coverage for this high-bay model.
+IP67 / IP69K test reports Shenzhen Anbotek Compliance Laboratory Limited Nos. 18290KC20123601 / 18290KC20123701 Scope stated: D6 LED tri-proof light; IEC 60529. Not a stated IP rating certification for this high-bay model.
+National high-tech enterprise Shenzhen municipal authorities Reference GR202244203204 Enterprise recognition record issued 2022-12-19; not product certification.
+Trademark registrations EUIPO, USPTO and China National Intellectual Property Administration Records relate to DUALRAYS marks and specified classes; trademark registrations are not product safety approvals.
+Other company awards and memberships BST Testing Group; SSLA; China Intelligent Network Records include an innovation award, association membership and enterprise award; these are not product approvals.
+Company Export Fulfillment Evidence
+Consolidated shipment overview
+Period Product category and HS code Target region / market Consolidated shipment profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial batch; recorded gross weight 120 kg.
+Buyer verification checklist
+Bulk Procurement FAQ
+Procurement due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+Input Voltage
+AC90-305V 50/60HZ
+Industrial high-bay luminaire, model DR-HB240-EGXP, specified for high-ceiling spaces including warehouses, workshops, mines, shipyards and commercial facilities. Available configurations include DALI and other dimming or sensor options.
+240 W
+Input voltage
+AC 90–305 V, 50/60 Hz
+IP65, as stated in product features
+More than 50,000 hours; L80/B10 stated
+Model number
+DR-HB240-EGXP
+Input voltage and frequency
+IP65, manufacturer-stated
+IK08 in the technical table; IK10 is stated in the feature text. Confirm the applicable rating for the ordered configuration.
+More than 50,000 hours; L80/B10 at 50,000 hours stated
+DALI, 1–10 V and Zigbee options; confirm selected driver and control compatibility
+Supply capacity
+Certifications stated for product offering
+CE, RoHS, LM79, LM80, TUV/GS, SAA, RCM, CB and D-Mark are listed as available. Verify the specific model, configuration, market, certificate validity and scope before procurement.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+2f0e2dc1ca73843d  31180115_s-w800xh800.jpg
+141636c45201f338  31180123_s-w800xh800.jpg

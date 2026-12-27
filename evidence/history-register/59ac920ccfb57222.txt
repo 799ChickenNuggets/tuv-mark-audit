@@ -1,0 +1,24 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  59ac920ccfb5722237a8ec3d78b5642ddc1917efcc2db27274aecfa0fa80923f
+
+Page title
+Certificate No. HD 60130160 0001
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Number
+HD 60130160 0001
+Certificate Holder
+Guangzhou Daji Medical Science and
+Technology Co., Ltd.
+2F, 132 Buling Road, Huangpu District,
+Guangzhou,
+511356 Guangdong
+China (Mainland)
+Scope
+Leukocyte Reduction Filters (sets)
+Certificate Type
+MDD Annex II excl. 4
+Further Information

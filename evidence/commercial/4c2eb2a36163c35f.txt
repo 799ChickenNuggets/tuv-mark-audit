@@ -1,0 +1,31 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  4c2eb2a36163c35f8448abf5cca51b6bb5878e21d953cc30019d3d03cfde7928
+
+Page title
+Product attestations matching "AN 50285263"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "AN 50285263" found one result.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+Shenzhen Huadian Lighting Co., Ltd.
+China (Mainland)
+Certificate of Conformity EMC
+LED-Lamp
+HD-T806S72P4014-8WXT HD-T806S72P4014...
+50285263
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

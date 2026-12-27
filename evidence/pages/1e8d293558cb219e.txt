@@ -1,0 +1,22 @@
+Public page extract
+Source host  www.hepsa.mx
+Source SHA-256  1e8d293558cb219e2b3eca629174243a47970b7040c6518c57d14426e376247a
+
+Page title
+ME-1145 ESLINGA OJO A OJO POLIÉSTER GRIS 4"X2M 2 CAPAS 4T WESTON
+
+Selected text in the captured page
+Product Pdf
+Preguntas
+ME-1145
+ESLINGA
+4 TONELADAS
+Certificado de calidad :
+Basado en 0 opiniones.
+1.32kg
+Capacidad: 4 toneladas
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+e45f6071eec548be  96b27c7edffe275101856f8a037860c2-CTEslingaOjoAOjoC.pdf

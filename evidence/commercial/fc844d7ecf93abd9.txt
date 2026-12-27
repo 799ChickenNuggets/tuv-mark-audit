@@ -1,0 +1,42 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  fc844d7ecf93abd98e0c7b035c40fea3da86a297e0e5f778866a5f55aca631e2
+
+Page title
+Zertifikatsnr. AE 50326843
+
+Selected text in the captured page
+Kontakt
+Gültiges Zertifikat
+Zertifikatsinhaber
+PONOVO POWER CO., LTD.
+No. 139 Jinghai 3rd Road, BDA,
+100176 Beijing
+China
+Zertifikatsnummer
+AE 50326843
+Auftragsnummer
+1143007074
+Zertifiziertes Produkt
+Messgeraet (Universal Test System)
+Produktspezifikation:
+PW636i PW460 PW436i PW366i
+PW866i PW466i PW41i PW336i
+PW366Ai PW433 PW666i
+Prüfgrundlage(n)
+EN 61326-1:2013
+Diese Standards geben den Status zum Zeitpunkt der Erstellung des Zertifikates wieder.
+Ausstellungsdatum
+2016-08-30
+Zertifikatstyp
+Konformitätsbesch. EMV Richtl.
+CoC (Certificate of Conformity, dt.
+Konformitätszertifikat)
+Konformitätszertifikat
+Das Konformitätszertifikat (CoC) bezieht sich auf das Produkt, das im Zertifikat spezifiziert ist. Das Zertifikat zeigt, dass ein Produktmuster zu einem bestimmten Zeitpunkt geprüft und bewertet wurde, und dass dieses die Beurteilungskriterien, die im Zertifikat festgelegt sind, erfüllt.
+Ein CoC betrifft Importeure und Exporteure und es beweist, dass ein Produkt den örtlichen Vorschriften entspricht.
+Dieses Zertifikat beinhaltet keine Beurteilung der Herstellung des Produktes und das Anbringen eines Prüfzeichens von TÜV Rheinland ist nicht gestattet.
+Der Halter des Zertifikates ist autorisiert, das Zertifikat in Verbindung mit der EC-Konformitätserklärung zu verwenden, es sei denn, das Produkt wurde verändert.
+Weiterführende Links
+Mehr Informationen zu PONOVO POWER CO., LTD. anfordern
+Alle Bescheinigungen für Produkte von PONOVO POWER CO., LTD.

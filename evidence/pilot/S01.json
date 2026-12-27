@@ -1,0 +1,35 @@
+{
+  "source": "TÜV SÜD Product Service Certificate Explorer",
+  "source_type": "Manual field transcription from interactive issuer search. No archived result response or screenshot. Timestamp marks the observation, not a document issue time.",
+  "observed_utc": "2026-12-27T05:16:42Z",
+  "base_url": "https://www.tuvsud.com/en-us/customer-hub/ps-cert/",
+  "share_url": "https://www.tuvsud.com/en-us/customer-hub/ps-cert/?q=Z1+089751+0014+Rev.+00",
+  "search": "Hangzhou Yale",
+  "limitation": "More than 20 results. Selection of one related record only. Recheck the exact ID before reliance. This does not establish a formal link with a historic document.",
+  "certificate": "Z1 089751 0014 Rev. 00",
+  "type": "TÜV SÜD Mark Certificate",
+  "issuer": "TÜV SÜD Product Service GmbH",
+  "holder": "Hangzhou Yale Industrial Co., Ltd.",
+  "product": "Lashing Belts",
+  "brand": "cargosafe",
+  "models": [
+    "HBS0325N",
+    "HRL0525A",
+    "HRL0825",
+    "HRL0825A",
+    "HRL1525",
+    "HRL2035",
+    "HRL2035A",
+    "HRL4050A",
+    "HRL4050",
+    "HRL5050",
+    "HRL5050A",
+    "HRL5050A Ergo"
+  ],
+  "tested_according_to": [
+    "EK5/AK6 18-01:2018",
+    "AfPS GS 2019:01 PAK"
+  ],
+  "date_displayed": "6/30/2022",
+  "status_displayed": "Valid"
+}

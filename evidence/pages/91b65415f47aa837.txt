@@ -1,0 +1,136 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  91b65415f47aa8376248bbc4082c671e15470f489cbcb5552e35d6c9eec56bb0
+
+Page title
+SR609C Solar Water Heater Controller | PASSION
+
+Selected text in the captured page
+SR609C Solar Water Heater Controller, 0–99°C Range, 220 V or 110 V
+Key attributes
+Other recommendations for your business
+SR609C Solar Water Heater Controller, 220 V or 110 V, 0–99°C Temperature Range
+SR81 Solar Water Heater Controller for Split Systems, 100–240 V, IP41
+SR208C WiFi Solar Water Heater Controller for Split Pressurized Systems
+SR609C Solar Water Heater Controller, 220 V and 110 V, 0–99 °C Temperature Range
+SR609C Solar Water Heater Controller with 220 V or 110 V Input and 0–99 °C Range
+SR658 Solar Water Heater Controller with Wi-Fi Control, 8 Sensors and 7 Relays
+SR501 Solar Water Heater Controller, 220 V or 110 V, 0–99°C for Non-Pressurized Systems
+SR258 Solar Water Heater Controller for Pressurized Systems with ±0.1°C Accuracy
+SR208C WiFi Solar Water Heater Controller for Pressurized Systems, 100–240 V
+SR609C Digital Controller for Solar Water Heaters
+Attribute Specification
+Model SR609C
+Application Solar water heater controller
+Rated voltage 220 V / 110 V
+Temperature measurement range 0–99 °C
+Temperature measurement accuracy ±2 °C
+Electromagnetic valve options DC 12 V or AC 220 V
+Color Gray
+Brand PASSION or OEM
+Minimum order quantity 1 unit
+Price Negotiable
+Packaging Cartons
+Listed delivery time 3 working days; confirm order-specific schedule before purchase
+Supply ability 2,000 units per day (manufacturer-listed)
+Payment terms L/C, T/T
+Place of origin China
+Certification field CE (refer to certification records and scope below)
+Controller Technical Specifications
+Parameter Specification
+Controller dimensions 210 × 145 × 40 mm
+Measurement range 0–99 °C
+Maximum controlled pump power ≤600 W
+Accompanying electric heating element ≤800 W
+Auxiliary electric booster ≤2,000 W standard configuration; up to 3,000 W as a non-standard selection
+Electromagnetic valve supply DC 12 V or AC 220 V, according to selected configuration
+Pressurized valve operating pressure 0.02–0.8 MPa
+Unpressurized valve operating pressure 0 MPa; intended for connection to a water tank or low-pressure supply
+Control Functions
+Reference Pressurized Solar Water Heater Series
+Series model PT-H-10 PT-H-15 PT-H-18 PT-H-20 PT-H-24 PT-H-25 PT-H-30
+Storage tank 100 L 150 L 180 L 200 L 240 L 250 L 300 L
+Inner tank — Stainless steel SUS304 2B or SUS316L
+Outer tank — Colored steel (silver/white), SUS201, SUS304 2B or SUS316L
+Insulation layer — High-density polyurethane foam
+Vacuum tube quantity 10 15 18 20 24 25 30
+Dustproof rubber EPDM
+Daily heat gain 8.5 MJ/m²
+Working pressure 0.6 MPa
+Three-target vacuum tube Diameter/length: Ø58 × 1,800 mm; borosilicate glass 3.3; graded SS-AL-Nx/Cu selective absorption coating; vacuum degree P ≤ 5 × 10⁻³
+Heat pipe Condenser: Ø14 × 70 mm; 0.5 mm thickness; TU1 red copper and water; transfer power ≥150 W; working pressure 4 MPa; welding pressure 4 MPa
+Bracket Plastic-coated galvanized steel (black), aluminum alloy, SUS201, SUS304 2B or SUS316L; tilt options 0°, 20°, 30° or 45°
+Contour aperture area 1.23 m² 1.84 m² 2.22 m² 2.47 m² 2.96 m² 3.08 m² 3.70 m²
+Aperture area 0.95 m² 1.42 m² 1.70 m² 1.89 m² 2.27 m² 2.36 m² 2.83 m²
+Absorption area 0.82 m² 1.22 m² 1.46 m² 1.62 m² 1.96 m² 2.04 m² 2.43 m²
+Optional accessories T/P valve, electric heater and magnesium bar
+OEM service Product and package logo printing listed as free for 20 ft, 40 ft and 40 ft high-cube orders
+System Diagram and Product Images
+Manufacturer Overview
+Company profile Information
+Established 1996
+Employee count 100–150
+Business type Manufacturer and exporter
+Certification Records and Scope
+CE Certificate — ISET S.R.L.
+CE Certificate — TÜV Rheinland LGA Products GmbH
+Ordering, Delivery and Configuration Notes
+Item Documented information
+Payment terms L/C and T/T listed for the product; the reference notes also list Western Union
+Lead time Product attributes list 3 working days; reference notes state 7–15 working days after payment. Confirm the applicable schedule in the order contract.
+Trade terms FOB, CFR and CIF listed in the reference notes
+Warranty terms in reference notes 5 years for the full system, 15 years for vacuum tubes and 1 year for accessories. Confirm applicability to the controller and ordered system in writing.
+OEM option Product/package logo printing is listed for 20 ft, 40 ft and 40 ft high-cube orders; confirm artwork, quantity thresholds and charges in the purchase agreement.
+Bulk Procurement FAQ
+Buyer Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+DC 12V AC 220V
+Model
+SR609C
+Rated voltage
+220 V / 110 V
+DC 12 V or AC 220 V
+Certification field
+CE (refer to certification records and scope below)
+≤600 W
+≤800 W
+≤2,000 W standard configuration; up to 3,000 W as a non-standard selection
+DC 12 V or AC 220 V, according to selected configuration
+Series model
+Stainless steel SUS304 2B or SUS316L
+Colored steel (silver/white), SUS201, SUS304 2B or SUS316L
+Condenser: Ø14 × 70 mm; 0.5 mm thickness; TU1 red copper and water; transfer power ≥150 W; working pressure 4 MPa; welding pressure 4 MPa
+Plastic-coated galvanized steel (black), aluminum alloy, SUS201, SUS304 2B or SUS316L; tilt options 0°, 20°, 30° or 45°
+The records below identify the certificate details and stated scopes supplied for the manufacturer. Scope is shown as written in each record and should not be read as automatic product-specific certification of the SR609C controller.
+Certificate number:
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+AN 50313305 T0001
+Low Voltage Directive 2006/95/EC
+The supplied certificate scopes refer to solar water heaters and an electrically operated water-heating device/electric auxiliary heating solar storage tank. These records are displayed as manufacturer certification information; they do not establish that the SR609C controller itself is covered. Buyers should verify certificate validity, certificate holder, model coverage and applicable market requirements against the original documents.
+The listed minimum order quantity is 1 unit. Confirm availability of trial quantities, OEM branding, valve type and voltage, and any configuration-dependent pricing in the pro forma invoice before ordering.
+Can inspection records, material certificates or independent test reports be requested?
+Set required documentation in the purchase order, such as pre-shipment inspection results, functional test records, material certificates where applicable, and reports from an agreed independent inspection body. The supplied product information does not define a standard MTC or third-party report package; agree document type, sampling plan, test criteria and acceptance limits before production.
+What after-sales and technical support arrangements should be documented?
+How should buyers verify certification applicability to the ordered controller?
+Review the original certificate and its annexes for certificate holder, model or product-family listing, applicable directives or standards, issue status and market relevance. The records presented here state scopes for solar water heaters and an electric auxiliary heating solar water storage tank, not an explicit SR609C controller scope.
+Confirm SR609C model, controller supply voltage, valve type/voltage, sensor arrangement and compatible system configuration.
+Approve a signed technical specification, inspection criteria, sampling plan and acceptance tolerances before production.
+Verify certificate originals, validity and exact product/model scope for the destination market.
+Clarify controller-specific warranty, technical support, spare parts and claims handling in the contract.
+For import due diligence, independently verify shipping and transaction documents, including bills of lading, customs declarations and commercial invoices.
+30-Tube Heat Pipe Solar Collector with 58 mm by 1800 mm Evacuated Tubes
+3LSIS 24V Solar Water Pump with Screw Impeller and Integrated MPPT Controller
+USD10/UNIT
+Solar Water Heater Circulating Pump RS15/6, 10 Bar, Three-Speed Control
+USD60/UNIT
+LSPS DC Brush Solar Deep Well Pump with 20 m Cable for Clean Water
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

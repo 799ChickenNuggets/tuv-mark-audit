@@ -1,0 +1,126 @@
+Public page extract
+Source host  sunshare.de
+Source SHA-256  ec33d53b94f4b0b29bff2726773b4455ab7392bb982ba65963cf323b2b209865
+
+Page title
+Glory 1,52 kWh Balkonspeicher kaufen: Strom auch abends American Express Apple Pay Google Pay Klarna Maestro Mastercard PayPal Shop Pay Union Pay Visa American Express Apple Pay Google Pay Klarna Maestro Mastercard PayPal Shop Pay Union Pay Visa
+
+Selected text in the captured page
+Glory Balkonkraftwerk Speicher 1,52 kWh
+Kapazität
+Glory Erweiterungsakku
+Sunshare Smart Meter
+Ray Solarmodul 200W Komplett Schwarz
+Zertifikate, Datenblätter & Dokumente
+Dokumente Glory Solarspeicher 1,52 kWh
+Anleitungen
+Zertifikate und Prüfberichte
+Technische Daten
+AC-Ausgang am Netz
+PV-Eingang maximal
+MPPT-Regler
+Off-grid mit einer Batterie
+EPS-Umschaltung
+Ladezyklen
+Schutzart
+Gewicht
+Abmessungen
+Modellnummer
+Zellchemie
+Garantie
+Erweiterung und Kompatibilität
+Glory 1.526 Wh Erweiterungsakku (SR-E1K5EU)
+Nicht freigegeben: 2.035-Wh- und 4.019-Wh-Akkus
+Ausbau bis 7,6 kWh
+Lieferumfang
+Aufbauanleitung, so einfach gehts!
+Diese Fragen können wir dir jetzt schon beantworten!
+Welche Halterung passt zu meinem Balkon — Beton, runder oder eckiger Handlauf?
+Wie schwer ist ein Modul und welche Last kommt auf meine Brüstung?
+Ist das System Wetter- und Regenfest bei Sturm?
+Welcher Erweiterungsakku passt zum Glory 1,52 kWh?
+Wie viele Erweiterungsakkus kann ich anschließen?
+Woraus besteht die Batteriezelle?
+Nach welchen Normen ist der Speicher geprüft?
+Was passiert bei einem Stromausfall?
+Wie lange gilt die Garantie auf diesen Speicher?
+800 W Set
+1.000 W Set
+1.200 W Set
+Geprüft von TÜV SÜD, TÜV Rheinland und DEKRA · Red Dot 2025 für das System Sunshare Ray.
+Glory 1,5 kWh
+1.526 Wh · Wechselrichter integriert
+Glory 2,0 kWh
+2.035 Wh · Wechselrichter integriert
+Glory 4,0 kWh
+4.019 Wh · Hybrid-Wechselrichter
+Ray 200 W
+123,6 × 76,6 cm · 7,5 kg
+Ray Lite 200 W
+115,8 × 76,6 cm · 6,45 kg
+Jolywood 460 W
+176,2 × 113,4 cm · 24,6 kg
+Jolywood 500 W
+196,0 × 113,4 cm · 27,3 kg
+Sunpro 500 W
+196,0 × 113,4 cm · 26,6 kg
+Sunpro 475 W
+180,0 × 113,4 cm · 23,5 kg
+Mikro-Wechselrichter 800W
+Glory 1526Wh Erweiterungsakku
+Zertifikate
+Alle Angaben vom Hersteller belegt.
+GL1500
+1,5264 kWh
+2400 W
+25,5 kg
+Sunshare Glory Basiseinheit 1,52 kWh
+Sunshare Glory Erweiterungsakku 1.526 Wh
+Downloads
+Hier findest du alle Anleitungen, Zertifikate und Prüfberichte zum Glory Solarspeicher 1,52 kWh als PDF. 5 Dokumente, direkt zum Herunterladen.
+Elektromagnetische Verträglichkeit nach Richtlinie 2014/30/EU, TÜV Rheinland.
+Glory: Sicherheitszertifikat
+Zertifikat R 50692707 0001, TÜV Rheinland, nach EN und IEC 62109-1 und -2.
+Glory: CB-Zertifikat der Semi-Solid-Batterie
+CB-Zertifikat NL-121352 (DEKRA) nach IEC 62619:2022.
+Der Glory-Speicher ist von TÜV Rheinland nach EN und IEC 62109-1 und -2 geprüft (Zertifikat R 50692707 0001). Zum Produkt:
+Glory Solarspeicher 1,52 kWh
+IEC 62619:2022 zertifiziert
+Schutzart IP65
+1.526,4 Wh
+800 W
+Rated Output Power On-grid, 3,48 A
+2.400 W
+2 × 1.200 W über zwei MPPTs
+je eigener PV-Eingang, je 200 bis 1.200 W
+750 W
+1.200 W Spitze, Schutzabschaltung nach 10 Sekunden.
+IP65
+System mit einer Batterie zertifiziert
+Es gilt die Batteriezellen-Bedingung.
+Geprüfte Normen:
+EN 62109-1:2010, IEC 62109-1:2010, EN 62109-2:2011, IEC 62109-2:2011 und IEC 62619:2022, Zertifikat R 50692707 0001. Dazu die Niederspannungsrichtlinie (EU) 2014/35 unter der Registriernummer AN 50692708 0001 und die EMV-Richtlinie 2014/30/EU nach EN IEC 61000-6-1:2019 und EN IEC 61000-6-3:2021 unter AE 50689876 0001.
+Konformitätszeile der Anleitung:
+VDE-AR-N 4105, IEC 62109, IEC 62619, UN38.3, EN 18031, IEC 61000.
+Je MPPT lassen sich 1 bis 6 Sunshare-Module mit je 200 W anschließen, also 200 bis 1.200 W pro Eingang und maximal 12 Module insgesamt.
+Die Off-grid-Steckdose ist eine Schuko-Dose mit 230 Vac und 50 Hz. Die Nennleistung von 1.200 W liegt ab zwei Batterien an, die Spitze von 1.800 W gilt für 10 Sekunden.
+Schutzklasse I, Überspannungskategorie DC II und AC III, Einsatz bis 2.000 m Höhe, Luftfeuchte 0 bis 95 %, Kühlung über natürliche Konvektion ohne Lüfter.
+10 Jahre auf alle Glory-Speicher, mit einer Bedingung für die Batteriezellen: Du musst den Akku innerhalb von 30 Tagen nach Erhalt einmal vollständig aufladen und danach mindestens alle drei Monate nachladen.
+„Bottom Battery Port: Connects to additional SR-E1K5EU series batteries to expand capacity. ... Expandable Battery Quantity 3 ... Compatibility: Fit with hybrid inverter as whole system SR-S1K2EEU“
+Das Datenblatt dieses Moduls nennt 3 Erweiterungen, die Batterie-Info der 1,5-/2-kWh-Reihe nennt 5 (Max). Wir bauen nach unserer Hausregel: 5 Einheiten inklusive Basiseinheit und höchstens 16 kWh.
+An die Basis SR-S1K2EEU gehört ausschließlich der 1.526-Wh-Akku SR-E1K5EU. Der 2.035-Wh-Akku SR-E2K0EU ist dafür nicht freigegeben, und der 4.019-Wh-Akku ist an dieser Basis nicht freigegeben.
+Zertifiziert sind ausschließlich Systeme mit 1.526,4-Wh-Batterien (R 50692707 0001 AN 2) — daran halten wir uns, auch wenn der Mischbetrieb größere Ausbauten technisch zuließe.
+Fünf Einheiten inklusive Basiseinheit, also vier Erweiterungsakkus, ergeben 7,6 kWh. Willst du darüber hinaus, sprich uns vorher an: wir prüfen deine Zusammenstellung.
+Für die Glory-Systeme liegen die gerätescharfen Zertifikate R 50692707, AN 50692708 und AE 50689876 vor.
+Hybrid-Wechselrichter, Glory-Batterie, AC-Kabel 2 m, DC-Kabel 2,9 m, Slim-MC4-Adapterkabel 0,5 m, Steckverbinder-Entfernungswerkzeug, wasserdichte Stecker, Zubehörpaket, Sicherungsseil und Benutzerhandbuch.
+Absolut: IP67-zertifiziert, hagelsicher. Genieße Sonne, egal was kommt!
+Bis zu vier. Zusammen mit der Basiseinheit sind das 5 Einheiten und 7,6 kWh. Willst du darüber hinaus, sprich uns vorher an: wir prüfen deine Zusammenstellung.
+Aus einer Semi-Solid-State-Zelle auf LiFePO4-Basis. Die Kapazität beträgt 1.526,4 Wh aus 53 Ah bei 28,8 Vdc bei 7.000 Ladezyklen.
+Geprüft nach EN 62109-1:2010, IEC 62109-1:2010, EN 62109-2:2011, IEC 62109-2:2011 und IEC 62619:2022, belegt durch das Zertifikat R 50692707 0001. Dazu kommen die Niederspannungsrichtlinie (EU) 2014/35 unter AN 50692708 0001 und die EMV-Richtlinie 2014/30/EU nach EN IEC 61000-6-1:2019 und EN IEC 61000-6-3:2021 unter AE 50689876 0001.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+a1231a539594789c  sunshare-glory-cb-zertifikat-semi-solid-batterie.pdf
+24bc4ce4b9cccb06  sunshare-glory-energiespeicher-anleitung.pdf
+80c01b8632ce9962  sunshare-glory-sicherheit-lvd-konformitaetszertifikat.pdf

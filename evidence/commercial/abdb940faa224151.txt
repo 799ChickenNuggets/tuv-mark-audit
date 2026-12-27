@@ -1,0 +1,56 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  abdb940faa224151d6e36a676dc22b952ea788d9b38d030a2ea75ee71419e8d5
+
+Page title
+Certificate No. R 50557065
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Previous page
+01
+02
+03
+04
+Next page
+Certificate Holder
+ANHUI SHANGBO PLASTIC CO.,LTD.
+East of Wangzhou Road, West
+of Songtang River, South of
+Huaihua Road, and North of Hehuan
+Bozhou City
+236800 Anhui
+China (Mainland)
+Certificate Number
+R 50557065
+Order Number
+244405769
+Certified Product
+Cable Tie-Cable Tie (Cable Ties)
+Model Designation:
+9 x 400 9 x 450 9 x 500
+9 x 550 9 x 600 9 x 650
+9 x 720 9 x 760 9 x 800
+9 x 850 9 x 900 9 x 1000
+9 x 1200
+7.6 x 150B 7.6 x 200B 7.6 x 250B
+7.6 x 300B 7.6 x 350B 7.6 x 400B
+7.6 x 450B
+Fulfilled Standards
+EN IEC 62275:2019
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2022-09-23
+Certificate Type
+TÜV-Mark Approval
+Type Approval
+The Type Approval mark of TÜV Rheinland is usually awarded for components that are not ready for use and occasionally also for finished products.
+The components are by themselves not ready for use, but intended to be incorporated into finished products.
+The tests focus on the safety of each component. The Type Approval is a voluntary test, which helps TÜV Rheinland to confirm that a product meets the relevant safety requirements.
+After type examination the manufacture of products, which have received this test mark, is regularly monitored. The certification is valid as long as the test specifications are up to date and the certificate has not been terminated, neither by the customer nor by TÜV Rheinland. The validity of the certificate expires if changes are made to the product.
+Certified products may be labelled with a test mark.
+More information can be found
+here
+Further Information

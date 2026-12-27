@@ -1,0 +1,15 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  fc7c3c8a93314aae0c0b2a43857b450416dd102703856947d75ec3946c47527f
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate Holder:
+Nantong Jianan Medical Products Co., Ltd.
+This certificate is no longer valid.
+
+Link text in the register page
+Certificate No. SX 60133982

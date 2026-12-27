@@ -1,0 +1,133 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  c9f8a6304d5efe664402873e15e9a70db04fa9b19913e08a1e8914f680cafdc1
+
+Page title
+25 Tube Heat Pipe Solar Collector for Water Heating
+
+Selected text in the captured page
+25 Tube Heat Pipe Solar Collector with 58 mm Evacuated Tubes for Water Heating
+Key attributes
+Other recommendations for your business
+30-Tube Heat Pipe Solar Collector with 58 mm by 1800 mm Evacuated Tubes
+Copper Heat Pipe Solar Collector with 15 to 30 Vacuum Tubes for Hot Water Systems
+Heat Pipe Solar Vacuum Tube Collector with 15 to 30 Tubes and 0.6 MPa Working Pressure
+14 mm Copper Heat Pipe Solar Collector, 10–30 Tubes, 6 Bar Pressurized System
+25-Tube Heat Pipe Solar Collector with 58 × 1,800 mm Borosilicate Glass Tubes
+30-Tube Heat Pipe Solar Collector, 300 L Indirect Thermosiphon Water Heater
+20 Tube Heat Pipe Solar Collector with 58 × 1800 mm Evacuated Tubes
+20-Tube Heat Pipe Solar Collector with 14 mm Copper Condenser for Home Hot Water
+Heat Pipe Solar Collector with 58 mm Evacuated Tubes and 10 to 30 Tube Options
+Aluminum Alloy Heat Pipe Solar Collector with 58 mm Evacuated Tubes
+High Pressure Solar Collector Indirect Circulation Solar Water Heater for Pool Heating
+Product Specifications
+Model / model number 25 Tubes / 25tubes
+Collector Heat pipe
+Frame Aluminum alloy
+Manifold color Silver
+Heat pipe 24 mm condenser copper (attribute listing)
+Insulation layer 40 mm (attribute listing); detailed manifold specification lists 55 mm rock wool
+Assembly / installation Pitched roof; technical data also lists flat-roof and sloped-roof mounting
+Place of origin China
+Brand PASSION / OEM
+Certification attribute CE (refer to the certificate scopes shown in the certification section)
+Minimum order quantity 1 unit
+Supply ability 5,000 units per month
+Price Negotiable
+Payment terms L/C, T/T
+Lead time 10 working days (listed; confirm against order configuration and production schedule)
+Packaging Cartons, plywood cases, or pallets
+Operating Principle and Features
+Engineering Construction and Technical Data
+Component Documented specification
+Manifold outer case 1001 aluminum alloy with plastic coating; 2.0 mm thickness
+Manifold insulation Rock wool; 55 mm thickness; density 120–140 kg/m³
+Copper header tube TU2 copper; 1.0 mm wall thickness; 75 mm hole spacing; maximum operating pressure stated as 6 bar; phosphor-copper brazing
+End cover Nylon
+Dust ring Silicone rubber 110
+Tube holder Nylon 66
+Frame Aluminum alloy with plastic coating; 2.0 mm thickness. OEM table also lists aluminum or stainless steel options.
+Evacuated tube Three-high-vacuum tube; ALN/ALN-SS/CU absorber coating; 58 mm diameter × 1,800 mm length
+Copper heat pipe TU1 copper, silver-soldered. Condenser: 14 mm diameter × 70 mm length, 1.0 mm wall; remaining pipe: 8 mm diameter × 1,700 mm length, 0.8 mm wall
+Aluminum fin Aluminum; 0.2 mm thickness; 1,600 mm length
+Tube plug Silicone rubber and stainless steel
+Seals and rings UV-stabilized, high-temperature silicone rubber (OEM specification)
+Test pressure 9 bar (technical table; distinguish from the header's stated 6 bar maximum operating pressure)
+Mounting and operating angle Flat or sloped roof; stated operating angle 10–80°
+Inlet / outlet 22 mm diameter or 3/4-inch male connection
+Reference Model Series
+Model Listed hot-water capacity (L) Tube size (mm) Tube quantity Absorber area (m²) Loading, 20GP / 40HQ
+PT-SC-58-1800-10 100 58 × 1,800 10 1.41 148 / 361
+PT-SC-58-1800-15 150 58 × 1,800 15 2.10 138 / 336
+PT-SC-58-1800-18 180 58 × 1,800 18 2.52 116 / 282
+PT-SC-58-1800-20 200 58 × 1,800 20 2.80 95 / 237
+PT-SC-58-1800-25 250 58 × 1,800 25 3.50 86 / 215
+PT-SC-58-1800-30 300 58 × 1,800 30 4.20 61 / 152
+PT-SC-58-1800-36 360 58 × 1,800 36 4.80 52 / 128
+Quality, OEM and Configuration
+Outgoing inspection 100% QC before dispatch, as stated by the manufacturer
+Regular-product rate At least 99%, as stated in the quality policy
+Guarantee 5 years, subject to the agreed warranty terms
+OEM Available; finalize requirements and approved drawings/specifications before production
+Product Images
+Manufacturer Overview
+Certification Records and Scope
+CE — Solar Water Heater
+CE — Water Heating Device
+Installation and Commissioning Considerations
+B2B Procurement FAQ
+Buyer Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Heat-pipe evacuated-tube solar collector designed for indirect thermosiphon water-heating configurations. The supplied technical information describes copper heat transfer components, an aluminum alloy frame, and multiple collector sizes.
+Reference model
+Model / model number
+Pitched roof; technical data also lists flat-roof and sloped-roof mounting
+Certification attribute
+CE (refer to the certificate scopes shown in the certification section)
+Rock wool; 55 mm thickness; density 120–140 kg/m³
+9 bar (technical table; distinguish from the header's stated 6 bar maximum operating pressure)
+Model
+Listed hot-water capacity (L)
+PT-SC-58-1800-10
+PT-SC-58-1800-15
+PT-SC-58-1800-18
+PT-SC-58-1800-20
+PT-SC-58-1800-25
+PT-SC-58-1800-30
+PT-SC-58-1800-36
+The certificates below are displayed with their recorded titles, issuing bodies, standards, dates, and stated scopes. Certificate scope is specific to the products or equipment identified in each record.
+Certificate number:
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+AN 50313305 T0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+These certificate records have distinct stated scopes. The electrically operated storage-tank certificate is not represented as certification of every solar collector configuration. Buyers should verify certificate validity, product identification, and applicability to the exact ordered model.
+The listed MOQ is 1 unit. Confirm whether that MOQ applies to the required model, OEM branding, packaging, and destination, as customized configurations may have different commercial conditions.
+The manufacturer states that outgoing QC is performed before dispatch. Agree which records will accompany the order, such as inspection reports, pressure-test results, material certificates where available, and any third-party inspection or testing required by the buyer. Define the test method and acceptance criteria contractually.
+Is the stated 10-working-day lead time guaranteed for every order?
+The product listing states 10 working days. Confirm the lead-time start point, model and quantity, customization requirements, production-slot availability, inspection time, and shipment readiness in the order confirmation.
+What after-sales and technical support should be agreed?
+How should certificate applicability be confirmed?
+Match the certificate number, product description, model identification, issuing body, and directive or standard to the exact item being purchased. The two listed CE records have different scopes; request confirmation that the relevant documentation covers the ordered configuration and destination-market requirements.
+Approve the exact model, tube count, absorber area, connection, frame material, insulation construction, operating pressure, and packing specification.
+Verify certificate authenticity and scope against the ordered model and destination-market requirements.
+Confirm production lead time, shipment-ready date, Incoterms, shipping documents, packaging protection, and remedies for delay or nonconformity.
+Review the written warranty, spare-parts arrangements, technical documentation, and after-sales responsibilities.
+3LSIS 24V Solar Water Pump with Screw Impeller and Integrated MPPT Controller
+USD10/UNIT
+SR609C Solar Water Heater Controller, 220 V or 110 V, 0–99°C Temperature Range
+Solar Water Heater Circulating Pump RS15/6, 10 Bar, Three-Speed Control
+USD60/UNIT
+LSPS DC Brush Solar Deep Well Pump with 20 m Cable for Clean Water
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

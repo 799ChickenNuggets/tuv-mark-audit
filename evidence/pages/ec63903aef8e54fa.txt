@@ -1,0 +1,122 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  ec63903aef8e54fa2ee747e18f077dbbd991a4b3ad45aa77df4bd1c1e12f4a2b
+
+Page title
+IP65 LED Tri-Proof Light for Industrial Applications
+
+Selected text in the captured page
+IP65 IK08 LED Tri-Proof Light 20-50W Linkable Slim Industrial Luminaire
+Key attributes
+Other recommendations for your business
+2 ft 20 W IP65 LED Moisture-Proof Lamp with Optional 4 W Emergency Backup
+D5 IP65 LED Moisture-Proof Light with Selectable CCT and DIP Power, 600–1500 mm
+5 ft 60 W D5 LED Moisture-Proof Light with DIP Power and 3-CCT Selection
+150W LED Outdoor Flood Light, 22,500 lm, IP66, 5-Year Warranty
+900W LED Sports Ground Floodlight with Meanwell Driver for Stadiums and Arenas
+1000W Modular LED Sports Floodlight IP65 for Stadiums and Sports Grounds
+600W LED Basketball Court Floodlight, 96,000 lm, IP65, Meanwell ELG/HLG Driver
+300 W LED Sports Ground Floodlight IP66 with Dimming and Selectable Optics
+200W LED Stadium Floodlight with 25,000 lm Output for Sports Grounds
+600W IP65 LED Sports Ground Floodlight, Aluminum and PC, 96,000 lm Output
+High Slim Buckle End Cap IP65 IK08 LED Tri-Proof Light
+Key product attributes
+Model number DR-TP020-BHG2XPX (reference model; model series listed below)
+Brand DUALRAYS
+Construction material PC + PC is specified in the model-series description. A separate product attribute lists PC + aluminum; confirm the exact housing and component material for the selected configuration.
+Ingress / impact rating IP65 / IK08, as stated for this product series
+System efficacy 120 lm/W standard series reference; 140 lm/W option. Product attributes list 140 lm/W; confirm the chosen model and output configuration.
+Color temperature 3000 K, 4000 K, 5000 K, 5700 K, or 6500 K; 5000 K is listed as the series standard.
+Color rendering CRI >80 Ra standard; an optional >70 Ra configuration is noted in the model-series data.
+Power factor / THD PF >0.91; THD <10% (series data)
+Input supply AC 200–240 V, 50/60 Hz; AC 100–277 V, 50/60 Hz optional
+Light source / beam SMD2835 LED; 120° beam angle
+Rated life 52,000 hours at Ta = 30°C, L70 (manufacturer-stated series value)
+Operating temperature −40°C to +50°C (series data)
+Installation Suspension or ceiling mounting; wall mounting is also described as an installation option.
+Minimum order quantity 12 pieces
+Supply capability 100,000 pieces per month (manufacturer-stated)
+Packaging Neutral packaging or OEM/ODM packaging available; 12 pieces per carton as stated.
+Lead time 5–15 business days, subject to order configuration and confirmation
+Price / payment Price by inquiry. Stated payment methods: T/T, L/C, Western Union, and PayPal.
+Origin Shenzhen, China
+Reference Model Series
+Model code Power Lumen output Efficacy reference
+DR-TP020-BHG2XPX 20 W 2,400 / 2,800 lm ±5% 120 lm/W standard; 140 lm/W optional
+DR-TP030-BHG2XPX 30 W 3,600 / 4,200 lm ±5% 120 lm/W standard; 140 lm/W optional
+DR-TP040-BHG2XPX 40 W 4,800 / 5,600 lm ±5% 120 lm/W standard; 140 lm/W optional
+DR-TP040-BHG2XPX 40 W 4,800 / 5,600 lm ±5% Duplicate 40 W series entry in source specification
+DR-TP050-BHG2XPX 50 W 6,000 / 7,000 lm ±5% 120 lm/W standard; 140 lm/W optional
+Series configuration references
+LED driver DUALRAYS-developed high-power-factor interior driver (manufacturer description)
+Dimming and controls 1–10 V dimming is listed in the specification table. PIR, emergency, DALI, and microwave-sensor options are mentioned in the FAQ; verify model-level availability.
+Series material PC + PC stated in the series table; PC + aluminum appears in the product attributes. Confirm construction for the selected model.
+Protection class / finish Class I; white RAL 9016 is listed as optional. Silver is described as a standard finish in the product FAQ.
+Storage temperature −40°C to +65°C
+Product Description and Application
+Design and operating features
+Typical applications
+Product image
+Installation and Quality Control
+Procurement and incoming inspection points
+Manufacturer Overview
+Certifications and Technical Records
+Records directly identified with tri-proof products or relevant environmental / protection testing
+Other company and product-family records
+Record Issuer / identifier Stated scope or reference
+TÜV/GS TÜV SÜD Product Service GmbH; Z1A 18 06 05099 001; 11 June 2018 Fixed general-purpose luminaires (LED panel light); listed EN 60598 and related standards.
+TÜV-LVD TÜV SÜD Product Service GmbH; N8A 18 06 05099 003; 11 June 2018 Fixed general-purpose luminaires (LED panel light); listed EN 60598, EN 62471, and EN 62493 standards.
+TÜV-EMC TÜV SÜD Product Service GmbH; E8A 18 06 05099 002; 15 June 2018 Fixed general-purpose luminaires (LED panel light); stated EMC standards include EN 55015, EN 61547, and EN 61000 series.
+SAA certificates SAA Approvals Pty Ltd; certificates SAA201781, SAA201953, SAA202549, SAA202175, SAA201977, SAA202022 Scopes include LED flood lights, street lights, high-bay lights, UFO high-bay lights, and panel lights; individual scopes and standards vary.
+RoHS certificate Shenzhen DE-Testing Detection Co., Ltd.; DER17121R001; 15 March 2018 Stated scope: LED flood light; IEC 62321 series listed.
+TÜV Rheinland EMC / LVD Certificates AE 50343218 0001, AE 50392264 0001, AE 50606998 0001, AE 50486725 0001 Stated scopes cover LED flood lights and UFO LED high-bay luminaires, not identified as this product model.
+UL certificate UL LLC; 20151023-E475887; 23 October 2015 Hazardous-location luminaires, with listed DR-EXHB models; not identified as this tri-proof product.
+ISO 9001:2015 NQA; certificate 130637; 14 December 2021 R&D and production of LED lamps for export, as stated in the English-language record.
+ISO 14001:2015 NQA; certificate 130638; 14 December 2021 R&D and production of LED lamps for export, as stated in the English-language record.
+National high-tech enterprise Certificate GR202244203204; 19 December 2022 Company-status record; not a product safety certification.
+Trademark registrations EUIPO 017910734; USPTO 87946569 and 5,888,379; China registrations 35713246 and 35718721 Intellectual-property records with jurisdiction- and class-specific scopes.
+Other recognition / membership BST Testing Group; SSLA; China Intelligent Network Quality innovation award, association membership, and enterprise award records.
+Export Fulfillment Evidence and Buyer Network
+Timeframe Product category and HS code Target region Shipment profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial batch; recorded gross weight 120 kg.
+Procurement due-diligence checklist
+Bulk Buyer FAQ
+Pre-order due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+IP65
+IK08
+20–50 W model options
+Model number
+DR-TP020-BHG2XPX (reference model; model series listed below)
+PC + PC is specified in the model-series description. A separate product attribute lists PC + aluminum; confirm the exact housing and component material for the selected configuration.
+IP65 / IK08, as stated for this product series
+120 lm/W standard series reference; 140 lm/W option. Product attributes list 140 lm/W; confirm the chosen model and output configuration.
+CRI >80 Ra standard; an optional >70 Ra configuration is noted in the model-series data.
+AC 200–240 V, 50/60 Hz; AC 100–277 V, 50/60 Hz optional
+SMD2835 LED; 120° beam angle
+Model code
+DR-TP020-BHG2XPX
+20 W
+DR-TP030-BHG2XPX
+30 W
+DR-TP040-BHG2XPX
+40 W
+Duplicate 40 W series entry in source specification
+DR-TP050-BHG2XPX
+50 W
+1–10 V dimming is listed in the specification table. PIR, emergency, DALI, and microwave-sensor options are mentioned in the FAQ; verify model-level availability.
+PC + PC stated in the series table; PC + aluminum appears in the product attributes. Confirm construction for the selected model.
+IP65 ingress protection and IK08 impact protection are stated for this product series.
+Manufacturer states that no mercury, UV, or IR is used or emitted by the luminaire design; confirm project-specific environmental declarations where required.
+LM-79/LM-80 reports are described as available. Request the relevant reports and confirm that their model and configuration match the procurement specification.
+Check the delivered model code, wattage, CCT, CRI, voltage range, dimming configuration, and package quantity against the purchase order and approved sample.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+30aaac30a572371e  31180075_s-w800xh800.jpg
+d0f73f3013d56723  31180098_s-w800xh800.jpg

@@ -1,0 +1,127 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  09e55842f44d08737201295f8107162e965c9050694de44588bce6a8317248cd
+
+Page title
+NBSB1-63 Miniature Circuit Breaker for AC Protection
+
+Selected text in the captured page
+NBSB1-63 Four-Pole Miniature Circuit Breaker 63A AC 50/60Hz
+Key attributes
+Other recommendations for your business
+BM60 20A Type C Miniature Circuit Breaker, DIN Rail Mount, 50/60 Hz
+NBSe N30-32 1P+N Miniature Circuit Breaker 32A 230V Type C
+NBSB1-63 1P 40A Miniature Circuit Breaker, 6kA AC 50/60Hz Overload Protection
+BN60 Miniature Circuit Breaker 1–63 A, 10 kA, DIN Rail Mounted
+NB 10000 10 kA Miniature Circuit Breaker for Industrial AC Protection
+BN60 DC Miniature Circuit Breaker, 1000V, 35 mm DIN Rail, 1–4 Pole
+DZ47-63 Low Voltage Micro Circuit Breaker 1–63A, 230/400V, 35mm DIN Rail
+1P+N Miniature Circuit Breaker 230V 32A Type C, 3kA Breaking Capacity
+BM60 Type C Miniature Circuit Breaker 6kA 1P to 4P 220/415V for AC Protection
+NBSX1-63 Miniature Circuit Breaker 4-Pole 6 kA DIN Rail AC Protection
+Lightweight Four-Pole Circuit Breaker — NBSB1 Series
+Technical Specifications
+Parameter Specification
+Product type Miniature circuit breaker (MCB)
+Model number NBSB1-63
+Brand NBSe / OEM
+Poles 1P, 2P, 3P or 4P
+Rated voltage Attribute listing: 220 V / 440 V; technical description: 230 V / 400 V AC. Verify the selected configuration and nameplate rating.
+Rated frequency 50/60 Hz
+Rated current range 6, 10, 15, 16, 20, 25, 32, 40, 50, 60 and 63 A; D-curve values are listed from 1 A to 63 A by specified ratings. Confirm availability by model.
+Trip characteristics Lighting C curve or motor D curve; B, C and D trip behavior is described in the source technical data.
+Breaking capacity 6 kA in product attributes and standard table; series description also states up to 10 kA. Confirm exact rating for the ordered variant.
+Standards stated IEC/EN 60898; product description also references GB 10963 and IEC 60898.
+Ambient operating range −5 °C to +40 °C stated for trip-property tests; rated temperature listed as 40 °C.
+Electrical endurance Not less than 6,000 operating cycles, as stated in the product description.
+Mechanical endurance Listed as fewer than 10,000 cycles. Confirm the applicable acceptance criterion for the chosen model.
+Mounting DIN-rail mounting
+Origin China
+Packaging 240 pcs/carton
+Supply ability 400,000 pcs per month
+Minimum order quantity 100 pcs
+Indicative delivery time 10–20 days in product attributes; order-specific schedule to be confirmed.
+Price Negotiable
+Payment terms Western Union, L/C or T/T
+Certification attribute CE, CCC, as listed in the product attributes. Refer to the certification section for individual certificate names and scopes.
+Trip-Property Test Reference
+Test condition Initial state Test current Expected response Curve / note
+30 ± 2 °C Cold 1.13 × In No release for at least 1 hour —
+Immediately after preceding test Previously loaded 1.45 × In Release within 1 hour —
+30 ± 2 °C Cold 2.55 × In Release in 1–60 seconds for In ≥ 32 A; 1–120 seconds for In < 32 A as transcribed from the source limits Current rises to the specified value within 5 seconds
+−5 to +40 °C Cold 3 × In / 5 × In Non-release at 3 × In for the stated interval; release below 0.1 seconds at 5 × In Type B
+−5 to +40 °C Cold 5 × In / 10 × In Non-release at 5 × In for the stated interval; release below 0.1 seconds at 10 × In Type C
+−5 to +40 °C Cold 10 × In / 20 × In Non-release at 10 × In for the stated interval; release below 0.1 seconds at 20 × In Type D
+Product Description and Application
+Design and construction features
+Product image
+Installation and Procurement Checks
+Manufacturer Profile
+Established 1993
+Employee count 100–200
+Business type Manufacturer and trading company
+Product focus Miniature circuit breakers, residual-current circuit breakers and molded-case circuit breakers
+Certificates and Test Reports
+RCCB CB Testing Report
+BN60 10 kA CB Testing Report
+ISO 9001:2015
+RCCB NBSL1-100 CE
+MCB NBSB1-63 CE
+RCCB BF62 CE
+Manufacturer Export and Fulfillment Experience
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+2026-06-04 MCB production components and mechanical parts (85389019, 73209090, 73181510, 73182310, 73182400, 39269099); corrugated packaging (48191000) Vietnam About 227,000 component pieces and 892 packaging pieces.
+Bulk-buyer due-diligence checklist
+Ordering, Warranty and Logistics
+Topic Manufacturer-stated information
+Minimum order quantity 100 pcs; confirm quantity breaks and model mix when requesting a quotation through the platform.
+Production capacity Stated supply ability of 400,000 pcs per month.
+Product-attribute delivery time 10–20 days. The service description separately gives 7 working days for samples, 7–15 working days for general orders and up to 25 working days for bulk orders. Confirm the applicable schedule for the order.
+Warranty 24 months from the factory delivery date, according to the manufacturer’s description. Coverage excludes damage attributed to mishandling, negligence or unauthorized repair or modification.
+Shipping options described International express carriers, air or sea freight through a forwarding agent, buyer-arranged forwarding, or domestic forwarding within China.
+Packaging 240 pcs/carton as stated in product attributes; confirm carton protection and export packing requirements.
+Bulk Buyer FAQ
+Procurement compliance checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+1000000-1200000
+Model Number
+10-20days
+PA66
+IEC/EN60898
+Series / model
+Breaking capacity
+The product attributes list a 6 kA breaking capacity, while the series description states a maximum of 10 kA. Confirm the selected model’s rated breaking capacity and applicable test documentation before order confirmation.
+Model number
+Rated voltage
+Attribute listing: 220 V / 440 V; technical description: 230 V / 400 V AC. Verify the selected configuration and nameplate rating.
+6, 10, 15, 16, 20, 25, 32, 40, 50, 60 and 63 A; D-curve values are listed from 1 A to 63 A by specified ratings. Confirm availability by model.
+Lighting C curve or motor D curve; B, C and D trip behavior is described in the source technical data.
+IEC/EN 60898; product description also references GB 10963 and IEC 60898.
+Listed as fewer than 10,000 cycles. Confirm the applicable acceptance criterion for the chosen model.
+Certification attribute
+CE, CCC, as listed in the product attributes. Refer to the certification section for individual certificate names and scopes.
+Release in 1–60 seconds for In ≥ 32 A; 1–120 seconds for In < 32 A as transcribed from the source limits
+Trip-test values are presented as a product-description reference. Validate the official test method, current rating, trip curve and acceptance limits against the selected model’s technical documentation.
+Enclosure material is described as thermosetting material, with the product description also specifying flame-retardant PA66 nylon.
+Verify the circuit voltage, frequency, pole count, rated current, trip curve and breaking capacity against the electrical design and the breaker nameplate.
+Before energizing, verify terminal tightness, circuit identification, insulation condition and protective-device coordination. Apply the installation torque specified in the model documentation.
+For bulk orders, approve a representative sample and confirm the model code, packaging configuration, markings and required inspection records before production release.
+Do not select a breaker solely by physical fit. Rated voltage, current, trip characteristic and short-circuit rating must match the designed circuit and installation conditions.
+Certificate records below are shown with their supplied titles, dates, issuing bodies and stated scopes. Their scope is specific to the product or management activity named in each record; inclusion here does not establish that every certificate applies to the NBSB1-63 or every offered configuration. Confirm model coverage, current validity and destination-market requirements with the certificate documentation.
+Certificate no.:
+HU-001389-M1
+TÜV Rheinland InterCert Kft.
+IEC 60898-1:2002 (Ed. 1) + A1 + A2, EU Group Differences
+2016-01-25
+1317GQ10005R1M
+2017-12-01
+AN 50285263 0001
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+856d8acc6d380c60  24593756_s-w800xh800.jpg
+22eca76bf9426c60  24594248_s-w800xh800.jpg
+652afa0c7bff1cb9  24594455_s-w800xh800.jpg

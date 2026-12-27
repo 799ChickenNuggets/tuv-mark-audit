@@ -1,0 +1,49 @@
+Public page extract
+Source host  www.ldrsling.com
+Source SHA-256  6ac252318bd657eaf32eacb32ccb2584d295e4805feee1ee09ec3f3a7899ca06
+
+Page title
+Lifting Slings & Rigging Equipment Supplier | LDR Rigging
+
+Selected text in the captured page
+Lifting & Rigging Equipment Supplier
+Baoding LDR Rigging Manufacturing Co., Ltd.
+Custom Lifting & Rigging Solutions for Heavy Industry
+EA Polyester Endless Round Sling
+EB Polyester Eye Type Webbing Sling
+Ratchet Tie Down With Double J Hook
+HSZ-A Hand Chain Hoist
+HSH-X Lever Hoist
+Electric Hoist 0.5T-5T Hook Type
+Hand Pallet Truck
+G100 Lifting Chain EN818-2
+Leading Manufacturer of Lifting Slings and Rigging Equipment
+Why Choose Us
+Rigorous Quality Inspection
+Advanced Production Equipment
+Expert Technical Team
+Lifting Sling Colour Code Chart: What Does Each Colour Mean?
+Lifting Sling Certification Requirements: What Should Buyers Check Before Purchasing?
+Partner with China’s Leading Wholesale Lifting Equipment Supplier
+Industry-leading authority in rigging and lifting, providing premier slings, hoists, material handling equipment, and industrial swaging machines engineered for global safety standards.
+Lifting slings
+chain hoists
+& OEM rigging solutions with global safety standards.
+Specify your required lifting capacity, span, and industrial applications for a tailor-made OEM/ODM design.
+based in Hebei Province, China. With over 20 years of dedicated industry experience, we specialize in R&D, engineering, and manufacturing of high-performance lifting slings, rigging hardware, and material handling equipment.
+webbing slings
+round slings
+lever chain hoists
+electric hoists
+At LDR Rigging, safety and reliability are non-negotiable. Every product is manufactured under strict quality controls in compliance with international standards, holding CE, GS, and ISO certifications. Today, we proudly support critical sectors—such as construction, logistics, marine shipping, mining, and oil & gas—across over 50 countries. Partner with LDR Rigging for durable, safe, and cost-effective lifting solutions worldwide.
+Backed by over 20 years of engineering expertise, our professional R&D team provides tailor-made designs and technical support for your specific needs.
+12/24-2026
+What certification does a lifting sling need? The answer depends on the destination market, sling construction, applicable safety standards, and end-user requirements. For polyester webbing slings and round slings, buyers commonly encounter EN 1492-1, EN 1492-2, ASME B30.9, CE marking, and manufacturer test documentation. However,…
+12/17-2026
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+4f7445c01a053b9d  2018-CE-190x300.webp
+81ce814434c0d51f  818-2-190x300.webp
+9e7415479efbd6b0  818-7_-190x300.webp

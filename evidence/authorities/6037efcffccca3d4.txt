@@ -1,0 +1,22 @@
+Public health authority notice · text extract
+Source host  www.aemps.gob.es
+Source SHA-256  6037efcffccca3d41144df7886498a3613b639ce1377964c276d9214a4b72cb2
+
+La AEMPS informa sobre un certificado CE falsificado de Nanjing Bestview Laser S&T Co., Ltd
+
+Generar PDF
+Fecha de publicación: 20 de noviembre de 2026
+Categoría: productos sanitarios, Certificado CE falsificado.
+Referencia: PS, 47/2026
+La Agencia ha recibido una comunicación de las autoridades sanitarias alemanas relativa a la detección de este certificado falsificado de la empresa Nanjing Bestview Laser S&T Co., Ltd, de China
+El certificado original fue emitido para el fabricante Beijing Sincoheren Science and Technology Development Co., Ltd, de China
+Los productos afectados son sistemas terapéuticos láser Nd: YAG de conmutación Q (Q-Switched), sistemas terapéuticos láser de CO₂ y sistemas terapéuticos láser de diodo
+La Agencia Española de Medicamentos y Productos Sanitarios (AEMPS) ha recibido una comunicación relativa a la detección de un certificado de marcado CE falsificado. Dicho certificado aparece como emitido por el organismo notificado alemán TÜV Rheinland LGA Products GmbH, con número de identificación 0197, para el fabricante Nanjing Bestview Laser S&T Co., Ltd., de China.
+Los productos afectados son sistemas terapéuticos láser Nd: YAG de conmutación Q (Q-Switched), sistemas terapéuticos láser de CO₂ y sistemas terapéuticos láser de diodo.
+El certificado de marcado CE falsificado se identifica con el número HD 60141248 0001, con fecha de emisión del 7 de agosto de 2021 y fecha de caducidad del 7 de mayo de 2026.
+TÜV Rheinland LGA Products GmbH había emitido anteriormente un certificado CE válido con el mismo número para el fabricante Beijing Sincoheren Science and Technology Development Co, Ltd, de China, y para los mismos productos.
+Se desconoce si se han distribuido productos con el certificado falsificado en territorio nacional.
+Información para distribuidores
+Compruebe si dispone de alguno de los productos indicados. En caso afirmativo, revise el nombre del fabricante que aparece en el certificado de marcado CE. Si aparece el fabricante Nanjing Bestview Laser S&T Co., Ltd, China, no comercialice dichos productos y contacte con su proveedor para verificar la conformidad de los mismos.
+Si tiene conocimiento de algún incidente relacionado con el uso de estos productos, notifíquelo a través del portal NotificaPS.
+Si tiene conocimiento de algún incidente relacionado con el uso de un producto sanitario, notifíquelo a través del portal NotificaPS. Su colaboración notificando es esencial para tener un mayor conocimiento de estos productos y velar por su seguridad.

@@ -1,0 +1,35 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  17cedb75f22e27582af7f15f0641213ecfdca59ad7f7cef115910027dc090a8a
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. AN 50542049
+Certificate Holder
+Shenzhen Atnen Technology Co.,LTD
+Room 301&401,Building D,
+No.17,Innovation Industrial Park,
+Xintian Community,Guanhu Street,
+Longhua District,Shenzhen
+518110 Guangdong
+China (Mainland)
+Certificate Number
+AN 50542049
+Certified Product
+Battery Charger (Li-ion Battery Charger)
+Model Designation:
+LBC015252050 LBC015294050 LBC015xxxyyy LBC015492030
+LBC015504030 LBC015480301 LBC015584030 LBC015588030
+Fulfilled Standards
+EN 60335-1:2012+A11+A13+A1+A14+A2+A15
+EN 60335-2-29:2004+A2+A11
+EN 62233:2008
+EK1 527-12 Rev. 2
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2022-04-27
+This certificate is no longer valid.

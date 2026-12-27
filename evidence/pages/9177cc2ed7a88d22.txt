@@ -1,0 +1,142 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  9177cc2ed7a88d2237be3fcec36ad3ad11d3ba2ed15da199a81b4e79c9337bd8
+
+Page title
+150W LED High Bay Light for Industrial Lighting
+
+Selected text in the captured page
+150W LED High Bay Light, 140 lm/W, IP66 Die-Cast Aluminum Housing
+Key attributes
+Other recommendations for your business
+150W UFO LED High Bay Light, DIP-Switchable, 150 lm/W, IP65, Selectable CCT
+3-in-1 Switchable LED High Bay Light 100–300W IP65 IK08
+300W HB5 LED High Bay Light with DIP Power Selection and IP65 Protection
+100W UFO LED High Bay Light with Selectable Power, Tri-CCT and IP65 Protection
+HB5 UFO LED High Bay Light 200W IP65 IK08 for Industrial Warehouses
+IP65 IK08 UFO LED High Bay Light, 120W to 200W, 100–277V AC
+HB5 Industrial LED High Bay Light 100W to 300W with Selectable Optics and Controls
+100–200W UFO LED High Bay Light with Selectable CCT and IP65 Protection
+6500K UFO LED High Bay Light with IP65 IK08 Protection and 100–277V Input
+Dimmable UFO LED High Bay Light 100W to 150W IP65 IK08 for Industrial Spaces
+Dualrays HB5 150W High Bay LED Light
+Technical Specifications
+Parameter Specification
+Series / brand HB5 Series / DUALRAYS
+Product configuration 150 W high bay LED light; series options listed at 100 W, 150 W, 200 W and 240 W
+Rated input AC 100–277 V, 50/60 Hz
+System efficacy 140 lm/W in the detailed specification; product title also states 140 LPW. The feature text separately references up to 150 LPW; verify the selected configuration and test basis.
+Power factor 0.95
+Power efficiency 95% (attribute entry; measurement conditions are not specified)
+LED source LUMILEDS; SMD 3030 LEDs are specified in the detailed description
+Correlated color temperature 3000 K / 4000 K / 5000 K / 5700 K / 6500 K
+Optics 60° / 90° / 110° lens options
+Ingress protection IP66 in the detailed product table. A separate FAQ in the source states IP65; confirm the rating for the exact model and configuration.
+Housing and finish Die-cast aluminium alloy housing with surface anti-corrosion coating
+Rated service life 50,000 hours, as stated by the supplier
+Warranty 5 years, as stated in the product description; terms and coverage should be confirmed in the sales contract
+Origin Shenzhen, China
+Model number HB5 Series
+Supply capacity 50,000 pieces per month (supplier-stated)
+Minimum order quantity Attribute listing: 10 pieces. Product FAQ separately cites 2 pieces; confirm the applicable order quantity and configuration before ordering.
+Price Negotiated
+Payment terms L/C, T/T, Western Union
+Lead time Attribute listing: 5–15 business days. Product FAQ indicates 3–5 business days for samples and 10–15 business days for bulk orders; confirm schedule against order quantity and specification.
+Packaging Neutral packaging; OEM and ODM packaging options are stated as available
+Certifications listed by supplier CE, RoHS, LM-79, LM-80, TUV/GS, SAA, RCM, CB and D-Mark available. Confirm the exact certificate, model coverage, validity, and destination-market applicability for the ordered unit.
+Series Dimensions Reference
+Dimension 100 W 150 W 200 W 240 W
+A (diameter) Ø350 mm Ø350 mm Ø420 mm Ø420 mm
+B 210 mm 210 mm 220 mm 220 mm
+Packaging Data by Series Model
+Model Net Weight / Unit Outer Carton Dimensions Gross Weight Units / Carton
+DR-HB100-CG2 5.7 kg 415 × 390 × 205 mm 6.5 kg 1
+DR-HB150-CG2 6.5 kg 415 × 390 × 205 mm 7.6 kg 1
+DR-HB200-CG2 7.2 kg 485 × 460 × 225 mm 8.4 kg 1
+DR-HB240-CG2 7.5 kg 485 × 460 × 225 mm 8.6 kg 1
+Product Description and Application
+Features and Configuration Options
+Example Application Environments
+Installation and Operating Considerations
+Manufacturer Profile
+Company Information Details
+Company DUALRAYS LIGHTING Co.,LTD.
+Established 2010
+Employee range 50–100
+Business type Manufacturer; distributor/wholesaler; exporter; seller
+Product brand DUALRAYS
+Product origin listed Shenzhen, China
+Certifications and Credentials
+Selected Product Safety, Compliance and Test Documents
+Other Listed Company Credentials
+Export Fulfillment Evidence and Global Buyer Network
+Timeframe Consolidated Product Categories and HS Code Target Region / Market Consolidated Volume / Shipment Profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial batch; recorded gross weight 120 kg.
+Buyer Due-Diligence Checklist
+Bulk Procurement FAQ
+Procurement Readiness Checklist
+Commercial and Shipment Notes
+Topic Supplier-Stated Information
+Minimum order quantity 10 pieces in product attributes; product FAQ also cites 2 pieces. Confirm the applicable terms.
+Delivery time 5–15 business days in product attributes; product FAQ gives separate sample and bulk estimates.
+Supply capacity 50,000 pieces per month, as stated by the supplier.
+Packaging options Neutral packaging; OEM/ODM packaging available as stated.
+Shipment modes described Express for small orders; sea or rail for bulk orders; air freight is described as an option for urgent orders. Confirm route, transit estimate, Incoterms, and final delivery arrangements.
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+Rated Input Voltage/V
+AC100~277V 50/60Hz
+150 W
+Product-title power rating; HB5 series also includes 100 W, 200 W and 240 W variants.
+IP66
+The product title identifies a 150 W model. The broader HB5 series information includes multiple wattages and optional accessories; confirm the exact model, optics, controls, and supplied accessories in the purchase specification.
+150 W high bay LED light; series options listed at 100 W, 150 W, 200 W and 240 W
+AC 100–277 V, 50/60 Hz
+IP66 in the detailed product table. A separate FAQ in the source states IP65; confirm the rating for the exact model and configuration.
+Model number
+Supply capacity
+Certifications listed by supplier
+CE, RoHS, LM-79, LM-80, TUV/GS, SAA, RCM, CB and D-Mark available. Confirm the exact certificate, model coverage, validity, and destination-market applicability for the ordered unit.
+100 W
+200 W
+240 W
+Dimensions are transcribed from the supplied HB5 series reference and should be checked against the latest product drawing for the selected model.
+Model
+DR-HB100-CG2
+5.7 kg
+6.5 kg
+DR-HB150-CG2
+7.6 kg
+DR-HB200-CG2
+7.2 kg
+8.4 kg
+DR-HB240-CG2
+7.5 kg
+8.6 kg
+Optional PIR sensor and daylight sensor; DALI and 1–10 V dimming are listed as available.
+The source description references D-Mark testing for applications including paper production and wood processing when fitted with toughened glass. Confirm the exact model, construction, and certification scope for the intended environment.
+Verify supply voltage and frequency compatibility with the installation circuit before energizing the luminaire.
+Documents listed in the company certification records include product certificates, test reports, management-system certificates, trademarks, patents, and company or industry credentials. Certificate scope is product- and model-specific: several documents below explicitly cover LED panel lights, flood lights, street lights, tri-proof lights, or other luminaire types, and do not by themselves establish certification of the HB5 150 W unit. Request and verify the applicable certificate and model schedule for the exact ordered configuration and destination market.
+TUV-EMC Certificate
+Certificate AE 50606998 0001; TÜV Rheinland; scope: fixed luminaire (UFO LED high bay light); issued 2018-04-08.
+TUV-LVD Certificate
+Certificate AE 50486725 0001; TÜV Rheinland; scope: fixed luminaire (UFO LED high bay light); issued 2018-04-02.
+SAA Certificate
+SAA202175; SAA Approvals; scope states a 200 W LED high bay model, 100–277 Vac, IP65, Class I; issued 2020-09-07. This is not evidence of coverage for every HB5 model.
+SAA201977; SAA Approvals; scope: UFO LED high bay light; issued 2020-09-09. Check model schedule before applying it to an order.
+RoHS Certificate
+DER17121R001; Shenzhen DE-Testing Detection; scope: LED flood light; issued 2018-03-15.
+IK10 Test Report
+LCS180904034BS; Shenzhen Southern LCS Compliance Testing Laboratory; IEC 62262:2002; issued 2018-09-10. Confirm product scope for the ordered luminaire.
+ISO 9001:2015
+NQA, certificate 130637; stated scope: R&D and production of LED lamps for export; issued 2021-12-14. This is a management-system certificate, not product certification.
+ISO 14001:2015
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+2f0e2dc1ca73843d  31180115_s-w800xh800.jpg
+141636c45201f338  31180123_s-w800xh800.jpg

@@ -1,0 +1,15 @@
+Public health authority notice · text extract
+Source host  www.anm.ro
+Source SHA-256  61f00dd1ef081e18cbe58005922ef554c6432775bd965f38580525c6a5276336
+
+Important notification – NAMMDR
+
+Important notification
+30.03.2026
+To the attention of all importers, distributors and users of medical devices
+The NAMMDR warns all importers and distributors of medical devices not to introduce or make available on the Romanian market medical devices of type ‘Aneroid Sphygmomanometer’ accompanied by a falsified copy of CE certificate of conformity no. G2M 067329 0010 Rev. 01, presumably issued by Notified Body TÜV SÜD Product Service GmbH (0123) on 2020-12-17 and valid until 2025-10-01 .
+The valid CE Certificate of Conformity with No. G2M 067329 0010 Rev. 01, was issued by Notified Body TÜV SÜD Product Service GmbH, Germany (0123) on 2018-12-17, valid until 2023-10-01 for ‘Aneroid Sphygmomanometer’ and belongs to manufacturer Wenzhou Kangju Medical Instrument Co. Ltd., China.
+If you have come into possession of such medical devices or are aware of distributors who sell ‘Aneroid Sphygmomanometer’ on the Romanian territory, based on a falsified copy of certificate no. G2M 067329 0010 Rev. 01, do not use them and notify the National Agency for Medicines and Medical Devices of Romania – The Market Surveillance Service, using the contact details posted on the NAMMDR website.
+For your own verification, we recommend that interested parties consult the information posted on the website of Notified Body TÜV SÜD Product Service GmbH, Germany (0123), by accessing the links below:
+Database of issued certificates:
+Database of falsified certificates:

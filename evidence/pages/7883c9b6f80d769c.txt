@@ -1,0 +1,138 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  7883c9b6f80d769c414bfbdbf7948318679f5b8e0d71c0d22698f54fc288decd
+
+Page title
+50 Tube Vacuum Solar Collector for Hot Water Systems
+
+Selected text in the captured page
+50 Tube Non-Pressure Vacuum Tube Solar Collector with Stainless Steel Manifold
+Key attributes
+Other recommendations for your business
+50 Tube Non-Pressure Vacuum Tube Solar Collector for Hotel Hot Water Systems
+50-Tube Vacuum Tube Solar Collector with Three-Layer Glass and SUS304 Manifold
+50 Tube 3000L Vacuum Tube Solar Collector with 316L Stainless Steel Tank
+50 Tube Evacuated Tube Solar Collector with Stainless Steel 316L Inner Tank
+5000 L Non-Pressurized Vacuum Tube Solar Water Heating System with 50 Collector Tubes
+3000 L Non-Pressurized Solar Water Heater with 100-Tube Vacuum Collector
+5000L Non-Pressurized Vacuum Tube Solar Collector with 40 to 70 Glass Tubes
+50-Tube Centralized Solar Water Heating System with 58 mm Vacuum Tubes
+Non-Pressurized Vacuum Tube Solar Collector 50 Tubes 0.05 MPa for Hot Water Systems
+50-Tube Butterfly Vacuum Tube Solar Collector with SUS304 Stainless Steel Tank
+Solar Hot Water Collector for Hospital Applications
+Product configuration
+Procurement snapshot
+Product and Supply Parameters
+Parameter Specification
+Collector type Non-pressure evacuated-tube solar collector
+Model / tube count 50 Tubes (listed model); reference model series shown below
+Collector tubes 3.3 borosilicate glass with ALN coating
+Tube dimensions Reference series: 58 × 1,800 mm; tube count varies by model
+Inner tank Stainless steel 304; detailed description specifies 0.4 mm SUS304/2B food-grade stainless steel
+Manifold tank Detailed description specifies 0.4 mm SUS304/BA stainless steel
+Outer tank Stainless steel
+Tank insulation 40 mm, 50 kg/m³ high-density polyurethane foam
+Heat preservation Listed as 3 days
+Working pressure Listed product attribute: 0.5 bar. Detailed description separately states maximum pressure of 0.005 MPa for the collector; confirm the applicable component and rating for the ordered configuration.
+Maximum working temperature 99°C (as stated in the detailed description)
+Vacuum tightness P ≤ 0.005 Pa
+Solar absorption αs = 0.93–0.96 (AM1.5)
+Emission ratio εh = 0.04–0.06 at 80°C ± 5°C
+Average heat-loss coefficient ULT = 0.6–0.7 W/(m²·°C)
+Idle-sunning parameter Y = 220–260 m²·°C/kW (source notation retained; confirm test definition with supplier)
+Freeze resistance −20°C (stated parameter; site-specific freeze protection should be designed separately)
+Hail resistance Ø25 mm (stated parameter)
+Wind resistance 20 m/s (stated parameter)
+Tube glass thickness 1.6 mm
+Tube vacuum level P ≤ 0.005 Pa
+Connections Male G 1 in / NPT 1 in (as specified)
+Packaging Cartons / plywood case / pallet
+Origin China
+Certification listed for product CE (see certificate module for individual certificate scope)
+Reference Collector Model Series
+Model Tube D × L × N Aperture Collector volume 40HQ loading 20GP loading
+PT-54/2.30/0 58 × 1,800 × 18 2.30 54 161 69
+PT-60/2.60/0 58 × 1,800 × 20 2.60 60 149 63
+PT-78/3.38/0 58 × 1,800 × 26 3.38 78 124 54
+PT-90/3.90/0 58 × 1,800 × 30 3.90 90 112 45
+Operating Principle and Construction
+Construction and Performance Data
+Component / property Documented specification
+Inner tank material 0.4 mm SUS304/2B food-grade stainless steel
+Manifold tank material 0.4 mm SUS304/BA stainless steel
+Solar tube 3.3 borosilicate glass with ALN coating
+Glass tube thickness 1.6 mm
+Tube vacuum tightness P ≤ 0.005 Pa
+Absorptance αs = 0.93–0.96 (AM1.5)
+Emittance εh = 0.04–0.06 (80°C ± 5°C)
+Bracket construction Aluminum alloy with anti-corrosion treatment, 1.8 mm thickness, according to detailed description
+Frame angles 15° / 25° / 27° / 30° / 35° / 45° / 52°; select the required angle when ordering
+Welding Argon arc welding and spot welding
+Fasteners and supports Stainless-steel screws; nylon bottom support with silicone gasket
+Instruction manual Available
+Installation and Operating Considerations
+Documented Product Advantages
+Shock Resistance Test Image
+Manufacturer Overview
+Certificates and Scope
+CE Certificate — Solar Water Heater
+CE Certificate — Electric Auxiliary Heating Device
+Bulk Buyer FAQ
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Listed model:
+Supply capacity:
+Technical specifications
+Model / tube count
+50 Tubes (listed model); reference model series shown below
+Reference series: 58 × 1,800 mm; tube count varies by model
+Stainless steel 304; detailed description specifies 0.4 mm SUS304/2B food-grade stainless steel
+Detailed description specifies 0.4 mm SUS304/BA stainless steel
+40 mm, 50 kg/m³ high-density polyurethane foam
+ULT = 0.6–0.7 W/(m²·°C)
+20 m/s (stated parameter)
+Certification listed for product
+CE (see certificate module for individual certificate scope)
+The following model data is reproduced from the product documentation. Aperture, collector volume, and container loading are listed as supplied; units for the first two figures were not specified in the source table.
+Model
+The listed 50-tube product model does not appear as one of the four rows in this reference series. Confirm the exact model code, dimensions, capacity basis, and loading plan on the pro forma invoice and approved technical drawing.
+0.4 mm SUS304/2B food-grade stainless steel
+0.4 mm SUS304/BA stainless steel
+Provide appropriate scald protection and temperature control for hospital hot-water distribution. System-level hygiene and temperature management should follow applicable local healthcare and water-safety requirements.
+Freeze resistance, hail resistance, and wind resistance are stated as −20°C, Ø25 mm, and 20 m/s respectively. Confirm the applicable test methods and installation conditions for project acceptance.
+Certification records
+Certificate details below are presented with the stated issuing bodies, standards, dates, and product scopes. A certificate listing is not a substitute for confirming that the certificate remains valid and applies to the exact ordered configuration, destination market, and current regulatory requirements.
+Certificate number:
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+AN 50313305 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+The listed minimum order quantity is 1 unit. Custom quantities, OEM branding, and configuration availability should be confirmed against the selected model, packaging plan, and production schedule before order confirmation.
+Can the supplier provide material certificates or third-party inspection?
+Confirm availability and format of material test certificates (MTCs), production inspection records, and any third-party testing reports before purchase. Define the inspection agency, test scope, sampling criteria, report language, and release conditions in the contract or purchase order.
+How firm is the stated 10-working-day delivery time?
+What technical details should be confirmed before installation?
+What after-sales and technical support should be agreed?
+How should the CE certificate information be evaluated?
+Review the certificate number, issuing body, stated directives or standard, certificate date, product scope, and validity status. The two records have different stated scopes; verify that the certificate relevant to the purchased finished product and destination-market requirements is applicable.
+Confirm the exact model code, tube count, dimensions, capacity, and all selected options on approved order documents.
+Verify certificate scope, current status, and applicability to the destination market and ordered configuration.
+30-Tube Heat Pipe Solar Collector with 58 mm by 1800 mm Evacuated Tubes
+3LSIS 24V Solar Water Pump with Screw Impeller and Integrated MPPT Controller
+USD10/UNIT
+SR609C Solar Water Heater Controller, 220 V or 110 V, 0–99°C Temperature Range
+Solar Water Heater Circulating Pump RS15/6, 10 Bar, Three-Speed Control
+USD60/UNIT
+LSPS DC Brush Solar Deep Well Pump with 20 m Cable for Clean Water
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

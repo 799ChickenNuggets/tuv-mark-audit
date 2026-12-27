@@ -1,0 +1,55 @@
+Public page extract
+Source host  ara-arbeitsschutz.de
+Source SHA-256  26921924b89888ef7446b1b2271b2e68f96131d3308113c89a480dd41d89fc95
+
+Page title
+HASE Granada K, Schweißerhandschuh aus Narben-/Spaltleder, Typ A, 100336
+
+Selected text in the captured page
+Beschreibung
+HASE Granada K 100336 - Robuster Schweißerhandschuh aus Leder für MIG/MAG- und Elektrodenschweißen
+Produkt-Highlights
+Normen, Zertifizierungen und Schutzklassen
+Technische Daten und Eigenschaften
+Materialaufbau und Beschichtung
+Größen und Verpackungseinheiten
+Branchen und Einsatzbereiche
+Dokumente & Downloads
+Datenblatt (deutsch)
+Datenblatt (englisch)
+Gebrauchsanleitung
+Spezifikationen
+Marken Hase Safety Gloves
+Farbe
+Geschlecht Unisex
+Handschuh-Groessen 10
+Internationale Groessen XL
+Normen EN 388 , EN 407 , EN 12477
+PSA-Kategorie PSA-Kategorie II
+Angaben zur Produktsicherheit
+Ähnliche Artikel
+HASE Aruba II, Schweißerhandschuh aus Nappaleder, Kevlar-Nähte, Typ B, 403860
+HASE Fulda Alu, Schweißerhandschuh aus Sebatanleder, alum. Oberseite, Typ A, 366222
+TEGERA 126A, Handschuh für Schweißerarbeiten und Hitzeschutz
+TEGERA 88700, Lederhandschuh
+HASE München, Schnittfester Arbeitshandschuh aus Rindspaltleder. Schnittschutz F, 850201
+TEGERA 640, Lederhandschuh
+TEGERA 888, Lederhandschuh
+TEGERA 11CVA, Schweißerhandschuhe
+TEGERA 166, Lederhandschuh
+EN 388: 3143X
+EN 407: 413X4X
+EN 12477 Typ A
+Hase Safety Gloves
+EN 388
+EN 407
+EN 12477
+Hase Safety Gloves GmbH
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+39429a7f82877307  dat_kon_granada_k_100336.pdf
+e155a18300ed4c3b  dat_kon_granada_k_100336.pdf
+20fb9e647830a18b  en_dat_kon_granada_k_100336.pdf
+607701a5702804ff  en_dat_kon_granada_k_100336.pdf

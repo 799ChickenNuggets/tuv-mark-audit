@@ -1,0 +1,133 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  0f753fe1abdb9cf8cd30b51d4eb491968db4c64da2be22bd0875a7e65e8f6e6c
+
+Page title
+300 L Heat Pipe Solar Water Heater with 30 Tubes
+
+Selected text in the captured page
+300 L Pressurized Heat Pipe Solar Water Heater with 30 Evacuated Tubes
+Key attributes
+Other recommendations for your business
+Integrated Heat Pipe Solar Water Heater 150–300 L with Stainless Steel Tank
+Pressurized Heat Pipe Solar Water Heater 100–300 L with 0.6 MPa Working Pressure
+300 L Pressurized Heat Pipe Solar Water Heater with 0.6 MPa Working Pressure
+300 L Pressurized Heat Pipe Solar Water Heater with 0.6 MPa Maximum Working Pressure
+200 L Heat Pipe Solar Water Heater with 6 Bar High-Pressure Tank
+200 L Pressurized Heat Pipe Solar Water Heater with SUS304 Tank, 6 Bar
+200 L Pressurized Heat Pipe Solar Water Heater with 20 Borosilicate Vacuum Tubes
+200 L Pressurized Heat Pipe Solar Water Heater with Stainless Steel Tank and Electric Backup
+200 L Pressurized Heat Pipe Solar Water Heater with SUS304 Stainless Steel Tank
+250L Rooftop Heat Pipe Solar Water Heater with 6 Bar Pressurized Tank
+300 L Integrated Pressurized Solar Water Heater with 30 Heat-Pipe Tubes
+Product Specifications
+Parameter Specification
+Product structure Integrated, pressurized system
+Capacity / model 300 L / 200 L listed; the detailed description specifies a 300 L tank
+Collector type Heat-pipe evacuated-tube collector
+Tube quantity and dimensions 30 tubes; Ø58 × 1,800 mm for the described 300 L configuration
+Absorber area 2.125 m² stated for the described configuration
+Inner tank Food-grade stainless steel, 1.2 mm stated thickness; SUS304-2B described. The product attributes also list SUS304/316.
+Outer tank Product attributes list stainless steel 304 BA. Detailed description also gives 0.4 mm color steel / fluorocarbon steel. Confirm the selected finish and construction at order stage.
+Insulation 55 mm high-density polyurethane foam; 45 kg/m³ stated in detailed description
+Maximum pressure 0.6 MPa (6 bar) stated
+Connections Male G 1/2 and G 3/4 stated
+Evacuated tube material 3.3 borosilicate glass with selective N/Al coating; glass thickness 1.6 mm stated
+Tube vacuum level ≤0.005 Pa stated
+Absorptance 0.93–0.96 (AM1.5) stated
+Emittance 0.04–0.06 at 80°C ± 5°C stated
+Heat-loss coefficient 0.6–0.7 W/(m²·°C) stated
+Support bracket 1.5 mm galvanized steel stated; model-series table also lists coated steel, aluminum alloy, and stainless-steel options
+Tank ports and components Five openings described for air vent, water inlet/outlet, electric heater, and magnesium rod
+Welding / fasteners Argon arc welding; stainless-steel screws
+Supply capacity 5,000 units/month stated
+Minimum order quantity 1 unit stated; confirm configuration and packing requirements for the order
+Price and payment Negotiable; L/C and T/T listed. Detailed remarks also list Western Union.
+Lead time 10 working days listed in product attributes; detailed remarks state 7–15 working days after payment. Confirm the order-specific schedule.
+Packaging Cartons, plywood case, or pallet listed
+Certification CE certificates are listed; their stated scopes are detailed in the certification section below
+Brand PASSION / OEM
+Origin China
+Operating Features and Construction
+Material and performance values stated in the product documentation
+Component / measure Documented value
+Heat-pipe material Red copper TU1 with water working medium; condenser Ø14 × 70 mm; 0.5 mm thickness stated
+Heat-pipe transfer rating ≥150 W stated; heat-pipe working and welding pressure listed as 4 MPa
+Daily heat gain 8.5 MJ/m² stated in the reference model table
+Vacuum-tube coating Gradual-change SS-AL-Nx/Cu selective absorption coating described in the reference table
+Bracket choices Plastic-coated galvanized steel, aluminum alloy, SUS201, SUS304 2B, or SUS316L listed across the model series
+Dustproof seal EPDM listed in the reference model table
+Reference Model Series
+Model PT-H-10 PT-H-15 PT-H-18 PT-H-20 PT-H-24 PT-H-25 PT-H-30
+Storage tank 100 L 150 L 180 L 200 L 240 L 250 L 300 L
+Tube quantity 10 15 18 20 24 25 30
+Inner tank — SUS304 2B / SUS316L listed
+Outer tank — Colored steel (silver/white), SUS201, SUS304 2B, or SUS316L listed
+Insulation — High-density polyurethane foam listed
+Contour aperture area 1.23 m² 1.84 m² 2.22 m² 2.47 m² 2.96 m² 3.08 m² 3.70 m²
+Aperture area 0.95 m² 1.42 m² 1.70 m² 1.89 m² 2.27 m² 2.36 m² 2.83 m²
+Absorption area 0.82 m² 1.22 m² 1.46 m² 1.62 m² 1.96 m² 2.04 m² 2.43 m²
+Common series data 0.6 MPa working pressure; Ø58 × 1,800 mm evacuated tubes; EPDM dustproof seal; 8.5 MJ/m² daily heat gain stated
+Bracket options Plastic-coated galvanized steel, aluminum alloy, SUS201, SUS304 2B, or SUS316L; 0°, 20°, 30°, and 45° listed
+Optional accessories Temperature/pressure valve, electric heater, and magnesium bar
+OEM option Logo application to products and packaging is stated as available; the source notes container-volume conditions. Confirm the applicable order quantity and artwork requirements.
+Optional Accessories and Commercial Terms
+Item Documented details
+Electric heater 1,500–2,000 W; 220–230 V
+Intelligent controller SR609, described for integrated pressurized systems
+Pressure/temperature valve WAY-20; 0.7 MPa stated
+Magnesium rod 20 mm diameter × 230 mm length; copper connector
+Other listed accessories Temperature sensor, air vent valve, vacuum valve, and check valve
+Warranty terms stated 5 years for the full system, 15 years for the vacuum tube, and 1 year for accessories; confirm applicable written warranty terms for the selected configuration and destination.
+Trade terms FOB, CFR, and CIF listed
+Payment terms L/C and T/T listed in product attributes; detailed remarks also list Western Union
+Product Images and Media
+Product videos
+Manufacturer Profile
+Certifications
+CE — Solar Water Heater
+CE — Electrical Auxiliary Heating Solar Water Storage Tank
+Installation and Commissioning Considerations
+Buyer FAQ
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Listed tank capacity
+300 L; 200 L model also listed
+Capacity / model
+Food-grade stainless steel, 1.2 mm stated thickness; SUS304-2B described. The product attributes also list SUS304/316.
+55 mm high-density polyurethane foam; 45 kg/m³ stated in detailed description
+0.6–0.7 W/(m²·°C) stated
+1.5 mm galvanized steel stated; model-series table also lists coated steel, aluminum alloy, and stainless-steel options
+Supply capacity
+Certification
+CE certificates are listed; their stated scopes are detailed in the certification section below
+Dual-purpose support brackets are described for flat and inclined roof installations; the reference model range lists mounting angles of 0°, 20°, 30°, and 45°.
+≥150 W stated; heat-pipe working and welding pressure listed as 4 MPa
+8.5 MJ/m² stated in the reference model table
+Plastic-coated galvanized steel, aluminum alloy, SUS201, SUS304 2B, or SUS316L listed across the model series
+EPDM listed in the reference model table
+The following series table is reproduced as a model-range reference. Select the exact tank, tube count, materials, and options in the purchase specification.
+Model
+SUS304 2B / SUS316L listed
+Colored steel (silver/white), SUS201, SUS304 2B, or SUS316L listed
+Plastic-coated galvanized steel, aluminum alloy, SUS201, SUS304 2B, or SUS316L; 0°, 20°, 30°, and 45° listed
+1,500–2,000 W; 220–230 V
+SR609, described for integrated pressurized systems
+The certificates below are presented with their documented scopes. A certificate’s scope should be checked against the exact equipment model, supplied configuration, destination-market requirements, and current certificate status before procurement.
+Certificate number:
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+AN 50313305 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+Electrically operated water-heating device; electric auxiliary heating solar water storage tank. This scope is specific to the described electrically operated equipment and should not be read as blanket certification of every product or configuration.
+Verify operating pressure, leak tightness, controller and sensor function, relief-device operation, and hot-water delivery during commissioning. Record the final model, materials, settings, and inspection results.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

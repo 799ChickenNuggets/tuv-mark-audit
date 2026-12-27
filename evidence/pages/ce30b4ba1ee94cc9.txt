@@ -1,0 +1,116 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  ce30b4ba1ee94cc9d5069c2450f915f3e78dad782a4344afed494d5d44f5ad6b
+
+Page title
+240W UFO LED High Bay Light with 3-CCT and IP65
+
+Selected text in the captured page
+240W UFO LED High Bay Light, 3-CCT, IP65, Dimmable for Industrial Spaces
+Key attributes
+Other recommendations for your business
+150W UFO LED High Bay Light, DIP-Switchable, 150 lm/W, IP65, Selectable CCT
+3-in-1 Switchable LED High Bay Light 100–300W IP65 IK08
+300W HB5 LED High Bay Light with DIP Power Selection and IP65 Protection
+100W UFO LED High Bay Light with Selectable Power, Tri-CCT and IP65 Protection
+HB5 UFO LED High Bay Light 200W IP65 IK08 for Industrial Warehouses
+IP65 IK08 UFO LED High Bay Light, 120W to 200W, 100–277V AC
+HB5 Industrial LED High Bay Light 100W to 300W with Selectable Optics and Controls
+100–200W UFO LED High Bay Light with Selectable CCT and IP65 Protection
+6500K UFO LED High Bay Light with IP65 IK08 Protection and 100–277V Input
+Dimmable UFO LED High Bay Light 100W to 150W IP65 IK08 for Industrial Spaces
+HB5 UFO High Bay LED Light — 240 W, 3-CCT, IP65
+Product Specifications
+Parameter Specification
+Product / series HB5 UFO LED high-bay luminaire
+Model number DR-HB100DNN-8XX-BCP-DHGBX01
+Power range listed 100 W, 150 W, 200 W and 240 W; series documentation also lists a 300 W version. DIP-selectable settings vary by nominal wattage.
+240 W power settings 150 W / 200 W / 240 W DIP-selectable, as stated for the series
+Color temperature 3-CCT options: 3000 / 4000 / 5000 K; 3000 / 4500 / 6000 K; or 4000 / 5000 / 6000 K. Single-CCT options are also listed in the series documentation.
+CRI >80 Ra standard; >90 Ra available as an option
+Beam angle 60°, 90° and 120° options are listed in the technical description. The overview also refers to 110° for an optical configuration; confirm lens selection for the quoted build.
+Ingress / impact protection IP65 / IK08 as stated in the series description
+Housing / diffuser High-pressure die-cast ADC12 aluminum housing; injected PC diffuser with UV-filter option stated in the series description
+Finish / color Powder-coated metallic black (RAL 9017); white (RAL 9016) and other colors are listed as optional
+Input supply 100–277 VAC, 50/60 Hz; 140–280 VDC stated in the technical description
+Dimming and controls ON/OFF, 1–10 V, DALI-2 and Zigbee are listed by configuration. PIR or microwave sensing, daylight harvesting and emergency options are also described.
+Power factor / THD PF ≥0.97; THD <20%, as stated in series technical data
+Surge protection DM 6 kV / CM 6 kV stated; optional Type 2, 10 kV / 20 kA surge protector is listed
+Operating conditions Series technical table states −30 to +60 °C and 5–85% RH, non-condensing. The attributes table separately lists −40 to +60 °C and 10–90% RH, non-condensing. Confirm the applicable rating for the purchased configuration.
+Service life Series data lists L80/B10 at 65,000 hours and separately states ≥100,000 hours / up to 100,000 hours in other lifetime fields. Obtain the model-specific datasheet and test basis for the applicable rating.
+Mounting Loop hanging and bracket mounting in the technical table; ceiling and wall mounting are listed as available installation options
+Recommended mounting height 5–15 m stated in the series documentation
+Warranty 5 years; extension up to 7 years stated as available
+Origin / brand Shenzhen, China / DUALRAYS; OEM, ODM and OBM options stated
+Supply ability / MOQ 100,000 pieces per month stated; minimum order quantity: 1 piece
+Packaging Neutral packaging; OEM and ODM packaging available
+Lead time / payment 5–15 business days stated; payment terms listed as L/C, T/T and Western Union. Confirm order-specific terms.
+Certifications stated as available CE, RoHS, LM-79, LM-80, TUV/GS, SAA, RCM, CB and D-Mark are listed in product attributes. Availability and applicability depend on model and market.
+Reference Model-Series Output at 240 W
+Performance tier Stated efficacy Maximum stated output at 240 W
+PRO 150 lm/W 36,000 lm
+PRIME 170 lm/W 40,800 lm
+ULTRA 190 lm/W 45,600 lm
+Construction, Configuration and Application
+Construction and system details
+Configuration options
+Typical applications
+240 W dimensional reference
+Rated power A B C D E
+240 W Ø360 mm Ø300 mm 125 mm 184 mm 205 mm
+Detailed Product Description
+Series technical reference
+System Details stated in series documentation
+Electrical 100–277 VAC, 50/60 Hz; 140–280 VDC; PF ≥0.97; THD <20%; DM/CM surge protection 6 kV; optional Type 2 SPD listed at 10 kV and 20 kA.
+Optical SMD2835 LEDs; standard CRI >80 Ra, higher-CRI option >90 Ra; 3-CCT selections as shown in the specifications; beam-angle options are configuration-dependent.
+Protection and installation IP65, IK08, Class I and 750 °C glow-wire value are stated in the series description. Mounting options include loop hanging and bracket mounting.
+Controls ON/OFF, 1–10 V, DALI-2 and Zigbee are listed, alongside sensor and emergency options. Confirm compatibility between the driver, sensor and control system.
+240 W circuit-breaker reference Series table lists maximum quantities via LSS circuit breakers: B10A 3, B16A 4, C10A 5 and C16A 7. Validate electrical design and local requirements with a qualified electrical professional.
+Product and technical images
+Manufacturer Profile
+Selected certifications and registrations
+Export Fulfillment Evidence and Market Activity
+Period Product category and HS code Destination region Shipment profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial consignment; recorded gross weight 120 kg
+Procurement verification checklist
+Bulk Procurement FAQ
+Buyer Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+Up to 240 W in the listed configuration range
+IP65 enclosure rating stated for the series
+0–10 V / 1–10 V options by configuration
+Model number
+DR-HB100DNN-8XX-BCP-DHGBX01
+100 W, 150 W, 200 W and 240 W; series documentation also lists a 300 W version. DIP-selectable settings vary by nominal wattage.
+240 W power settings
+150 W / 200 W / 240 W DIP-selectable, as stated for the series
+60°, 90° and 120° options are listed in the technical description. The overview also refers to 110° for an optical configuration; confirm lens selection for the quoted build.
+IP65 / IK08 as stated in the series description
+High-pressure die-cast ADC12 aluminum housing; injected PC diffuser with UV-filter option stated in the series description
+100–277 VAC, 50/60 Hz; 140–280 VDC stated in the technical description
+ON/OFF, 1–10 V, DALI-2 and Zigbee are listed by configuration. PIR or microwave sensing, daylight harvesting and emergency options are also described.
+PF ≥0.97; THD <20%, as stated in series technical data
+Series technical table states −30 to +60 °C and 5–85% RH, non-condensing. The attributes table separately lists −40 to +60 °C and 10–90% RH, non-condensing. Confirm the applicable rating for the purchased configuration.
+Series data lists L80/B10 at 65,000 hours and separately states ≥100,000 hours / up to 100,000 hours in other lifetime fields. Obtain the model-specific datasheet and test basis for the applicable rating.
+Loop hanging and bracket mounting in the technical table; ceiling and wall mounting are listed as available installation options
+5–15 m stated in the series documentation
+Certifications stated as available
+CE, RoHS, LM-79, LM-80, TUV/GS, SAA, RCM, CB and D-Mark are listed in product attributes. Availability and applicability depend on model and market.
+Maximum stated output at 240 W
+Figures are transcribed from the series description and are configuration-dependent. The quoted product title does not identify a performance tier. Request the model-specific datasheet and photometric report when comparing bids.
+ADC12 die-cast aluminum housing designed for passive thermal dissipation.
+Silicone foam sealing gasket and powder-coated finish are listed in the series technical information.
+240 W
+SMD2835 LEDs; standard CRI >80 Ra, higher-CRI option >90 Ra; 3-CCT selections as shown in the specifications; beam-angle options are configuration-dependent.
+IP65, IK08, Class I and 750 °C glow-wire value are stated in the series description. Mounting options include loop hanging and bracket mounting.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+2f0e2dc1ca73843d  31180115_s-w800xh800.jpg
+141636c45201f338  31180123_s-w800xh800.jpg

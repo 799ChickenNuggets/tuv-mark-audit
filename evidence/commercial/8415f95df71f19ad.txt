@@ -1,0 +1,82 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  8415f95df71f19addfcb009c3c3935265bfe08c4e904c25c0fab8ef2ca6e35af
+
+Page title
+Product attestations matching "Furong Industrial Park"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "Furong Industrial Park" found 36 results.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+Changzhou Fengguo Jin'e Cable Co., Ltd.
+China (Mainland)
+TÜV-Mark Approval
+Cable
+2078138-IEC 62930 IEC 131 Changzhou ...
+1111300389
+H1Z2Z2-K 1X2,5...6mm² 2078138-EN H1Z...
+1419060198
+Shenzhen JBT Smart Lighting Co., Ltd
+Certificate of Conformity EMC
+LED-Lamp
+JRR03-N 94732 78191 78195 94041 9473...
+50346381
+94054 95276 JRR12-N 94055 31671 9405...
+50346385
+94068 94069 31678 JFR18-N 94075 9452...
+50346386
+Certificate of Conf. Low Voltage D.
+JFR12-N JFS12-N 94071 94073 78213 94...
+50348663
+JFR18-N JFS18-N 94075 94077 94525 94...
+50348665
+JFR24-N JFS24-N 94535 94538 94527 94528
+50348668
+JFR12-D JFS12-D
+50348672
+JFR18-D JFS18-D
+50348677
+JFS12-2D JFR12-2D
+50348678
+JFR18-2D JFS18-2D
+50348682
+50348805
+94045 78192 94733 78196 94519 78206 ...
+50348807
+JRR06-N 78193 78197 91017 78207 9452...
+50348809
+JRR12-N 94055 31671 94058 JRS12-N 94...
+50348811
+JRR18-N 31675 94066 JRS18-N 94068 94...
+50348814
+JRR-06-2D 78555 78558 JRS-06-2D
+50348815
+JRR12-2D 78554 78557 JRS12-2D 78561
+50348819
+JRR06-D 94048 JRS06-D
+50348820
+JRR12-D 94056 JRS12-D
+50348821
+JRR18-D 94064 JRS18-D
+50348823
+JRR18-2D 78553 78556 JRS18-2D 78559
+50348915
+Commercial 595*595 Commercial 620*62...
+50349217
+61353 61354 61351 61352 96153 96154 ...
+50350787
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

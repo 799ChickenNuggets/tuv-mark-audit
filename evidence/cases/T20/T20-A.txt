@@ -1,0 +1,127 @@
+Public page extract
+Source host  sunshare.de
+Source SHA-256  d55370f750ac54cdbc01625c2b9aae7640c7d445afada1bf2867c4cc99ae7731
+
+Page title
+Glory 2,05 kWh Solarspeicher kaufen: Semi-Solid Akku American Express Apple Pay Google Pay Klarna Maestro Mastercard PayPal Shop Pay Union Pay Visa American Express Apple Pay Google Pay Klarna Maestro Mastercard PayPal Shop Pay Union Pay Visa
+
+Selected text in the captured page
+Glory 2,05 kWh Solarspeicher (Semi-Solid)
+Kapazität
+Glory Erweiterungsakku
+Sunshare Smart Meter
+Ray Solarmodul 200W Komplett Schwarz
+Zertifikate, Datenblätter & Dokumente
+Dokumente Glory Solarspeicher 2,05 kWh
+Anleitungen
+Zertifikate und Prüfberichte
+Technische Daten
+AC-Ausgang am Netz
+PV-Eingang maximal
+MPPT-Regler
+Off-grid mit einer Batterie
+EPS-Umschaltung
+Ladezyklen
+Schutzart
+Betriebstemperatur
+Gewicht Batteriemodul
+Hybrid-Wechselrichter
+Batteriemodul
+Garantie
+Erweiterung und Kompatibilität
+Glory 2.035 Wh Erweiterungsakku (SR-E2K0EU), bis zu 4 Stück
+Ausbau bis 10,2 kWh
+Lieferumfang
+Aufbauanleitung, so einfach gehts!
+Diese Fragen können wir dir jetzt schon beantworten!
+Welche Halterung passt zu meinem Balkon — Beton, runder oder eckiger Handlauf?
+Wie schwer ist ein Modul und welche Last kommt auf meine Brüstung?
+Ist das System Wetter- und Regenfest bei Sturm?
+Welcher Erweiterungsakku passt zum Glory 2,05 kWh?
+Wie viele Erweiterungsakkus kann ich anschließen?
+Woraus besteht die Batteriezelle?
+Nach welchen Normen ist der Speicher geprüft?
+Was passiert bei einem Stromausfall?
+Wie lange gilt die Garantie auf diesen Speicher?
+800 W Set
+1.000 W Set
+1.200 W Set
+Geprüft von TÜV SÜD, TÜV Rheinland und DEKRA · Red Dot 2025 für das System Sunshare Ray.
+Glory 1,5 kWh
+1.526 Wh · Wechselrichter integriert
+Glory 2,0 kWh
+2.035 Wh · Wechselrichter integriert
+Glory 4,0 kWh
+4.019 Wh · Hybrid-Wechselrichter
+Ray 200 W
+123,6 × 76,6 cm · 7,5 kg
+Ray Lite 200 W
+115,8 × 76,6 cm · 6,45 kg
+Jolywood 460 W
+176,2 × 113,4 cm · 24,6 kg
+Jolywood 500 W
+196,0 × 113,4 cm · 27,3 kg
+Sunpro 500 W
+196,0 × 113,4 cm · 26,6 kg
+Sunpro 475 W
+180,0 × 113,4 cm · 23,5 kg
+Mikro-Wechselrichter 800W
+Glory 1526Wh Erweiterungsakku
+Glory Balkonkraftwerk Speicher 1,52 kWh
+Zertifikate
+Alle Angaben vom Hersteller belegt.
+GL2000
+Der Glory 2,05 kWh Solarspeicher vereint Hybrid-Wechselrichter und Semi-Solid-Batteriemodul SR-E2K0EU mit 2.035,2 Wh: 800 W am Netz, zwei MPPTs für zusammen 2.400 W auf der Solarseite und 7.000 Ladezyklen. Geprüft nach IEC 62619:2022 unter CB-Zertifikat NL-121352 von DEKRA, das Gehäuse ist nach IP65 geschützt.
+2,0352 kWh
+2400 W
+25,5 kg
+Sunshare Glory Basiseinheit 2,05 kWh
+Sunshare Glory Erweiterungsakku 2.035 Wh
+Downloads
+Hier findest du alle Anleitungen, Zertifikate und Prüfberichte zum Glory Solarspeicher 2,05 kWh als PDF. 5 Dokumente, direkt zum Herunterladen.
+Elektromagnetische Verträglichkeit nach Richtlinie 2014/30/EU, TÜV Rheinland.
+Glory: Sicherheitszertifikat
+Zertifikat R 50692707 0001, TÜV Rheinland, nach EN und IEC 62109-1 und -2.
+Glory: CB-Zertifikat der Semi-Solid-Batterie
+CB-Zertifikat NL-121352 (DEKRA) nach IEC 62619:2022.
+Der Glory-Speicher ist von TÜV Rheinland nach EN und IEC 62109-1 und -2 geprüft (Zertifikat R 50692707 0001). Zum Produkt:
+Glory Solarspeicher 2,05 kWh
+IEC 62619:2022 zertifiziert
+Schutzart IP65
+2.035,2 Wh
+800 W
+Rated Output Power On-grid, 3,48 A
+2.400 W
+2 × 1.200 W über zwei MPPTs
+je eigener PV-Eingang, je 200 bis 1.200 W
+1.200 W
+1.500 W Spitze, Schutzabschaltung nach 10 Sekunden.
+IP65
+Laden 0 bis +55 °C, Entladen -20 bis +55 °C
+21,5 kg
+±0,5 kg; Hybrid-Wechselrichter 7,5 ±0,5 kg
+Modellnummer am Batteriemodul
+Es gilt die Batteriezellen-Bedingung.
+Geprüfte Normen:
+IEC 62619:2022, Zertifikat NL-121352 von DEKRA, ausgestellt für SR-E2K0EU bis SR-E2K0EU-5. Zusätzlich geprüft nach VDE-AR-N 4105, IEC 62109, UN38.3, EN 18031 und IEC 61000.
+Je MPPT lassen sich 1 bis 6 Sunshare-Module mit je 200 W anschließen, also 200 bis 1.200 W pro Eingang und maximal 12 Module insgesamt.
+Die Off-grid-Steckdose ist eine Schuko-Dose mit 230 Vac und 50 Hz. Die Nennleistung von 1.200 W liegt ab zwei Batterien an, die Spitze von 1.800 W gilt für 10 Sekunden.
+Schutzklasse I, Überspannungskategorie DC II und AC III, Einsatz bis 2.000 m Höhe, Luftfeuchte 0 bis 95 %, Kühlung über natürliche Konvektion ohne Lüfter.
+10 Jahre auf alle Glory-Speicher, mit einer Bedingung für die Batteriezellen: Du musst den Akku innerhalb von 30 Tagen nach Erhalt einmal vollständig aufladen und danach mindestens alle drei Monate nachladen.
+„Battery Info. (1.5kWh&2kWh) ... Expandable Battery Quantity 5 (Max)“
+Typenrein kannst du ein bis vier Stück SR-E2K0EU betreiben — 5 Einheiten inklusive Basiseinheit, höchstens 16 kWh.
+Fünf Einheiten inklusive Basiseinheit, also vier Erweiterungsakkus, ergeben 10,2 kWh. Willst du darüber hinaus, sprich uns vorher an: wir prüfen deine Zusammenstellung.
+Für die Glory-Systeme liegen die gerätescharfen Zertifikate R 50692707, AN 50692708 und AE 50689876 vor.
+Hybrid-Wechselrichter, Glory-Batterie, AC-Kabel 2 m, DC-Kabel 2,9 m, Slim-MC4-Adapterkabel 0,5 m, Steckverbinder-Entfernungswerkzeug, wasserdichte Stecker, Zubehörpaket, Sicherungsseil und Benutzerhandbuch.
+Absolut: IP67-zertifiziert, hagelsicher. Genieße Sonne, egal was kommt!
+Der Glory 2.035 Wh Erweiterungsakku mit der Modellnummer SR-E2K0EU. Er lässt sich typenrein von 1 bis 5 Stück stapeln; zertifiziert sind die Varianten SR-E2K0EU bis SR-E2K0EU-5 unter CB-Zertifikat NL-121352.
+Bis zu vier. Zusammen mit der Basiseinheit sind das 5 Einheiten und 10,2 kWh. Willst du darüber hinaus, sprich uns vorher an: wir prüfen deine Zusammenstellung.
+Es ist eine Semi-Solid-State-Zelle auf LiFePO4-Basis, eine Rechargeable-Semi-solid Lithium Iron Phosphate Battery. Die Kapazität beträgt 2.035,2 Wh aus 53 Ah bei 38,4 Vdc bei 7.000 Ladezyklen.
+Geprüft nach IEC 62619:2022 — CB-Zertifikat NL-121352 von DEKRA, für SR-E2K0EU bis SR-E2K0EU-5. Dazu kommen VDE-AR-N 4105, IEC 62109, UN38.3, EN 18031 und IEC 61000.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+a1231a539594789c  sunshare-glory-cb-zertifikat-semi-solid-batterie.pdf
+24bc4ce4b9cccb06  sunshare-glory-energiespeicher-anleitung.pdf
+80c01b8632ce9962  sunshare-glory-sicherheit-lvd-konformitaetszertifikat.pdf

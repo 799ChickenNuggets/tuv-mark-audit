@@ -1,0 +1,43 @@
+Public page extract
+Source host  figraindustrial.com
+Source SHA-256  fe53d4df073f4a998d510b007ecd18fcd4aba8f352a69cba22ae11db3634a291
+
+Page title
+Tirfor para cable 0.8T*20M cuerpo de acero WESTON PLUS
+
+Selected text in the captured page
+Especificaciones
+SKU M-01845
+Marca WESTON PLUS
+Código de barras (GTIN) 7506468710312
+Unidad de venta pieza
+Precio sin IVA $5,206.14 por pieza
+Familia Manejo de materiales
+Subfamilia Cable de acero y accesorios
+Descripción
+Envío, pagos y factura
+Más en Cable de acero y accesorios
+Clave M-01845
+SKU
+M-01845
+Tirfor para cable 0.8T*20M cuerpo de acero, marca WESTON PLUS. Se vende por pieza. Referencia FIGRA M-01845.
+Capacidad máx. de arrastre 1,200 kg
+Certificado de la línea
+C-00185-08
+B-022
+Cable de acero galvanizado 7x19 1/8" rollo 1500M
+C-00196-01
+B-047-1
+Cable de acero galvanizado 7x19 1/2" rollo 500M
+C-00185-06
+C-01600
+B-125
+Cable de acero alma de fibra FC 6x19 5/8" rollo 500M
+B-045-1
+Cable de acero galvanizado 7x19 7/16" rollo 500M
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+319d099ef3f25098  CT_Tirforparacable_C.pdf
+08f2015bf8bb162c  FT_TirforWP.pdf

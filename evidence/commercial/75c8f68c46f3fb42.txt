@@ -1,0 +1,32 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  75c8f68c46f3fb424ef2a77bbbdfe9b665c671ab33a62f2afa84bae62ef9adfd
+
+Page title
+Ungültiges Zertifikat
+
+Selected text in the captured page
+Kontakt
+Zertifikatsnr. S 50254291
+Zertifikatsinhaber
+Trade Con GmbH
+Haferwende 36
+28357 Bremen
+Deutschland
+Zertifikatsnummer
+S 50254291
+Zertifiziertes Produkt
+Spielzeug (Toy)
+Produktspezifikation:
+PJN 71637
+Prüfgrundlage(n)
+EN 71-3:1994+A1+AC
+EN 71-1:2011
+EN 71-2:2011
+EN 71-8:2011
+ZEK 01.4-08/11.2011
+Diese Standards geben den Status zum Zeitpunkt der Erstellung des Zertifikates wieder.
+Für mehr Standards und/oder Änderungen vergleichen Sie bitte die letzte Seite des Zertifikats.
+Ausstellungsdatum
+2013-05-07
+Dieses Zertifikat ist nicht mehr gültig.

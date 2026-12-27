@@ -1,0 +1,123 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  6a8892e4b12ebdade9993b1f871ab59b5148dce4cd7b184f70347d7d345f4a61
+
+Page title
+IP66 LED Street Light with Dimming and Surge Options
+
+Selected text in the captured page
+IP66 LED Street Light 30W to 180W with 150 LPW and 20 kV Surge Protection
+Key attributes
+Other recommendations for your business
+Dualrays S4 180W LED Street Light, 150 lm/W, IP66 for Roadway Lighting
+30W LED Street Light S4 Series with IP66 IK10 Protection and 100–277V Input
+DUALRAYS S4 Series 120W LED Street Light, IP66 Adjustable Roadway Luminaire
+150W LED Street Light, IP66 Die-Cast Aluminum, 18,000–22,500 lm Output
+DUALRAYS 60W IP66 LED Street Light, 7,200–9,000 lm for Roadway Projects
+SSL5 30W All-in-One Solar LED Street Light IP66 with 160 lm/W Efficiency
+Smart LED Street Light 180W, 140 lm/W, IP66 Dimming for Roadway Lighting
+Dualrays S4 Series 120W IP66 LED Street Light with Dimming and Control Options
+DUALRAYS S4 120W LED Street Light with IP66 Protection and Adjustable Head
+120 W IP66 LED Street Light with Zigbee or DALI Dimming and Roadway Optics
+IP66 150 LPW Outdoor LED Street Light with 20 kV Surge Protection
+Technical Specifications
+Parameter Specification
+Product / model Outdoor LED street light / DR-ST180-DGX
+Brand DUALRAYS
+Available rated power 30 W, 60 W, 90 W, 120 W, 150 W, 180 W
+System efficacy 150 LPW as listed in product attributes; confirm the selected configuration
+Input voltage and frequency AC 95–277 V, 50/60 Hz
+Power factor 0.95 as listed
+Ingress protection IP66 as stated in product title and description
+Impact rating IK10 is stated in the detailed description; product-specific test documentation should be checked against the ordered model
+Surge protection 10 kV / 20 kV surge-protection device options
+Housing / optical materials Aluminium alloy 6063 and PC, per supplied attribute data; description also refers to toughened-glass protection
+Driver Meanwell or SOSEN options, subject to configuration confirmation
+Dimming 1–10 VDC, PWM, or resistance; DALI and timer dimming are also described as available options
+Correlated color temperature Warm white: 3000 ± 200 K; neutral white: 4000 ± 200 K; daylight white: 5000 ± 200 K; cool white: 5700 ± 200 K
+Optics 50° (vertical) × 120° (horizontal) or 75° (vertical) × 150° (horizontal), as described; Type I–V optics are referenced in the FAQ
+Adjustable lamp head ±10° / −90° for units below 90 W; ±15° / −90° for units above 90 W, as stated in product description
+Service-life statement L80/B10 at 50,000 hours is stated in the description; verify test conditions and applicable configuration
+Warranty statement Normally 5 years; 7- or 10-year terms are described as negotiable. Confirm coverage and conditions in the contract.
+Minimum order quantity 1 piece listed; sample orders are also referenced
+Supply capacity 500,000 pieces per month as listed by the supplier
+Origin Shenzhen, China
+Listed lead time 5–15 business days in attributes. Description separately states 3–5 business days for samples and 10–15 business days for bulk orders. Confirm schedule by quantity and configuration.
+Packaging Neutral or color-box packaging; one piece per carton; listed carton dimensions: L1040 × W490 × H200 mm. Normal export carton is also stated.
+Payment terms L/C, T/T, Western Union, or PayPal, as listed; terms should be agreed in the order contract.
+Price Quotation-based; confirm current price for the selected configuration.
+Product Construction, Features and Applications
+Construction and operating features
+Typical applications
+Engineering and acceptance checks
+Product Images, Configuration Diagrams and Shipping Graphics
+Manufacturer Overview
+Certifications and Compliance Records
+Company Export Activity and Shipment Evidence
+Period Product category and HS code Destination Shipment profile
+Aug 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial batch; recorded gross weight 120 kg
+Procurement due-diligence checklist
+Supplier Trade Data Disclaimer
+Buyer FAQ and Procurement Readiness
+Purchase-order readiness checklist
+Installation and Operation Notes
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+Netural Package,color box package,1PCS/CTN,L1040*W490xH200mm
+USD155.68 to USD203.58
+Outdoor roadway luminaire · Model DR-ST180-DGX
+IP66 (product title and description)
+30 W, 60 W, 90 W, 120 W, 150 W, 180 W
+AC 95–277 V, 50/60 Hz
+Product / model
+Outdoor LED street light / DR-ST180-DGX
+Input voltage and frequency
+IP66 as stated in product title and description
+IK10 is stated in the detailed description; product-specific test documentation should be checked against the ordered model
+±10° / −90° for units below 90 W; ±15° / −90° for units above 90 W, as stated in product description
+L80/B10 at 50,000 hours is stated in the description; verify test conditions and applicable configuration
+Normally 5 years; 7- or 10-year terms are described as negotiable. Confirm coverage and conditions in the contract.
+Supply capacity
+Dimensions and performance can vary by wattage, driver, optic, and selected options. Obtain the approved datasheet and configuration schedule for the exact order model.
+Road-lighting design stated as IP66 and IK10; validate ratings against the exact model and supporting test reports.
+Customization is described as available for project requirements; confirm feasibility, engineering drawings, and approval samples before production.
+30 W and 60 W version
+90 W, 120 W, 150 W and 180 W versions
+The records below reflect documents supplied for the manufacturer and its product portfolio. Certificate scope varies by product, model, standard, and issuing date; inclusion here does not establish that each document covers model DR-ST180-DGX. Match certificate scope and model identifiers to the ordered configuration before relying on a document for market access or contractual compliance.
+ISO 9001:2015
+NQA · Certificate 130637 · Issued 14 Dec 2021. Scope: R&D and production of LED lamps for export.
+ISO 14001:2015
+NQA · Certificate 130638 · Issued 14 Dec 2021. Scope: R&D and production of LED lamps for export.
+SAA certificate — LED Street Light
+SAA Approvals Pty Ltd · SAA201953 · Issued 13 Aug 2020. Listed standard: AS/NZS 60598.2.3:2015 and AS/NZS 60598.1:2017 including A1. Confirm certificate validity and model coverage.
+SAA Certificate of Suitability — LED Street Light
+SAA Approvals Pty Ltd · SAA201953 · Issued 13 Aug 2020. Scope stated as LED Street Light.
+RoHS Certificate
+Shenzhen DE-Testing Detection Co., Ltd. · DER17121R001 · Issued 15 Mar 2018. Scope stated as LED Flood Light; do not assume coverage of this street-light model without document confirmation.
+IK10 Test Report
+Shenzhen Southern LCS Compliance Testing Laboratory Ltd. · LCS180904034BS · Issued 10 Sep 2018 · IEC 62262:2002. Verify tested sample and model applicability.
+IP67 Test Report — D6 LED Tri-proof Light
+Shenzhen Anbotek Compliance Laboratory Limited · 18290KC20123601 · Issued 30 Sep 2022 · IEC 60529. This listed scope is for a tri-proof light, not evidence of this street-light model's rating.
+IP69K Test Report — D6 LED Tri-proof Light
+Shenzhen Anbotek Compliance Laboratory Limited · 18290KC20123701 · Issued 30 Sep 2022 · IEC 60529. Scope stated for D6 LED Tri-proof Light.
+TÜV/GS
+TÜV SÜD Product Service GmbH · Z1A 18 06 05099 001 · Issued 11 Jun 2018. Listed scope: fixed general-purpose luminaires (LED Panel Light); this scope is not identified as the street-light model.
+TÜV Low Voltage Certificate
+TÜV SÜD Product Service GmbH · N8A 18 06 05099 003 · Issued 11 Jun 2018. Listed scope: fixed general-purpose luminaires (LED Panel Light).
+TÜV EMC Certificate
+TÜV SÜD Product Service GmbH · E8A 18 06 05099 002 · Issued 15 Jun 2018. Listed scope: fixed general-purpose luminaires (LED Panel Light).
+SAA Certificate — LED Flood Light
+SAA Approvals Pty Ltd · SAA202549 · Issued 12 Oct 2020. Scope stated as LED Flood Light.
+BST Testing Group. Award document supplied; no product-specific certification scope is stated.
+Certificate GR202244203204 · Issued 19 Dec 2022. Enterprise recognition; not a product conformity certificate.
+Additional supplied portfolio records include CE-EMC and CE-LVD documents scoped to D6 LED tri-proof-light model lists; SAA documents for flood lights, high-bay lights, panel lights, and tri-proof lights; TUV documents for panel, tri-proof, flood, and high-bay luminaires; and trademark, software-registration, and utility-model documents. These documents are not represented as certifications for DR-ST180-DGX unless the specific document confirms that model and scope.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+6022d3f415af1d12  19454346_s-w800xh800.jpg
+f19dc2005e8902fc  31180057_s-w800xh800.jpg

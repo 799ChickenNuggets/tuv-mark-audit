@@ -1,0 +1,150 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  0d5e9802634286d88c25a049c506d9a83dde4d8eb3f5f2e22ef0b9e1623a10c1
+
+Page title
+NBSL1-100 2-Pole Residual Current Circuit Breaker
+
+Selected text in the captured page
+NBSL1-100 2 Pole Residual Current Circuit Breaker 100A 30mA for AC Systems
+Key attributes
+Other recommendations for your business
+BF62 Residual Current Circuit Breaker 2P 4P 6 to 63 A for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 6 kA RCCB for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 2P or 4P, 240/415 V
+4 Pole RCCB Circuit Breaker 40A 30mA for 400V Three-Phase Systems
+BF62 Double Pole RCCB 40 A 30 mA Residual Current Circuit Breaker
+BF62 RCCB Residual Current Circuit Breaker 6–63 A 10–300 mA DIN Rail
+NBSL1-100 100 A 4P Residual Current Circuit Breaker, 30–300 mA, 50/60 Hz
+BF62 40A Residual Current Circuit Breaker, 230V 1P+N, Flame-Resistant Housing
+NBSL1-100 Residual Current Circuit Breaker 100 A 230/415 V Type A or AC
+4-Pole 25A 30mA Type A RCCB Residual Current Circuit Breaker 50/60Hz
+NBSe NBSL1-100 Series 2-Pole Residual Current Circuit Breaker
+Technical Specifications
+Parameter Specification
+Product type Residual current circuit breaker (RCCB); residual current device (RCD)
+Model NBSL1-100
+Poles 2P product listing; series options stated as 1P+N and 3P+N
+Rated current (In) 100 A listing; series values: 16 A, 25 A, 32 A, 40 A, 50 A, 63 A, 80 A and 100 A
+Rated operating voltage (Ue) 230 V (1P+N) / 400 V (3P+N), series data
+Voltage shown in product attributes 240 V / 415 V
+Rated frequency 50/60 Hz
+Rated residual current (IΔn) 10 mA, 30 mA, 100 mA or 300 mA series values; product attributes list 30 mA, 100 mA and 300 mA
+Trip mechanism Electronic or electromagnetic, according to series data
+Trip characteristics Type A, AC or S, according to series data
+Rated insulation voltage (Ui) 500 V
+Rated impulse withstand voltage (Uimp) 6 kV
+Rated residual switching-on and breaking capacity (IΔm) 800 A
+Rated residual short-circuit current limit (IΔc) 6,000 A
+Rated short-circuit current limit (Inc) 6,000 A
+Rated switching-on and breaking capacity (Im) 800 A
+Maximum breaking time 0.3 s, as stated in the supplied technical data
+Mechanical endurance More than 10,000 operations
+Standard stated for the series IEC 61008; GB 16916
+Product attribute standard IEC 61008-1
+Listed certifications CE, CB, CCC, RoHS and WEEE, as stated in product attributes
+Application Residual-current protection and electrical power distribution
+Mounting TH35-7.5 profile / DIN rail; installation-face inclination stated as no more than 5° from vertical
+Terminal conductor range 1.5–25 mm²
+Terminal copper size 25 mm²
+Tightening torque 3.5 N·m
+Installation category / pollution degree Category III / pollution degree 2
+Operating temperature −5 °C to +40 °C
+Altitude Up to 2,000 m, as stated in the supplied technical data
+Magnetic field condition No more than five times the geomagnetic field, as stated in the supplied technical data
+Packaging Export carton
+Warranty 2 years, as stated in product attributes
+Minimum order quantity 100 pieces
+Supply ability 30,000 pieces per month, as stated in product attributes
+Delivery time 10–20 days, as stated in product attributes; confirm against order quantity and approved specification
+Payment terms L/C, T/T or Western Union, as listed
+Brand NBSe / OEM
+Origin China
+Price Negotiable
+Application and Installation Guidance
+Product Drawings and Diagrams
+Manufacturer Profile
+Company detail Information
+Established 1993
+Employee range 100–200
+Business type Manufacturer and trading company
+Quality and product standards referenced by the manufacturer ISO 9001:2008, IEC 60947, IEC 60898, CB, SAA, TUV, CE, NOM, RoHS, PCT and CCC
+Certificates and Compliance Records
+RCCB NBSL1-100 CE
+RCCB CB Testing Report
+BN60 10 kA CB Testing Report
+ISO 9001:2015
+MCB NBSB1-63 CE
+RCCB BF62 CE
+Manufacturer Export and Fulfillment Footprint
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+2026-06-04 Breaker components and mechanical parts (85389019, 73209090, 73181510, 73182310, 73182400, 39269099); corrugated packaging (48191000) Vietnam Approximately 227,000 component pieces and 892 packaging pieces
+Buyer Due-Diligence Checklist
+Bulk Buyer FAQ
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+1000000-1200000
+Model Number
+10-20days
+Model
+100 A product listing; series ratings include 16–100 A
+Rated voltage
+230 V (1P+N) / 400 V (3P+N) series data; listing also states 240 V / 415 V
+6 kA / 10 kA listed; series technical data specifies 6 kA limits
+Confirm the exact pole configuration, rated voltage, residual-current setting, trip type and breaking-capacity rating on the order specification and product nameplate before selection.
+100 A listing; series values: 16 A, 25 A, 32 A, 40 A, 50 A, 63 A, 80 A and 100 A
+Rated operating voltage (Ue)
+230 V (1P+N) / 400 V (3P+N), series data
+Voltage shown in product attributes
+240 V / 415 V
+Rated insulation voltage (Ui)
+500 V
+Rated impulse withstand voltage (Uimp)
+Rated residual switching-on and breaking capacity (IΔm)
+800 A
+6,000 A
+Rated switching-on and breaking capacity (Im)
+0.3 s, as stated in the supplied technical data
+IEC 61008; GB 16916
+IEC 61008-1
+Listed certifications
+TH35-7.5 profile / DIN rail; installation-face inclination stated as no more than 5° from vertical
+Up to 2,000 m, as stated in the supplied technical data
+No more than five times the geomagnetic field, as stated in the supplied technical data
+Verify the rated voltage, pole arrangement, rated current, trip characteristic and residual-current setting against the circuit design.
+Install on a compatible TH35-7.5 rail with the specified orientation and suitable enclosure clearances.
+identifies its registered brand as NBSe and describes its business focus as low-voltage power distribution appliances, electrical equipment and industrial automation equipment.
+ISO 9001:2008, IEC 60947, IEC 60898, CB, SAA, TUV, CE, NOM, RoHS, PCT and CCC
+Company profile details are presented as manufacturer-provided information. Product-specific compliance should be assessed against the applicable certificate, model and scope.
+The records below are displayed with their stated model, standard and certification scope. A certificate applies only to the products and scope identified in that certificate; similarly named or corporate-level records should not be treated as universal approval for every model.
+Certificate:
+AN 50285263 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+2015-04-16
+HU-001389-M1
+TÜV Rheinland InterCert Kft.
+IEC 60898-1:2002, edition 1, amendments A1 and A2, EU group differences
+2016-01-25
+1317GQ10005R1M
+2017-12-01
+Design, development, production and service of miniature circuit breakers, earth-leakage circuit breakers and molded-case circuit breakers within the qualification certificate scope.
+AN 50293384 0001
+2015-04-01
+AN 50282314 0001
+2015-05-15
+2026-05-05 to 2026-05-06
+2026-06-04
+2026-06-23
+2026-07-08
+Confirm model, pole arrangement, rated current, voltage, trip type and residual-current setting on the purchase specification and nameplate.
+Agree sample approval or first-article inspection criteria before authorizing bulk production.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+856d8acc6d380c60  24593756_s-w800xh800.jpg
+22eca76bf9426c60  24594248_s-w800xh800.jpg
+652afa0c7bff1cb9  24594455_s-w800xh800.jpg

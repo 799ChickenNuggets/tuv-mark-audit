@@ -1,0 +1,35 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  c3efc145253a5102cc68026e0fd625e2215c5516b5a834a0aabb911e045565da
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. AN 50333756
+Certificate Holder
+Ningbo Liqi Electrical Appliance
+Co., Ltd.
+No.758 Kaifa Road East
+Zhouxiang Town, Cixi
+Ningbo
+315324 Zhejiang
+China (Mainland)
+Certificate Number
+AN 50333756
+Certified Product
+Fan Heater
+Model Designation:
+FH-388Q FH-388QW FH-388QT
+FH-388QWT FH-388QL
+Fulfilled Standards
+EN 62233:2008
+EN 60335-2-30:2009+A11
+EN 60335-1:2012+A11
+AfPS GS 2014:01 Par. 3.1
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2016-03-23
+This certificate is no longer valid.

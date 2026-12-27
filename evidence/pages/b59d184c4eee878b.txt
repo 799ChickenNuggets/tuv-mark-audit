@@ -1,0 +1,102 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  b59d184c4eee878b054a2e4043016f99fd1e8536e8b5689e6fbdee8ba678f24d
+
+Page title
+Flat Plate Solar Collector for Hot Water Systems
+
+Selected text in the captured page
+Ultrasonic-Welded Flat Plate Solar Collector 2,000 × 1,000 mm, 1.0 MPa
+Key attributes
+Other recommendations for your business
+Blue Titanium Flat Plate Solar Collector 0.6 MPa for Commercial Water Heating
+2 m² Blue Film Flat Plate Solar Collector with Black Aluminum Frame
+Blue Titanium Flat Plate Solar Collector, 2.0–3.0 m², 0.6 MPa Working Pressure
+2 m² Natural Circulation Flat Plate Solar Collector with Blue Titanium Absorber
+2 m² Flat Plate Solar Collector with Copper Tubes and 3.2 mm Tempered Glass
+2 m² Blue Titanium Flat Plate Solar Collector with Copper Pipes and Tempered Glass
+Flat Plate Solar Collector, 2.00 to 3.00 m², Blue Titanium Aluminium Absorber
+Flat Plate Solar Thermal Collector 2.00 to 3.00 m² with Copper Tubes
+Flat Plate Solar Thermal Collector with Copper Tubes, 2.0–3.0 m², 0.6 MPa
+Pressurized Flat Plate Solar Collector for Commercial Water Heating 0.6 MPa 3 m²
+Ultrasonic-Welded High-Efficiency Flat-Plate Solar Thermal Collector
+Specification Listed value
+Model / absorber type Blue Titanium; blue-film selective coating
+Absorber construction Copper sheet and copper tubes; ultrasonic welded
+Absorber surface 0.2 mm copper sheet with blue selective coating; coating is described as vacuum magnetic sputtered
+Absorption / emission rate >95% / <5% in the detailed specification; overview text separately states absorption ≥94% and emission ≤10%
+Frame Anodized aluminum alloy; black frame color
+Cover Low-iron tempered textured glass; detailed specification lists 3.2 mm
+Insulation Fiberglass; back 35 mm and sides 25 mm in the detailed specification
+Back plate 0.40 mm galvanized steel
+Header connections 22 mm × 0.6 mm, 2 pieces
+Riser tubes 10 mm × 0.5 mm, 7 pieces
+Collector weight 36 kg, as stated
+Minimum order quantity 1 unit in product attributes; project/container terms and sample arrangements are separately described below
+Supply capacity 5,000 units per month in product attributes; another trade-term statement lists 8,000 sets per month
+Price and payment Negotiable; L/C or T/T. A separate trade-term statement specifies 30% T/T deposit, with balance against bill of lading by T/T or L/C.
+Indicative lead time 10 working days in product attributes; detailed trade text gives 7–10 days for container orders or 7–15 days after confirmation, depending on order terms.
+Packaging Cartons, plywood cases, or pallets in product attributes; export corrugated cartons are also specified in the detailed description.
+Origin / brand China; PASSION or OEM
+Certification attribute CE stated in product attributes; see the certificate records and their stated scopes below.
+Construction, Performance and Supply Details
+Design and stated operating characteristics
+Packaging, delivery and sample terms
+Installation and engineering review
+Procurement / technical item Confirmation recommended for the purchase order
+Material and coating Confirm copper grade, coating specification, coating test method, and acceptance criteria for the production lot.
+Dimensions and interfaces Confirm dimensional tolerances, header connection dimensions, tube layout, and connection compatibility against approved drawings.
+Performance testing Agree test method, test conditions, sampling plan, and required report format for thermal performance and pressure integrity.
+Shipment protection Approve packaging configuration, moisture barriers where required, corner and glass protection, palletization, and handling marks.
+Manufacturer Profile
+Certification Records and Scope
+CE — Certificate IT041448PS170410
+CE — Certificate AN 50313305 0001
+Bulk Buyer FAQ
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Model / absorber type
+36 kg, as stated
+Supply capacity
+Certification attribute
+CE stated in product attributes; see the certificate records and their stated scopes below.
+Performance figures and commercial terms shown here are manufacturer-stated values. Confirm the applicable model, test method, project conditions, and order-specific terms in the approved technical submittal and sales contract.
+Maximum working pressure is stated as 1.0 MPa. Project designers should confirm system pressure, hydraulic configuration, stagnation-temperature limits, and safety-device selection for the intended installation.
+The description states a 35-year service life and a 10-year warranty for original quality issues. These are separate statements; warranty coverage and service-life assumptions should be confirmed contractually.
+Trade terms identify Shanghai or Ningbo as departure ports and describe a 20-foot container MOQ for standard container orders, while product attributes list a 1-unit MOQ. Confirm the applicable MOQ for the selected order type.
+Size the collector array, piping, heat exchanger, expansion capacity, and over-temperature protection for the project load and local solar resource.
+Use a structurally adequate mounting system and verify roof or support loading against the stated 36 kg collector weight, mounting hardware, and applicable local building requirements.
+Commissioning should include leak testing, circulation checks, sensor verification, and confirmation that system pressure and safety devices remain within the approved design limits.
+Procurement / technical item
+The records below are displayed with the issuing bodies, certificate identifiers, dates, standards, and stated scopes provided for this listing. A certificate should be assessed only against its named product scope and applicable model documentation.
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+This record identifies a solar water heater scope; it does not, by itself, establish that this flat-plate collector model is covered. Verify the certificate annex, model identification, and current validity for the product being purchased.
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+This certificate scope concerns the stated electrically operated water-heating device, not the flat-plate collector as a standalone product. Confirm applicability to any system components included in the order.
+Can the supplier provide inspection or test reports?
+What after-sales and technical support terms are stated?
+Which certificate should be checked for this collector?
+The certificate records have different stated scopes: one names a solar water heater, and the other an electrically operated water-heating device with an auxiliary heating storage tank. Neither scope should be assumed to cover this standalone collector without supporting annexes or model-specific documentation. Verify the exact model and applicable conformity documents.
+Confirm the contracting entity, currency, price basis, payment milestones, Incoterm, port of loading, shipment window, packing list, certificate and document requirements, and dispute or claims procedure. The listing references L/C and T/T and identifies Shanghai or Ningbo as departure ports; the final contract should control.
+Confirm the exact model, drawings, materials, interfaces, and revision status.
+Review certificate scope, annexes, model identifiers, validity, and applicable market requirements.
+Define warranty coverage, technical support, spare parts, and remedies in the contract.
+30-Tube Heat Pipe Solar Collector with 58 mm by 1800 mm Evacuated Tubes
+3LSIS 24V Solar Water Pump with Screw Impeller and Integrated MPPT Controller
+USD10/UNIT
+SR609C Solar Water Heater Controller, 220 V or 110 V, 0–99°C Temperature Range
+Solar Water Heater Circulating Pump RS15/6, 10 Bar, Three-Speed Control
+USD60/UNIT
+LSPS DC Brush Solar Deep Well Pump with 20 m Cable for Clean Water
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

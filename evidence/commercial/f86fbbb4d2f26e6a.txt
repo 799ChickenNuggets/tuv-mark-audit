@@ -1,0 +1,136 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  f86fbbb4d2f26e6a545383effae21cbda7d2a32c558f3a2a673db93536433fa9
+
+Page title
+20-Way IP65 Weatherproof Distribution Board
+
+Selected text in the captured page
+20-Way Weatherproof Distribution Board, IP65 ABS Enclosure, 450 × 230 × 80 mm
+Key attributes
+Other recommendations for your business
+IP65 Surface-Mount Distribution Board with Fire-Resistant ABS and PC Lid
+IP65 Surface-Mount Weatherproof Distribution Board, 4–36 Way Modular ABS Enclosure
+IP65 Flush Mount Distribution Board with Flame Retardant ABS Panel, 2 to 45 Ways
+IP65 Flush Mount Weatherproof Distribution Board 63A Fire-Resistant ABS Enclosure
+IP65 Surface Mount Distribution Board with Fire-Resistant ABS Enclosure, 4 to 36 Ways
+IP65 Weatherproof Distribution Board, Surface Mount, 90 × 140 × 60 mm ABS
+NBSe TSM IP65 Outdoor Distribution Board, Two-Way Single-Phase ABS Enclosure
+NBSe TSM-S Weatherproof Distribution Board 4 to 36 Ways, Surface Mount
+IP65 Surface Mount Distribution Board with Fire-Resistant ABS Body and PC Lid
+Low-Voltage PVC 20-Way Distribution Board for Outdoor Installation
+Specification Product information
+Product type Electrical distribution box / distribution board
+Series and model New Merlin TSM-S; model TSM-S
+Configuration 20-way, surface-mounted configuration
+Enclosure material Fire-resistant ABS body with PC lid, as stated in product attributes
+Protection and certification attributes IP65 protection level and CE certification are stated in the product attributes
+Rated current Up to 100 A, as stated in product attributes; confirm compatibility with the selected breakers and installation design
+Color Gray / white
+Brand NBSe
+Installation Surface mount
+Origin Zhejiang, China
+Minimum order quantity 100 pieces
+Supply capacity 20,000 pieces per month
+Indicative lead time 10–15 days; confirm against order quantity, configuration, and shipping plan
+Packaging Export carton
+Payment terms L/C, T/T, Western Union
+Price Negotiable
+Series Dimensions and Configuration Options
+Way count Flush mount (L × W × D) Surface mount (L × W × D)
+4 130 × 140 × 80 140 × 160 × 80
+7 195 × 190 × 80 210 × 210 × 80
+10 248 × 190 × 80 255 × 210 × 80
+13 305 × 190 × 80 322 × 210 × 80
+15 340 × 190 × 80 360 × 210 × 80
+18 393 × 190 × 80 416 × 210 × 80
+20 430 × 210 × 80 450 × 230 × 80
+26 298 × 350 × 80 325 × 375 × 80
+30 340 × 350 × 80 360 × 375 × 80
+36 390 × 350 × 80 415 × 375 × 80
+Design and Installation Reference
+Installation checks
+Product Description
+New Merlin TSM-S Surface-Mount Distribution Box
+Design features
+Manufacturer Profile
+Certificates and Scope Notes
+RCCB CB Testing Report
+BN60 10 kA CB Testing Report
+ISO 9001:2015
+RCCB NBSL1-100 CE
+MCB NBSB1-63 CE
+RCCB BF62 CE
+Manufacturer Export and Fulfillment Records
+Consolidated shipment overview
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+June 4, 2026 MCB production components and mechanical parts (85389019, 73209090, 73181510, 73182310, 73182400, 39269099); corrugated packaging (48191000) Vietnam About 227,000 component pieces and 892 packaging pieces
+Buyer due-diligence checklist
+Bulk Buyer FAQ and Procurement Checklist
+Procurement team verification checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+1000000-1200000
+Model Number
+10-15days
+IP65
+Series and model
+New Merlin TSM-S; model TSM-S
+20-way, surface-mounted configuration
+Protection and certification attributes
+IP65 protection level and CE certification are stated in the product attributes
+Up to 100 A, as stated in product attributes; confirm compatibility with the selected breakers and installation design
+Supply capacity
+Dimensions below are listed in millimeters. The featured surface-mount 20-way configuration is highlighted; other way counts are series options.
+The listed IP65 rating is an attribute supplied for the product. The final installed protection level depends on correct assembly, cable-entry sealing, mounting, and the specified operating environment.
+The records below are presented with their stated certificate titles, standards, issuers, dates, and scopes. Certificate scope is product-specific: the documents relate to circuit breakers, overcurrent protection, or the stated quality-management scope and do not, by themselves, establish certification of this distribution board.
+Certificate no.:
+HU-001389-M1
+TÜV Rheinland InterCert Kft.
+IEC 60898-1:2002 (Ed. 1) + A1 + A2, EU Group Differences
+2016-01-25
+1317GQ10005R1M
+2017-12-01
+Design, development, production, and service of miniature circuit breakers, earth-leakage circuit breakers, and molded-case circuit breakers within the qualification certificate scope.
+AN 50285263 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+2015-04-16
+AN 50293384 0001
+2015-04-01
+AN 50282314 0001
+2015-05-15
+These company-attributed shipment records support evidence of cross-border execution in adjacent electrical protection product lines. They do not identify shipments of this specific distribution-board model.
+Match the ordered model, way count, mounting style, enclosure dimensions, and breaker layout to approved drawings and purchase documents.
+Agree sample approval or first-article inspection criteria before mass production.
+Agree a pre-shipment inspection plan covering model and way count, dimensions, enclosure and cover condition, assembly, markings, and order quantity. Request applicable routine inspection records and product-specific compliance documentation. Any material test certificate or third-party testing report should be agreed by name, scope, standard, and issuing laboratory before order placement.
+How should the stated 10–15-day delivery time be interpreted?
+What technical support should be agreed for installation and after-sales service?
+Do the listed certificates establish certification of this distribution board?
+The displayed certificate scopes identify circuit breakers, overcurrent protection, and a quality-management scope for specified breaker product categories. They should not be interpreted as certification of this distribution-board model. Request and verify documentation that specifically covers the selected board configuration and intended market.
+Confirm model, way count, mounting type, dimensions, material, color, breaker fit, and required protection level in the signed specification.
+Review product-specific certificates and reports for issuer, validity, applicable standards, product identity, and scope.
+Specifications, performance metrics, certifications, and export records are synthesized from manufacturer documentation, third-party databases, and customs data. This content is for reference only and does not guarantee absolute accuracy or timeliness. Buyers should independently verify product and supplier details before placing orders or transferring payments. ECER and its affiliates do not endorse, certify, or guarantee any supplier, product, or supplier conduct, and assume no liability for the accuracy of supplier-provided information.
+ABN103C 3-Pole Magnetic Molded Case Circuit Breaker 15–100 A IEC 60947-2
+BM60 20A Type C Miniature Circuit Breaker, DIN Rail Mount, 50/60 Hz
+NBSe N30-32 1P+N Miniature Circuit Breaker 32A 230V Type C
+NBSB1-63 1P 40A Miniature Circuit Breaker, 6kA AC 50/60Hz Overload Protection
+BF62 Residual Current Circuit Breaker 2P 4P 6 to 63 A for Electrical Protection
+NBSM30-125 Industrial Miniature Circuit Breaker 100A 230/400V AC 6kA DIN Rail
+NBSe ABN203C Three Pole MCCB, 100–250 A, 750 V Insulation Rating
+GV2-ME32C Motor Protection Circuit Breaker 24–32 A Thermal Magnetic Trip
+BN60 Miniature Circuit Breaker 1–63 A, 10 kA, DIN Rail Mounted
+BF62 Residual Current Circuit Breaker 6–63 A, 6 kA RCCB for Electrical Protection
+BF62 Residual Current Circuit Breaker 6–63 A, 2P or 4P, 240/415 V
+BN60 DC Miniature Circuit Breaker, 1000V, 35 mm DIN Rail, 1–4 Pole
+DZ47-63 Low Voltage Micro Circuit Breaker 1–63A, 230/400V, 35mm DIN Rail
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+856d8acc6d380c60  24593756_s-w800xh800.jpg
+22eca76bf9426c60  24594248_s-w800xh800.jpg
+652afa0c7bff1cb9  24594455_s-w800xh800.jpg

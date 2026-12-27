@@ -1,0 +1,135 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  79cc7066fa1320bc2b1e8e59c851ef8145df86ab281ae3b97dc8bfa579c4727c
+
+Page title
+30-Tube Heat Pipe Solar Collector for Water Heating
+
+Selected text in the captured page
+30-Tube Heat Pipe Solar Collector with Stainless Steel Reflector for Balcony Mounting
+Key attributes
+Other recommendations for your business
+30-Tube Heat Pipe Solar Collector with 58 mm by 1800 mm Evacuated Tubes
+Copper Heat Pipe Solar Collector with 15 to 30 Vacuum Tubes for Hot Water Systems
+Heat Pipe Solar Vacuum Tube Collector with 15 to 30 Tubes and 0.6 MPa Working Pressure
+14 mm Copper Heat Pipe Solar Collector, 10–30 Tubes, 6 Bar Pressurized System
+25-Tube Heat Pipe Solar Collector with 58 × 1,800 mm Borosilicate Glass Tubes
+30-Tube Heat Pipe Solar Collector, 300 L Indirect Thermosiphon Water Heater
+20 Tube Heat Pipe Solar Collector with 58 × 1800 mm Evacuated Tubes
+20-Tube Heat Pipe Solar Collector with 14 mm Copper Condenser for Home Hot Water
+Heat Pipe Solar Collector with 58 mm Evacuated Tubes and 10 to 30 Tube Options
+Aluminum Alloy Heat Pipe Solar Collector with 58 mm Evacuated Tubes
+CE High-Efficiency Balcony-Mount Stainless Steel Reflector Heat Pipe Solar Collector
+Product Specifications
+Parameter Listed specification
+Model number 30 tubes
+Collector type Evacuated-tube heat-pipe solar collector
+Installation Balcony mounting; mounting configuration to be confirmed against site conditions
+Reflector Stainless steel
+Mounting material Aluminum alloy (listed attribute)
+Heat-pipe specification 14 mm condenser; nickel-plated condenser stated in product attributes
+Insulation Polyurethane (attribute); detailed material description states rock wool with polyurethane foam
+Application Heating water tank
+Brand PASSION / OEM
+Origin China
+Certification attribute CE
+Price Negotiable
+Minimum order quantity 1 unit
+Supply capacity 5,000 units per month
+Listed delivery time 10 working days; confirm against order quantity, configuration and production schedule
+Payment terms L/C, T/T
+Packaging Cartons, plywood cases or pallets; samples stated to use plywood cases
+Reference Model Series
+Parameter 12-58/1800 15-58/1800 20-58/1800
+Number of tubes 12 15 20
+Overall size (W × L) 1,010 × 1,980 mm 1,235 × 1,980 mm 1,610 × 1,980 mm
+Aperture area 1.108 m² 1.397 m² 1.876 m²
+Absorber area 0.964 m² 1.199 m² 1.603 m²
+Flat-roof installation dimensions (L × W × H) 1,420 × 1,010 × 1,420 mm 1,420 × 1,235 × 1,420 mm 1,420 × 1,610 × 1,420 mm
+Empty weight 40.7 kg 56 kg 64.4 kg
+Fluid volume 0.8 L 1 L 1.37 L
+Heat-transfer medium Pure water / glycol Pure water / glycol Pure water / glycol
+Working pressure 6 bar 6 bar 6 bar
+Maximum test pressure 12 bar 12 bar 12 bar
+Maximum working temperature 280°C 280°C 280°C
+Efficiency (n° as listed) 0.788 0.790 0.795
+Inlet/outlet connection 22 mm 22 mm 22 mm
+Manifold packing dimensions 1 × 2,000 × 200 × 160 mm 1 × 2,000 × 200 × 160 mm 1 × 2,000 × 200 × 160 mm
+Tube packing dimensions 1 × 1,940 × 280 × 270 mm 1 × 1,940 × 350 × 270 mm 2 × 1,940 × 350 × 180 mm
+Certificate reference in description EN 12975-1,2; Solar Keymark EN 12975-1,2; Solar Keymark EN 12975-1,2; Solar Keymark
+Materials and Construction
+Component Listed material or specification
+Vacuum tube High-borosilicate glass, 58 × 1,800 mm
+Absorber coating SS-CU-AIN/ALN (designation as supplied)
+Heat-pipe material TU1 copper
+Heat-pipe length 1,790 mm
+Heat-pipe diameter 14 mm condenser diameter; 8 mm body diameter
+Manifold header pipe TP2 copper, 35 mm diameter
+Manifold casing Anodized aluminum alloy
+Insulation Rock wool with polyurethane foam
+Bracket Galvanized steel
+Tube holder UV-stabilized nylon
+Seals Silicone
+Operating Principle and Application
+Manufacturer Overview
+Certifications and Certificate Scope
+Packaging, Shipping and Order Information
+Technical Description
+Heat Transfer and System Integration
+Performance Data Context
+Installation and Commissioning Checks
+Procurement FAQ
+Buyer Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+30-tube listed configuration
+CE certificates listed
+Model number
+Certification attribute
+Supply capacity
+The following model data is reproduced as a reference series from the supplied technical description. These specifications are not identified there as the listed 30-tube configuration.
+12-58/1800
+15-58/1800
+20-58/1800
+40.7 kg
+56 kg
+64.4 kg
+Certificate reference in description
+EN 12975-1,2; Solar Keymark
+The records below are displayed with their stated scopes. The certificates do not, by themselves, establish that every product configuration or the specific 30-tube collector has been certified. Buyers should match the exact product model and applicable conformity documentation before procurement.
+CE certificate — Solar Water Heater
+Certificate number
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+CE certificate — Electric Auxiliary Heating Solar Water Storage Tank
+AN 50313305 T0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+Certificate dates and stated directives are reproduced from the supplied certificate records. The second certificate specifically concerns an electrically operated auxiliary-heating water-storage device; it should not be interpreted as certification of the solar collector itself.
+Confirm the collector model, tube count, collector dimensions and support arrangement against the approved drawings.
+The listed minimum order quantity is one unit. Confirm sample availability, any model-specific minimums, OEM requirements, sample charges and whether trial-order terms differ from repeat production.
+Can the supplier provide material certificates or third-party inspection reports?
+Request material test certificates (MTCs) for specified metal components where available, together with inspection records and any applicable third-party test reports. Identify the exact model and inspection scope, sampling plan, acceptance criteria and issuing laboratory or inspection body in the order documents.
+How should the listed 10-working-day lead time be confirmed?
+What after-sales and technical support should be agreed?
+Request current model-specific technical data, test conditions for performance figures, operating and installation instructions, applicable conformity documents, certificate scope, pressure and temperature limits, and the bill of materials. Match every document to the exact collector model and intended system configuration.
+Reconcile the 30-tube product attribute with the supplied 12-, 15- and 20-tube reference-series data and obtain drawings for the exact model.
+Check certificate validity, issuer details, product scope and model applicability directly against the original documents.
+Agree inspection scope, sampling, test reports, packaging specification, Incoterms, insurance and delivery milestones before payment.
+Document warranty, spare parts, technical support and remedies for non-conforming goods in the purchase contract.
+3LSIS 24V Solar Water Pump with Screw Impeller and Integrated MPPT Controller
+USD10/UNIT
+SR609C Solar Water Heater Controller, 220 V or 110 V, 0–99°C Temperature Range
+Solar Water Heater Circulating Pump RS15/6, 10 Bar, Three-Speed Control
+USD60/UNIT
+LSPS DC Brush Solar Deep Well Pump with 20 m Cable for Clean Water
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

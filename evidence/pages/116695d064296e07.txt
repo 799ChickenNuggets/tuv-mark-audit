@@ -1,0 +1,67 @@
+Public page extract
+Source host  figraindustrial.com
+Source SHA-256  116695d064296e0718d50a87ea2a608cc8ea122e92ee020fd1fe26d81d29c536
+
+Page title
+Eslinga ojo A ojo poliéster amar. 3x6M 2 capas 3T WESTON
+
+Selected text in the captured page
+Datos técnicos
+Medidas relacionadas
+Medida Clave Precio Existencia
+3x2M 2 ME-1111 $169.62 por pieza · IVA incluido Sin existencias
+3x3M 2 ME-1110 $259.25 por pieza · IVA incluido 120 disponibles
+3x4M 2 ME-1120 $340.24 por pieza · IVA incluido 107 disponibles
+3x6M 2 · esta ficha ME-1130 $526.20 por pieza · IVA incluido 91 disponibles
+3x8M 2 ME-1140 $606.03 por pieza · IVA incluido 72 disponibles
+Especificaciones
+SKU ME-1130
+Marca WESTON
+Medida 3x6M 2
+Código de barras (GTIN) 7506468708784
+Unidad de venta pieza
+Precio sin IVA $453.62 por pieza
+Familia Manejo de materiales
+Subfamilia Eslingas
+Descripción
+Envío, pagos y factura
+Más en Eslingas
+Clave ME-1130
+Imagen de referencia. Recibes el SKU ME-1130.
+3x6M 2
+3x2M 2
+ME-1111
+3x3M 2
+ME-1110
+3x4M 2
+ME-1120
+ME-1130
+3x8M 2
+ME-1140
+SKU
+Eslingas
+Eslinga ojo A ojo poliéster amar. 3x6M 2 capas 3T, marca WESTON. Se vende por pieza. Referencia FIGRA ME-1130.
+Disponibles en 2 y 3 capas
+Certificado de la línea
+CT_EslingaOjoAOjo_C.pdf
+eslingas
+C-02050
+Eslinga de cadena 1/2" G80 6M doble gancho de quijada con seguro
+C-02065
+Eslinga de cadena 1/2" G80 12M cuádruple gancho traba
+ME-1103
+Eslinga ojo A ojo poliéster verde 2x6M 2 capas 2T
+ME-1220
+Eslinga ojo A ojo poliéster gris 4x10M 3 capas 6T
+ME-1270
+Eslinga círculo sin FIN poliéster amar. 3M 3.8T
+ME-1300
+Eslinga ojo A ojo poliéster amarilla 3M con prot. 3.8T
+C-02075
+Eslinga de cadena 1/2" G80 12M cuádruple gancho de quijada con seguro
+Eslinga ojo A ojo poliéster amar. 3x2M 2 capas 3T
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+e45f6071eec548be  CT_EslingaOjoAOjo_C.pdf

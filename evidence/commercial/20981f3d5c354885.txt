@@ -1,0 +1,34 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  20981f3d5c3548851b52f146f2c584ca4de36bdb3119399450902b3dc9190203
+
+Page title
+Product attestations matching "DR-FL"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "DR-FL" found 3 results.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+FUJIFILM Corporation
+Japan
+US + Canada Certificate
+DR-FL 2323 DR-FL 3131
+50727317
+CB Certificate Japan
+DR-FL 2323/ DR-FL 3131
+JPTUV-078922
+JPTUV-078923
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

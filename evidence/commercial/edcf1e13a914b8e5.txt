@@ -1,0 +1,36 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  edcf1e13a914b8e53b570d977b551d6a5a357c88eab6fff6054152f1c226dd0e
+
+Page title
+ID No. 1111263102: Wenzhou New Blue Sky Electrical Co., Ltd.
+
+Selected text in the captured page
+Contact
+Certified Product
+Product
+Residual Current Operated circuit-breakers: RCCBs "NBSL1-100"
+Certificate Holder
+Wenzhou New Blue Sky Electrical Co., Ltd.
+Test Mark Number
+1111263102
+Test mark
+The test includes:
+01
+Type Approved
+02
+Safety
+03
+Regular Production Surveillance
+Certification
+Product "Residual Current Operated circuit-breakers, NBSL1-100" as named in the certificate was tested by TUV Rheinland (Shanghai) Co., Ltd. and fulfills the defined requirements.
+Certificate for this Product
+Certificate TÜV-Mark Approval (50569280) "NBSL1-100"
+Contact to the certificate holder
+Wenzhou New Blue Sky Electrical
+Co., Ltd.
+Wuniu Industry Zone
+Wenzhou
+325103 Zhejiang
+China (Mainland)
+Further Information

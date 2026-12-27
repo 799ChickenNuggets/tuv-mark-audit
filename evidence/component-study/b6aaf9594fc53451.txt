@@ -1,0 +1,24 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  b6aaf9594fc53451fae0a243c3f43e9d7e03d6023ced9c914ea069f5b5ea2521
+
+Page title
+Certificate No. SX 2161323-1
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Number
+SX 2161323-1
+Certificate Holder
+HENAN CAIYU DENTAL MATERIALS CO., LTD
+No.35 Standardized Factory buildings,
+Hua County Industry Cluster District,
+Anyang,
+456400 Henan
+China (Mainland)
+Scope
+Design and Development, Manufacture and Distribution of Synthetic Resin Teeth
+Certificate Type
+EN ISO 13485
+Further Information

@@ -1,0 +1,114 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  0d97a6444b1d34a06ae98a24f89d68728e5cc9b681d0b9dc0edfeea8d357b960
+
+Page title
+1250W LED Stadium Flood Light for Sports and Industry
+
+Selected text in the captured page
+1250W LED Stadium Flood Light with 90,000 lm Output and 150 lm/W Efficacy
+Key attributes
+Other recommendations for your business
+2 ft 20 W IP65 LED Moisture-Proof Lamp with Optional 4 W Emergency Backup
+D5 IP65 LED Moisture-Proof Light with Selectable CCT and DIP Power, 600–1500 mm
+5 ft 60 W D5 LED Moisture-Proof Light with DIP Power and 3-CCT Selection
+150W LED Outdoor Flood Light, 22,500 lm, IP66, 5-Year Warranty
+900W LED Sports Ground Floodlight with Meanwell Driver for Stadiums and Arenas
+1000W Modular LED Sports Floodlight IP65 for Stadiums and Sports Grounds
+600W LED Basketball Court Floodlight, 96,000 lm, IP65, Meanwell ELG/HLG Driver
+300 W LED Sports Ground Floodlight IP66 with Dimming and Selectable Optics
+200W LED Stadium Floodlight with 25,000 lm Output for Sports Grounds
+600W IP65 LED Sports Ground Floodlight, Aluminum and PC, 96,000 lm Output
+1250W F5 LED Stadium Flood Light
+Technical Specifications
+Specification Value / Configuration
+Product / model F5 LED stadium floodlight; DR-FL1250-EGXX
+System power 1250 W
+System efficacy 150 lm/W
+Luminous flux 90,000 lm ±5%
+Input voltage and frequency AC 100–277 V, 50/60 Hz
+Power factor >0.95
+Power efficiency >92%
+Color temperature 3000 K, 4000 K, 5000 K, 5700 K or 6500 K in the detailed specification; attribute listing states 3000/4000/5700/6500 K ±200 K. Confirm selected CCT and tolerance at order confirmation.
+Color consistency SDCM <6
+LED source SMD3030 or SMD5050; product feature text also identifies LUXEON SMD3030 LEDs
+Driver options Mean Well XLG/ELG/HLG or Sosen, subject to selected configuration
+Dimming and controls On/off, 1–10 V, PWM, DALI or Zigbee wireless dimming, optional
+Beam optics Symmetrical: 25°, 55°, 90° or 120°. Asymmetrical: 80°×145°, 45°×157°, 105°×157° or 160°×160°, optional.
+Other beam-angle options in feature listing 15°, 30°, 45°, 60°, 90°, 30°×70°, 80°×140° or 60°×130°. Confirm optic availability for the ordered model.
+Ingress / impact protection IP66 and IK10 are stated in the main product description; IP65 also appears in a feature line. Verify the model-specific rating and reports.
+Protection class Class I
+Surge protection 6–10 kV driver SPD stated; optional external 10 kV or 20 kV Mean Well SPD. Confirm configuration and test basis.
+Housing and thermal design Die-cast aluminum housing; driver and housing separated by spacers, as described by the manufacturer.
+Optical component PC reflector optic, described for low-glare applications.
+Finish Black RAL 9017 or gray RAL 9016, optional.
+Mounting Ground, wall, ceiling or pipe mounting; adjustable European bracket stated as ±90°.
+Rated life statement L80/B10 at 50,000 hours, as stated in the product description. Confirm test conditions and supporting report for the selected configuration.
+Warranty 5 years, subject to the order-specific warranty terms.
+Origin Shenzhen, China
+Minimum order quantity 1 piece
+Supply capacity 50,000 pieces per month, stated by the supplier.
+Lead time 5–15 business days, stated by the supplier; confirm against order quantity, configuration and shipping schedule.
+Price and payment Price negotiated after inquiry; L/C, T/T or Western Union listed as payment methods.
+Packaging Standard packaging; OEM and ODM packaging stated as available. Packaging specification is to be agreed in the purchase order.
+Certification options stated by supplier CE, RoHS, LM79, LM80, TUV/GS, SAA, RCM, CB and D-Mark. Applicability depends on product model, scope and configuration; request matching evidence.
+Configuration Reference
+Configuration Area Options Listed Order Confirmation Point
+Control On/off, 1–10 V, PWM, DALI, Zigbee Specify protocol, control gear and interface requirements.
+Optics Symmetrical and asymmetrical beam distributions Confirm photometric file, optic code and aiming plan.
+Driver Mean Well or Sosen models listed Confirm exact driver model, dimming compatibility and surge level.
+Installation / finish Ground, wall, ceiling or pipe mount; black or gray finish Confirm bracket, mounting geometry, finish and project environment.
+Product Description and Applications
+Stated Design Features
+Typical Applications
+Product Images
+Engineering and Installation Considerations
+Manufacturer Profile
+Certifications and Compliance Records
+Record Reference / Date Issuer Stated scope or standard
+TUV/GS Z1A 18 06 05099 001; 2018-06-11 TÜV SÜD Product Service GmbH Fixed general-purpose luminaires (LED panel light); listed EN 60598 and related photobiological and assessment standards.
+TUV-LVD N8A 18 06 05099 003; 2018-06-11 TÜV SÜD Product Service GmbH Fixed general-purpose luminaires (LED panel light); listed EN 60598, EN 62471 and EN 62493 standards.
+TUV-EMC E8A 18 06 05099 002; 2018-06-15 TÜV SÜD Product Service GmbH Fixed general-purpose luminaires (LED panel light); EN 55015, EN 61547 and related EMC standards.
+EMC / LVD certificates Multiple references; 2018 TÜV Rheinland LGA Products GmbH Separate records identify a tri-proof light, LED flood light and UFO high-bay light. The floodlight entries cite EMC Directive 2014/30/EU and Low Voltage Directive 2014/35/EU; scopes are model/product specific.
+SAA certificates Multiple references; 2020 SAA Approvals Pty Ltd Separate certificates cover LED flood lights, street lights, tri-proof lights, high-bay lights and panel lights under their respective stated scopes and AS/NZS standards.
+RoHS certificate DER17121R001; 2018-03-15 Shenzhen DE-Testing Detection Co., Ltd. LED flood light; listed IEC 62321 test methods.
+IK10 test reports LCS180904034BS; 2018-09-10, and 18290KC20123501; 2022-09-23 Shenzhen Southern LCS Compliance Testing Laboratory Ltd.; Shenzhen Anbotek Compliance Laboratory Limited Impact-protection test records. The 2022 associated record identifies a D6 LED tri-proof light; confirm product-model applicability.
+IP67 / IP69K reports 18290KC20123601 and 18290KC20123701; 2022-09-30 Shenzhen Anbotek Compliance Laboratory Limited Scope states D6 LED tri-proof light under IEC 60529. These records do not establish the stadium floodlight’s ingress rating.
+CE-EMC / CE-LVD AT18240EC200491; AT18240SC200244; 2022-09 Shenzhen Anbotek Compliance Laboratory Limited Scopes identify D6 LED tri-proof light and specified tri-proof model numbers, not the DR-FL1250-EGXX floodlight.
+ISO 9001:2015 130637; 2021-12-14 NQA R&D and production of LED lamps for export.
+ISO 14001:2015 130638; 2021-12-14 NQA R&D and production of LED lamps for export.
+UL certificate 20151023-E475887; 2015-10-23 UL LLC Hazardous-location luminaires, with listed DR-EXHB models under UL 844 and CSA C22.2 No. 137-M1981.
+National high-tech enterprise GR202244203204; 2022-12-19 Shenzhen Science and Technology Innovation Commission Enterprise recognition record; not a product safety approval.
+Certificate Images
+Export Fulfillment Evidence and Buyer Markets
+Period Consolidated product category and HS code Target region / market Shipment profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial consignment; recorded gross weight 120 kg.
+Buyer Due-Diligence Checklist
+Buyer FAQ and Procurement Checklist
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+62W(DIP Switchable to 54W/46W/38W/33W)
+1250 W
+IP66 / IK10
+Product / model
+F5 LED stadium floodlight; DR-FL1250-EGXX
+Input voltage and frequency
+AC 100–277 V, 50/60 Hz
+SMD3030 or SMD5050; product feature text also identifies LUXEON SMD3030 LEDs
+On/off, 1–10 V, PWM, DALI or Zigbee wireless dimming, optional
+15°, 30°, 45°, 60°, 90°, 30°×70°, 80°×140° or 60°×130°. Confirm optic availability for the ordered model.
+IP66 and IK10 are stated in the main product description; IP65 also appears in a feature line. Verify the model-specific rating and reports.
+L80/B10 at 50,000 hours, as stated in the product description. Confirm test conditions and supporting report for the selected configuration.
+Supply capacity
+Certification options stated by supplier
+CE, RoHS, LM79, LM80, TUV/GS, SAA, RCM, CB and D-Mark. Applicability depends on product model, scope and configuration; request matching evidence.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+6022d3f415af1d12  19454346_s-w800xh800.jpg

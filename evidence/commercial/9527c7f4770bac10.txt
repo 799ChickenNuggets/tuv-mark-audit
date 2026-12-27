@@ -1,0 +1,85 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  9527c7f4770bac10b53e781e191d0caa70e7ee6f7027f1e308befe930214a6e3
+
+Page title
+Product attestations matching "Jiangsu Technology"
+
+Selected text in the captured page
+Contact
+Search results for product attestations
+Your search for "Jiangsu Technology" found 6350 results.
+Certificate Holder / Client
+Country / Region
+Attestation Type
+Product Type
+Model Name
+Details
+Nantong Shangcheng Metal Technology Co., Ltd.
+China (Mainland)
+Type Approval Certificate (TPED, ADR/RID)
+Dangerous Goods - Equipment and Accessories
+SCMT-CO(6-15)-2300
+0000016092
+SCMT-CO(20-33)-2300A
+0000016093
+Wuxi Central Science & Technology Co. Ltd.
+Photovoltaic Modules
+IEC EN 61215
+0000022831
+iSoftStone Computer Co.,Ltd
+TÜV Rheinland CH Mark Approval
+Display Unit
+TF27P2-FIH0, TF27********** (清华同方, 软...
+0000085162
+TF24E2-FVH0, TF24P2-FIH0, TF24P2-FIH...
+TF27S3-UIH0, TF27********** (清华同方, 软...
+TF24P4-FIH0, TF24********** (清华同方, 软...
+TF24xxxxxxxx (清华同方, 软通华方) (x代表数字0-9,...
+TF24P2-FIS2, TF24P2-FIS*, TF24********
+TF32S3-UVD0 TF32S3-xxxx (x代表数字0-9, 字...
+TF24xxxxxxxx (x代表数字0-9, 字母A-Z, a-z, ...
+TF21E2-FVH1, TF21********** (清华同方, 软...
+Yancheng Trina Solar Guoneng PV Science & Technology Co., Ltd.
+SNI Product Approval
+Brand : TRINASOLAR Test Report No. 0...
+0000085421
+Huowei Air Purification Technology Jiangsu Co., Ltd
+Air Cleaner
+0000085687
+0000085730
+Zelos (Suzhou) Technology Co., Ltd.
+Vehicle
+Z5
+0000085954
+Trina Solar (Huai an) Technology Co., Ltd.
+Brand : Trinasolar List of type or s...
+0000086192
+Maat Optical Technology Co.Ltd
+safety ocular with corrective effect (prescription lenses)
+1.56基变（灰）UV 400非球面加膜光学树脂镜片 1.56基变（茶）...
+0000086279
+Spectacle lenses
+1.56防蓝光AG防眩光基变（灰）非球面加膜光学树脂镜片 1.56防蓝光...
+0000086280
+Jiangsu San Hong Food & Technology Co., Ltd.
+logistic park
+0000086364
+CANNY ELEVATOR CO., LTD
+Elevator
+0000086827
+0000086828
+K-tronics (Suzhou) Technology Co., Ltd.
+SE2225Ho, SE2225H
+0000087282
+SE2425Ho, SE2425H
+0000087283
+0000087284
+You are searching for something else?
+Certified Management Systems and Services
+Certified Persons
+Companies and their Certificates
+Test Marks for Products in Overview
+Certified Management Systems and Services in Overview
+Certifiable Qualifications
+FS Engineers

@@ -1,0 +1,30 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  6e05df50b685c8cf592423ff83e0784231534d3b1b97599e63d54fc13b7bbdd4
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. S 50418946
+Certificate Holder
+Zhejiang Zhaoxin Special Fiber
+Technology Co., Ltd.
+999 Touba Rd., Tangpu Ind. Zone,
+Anji County, Huzhou City,
+Zhejiang
+China (Mainland)
+Certificate Number
+S 50418946
+Certified Product
+Rundschlinge (Roundsling)
+Model Designation:
+ZXRS1 ZXRS2 ZXRS3 ZXRS4 ZXRS5 ZXRS6 ZXRS8 ZXRS10
+Fulfilled Standards
+EN 1492-2+A1:2008
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2019-01-31
+This certificate is no longer valid.

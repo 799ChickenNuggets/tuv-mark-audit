@@ -1,0 +1,28 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  3c8035a48da671fdd1374e4d9597d01d8f6ab3165794022ae7a5a65a5afefc1e
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. R 50053848
+Certificate Holder
+Colortac Technology Co., Ltd.
+5F, No. 147, Kan-Ning Street
+221 Shi-Chih City, Taipei Hsien
+Taiwan
+Certificate Number
+R 50053848
+Certified Product
+TV-Set (LCD TV)
+Model Designation:
+LT26X
+Fulfilled Standards
+EN 60065:1998
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2004-12-09
+This certificate is no longer valid.

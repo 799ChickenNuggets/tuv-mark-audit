@@ -1,0 +1,109 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  7758a5eb50c61b92ab47ddeb1af7f598bd1264203f6c38f9645f965e21c9934c
+
+Page title
+DUALRAYS HB5 LED High Bay Light for Industrial Use
+
+Selected text in the captured page
+DUALRAYS HB5 LED High Bay Light 100–300W IP65 Dimmable with Sensor-Ready Controls
+Key attributes
+Other recommendations for your business
+150W UFO LED High Bay Light, DIP-Switchable, 150 lm/W, IP65, Selectable CCT
+3-in-1 Switchable LED High Bay Light 100–300W IP65 IK08
+300W HB5 LED High Bay Light with DIP Power Selection and IP65 Protection
+100W UFO LED High Bay Light with Selectable Power, Tri-CCT and IP65 Protection
+HB5 UFO LED High Bay Light 200W IP65 IK08 for Industrial Warehouses
+IP65 IK08 UFO LED High Bay Light, 120W to 200W, 100–277V AC
+HB5 Industrial LED High Bay Light 100W to 300W with Selectable Optics and Controls
+100–200W UFO LED High Bay Light with Selectable CCT and IP65 Protection
+6500K UFO LED High Bay Light with IP65 IK08 Protection and 100–277V Input
+Dimmable UFO LED High Bay Light 100W to 150W IP65 IK08 for Industrial Spaces
+DUALRAYS LIGHTING HB5 IP65 Dimmable Industrial Bay Lighting for Workshop Factory, Plug-and-Play Motion Sensor Ready SOSEN Driver, 5-Year Warranty
+Specification Product information
+Model number DR-HB100DNN-8XX-BCP-DHGBX01
+Light source SMD2835 LED; the attributes list LUXEON LEDs, while the detailed description also identifies SAN'AN / LUMILEDS options. Confirm the selected LED package for the order.
+Rated power options 100 W, 150 W, 200 W, 240 W and 300 W; DIP-selectable output levels are listed for each model family.
+Luminous efficacy 150 lm/W PROLine, 170 lm/W PRIMEline and 190 lm/W ULTRALine listed in the detailed specification; up to 192 lm/W is stated in the overview. Confirm the model-specific datasheet and test conditions.
+Delivered luminous flux At 5000 K and CRI >80: PROLine up to 15,000–45,000 lm; PRIMEline up to 17,000–51,000 lm; ULTRALine up to 19,000–57,000 lm across 100–300 W variants.
+Color temperature Single CCT options: 3000 K, 4000 K, 5000 K, 5700 K or 6500 K. Optional selectable 3-CCT combinations are listed in the detailed description.
+Color rendering CRI >80 Ra standard; CRI >90 Ra available as an option.
+Beam distribution 60°, 90° and 120° listed as options; the overview also describes 110° optics for the 200 W PROLine configuration. Verify the selected optic.
+Ingress / impact protection IP65 and IK08 in the detailed system specification. The attributes separately list IP66 and IK10; request model-specific supporting reports to confirm the ordered configuration.
+Input and frequency 100–277 VAC, 50/60 Hz; 140–280 VDC is also stated.
+Power quality Power factor ≥0.97; total harmonic distortion <20%; surge protection DM 6 kV / CM 6 kV, Criterion B.
+Dimming and controls ON/OFF, 1–10 V, DALI-2 and Zigbee listed. PIR or microwave/radar sensor, daylight threshold, daylight harvesting and emergency options are described; availability depends on configuration.
+Housing and optical materials Powder-coated ADC12 die-cast aluminium housing; injected PC diffuser with optional PC/aluminium reflector.
+Mounting Loop hanging and bracket mounting are specified; ceiling and wall mounting are also listed as options.
+Operating environment Detailed specification: −30°C to +60°C, 5–85% RH, non-condensing. Select the installation environment in accordance with the manufacturer's application guidance.
+Lifetime statements Photometry section lists 65,000 hours (L80B10); operating-condition section separately states ≥100,000 hours and up to 100,000 hours. Confirm the applicable lifetime metric and conditions for the selected model.
+Warranty 5 years; extension up to 7 years is listed as available subject to agreement.
+Origin and brand Shenzhen, China; DUALRAYS. OEM, ODM and OBM options are listed.
+Packaging Neutral packaging; OEM/ODM packaging available. Packaging details and export protection should be agreed for the shipment route.
+Certifications listed as available CE, RoHS, LM-79, LM-80, TUV/GS, SAA, RCM, CB and D-Mark. Availability and certificate scope depend on the specific model and market.
+Product Description and Engineering Details
+Construction, configuration and controls
+Dimensions by rated power
+Power Size A Size B Size C Size D Size E
+100 W Ø250 mm Ø184 mm 125 mm 180 mm 205 mm
+150 W Ø290 mm Ø226 mm 125 mm 180 mm 205 mm
+200 W Ø330 mm Ø265 mm 125 mm 180 mm 205 mm
+240 W Ø360 mm Ø300 mm 125 mm 184 mm 205 mm
+300 W Ø360 mm Ø300 mm 125 mm 184 mm 205 mm
+Packaging dimensions and shipment units
+Power Inner box Outer carton Units/carton Unit net weight Carton gross weight
+100 W 270 × 270 × 150 mm 790 × 283 × 292 mm 5 2.4 kg 14.2 kg
+150 W 310 × 310 × 150 mm 790 × 323 × 332 mm 5 2.6 kg 15.6 kg
+200 W 350 × 350 × 150 mm 790 × 363 × 372 mm 5 2.8 kg 16.9 kg
+240 W 380 × 380 × 150 mm 790 × 393 × 402 mm 5 3.1 kg 18.2 kg
+300 W 380 × 380 × 150 mm 790 × 393 × 402 mm 5 3.2 kg 18.6 kg
+Installation and operating safety
+Manufacturer Profile
+Company information Profile
+Company DUALRAYS LIGHTING Co.,LTD.
+Established 2010
+Employee range 50–100
+Business activities Manufacturer; distributor/wholesaler; exporter; seller
+Product origin listed Shenzhen, China
+Certifications and Supporting Records
+Additional company records
+Company Export Fulfillment Evidence
+Timeframe Consolidated product categories and HS codes Target region / market Consolidated shipment profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial batch; recorded gross weight 120 kg.
+Procurement verification checklist
+Bulk Procurement FAQ and Due-Diligence Checklist
+Procurement due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+LUXEON SMD2835 LEDs
+IP65 / IK08
+Model number
+DR-HB100DNN-8XX-BCP-DHGBX01
+SMD2835 LED; the attributes list LUXEON LEDs, while the detailed description also identifies SAN'AN / LUMILEDS options. Confirm the selected LED package for the order.
+100 W, 150 W, 200 W, 240 W and 300 W; DIP-selectable output levels are listed for each model family.
+150 lm/W PROLine, 170 lm/W PRIMEline and 190 lm/W ULTRALine listed in the detailed specification; up to 192 lm/W is stated in the overview. Confirm the model-specific datasheet and test conditions.
+At 5000 K and CRI >80: PROLine up to 15,000–45,000 lm; PRIMEline up to 17,000–51,000 lm; ULTRALine up to 19,000–57,000 lm across 100–300 W variants.
+60°, 90° and 120° listed as options; the overview also describes 110° optics for the 200 W PROLine configuration. Verify the selected optic.
+IP65 and IK08 in the detailed system specification. The attributes separately list IP66 and IK10; request model-specific supporting reports to confirm the ordered configuration.
+ON/OFF, 1–10 V, DALI-2 and Zigbee listed. PIR or microwave/radar sensor, daylight threshold, daylight harvesting and emergency options are described; availability depends on configuration.
+Powder-coated ADC12 die-cast aluminium housing; injected PC diffuser with optional PC/aluminium reflector.
+Photometry section lists 65,000 hours (L80B10); operating-condition section separately states ≥100,000 hours and up to 100,000 hours. Confirm the applicable lifetime metric and conditions for the selected model.
+Certifications listed as available
+CE, RoHS, LM-79, LM-80, TUV/GS, SAA, RCM, CB and D-Mark. Availability and certificate scope depend on the specific model and market.
+Configuration note: product attributes and the detailed description include differing ratings, optic choices and service-life values. Treat these as configuration-dependent claims and confirm the final model datasheet, test reports and certificate scope before purchase.
+High-pressure die-cast ADC12 aluminium housing with powder-coated finish and passive thermal dissipation.
+SMD2835 LED options and DUALRAYS-developed or SOSEN driver options are described; other driver choices may be available by configuration.
+Selectable power levels are listed as 100% / 80% / 60%, with model-family-specific wattage selections.
+Optic options include 60°, 90° and 120° in the detailed specification; a 110° option is also identified for a 200 W PROLine version.
+Control options include 1–10 V, motion sensing, daylight sensing, Zigbee and emergency configurations. Confirm compatibility between driver, sensor and control method.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+6022d3f415af1d12  19454346_s-w800xh800.jpg
+2f0e2dc1ca73843d  31180115_s-w800xh800.jpg
+141636c45201f338  31180123_s-w800xh800.jpg

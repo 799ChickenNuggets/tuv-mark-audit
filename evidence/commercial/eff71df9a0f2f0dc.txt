@@ -1,0 +1,30 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  eff71df9a0f2f0dc52b5035882729d4535d51f74f9f33d79cfcdca79d355ea98
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate No. AN 50282312
+Certificate Holder
+VESTEL TICARET A.S.
+LEVENT 199 BUYUKDERE CAD. NO:199
+34394 SISLI, ISTANBUL,
+Türkiye
+Certificate Number
+AN 50282312
+Certified Product
+Iron (Steam Iron)
+Model Designation:
+VESTEL KEHRIBAR BUHAR JENERATÖRLÜ ÜTÜ
+Fulfilled Standards
+EN 62233:2008
+EN 60335-2-3:2002+A1+A2+A11
+EN 60335-1:2012
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+For more standards and/or upgrades please refer to the latest pages of the same certificate no.
+Date of Issue
+2014-05-06
+This certificate is no longer valid.

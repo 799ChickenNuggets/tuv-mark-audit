@@ -1,0 +1,44 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  13b0b46eff4d66de1da8076296a2b5de449d49fb9e970be2ec5e3bc261f2651f
+
+Page title
+Certificate No. AN 50499179
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+Wuxi KeYu Electronic Technology
+Co., Ltd
+No. 9 Chuangye Road,
+Donggang Technological Zone,
+Xishan District,
+Wuxi City,
+214199 Jiangsu
+China (Mainland)
+Certificate Number
+AN 50499179
+Order Number
+180201362
+Certified Product
+Battery Charger (Li-ion Battery Charger)
+Model Designation:
+KYLC109V50N KYLC109V55N KYLC109V58N
+Fulfilled Standards
+EN 60335-1:2012+A11+A13+A1+A14+A2
+EN 60335-2-29:2004+A2+A11
+EN 62233:2008
+AfPS GS 2019:01 PAK
+EK1 527-12 Rev. 2
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2021-04-09
+Certificate Type
+Certificate of Conf. Low Voltage D.
+CoC (Certificate of Conformity)
+The certificate of conformity (CoC) refers to the product specified in the certificate. The certificate demonstrates that a product sample was tested and evaluated at a specific time, and found to be in conformity with the assessment requirements specified in the certificate.
+A CoC is relevant to importers and exporters to prove that products comply with local regulations.
+This certificate does not imply an assessment of the product’s production and does not permit the use of a TÜV Rheinland test mark.
+The holder of the certificate is authorized to use this certificate in connection in with the EC declaration of conformity unless the product is altered.
+Further Information

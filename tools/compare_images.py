@@ -82,11 +82,41 @@ def replay(path=TABLE):
     return counts
 
 
+def remeasure_archive():
+    """Recompute every published pixel measurement using the saved images."""
+    with TABLE.open(encoding="utf-8-sig", newline="") as stream:
+        expected = {r['pair']: r for r in csv.DictReader(stream)}
+    with TABLE.with_name('reuse-sources.csv').open(encoding="utf-8-sig", newline="") as stream:
+        pairs = list(csv.DictReader(stream))
+    if len(pairs) != len(expected) or {r['pair'] for r in pairs} != expected.keys():
+        raise ValueError("Missing or repeated source pair")
+    root = TABLE.parents[1]
+    for pair in pairs:
+        images = []
+        for side in ('first', 'second'):
+            path = (root / pair[side]).resolve()
+            if not path.is_relative_to(root / 'evidence'):
+                raise ValueError("Unexpected image path")
+            if hashlib.sha256(path.read_bytes()).hexdigest() != pair[side + '_sha256']:
+                raise ValueError("Unexpected image bytes for " + pair['pair'])
+            images.append(path)
+        observation = measure(*images)
+        for key, value in observation.items():
+            if ('' if value is None else str(value)) != expected[pair['pair']][key]:
+                raise ValueError("Measurement differs for " + pair['pair'] + " / " + key)
+    return replay()
+
+
 if __name__ == '__main__':
     cli = ArgumentParser(description=__doc__)
     cli.add_argument('images', type=Path, nargs='*', help="two image paths, or omit both to check the table")
+    cli.add_argument('--archive', action='store_true', help="remeasure the eight saved pairs with Pillow")
     args = cli.parse_args()
-    if not args.images:
+    if args.archive and args.images:
+        cli.error("--archive takes no positional images")
+    if args.archive:
+        print(json.dumps({"table_only": False, "counts": remeasure_archive()}, indent=2))
+    elif not args.images:
         print(json.dumps({"table_only": True, "counts": replay()}, indent=2))
     elif len(args.images) == 2:
         print(json.dumps(measure(*args.images), indent=2))

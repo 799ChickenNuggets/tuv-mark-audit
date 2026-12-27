@@ -1,0 +1,131 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  e9ffb70609ba8e2458ac939b6a27d705b70b55e16031c1f221c8b71f2504f3f0
+
+Page title
+300 L Heat Pipe Solar Water Heater | PASSION
+
+Selected text in the captured page
+300 L Heat Pipe Solar Water Heater with 0.6 MPa Pressure and Stainless Steel Tank
+Key attributes
+Other recommendations for your business
+Integrated Heat Pipe Solar Water Heater 150–300 L with Stainless Steel Tank
+Pressurized Heat Pipe Solar Water Heater 100–300 L with 0.6 MPa Working Pressure
+300 L Pressurized Heat Pipe Solar Water Heater with 0.6 MPa Working Pressure
+300 L Pressurized Heat Pipe Solar Water Heater with 0.6 MPa Maximum Working Pressure
+200 L Heat Pipe Solar Water Heater with 6 Bar High-Pressure Tank
+200 L Pressurized Heat Pipe Solar Water Heater with SUS304 Tank, 6 Bar
+200 L Pressurized Heat Pipe Solar Water Heater with 20 Borosilicate Vacuum Tubes
+200 L Pressurized Heat Pipe Solar Water Heater with Stainless Steel Tank and Electric Backup
+200 L Pressurized Heat Pipe Solar Water Heater with SUS304 Stainless Steel Tank
+250L Rooftop Heat Pipe Solar Water Heater with 6 Bar Pressurized Tank
+0.6 MPa High-Pressure 300 L Stainless Steel Solar Water Heater
+Procurement specifications
+Specification Listed value
+Product type Integrated pressurized solar water heating system
+Model / capacity options 300 L / 200 L listed; reference model series is shown below
+Working pressure 0.6 MPa (6 bar) maximum, as specified
+Collector Heat-pipe evacuated tube
+Tube configuration for 300 L description 30 tubes, 58 × 1,800 mm
+Inner tank Stainless steel 304 / 316; detailed description identifies food-grade SUS304-2B, 1.2 mm
+Outer tank Stainless steel 304 BA listed in attributes; detailed construction also describes 0.4 mm color steel / fluorocarbon steel. Confirm the selected finish and construction in the order specification.
+Insulation 55 mm high-density polyurethane foam; stated density 45 kg/m³
+Tank connections Male G 1/2 and G 3/4; confirm connection arrangement for the ordered configuration
+Structure Integrated system; pressure-fed water supply
+Brand / OEM PASSION / OEM
+Origin China
+Minimum order quantity 1 unit
+Supply capacity 5,000 units per month, as stated by the manufacturer
+Price Negotiable
+Lead time 10 working days listed; detailed remarks state 7–15 working days after payment. Confirm the committed schedule for the order.
+Payment terms L/C, T/T; detailed remarks also list Western Union
+Packaging Cartons, plywood cases or pallets; confirm packing plan against route and shipment mode
+Trade terms FOB, CFR and CIF listed
+Certification attribute CE; certificate records and their stated scopes are detailed in the manufacturer section
+System Design and Operating Features
+Heat collection and transfer
+Pressurized water delivery
+Tank construction and insulation
+Collector tube details
+Reported thermal parameters
+Mounting and system features
+Features stated in the product documentation
+Technical Specifications
+Component / parameter Description in supplied product data
+Outer tank material Product attributes list stainless steel 304 BA; detailed description lists 0.4 mm color steel / fluorocarbon steel. Select and confirm the actual ordered construction.
+Inner tank material Food-grade stainless steel SUS304-2B, 1.2 mm thick in detailed description; attribute options also include stainless steel 304 / 316.
+Insulation layer 55 mm high-density polyurethane foam; stated density 45 kg/m³
+Maximum pressure 0.6 MPa system maximum; reference heat-pipe table separately states 4 MPa working and welding pressure for the heat pipe component.
+Tube glass 3.3 borosilicate glass; stated wall thickness 1.6 mm
+Tube coating N/Al coating in detailed description; reference model table describes a gradual-change SS-AL-Nx/Cu selective absorption coating.
+Vacuum level P ≤ 0.005 Pa in detailed description; reference table states P ≤ 5 × 10 -3 .
+Heat-pipe condenser Ø14 × 70 mm; 0.5 mm thickness; red copper TU1 with water identified as the working medium; stated transfer power ≥150 W.
+Connections Male G 1/2 and G 3/4
+Bracket Detailed description: 1.5 mm galvanized steel. Configuration options and angle variants appear in the reference model series.
+Tank structure Five openings described for air vent, water inlet and outlet, electric heater and magnesium rod.
+Welding Argon arc welding
+Fasteners Stainless steel screws
+Absorber area 2.125 m² stated for the described 300 L configuration
+Tube count 30 tubes listed for the 300 L configuration
+Welding / operating pressure of heat pipe 4 MPa stated for heat-pipe component; this is not the system operating-pressure rating.
+Reference Model Series
+Model PT-H-10 PT-H-15 PT-H-18 PT-H-20 PT-H-24 PT-H-25 PT-H-30
+Storage tank 100 L 150 L 180 L 200 L 240 L 250 L 300 L
+Tube quantity 10 15 18 20 24 25 30
+Inner tank Stainless steel SUS304 2B / SUS316L Stainless steel SUS304 2B / SUS316L
+Outer tank Colored steel (silver / white), SUS201, SUS304 2B or SUS316L Colored steel (silver / white), SUS201, SUS304 2B or SUS316L
+Insulation High-density polyurethane foam
+Dustproof seal EPDM
+Daily heat gain 8.5 MJ/m² stated
+Working pressure 0.6 MPa
+Evacuated tube Ø58 × 1,800 mm; 3.3 high-borosilicate glass; selective coating; stated vacuum P ≤ 5 × 10 -3
+Heat pipe Condenser Ø14 × 70 mm; 0.5 mm thickness; red copper TU1 with water; transfer power ≥150 W; component working and welding pressure 4 MPa
+Bracket options Galvanized steel with black plastic coating, aluminum alloy, SUS201, SUS304 2B or SUS316L; listed angles 0°, 20°, 30° and 45°
+Contour aperture area 1.23 m² 1.84 m² 2.22 m² 2.47 m² 2.96 m² 3.08 m² 3.70 m²
+Aperture area 0.95 m² 1.42 m² 1.70 m² 1.89 m² 2.27 m² 2.36 m² 2.83 m²
+Absorption area 0.82 m² 1.22 m² 1.46 m² 1.62 m² 1.96 m² 2.04 m² 2.43 m²
+Optional accessories and OEM configuration
+Installation and Commissioning Considerations
+Product Images
+Product videos
+Manufacturer Profile and Certifications
+Company facts
+Product context
+Certification records
+CE certificate — Solar Water Heater
+CE certificate — Electric Auxiliary Heating Solar Water Storage Tank
+Commercial Terms and Quality Planning
+Topic Listed information / procurement action
+MOQ 1 unit listed. Confirm whether prototype, sample or mixed-model orders use the same terms.
+Lead time 10 working days listed in attributes; detailed remarks state 7–15 working days after payment. Obtain a written production and dispatch schedule for the selected configuration.
+Payment L/C and T/T listed; Western Union also appears in detailed remarks. Confirm the accepted method, beneficiary entity and payment milestones in the sales contract.
+Packaging Cartons, plywood cases or pallets. Specify export packing, tube protection, moisture control, marking and container loading plan.
+Trade terms FOB, CFR and CIF listed. Define the named port/place, Incoterms edition, insurance responsibility and shipment documents in the contract.
+Warranty statement Product remarks state 5 years for the full system, 15 years for vacuum tubes and 1 year for accessories. Confirm start date, exclusions, remedy, spare-parts availability and destination-market service process in writing.
+Production capacity 5,000 units per month stated by the manufacturer. Confirm available capacity and allocation against the requested production window.
+Recommended inspection plan
+Buyer FAQ
+Procurement due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+300 L listed tank capacity
+CE certificates listed with defined scopes
+Model / capacity options
+300 L / 200 L listed; reference model series is shown below
+Stainless steel 304 / 316; detailed description identifies food-grade SUS304-2B, 1.2 mm
+55 mm high-density polyurethane foam; stated density 45 kg/m³
+Supply capacity
+Certification attribute
+CE; certificate records and their stated scopes are detailed in the manufacturer section
+Food-grade stainless steel SUS304-2B, 1.2 mm thick in detailed description; attribute options also include stainless steel 304 / 316.
+N/Al coating in detailed description; reference model table describes a gradual-change SS-AL-Nx/Cu selective absorption coating.
+Ø14 × 70 mm; 0.5 mm thickness; red copper TU1 with water identified as the working medium; stated transfer power ≥150 W.
+Detailed description: 1.5 mm galvanized steel. Configuration options and angle variants appear in the reference model series.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

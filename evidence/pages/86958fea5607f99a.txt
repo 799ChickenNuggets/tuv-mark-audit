@@ -1,0 +1,122 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  86958fea5607f99a5d70503ef33fc923288385eae66cb88096d7c9dd803e046b
+
+Page title
+HB5 UFO LED High Bay Light 100–300 W | DUALRAYS
+
+Selected text in the captured page
+HB5 UFO LED High Bay Light 100–300 W IP65 IK08 for Industrial Ceilings
+Key attributes
+Other recommendations for your business
+150W UFO LED High Bay Light, DIP-Switchable, 150 lm/W, IP65, Selectable CCT
+3-in-1 Switchable LED High Bay Light 100–300W IP65 IK08
+300W HB5 LED High Bay Light with DIP Power Selection and IP65 Protection
+100W UFO LED High Bay Light with Selectable Power, Tri-CCT and IP65 Protection
+HB5 UFO LED High Bay Light 200W IP65 IK08 for Industrial Warehouses
+IP65 IK08 UFO LED High Bay Light, 120W to 200W, 100–277V AC
+HB5 Industrial LED High Bay Light 100W to 300W with Selectable Optics and Controls
+100–200W UFO LED High Bay Light with Selectable CCT and IP65 Protection
+6500K UFO LED High Bay Light with IP65 IK08 Protection and 100–277V Input
+Dimmable UFO LED High Bay Light 100W to 150W IP65 IK08 for Industrial Spaces
+DUALRAYS HB5 UFO LED High Bay Light
+Product Specifications
+Parameter Documented specification
+Product / series HB5 UFO LED high bay light
+Model number DR-HB100DNN-8XX-BCP-DHGBX01
+Brand DUALRAYS; OEM, ODM and OBM options stated
+Origin Shenzhen, China
+Housing material High-pressure die-cast ADC12 aluminum is stated in the product description; the attribute field lists die-cast aluminum.
+Light source SMD2835; product description also references 1 W LED packages.
+Color rendering CRI greater than 80 Ra standard; greater than 90 Ra available as an option.
+Color temperature Single-CCT options listed: 3000 K, 4000 K, 5000 K, 5700 K and 6500 K. Optional 3-CCT sets: 3000/4000/5000 K, 3000/4500/6000 K, or 4000/5000/6000 K.
+Selectable power 100 W: 60/80/100 W; 150 W: 100/120/150 W; 200 W: 120/150/200 W; 240 W: 150/200/240 W; 300 W: 180/240/300 W. Confirm available combinations for the ordered variant.
+Light output and efficacy Maximum delivered lumen values at 5000 K and CRI >80 are stated by series: PROLine up to 15,000–45,000 lm; PRIMEline up to 17,000–51,000 lm; ULTRAline up to 19,000–57,000 lm across the 100–300 W range. Listed efficacy options: 150, 170 or 190 lm/W by series. A separate overview claims up to 192 lm/W; verify the exact model, configuration and test report.
+Optics / beam angles 60°, 90° and 120° options appear in the specification; the product overview also describes selectable 60°/90°/110° optics on a specified version. Confirm the optical option for the selected model.
+Ingress protection / impact rating IP65 / IK08, as stated in the product technical description.
+Input 100–277 VAC, 50/60 Hz; 140–280 VDC is also stated.
+Power factor / THD Power factor ≥0.97; total harmonic distortion <20%, as stated.
+Surge protection 6 kV differential mode and 6 kV common mode stated; optional Type 2 SPD rated 10 kV and 20 kA is listed.
+Controls On/off, 1–10 V, DALI-2 and Zigbee are listed. PIR or microwave motion sensing, daylight threshold/harvesting, and emergency options are also described; verify driver and sensor compatibility.
+Installation Loop hanging and bracket mounting are listed in the general system specifications. Ceiling and wall mounting are described as options; confirm compatible accessories.
+Operating conditions −30 to +60 °C; 5–85% RH, non-condensing, as stated in the product documentation.
+Rated service life 65,000 hours (L80B10) appears in the photometry section. Other portions state ≥100,000 hours or up to 100,000 hours under stated conditions. Confirm the applicable lifetime metric and test basis for the selected model.
+Warranty 5 years; extension up to 7 years is listed as available. Confirm written terms, coverage and start date in the order documents.
+Model attribute DR-HB100DNN-8XX-BCP-DHGBX01
+Packaging Neutral packaging; OEM/ODM packaging available.
+Lead time 5–15 business days stated; subject to order quantity, configuration and order confirmation.
+Payment terms L/C, T/T and Western Union listed in the product attributes.
+Price Quotation-based; confirm price and commercial terms through the ECER transaction process.
+Configuration Reference and Dimensions
+Nominal power (W) Size A (mm) Size B (mm) Size C (mm) Sizes D / E (mm)
+100 Ø250 Ø184 125 180 / 205
+150 Ø290 Ø226 125 180 / 205
+200 Ø330 Ø265 125 180 / 205
+240 Ø360 Ø300 125 184 / 205
+300 Ø360 Ø300 125 184 / 205
+Packaging reference
+Power (W) Inner box (mm) Outer carton (mm) Qty/carton Unit net weight Carton gross weight
+100 270 × 270 × 150 790 × 283 × 292 5 2.4 kg 14.2 kg
+150 310 × 310 × 150 790 × 323 × 332 5 2.6 kg 15.6 kg
+200 350 × 350 × 150 790 × 363 × 372 5 2.8 kg 16.9 kg
+240 380 × 380 × 150 790 × 393 × 402 5 3.1 kg 18.2 kg
+300 380 × 380 × 150 790 × 393 × 402 5 3.2 kg 18.6 kg
+Technical Description
+Construction and system features
+Product detail images and diagrams
+Manufacturer Profile
+Certification and Compliance Records
+Records with a stated high-bay scope
+Other records shown in the supplied company file
+Export Fulfillment Evidence
+Timeframe / period Consolidated product categories and HS codes Target region / major markets Consolidated volume / shipment profile
+August 2025 Metal LED electric luminaires; HS 940549900000 Panama One documented commercial batch; 120 kg gross weight
+Procurement due-diligence checklist
+Supplier Trade Data Disclaimer
+Buyer FAQ and Due-Diligence Checklist
+Buyer verification checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+6000000-10000000
+Model Number
+100 W, 150 W, 200 W, 240 W and 300 W range options; confirm the selected model configuration.
+IP65 / IK08 stated in product documentation.
+Supply capacity
+Model number
+DR-HB100DNN-8XX-BCP-DHGBX01
+High-pressure die-cast ADC12 aluminum is stated in the product description; the attribute field lists die-cast aluminum.
+SMD2835; product description also references 1 W LED packages.
+100 W: 60/80/100 W; 150 W: 100/120/150 W; 200 W: 120/150/200 W; 240 W: 150/200/240 W; 300 W: 180/240/300 W. Confirm available combinations for the ordered variant.
+Maximum delivered lumen values at 5000 K and CRI >80 are stated by series: PROLine up to 15,000–45,000 lm; PRIMEline up to 17,000–51,000 lm; ULTRAline up to 19,000–57,000 lm across the 100–300 W range. Listed efficacy options: 150, 170 or 190 lm/W by series. A separate overview claims up to 192 lm/W; verify the exact model, configuration and test report.
+60°, 90° and 120° options appear in the specification; the product overview also describes selectable 60°/90°/110° optics on a specified version. Confirm the optical option for the selected model.
+IP65 / IK08, as stated in the product technical description.
+On/off, 1–10 V, DALI-2 and Zigbee are listed. PIR or microwave motion sensing, daylight threshold/harvesting, and emergency options are also described; verify driver and sensor compatibility.
+65,000 hours (L80B10) appears in the photometry section. Other portions state ≥100,000 hours or up to 100,000 hours under stated conditions. Confirm the applicable lifetime metric and test basis for the selected model.
+Model attribute
+Performance values and options are transcribed from the supplied product documentation. They are configuration-dependent; request the applicable model datasheet and test evidence before final technical approval.
+2.4 kg
+14.2 kg
+2.6 kg
+15.6 kg
+2.8 kg
+16.9 kg
+3.1 kg
+18.2 kg
+3.2 kg
+18.6 kg
+ADC12 die-cast aluminum housing is specified; powder-coated finish is described.
+SMD2835 LEDs; driver options are described, including manufacturer-developed, SOSEN and Mean Well options.
+IP65 ingress protection and IK08 impact rating are stated in the product description.
+Control options described include on/off, 1–10 V, DALI-2, Zigbee, motion sensing, daylight sensing/harvesting and emergency function.
+The supplier documentation includes product certificates, test reports, management-system certificates, registrations, awards and intellectual-property records. Scope varies by document. A certificate should be treated as applicable to a specific product only where its stated scope, model list and validity cover the ordered configuration.
+SAA Certificate SAA202175
+, issued by SAA Approvals Pty Ltd, dated 7 September 2020: the stated scope identifies an LED high bay, model DR-HB200-CGXP, 100–277 Vac, 50/60 Hz, 2.4 A, 200 W, 40 °C ambient, IP65, Class I. The accompanying suitability record identifies a non-prescribed LED high bay. Confirm the certificate’s current status and model correspondence before procurement.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+929e71aefe6ca8f6  19454172_s-w800xh800.jpg
+6022d3f415af1d12  19454346_s-w800xh800.jpg
+2f0e2dc1ca73843d  31180115_s-w800xh800.jpg
+141636c45201f338  31180123_s-w800xh800.jpg

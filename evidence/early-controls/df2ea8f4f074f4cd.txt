@@ -1,0 +1,15 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  df2ea8f4f074f4cd82eccd0b14ac37b2a20de2fc66c7f15ffa0d62677f92d7fa
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate Holder:
+Foshan Gladent Medical Instrument Co., LTD
+This certificate is no longer valid.
+
+Link text in the register page
+Certificate No. DD 60117657

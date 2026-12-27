@@ -1,0 +1,126 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  4bf2e5f76f31165825d2f7025e0ac89238200101d68f2e9c0fe7bf81c97935d3
+
+Page title
+Flat Plate Solar Thermal Collector with Aluminum Frame
+
+Selected text in the captured page
+2.05 m² Flat Plate Solar Thermal Collector with Aluminum Alloy Frame
+Key attributes
+Other recommendations for your business
+30-Tube Evacuated Tube Solar Collector with 24 mm Copper Heat Pipes, 0.6 MPa
+30-Tube Heat Pipe Vacuum Solar Collector for Swimming Pool Heating with 45-Degree Frame
+30-Tube Pressurized Heat Pipe Solar Collector for Swimming Pool Heating
+25 or 50 Tube Vacuum Solar Collector with 415 L Capacity and SUS 304 Tank
+50-Tube Vacuum Tube Solar Thermal Collector for Swimming Pool Heating
+30-Tube Heat Pipe Solar Collector with 58 × 1,800 mm Evacuated Tubes
+500 L Non-Pressurized Evacuated Tube Solar Water Heater with 60 Tubes
+2 sqm Flat Plate Thermal Solar Collector with Blue Titanium Absorber and Copper Header
+2 m² Flat Plate Solar Thermal Collector with Black Chrome Absorber, 0.6 MPa
+2 m² Red Copper Flat Plate Solar Collector for Hot Water and Heating Systems
+High-Absorption Flat-Plate Solar Thermal Collector with Aluminum Alloy Frame
+Product Specifications
+Parameter Specification
+Product type Flat-plate solar thermal collector
+Model identification 2 sqm; technical comparison also lists PT-2A and PT-2B
+Frame Aluminum alloy; silver finish
+Cover material Glass
+Insulation Glass wool
+Absorber coating Black chrome is stated in product attributes; the technical table separately describes a high-selective vacuum coating. Confirm the supplied coating specification for the ordered model.
+Absorber eta plus-Cu, as stated in the model comparison data
+Welding Laser welding, as stated in product attributes
+Place of origin China
+Work pressure Product attribute: 0.6 MPa. Model comparison: maximum operating pressure 6 bar. These values are equivalent; confirm the rated pressure for the selected model.
+Supply capacity 5,000 units per month, as stated by the manufacturer
+Minimum order quantity 1 unit
+Delivery time 10 working days, subject to order confirmation and configuration
+Packaging Cartons, plywood cases, or pallets; confirm export packing configuration per shipment
+Payment terms L/C or T/T
+Certification attribute CE listed; see certificate records and scope notes below
+Brand PASSION or OEM
+Price Negotiable
+Reference Model Series
+Parameter Unit PT-2A PT-2B
+Overall dimensions (L × W × D) mm 2015 × 1015 × 105 2015 × 1015 × 105
+Shipping dimensions mm 2070 × 1075 × 140 2070 × 1075 × 140
+Gross area m² 2.05 2.05
+Absorber area m² 1.72 1.72
+Absorption % 95 ± 2 95 ± 2
+Emission % 5 ± 2 5 ± 2
+Maximum operating pressure bar 6 6
+Collector content L 0.95 0.95
+Flow/return distance mm 1800 850
+Connections G 3/4 in 3/4 in
+Installation inclination range ° 0–90 0–90
+Absorber eta plus-Cu
+Absorber coating High-selective vacuum coating
+Heat-transfer medium Propylene glycol/water mixture
+Engineering Characteristics and Applications
+Documented construction and operating features
+Application settings
+Installation and commissioning considerations
+Product Description
+Welding and manufacturing notes
+Service and sample-order terms stated by the manufacturer
+Packaging and transport
+Manufacturer Overview
+Certification Records
+CE Certificate — Solar Water Heater
+CE Certificate — Electric Auxiliary Heating Equipment
+Bulk Buyer FAQ and Due-Diligence Checklist
+Procurement due-diligence checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Reference model
+2 sqm / PT-2A / PT-2B
+Model identification
+2 sqm; technical comparison also lists PT-2A and PT-2B
+Black chrome is stated in product attributes; the technical table separately describes a high-selective vacuum coating. Confirm the supplied coating specification for the ordered model.
+eta plus-Cu, as stated in the model comparison data
+Product attribute: 0.6 MPa. Model comparison: maximum operating pressure 6 bar. These values are equivalent; confirm the rated pressure for the selected model.
+Supply capacity
+Certification attribute
+CE listed; see certificate records and scope notes below
+The supplied technical comparison lists PT-2A and PT-2B. Values below reproduce those model-series specifications; verify model selection and drawing revision before purchase.
+PT-2A
+Glass-wool thermal insulation and a selective absorber specification in the supplied technical data.
+Model-series absorption of 95 ± 2% and emission of 5 ± 2%, as listed in the comparison table.
+Model-series maximum operating pressure of 6 bar and collector content of 0.95 L.
+3/4-inch G connections; PT-2A and PT-2B have different listed flow/return distances.
+Orient and incline the collector for the project location and shading conditions; the supplied model table lists a 0–90° inclination range.
+Provide suitable air removal, expansion capacity, over-temperature protection, and pressure relief in the system design.
+Performance figures shown here are the manufacturer’s stated model-series values. Thermal output, efficiency at defined test conditions, wind/snow load ratings, dimensional tolerances, and material-grade certificates should be agreed in the purchase specification where required; no unprovided test values are inferred.
+A 10-year international warranty is stated for original-quality problems with the flat-plate collector. Obtain written warranty terms, exclusions, and claim procedures with the order.
+The following certificate records are presented with their stated scopes. Certificate scope is product-specific and should not be generalized beyond the listed equipment and directives.
+Certificate number:
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+AN 50313305 0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+The certificate scopes above identify a solar water heater and an electrically operated auxiliary-heating storage tank, respectively. They do not, by themselves, establish that every flat-plate collector configuration listed on this page is covered. Buyers should match the certificate, model, factory, and applicable market requirements to the exact supplied product and request current supporting documentation.
+Agree required records before order placement, such as dimensional inspection reports, pressure-test results, materials documentation or MTCs where applicable, coating or performance test reports, and serial/lot traceability. If third-party inspection is required, define the inspection agency, sampling level, acceptance criteria, witness points, and cost responsibility in the contract.
+What after-sales and technical support is described?
+How can the certificates be checked against the purchased collector?
+The listed certificate scopes refer to a solar water heater and an electrically operated auxiliary-heating solar storage tank. Ask for current, verifiable certificate copies and confirm the certificate holder, product model, factory, applicable directives, validity, and market-specific conformity requirements. Do not assume a certificate for an associated product automatically covers the collector.
+Approve the exact model, technical drawing, bill of materials, coating, connection layout, and pressure rating.
+Document production milestones, lead-time start conditions, pre-shipment inspection, and remedies for nonconformity.
+Review certificate scope, warranty terms, spare-parts availability, and technical support obligations.
+30-Tube Heat Pipe Solar Collector with 58 mm by 1800 mm Evacuated Tubes
+3LSIS 24V Solar Water Pump with Screw Impeller and Integrated MPPT Controller
+USD10/UNIT
+SR609C Solar Water Heater Controller, 220 V or 110 V, 0–99°C Temperature Range
+Solar Water Heater Circulating Pump RS15/6, 10 Bar, Three-Speed Control
+USD60/UNIT
+LSPS DC Brush Solar Deep Well Pump with 20 m Cable for Clean Water
+Download report
+Certificate Verification Report
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

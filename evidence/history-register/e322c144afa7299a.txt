@@ -1,0 +1,26 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  e322c144afa7299a8c56a53e5fe033cbdc06fa008bc95a9af6061eecc6281e87
+
+Page title
+Certificate No. DD 2183016-1
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Number
+DD 2183016-1
+Certificate Holder
+Changzhou Medical Appliances General
+Factory Co., Ltd.
+Hengshanqiao Town, Wujin District,
+Changzhou
+213119 Jiangsu
+China (Mainland)
+Scope
+Infusion Sets, Transfusion Sets, Syringes for Single Use, Hypodermic Needles, Scalp Vein Sets, Oxygen Masks, Sterile Nasal Oxygen Tubes, Nebulizer Masks;
+Aspects of manufacture concerned with securing and maintaining sterile conditions: Sterile Urine Bags, Sterile Latex Examination Gloves, Sterile Vaginal Speculum
+Replaces Approval, Registration No.: DD 60110015 0001
+Certificate Type
+MDD Annex V
+Further Information

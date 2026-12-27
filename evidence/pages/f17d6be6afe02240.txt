@@ -1,0 +1,133 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  f17d6be6afe02240e7554e6aff632ae9b2a395bd9ef41011986972ef929e2f23
+
+Page title
+2 m² Flat Plate Solar Collector for Water Heating
+
+Selected text in the captured page
+2 m² Flat Plate Solar Collector with Freeze Protection for Water Heating
+Key attributes
+Other recommendations for your business
+Blue Titanium Flat Plate Solar Collector 0.6 MPa for Commercial Water Heating
+2 m² Blue Film Flat Plate Solar Collector with Black Aluminum Frame
+Blue Titanium Flat Plate Solar Collector, 2.0–3.0 m², 0.6 MPa Working Pressure
+2 m² Natural Circulation Flat Plate Solar Collector with Blue Titanium Absorber
+2 m² Flat Plate Solar Collector with Copper Tubes and 3.2 mm Tempered Glass
+2 m² Blue Titanium Flat Plate Solar Collector with Copper Pipes and Tempered Glass
+Flat Plate Solar Collector, 2.00 to 3.00 m², Blue Titanium Aluminium Absorber
+Flat Plate Solar Thermal Collector 2.00 to 3.00 m² with Copper Tubes
+Flat Plate Solar Thermal Collector with Copper Tubes, 2.0–3.0 m², 0.6 MPa
+Pressurized Flat Plate Solar Collector for Commercial Water Heating 0.6 MPa 3 m²
+Freeze-Resistant Flat-Plate Solar Collector for Portable Solar Water Heater
+Procurement item Specification
+Product type Flat-plate solar collector
+Model listing 2 m²; reference models PT-AA2-8 and PT-AA2-9
+Gross area 2 m²
+Absorber coating Blue titanium, as listed in product attributes; the technical description also refers to selective anodic oxidation. Confirm the coating configuration for the ordered model.
+Frame Aluminum alloy
+Insulation Glass wool listed in product attributes; technical data describes fiberglass and polyurethane foam.
+Welding references Laser welding in product attributes; ultrasonic absorber-to-riser welding in the technical description. Confirm the applicable process and construction for the selected configuration.
+Test pressure 1.2 MPa
+Working pressure 0.6 MPa (6 bar); technical description states a maximum of 10 bar. Confirm the allowable operating limit for the ordered model and system.
+Origin China
+Brand PASSION / OEM
+Minimum order quantity 1 unit
+Supply capacity 5,000 units per month
+Price and payment Negotiable; L/C or T/T
+Listed delivery time 10 working days; the detailed description states 7–10 days for container-order quantities after invoice or sales contract confirmation. Confirm schedule against order quantity and destination.
+Packaging references Cartons, plywood case or pallet in attributes; export corrugated cartons in detailed description. Confirm packing specification before order.
+Engineering Specifications
+Component or parameter Manufacturer-stated specification
+Overall dimensions 2,000 × 1,060 × 82 mm or 2,000 × 1,060 × 95 mm
+Net weight 34 kg or 36 kg, respectively
+Header pipe Copper pipe, Ø22 mm or Ø25 mm
+Riser pipe Copper pipe, Ø10 mm
+Absorber plate Copper or aluminum plate
+Absorber-to-pipe joining Ultrasonic welding stated in the technical data
+Selective coating Selective anodic oxidation stated in the technical data
+Absorption ≥92 ±2%
+Emittance ≤15 ±2%
+Insulation material Fiberglass and polyurethane foam
+Insulation thickness Back: 40 mm; sides: 25 mm
+Glazing Low-iron tempered textured glass
+Glazing transmittance ≥91 ±2%
+Frame Anodized aluminum alloy
+Back plate Embossed aluminum or galvanized steel
+Frame color Brown, silver or black
+Sealing gasket Anti-aging EPDM
+Heat-transfer fluid Water or a propylene-glycol and water mixture
+Freeze-protection statement −40°C with a propylene-glycol and water mixture, as stated in the technical description. System freeze protection depends on fluid concentration, installation and operating conditions.
+Working life More than 25 years, as stated by the manufacturer
+Warranty 10 years for original quality problems, as stated in the product description; confirm coverage terms and exclusions in the sales contract.
+Reference Model Series
+Model Dimensions (mm) Aperture area Fluid capacity 20GP (pcs) 40GP 40HQ Net weight
+PT-AA2-8 2,000 × 1,060 × 82 2.0 m² 1.8 L 133 266 323 34 kg
+PT-AA2-9 2,000 × 1,060 × 95 2.0 m² 1.8 L 120 239 290 36 kg
+Construction, Heat Transfer and Installation Considerations
+Collector and absorber
+Glazing and insulation
+Fluid circuit and freeze protection
+Frame and mounting
+Product Description
+Packaging and shipment
+Manufacturer-described services
+Manufacturer
+Certification Records
+CE Certificate — Solar Water Heater
+Certificate number IT041448PS170410
+Issuing body ISET S.R.L.
+Standards stated Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+Issue date 10 April 2017
+Stated scope Solar water heater
+CE Certificate — Electric Auxiliary Heating Solar Water Storage Tank
+Certificate number AN 50313305 T0001
+Issuing body TÜV Rheinland LGA Products GmbH
+Standard stated Low Voltage Directive 2006/95/EC
+Issue date 6 August 2015
+Stated scope Electrically operated water-heating device: electric auxiliary heating solar water storage tank
+Bulk Buyer FAQ
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+Model listing
+2 m²; reference models PT-AA2-8 and PT-AA2-9
+Blue titanium, as listed in product attributes; the technical description also refers to selective anodic oxidation. Confirm the coating configuration for the ordered model.
+Glass wool listed in product attributes; technical data describes fiberglass and polyurethane foam.
+Laser welding in product attributes; ultrasonic absorber-to-riser welding in the technical description. Confirm the applicable process and construction for the selected configuration.
+0.6 MPa (6 bar); technical description states a maximum of 10 bar. Confirm the allowable operating limit for the ordered model and system.
+Supply capacity
+Values below are transcribed and organized from the supplied product attributes and technical description. Configuration-dependent entries are identified for confirmation with the purchase order.
+34 kg or 36 kg, respectively
+Ultrasonic welding stated in the technical data
+Selective anodic oxidation stated in the technical data
+−40°C with a propylene-glycol and water mixture, as stated in the technical description. System freeze protection depends on fluid concentration, installation and operating conditions.
+Model
+Fluid capacity
+34 kg
+36 kg
+Container loading quantities are reference figures supplied in the technical data. Verify packing method, container plan and final loading quantity against the confirmed shipment configuration.
+The product description states that the manufacturer offers product guidance, installation guidance, OEM/ODM services, sample checking, shipment-arrangement support and assistance with specified certificates of origin. Confirm the requested service scope, deliverables and charges in writing before purchase.
+Certification information is presented with the stated certificate scope. These records should not be interpreted as extending beyond the products and requirements explicitly identified on each certificate.
+Certificate number
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+The stated scope is solar water heaters. Confirm whether the certificate and its technical documentation cover the exact collector model and system configuration being procured.
+AN 50313305 T0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+This certificate scope identifies an electrically operated auxiliary-heating solar storage tank, not the flat-plate collector itself.
+Can the minimum order quantity or model configuration be adjusted?
+Can material certificates or third-party inspection reports be supplied?
+Request the documents required for the project before order confirmation, such as material certificates, dimensional inspection records, pressure-test reports, coating or glazing documentation, and independent inspection reports. The supplied product information does not define a standard report package, so agree document type, test scope, acceptance criteria and issuing party contractually.
+What warranty and technical support are described?
+Specify model number, dimensions, weight, aperture area, pipe configuration and selected material options.
+Review the exact certificate documents, certificate validity and product scope for the ordered configuration and destination market.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg

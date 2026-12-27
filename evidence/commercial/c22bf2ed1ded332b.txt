@@ -1,0 +1,43 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  c22bf2ed1ded332b64d069a2f5fd0911676c68e185c2448dd4fda7d7bceb8279
+
+Page title
+Zertifikatsnr. AN 50313305
+
+Selected text in the captured page
+Kontakt
+Gültiges Zertifikat
+Zertifikatsinhaber
+INTEX DEVELOPMENT COMPANY LIMITED
+9th Floor, Everbright Centre,
+108 Gloucester Road,
+Wanchai,
+Hongkong
+Zertifikatsnummer
+AN 50313305
+Auftragsnummer
+154049253
+Zertifiziertes Produkt
+Sprudelbadgerät (Spa)
+Produktspezifikation:
+SSP-H-20 SSP-20-1
+Prüfgrundlage(n)
+Council Directive 2006/95/EC - Annex I
+EN 62233:2008
+EN 60335-2-60:2003+A1+A2+A11+A12
+EN 60335-1:2012+A11
+Diese Standards geben den Status zum Zeitpunkt der Erstellung des Zertifikates wieder.
+Ausstellungsdatum
+2015-06-26
+Zertifikatstyp
+Konformitätsbesch. NSpRL
+CoC (Certificate of Conformity, dt.
+Konformitätsbescheinigung)
+Die Konformitätsbescheinigung (CoC) bezieht sich auf das Produkt, das im Zertifikat spezifiziert ist. Das Zertifikat zeigt, dass ein Produktmuster zu einem bestimmten Zeitpunkt geprüft und bewertet wurde, und dass dieses die Beurteilungskriterien, die im Zertifikat festgelegt sind, erfüllt.
+Ein CoC betrifft Importeure und Exporteure und es beweist, dass ein Produkt den örtlichen Vorschriften entspricht.
+Dieses Zertifikat beinhaltet keine Beurteilung der Herstellung des Produktes und das Anbringen eines Prüfzeichens von TÜV Rheinland ist nicht gestattet.
+Der Halter des Zertifikates ist autorisiert, das Zertifikat in Verbindung mit der EC-Konformitätserklärung zu verwenden, es sei denn, das Produkt wurde verändert.
+Weiterführende Links
+Mehr Informationen zu INTEX DEVELOPMENT COMPANY LIMITED anfordern
+Alle Bescheinigungen für Produkte von INTEX DEVELOPMENT COMPANY LIMITED

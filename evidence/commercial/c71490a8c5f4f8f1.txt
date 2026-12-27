@@ -1,0 +1,28 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  c71490a8c5f4f8f16dc2282ea0565449a018b68b28b67a26a2a2153c0ceb6f03
+
+Page title
+Ungültiges Zertifikat
+
+Selected text in the captured page
+Kontakt
+Zertifikatsnr. S 50327768
+Zertifikatsinhaber
+Page Mill Road 1501
+94304 Palo Alto
+Vereinigte Staaten
+Zertifikatsnummer
+S 50327768
+Zertifiziertes Produkt
+Schaltnetzteil (AC Adapter)
+Produktspezifikation:
+HSTNN-CA15
+Prüfgrundlage(n)
+EN 60950-1:2006+A11+A1+A12+A2
+AfPS GS 2014:01 Par. 3.1
+Diese Standards geben den Status zum Zeitpunkt der Erstellung des Zertifikates wieder.
+Für mehr Standards und/oder Änderungen vergleichen Sie bitte die letzte Seite des Zertifikats.
+Ausstellungsdatum
+2015-12-14
+Dieses Zertifikat ist nicht mehr gültig.

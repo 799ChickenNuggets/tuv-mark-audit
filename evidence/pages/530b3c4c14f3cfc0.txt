@@ -1,0 +1,37 @@
+Public page extract
+Source host  hasesafetygloves.com
+Source SHA-256  530b3c4c14f3cfc0f84151f75a8095e8fcc23faf51fde356e61d827616d84a1f
+
+Page title
+Granada K | Hase Safety Gloves GmbH
+
+Selected text in the captured page
+Granada K
+Ähnliche Produkte
+Wismar V
+Kairo I
+Kairo II
+Granada
+Oslo
+Oslo K
+Oslo Super
+Mühlheim I Super
+Kontakt
+Hand aufs Herz
+Keine Produkte
+Kategorie unterschiedlich
+EN 388
+EN 407
+EN 12477
+14 kg
+Hase Safety Gloves GmbH
+EN 511
+EN 374-1
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+39429a7f82877307  dat_kon_granada_k_100336.pdf
+e155a18300ed4c3b  dat_kon_granada_k_100336.pdf
+20fb9e647830a18b  en_dat_kon_granada_k_100336.pdf
+607701a5702804ff  en_dat_kon_granada_k_100336.pdf

@@ -1,0 +1,39 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  6ea99c41b4abf03765ef9c549171bb540761a4f5b1b92e2ab7a9e086396f7168
+
+Page title
+Certificate No. AE 50326843
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+PONOVO POWER CO., LTD.
+No. 139 Jinghai 3rd Road, BDA,
+100176 Beijing
+China (Mainland)
+Certificate Number
+AE 50326843
+Order Number
+1143007074
+Certified Product
+Measuring Instrument (Universal Test System)
+Model Designation:
+PW636i PW460 PW436i PW366i
+PW866i PW466i PW41i PW336i
+PW366Ai PW433 PW666i
+Fulfilled Standards
+EN 61326-1:2013
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2016-08-30
+Certificate Type
+Certificate of Conformity EMC
+CoC (Certificate of Conformity)
+Certificate of Conformity
+The certificate of conformity (CoC) refers to the product specified in the certificate. The certificate demonstrates that a product sample was tested and evaluated at a specific time, and found to be in conformity with the assessment requirements specified in the certificate.
+A CoC is relevant to importers and exporters to prove that products comply with local regulations.
+This certificate does not imply an assessment of the product’s production and does not permit the use of a TÜV Rheinland test mark.
+The holder of the certificate is authorized to use this certificate in connection in with the EC declaration of conformity unless the product is altered.
+Further Information

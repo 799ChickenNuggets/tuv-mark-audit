@@ -1,0 +1,15 @@
+Public page extract
+Source host  www.zhongqisafe.com
+Source SHA-256  9a502e92c0aa94ed3d13a32924f5295c39d3b101412e87e9ae4b79037cc21e5e
+
+Page title
+Our Catalog - ZhongQi
+
+Selected text in the captured page
+OUR CATALOG
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+a4ca818261bf0344  659b8f1229a3131191.jpg
+b1f6f8c6fb3daf63  659b90e9bb53721741.pdf

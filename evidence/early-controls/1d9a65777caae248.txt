@@ -1,0 +1,15 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  1d9a65777caae2483a8029b1add99e7d6de0c25042afd1fbe3c910fbfc24b276
+
+Page title
+Invalid Certificate
+
+Selected text in the captured page
+Contact
+Certificate Holder:
+Gansu Constar Technology Group Co., Ltd.
+This certificate is no longer valid.
+
+Link text in the register page
+Certificate No. HD 60117242

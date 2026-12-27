@@ -1,0 +1,34 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  ca0ffa12e1f38e963616390c7ced361f4239beaa75e72db032de487e75bf1466
+
+Page title
+Certificate No. A3 50564716
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+NingBo Deye Inverter Technology
+Co., Ltd.
+No. 26 South YongJiang Road, Daqi,
+Beilun NingBo
+315800 Zhejiang
+China (Mainland)
+Certificate Number
+A3 50564716
+Order Number
+244447805
+Certified Product
+PV-Inverter (Hybrid Inverter)
+Model Designation:
+SUN-xK-SG01HP3-EU-AM2
+(x=5,6,8,10,12,15,20,25)
+Fulfilled Standards
+EN 50549-1:2019
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2022-11-09
+Certificate Type
+Grid Code Certificate
+Further Information

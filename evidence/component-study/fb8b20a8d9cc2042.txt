@@ -1,0 +1,39 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  fb8b20a8d9cc20423a540ee18d018a22666659d41acd4a0326f15367b2077187
+
+Page title
+Certificate No. AN 50607178
+
+Selected text in the captured page
+Contact
+Valid Certificate
+Certificate Holder
+Boge Technology Co.,Ltd
+No.8, Shuanghu Road, Xinhu, Shuangfeng Town,
+Taicang City,
+215416 Jiangsu
+China (Mainland)
+Certificate Number
+AN 50607178
+Order Number
+244536656
+Certified Product
+Electric Room Heater (Electric Fireplace)
+Model Designation:
+WS-Q-01, WS-Q-02, WS-Q-10, WS-Q-11
+Fulfilled Standards
+EN 60335-1:2012+A11+A13+A1+A14+A2+A15
+EN 60335-2-30:2009+A11+A1+A12+A2+A13
+EN 62233:2008
+The standard(s) listed here reflect the status at the time of the release of this certificate.
+Date of Issue
+2023-12-14
+Certificate Type
+Certificate of Conf. Low Voltage D.
+CoC (Certificate of Conformity)
+The certificate of conformity (CoC) refers to the product specified in the certificate. The certificate demonstrates that a product sample was tested and evaluated at a specific time, and found to be in conformity with the assessment requirements specified in the certificate.
+A CoC is relevant to importers and exporters to prove that products comply with local regulations.
+This certificate does not imply an assessment of the product’s production and does not permit the use of a TÜV Rheinland test mark.
+The holder of the certificate is authorized to use this certificate in connection in with the EC declaration of conformity unless the product is altered.
+Further Information

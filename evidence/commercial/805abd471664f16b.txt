@@ -1,0 +1,138 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  805abd471664f16b7148e6bc2a68bac526e49e5e54e88cb8ee0a8753bf5685d7
+
+Page title
+NBSX1-63 2P Miniature Circuit Breaker 6 kA
+
+Selected text in the captured page
+NBSX1-63 Miniature Circuit Breaker 2P 6 kA for AC Overload Protection
+Key attributes
+Other recommendations for your business
+BM60 20A Type C Miniature Circuit Breaker, DIN Rail Mount, 50/60 Hz
+NBSe N30-32 1P+N Miniature Circuit Breaker 32A 230V Type C
+NBSB1-63 1P 40A Miniature Circuit Breaker, 6kA AC 50/60Hz Overload Protection
+BN60 Miniature Circuit Breaker 1–63 A, 10 kA, DIN Rail Mounted
+NB 10000 10 kA Miniature Circuit Breaker for Industrial AC Protection
+BN60 DC Miniature Circuit Breaker, 1000V, 35 mm DIN Rail, 1–4 Pole
+DZ47-63 Low Voltage Micro Circuit Breaker 1–63A, 230/400V, 35mm DIN Rail
+1P+N Miniature Circuit Breaker 230V 32A Type C, 3kA Breaking Capacity
+BM60 Type C Miniature Circuit Breaker 6kA 1P to 4P 220/415V for AC Protection
+NBSX1-63 Miniature Circuit Breaker 4-Pole 6 kA DIN Rail AC Protection
+MCB Main Circuit Breaker – NBSX1-63 Miniature Circuit Breaker
+Product Specifications
+Parameter Specification
+Model number NBSX1-63
+Brand NBSe / OEM
+Product type Miniature circuit breaker; lighting curve C or motor curve D as specified
+Poles Listed product attribute: 2P; series options: 1P, 2P, 3P and 4P
+Rated current Series ratings: 1, 2, 3, 4, 6, 10, 16, 20, 25, 32, 40, 50 and 63 A. Detailed technical table specifies 6–63 A.
+Rated voltage Product attributes: 220/440 V; series technical data: AC 240/415 V. Confirm the required voltage configuration for the order.
+Rated frequency 50/60 Hz
+Breaking capacity 6 kA listed; series description also references 4.5 kA and 6 kA options
+Trip curves B, C and D; B: 3–5 × In, C: 5–10 × In, D: 10–15 × In
+Time-delay release data 1.13 × In: no trip within 1 hour; 1.45 × In: trip within 1 hour; 2.55 × In: trip in 1–60 seconds
+Instantaneous release data Curve C: 5 × In: no trip for at least 0.1 seconds; 10 × In: trip in less than 0.1 seconds
+Materials Copper and flame-resistant plastic, per product attributes
+Ambient operating temperature −5°C to +40°C
+Protection degree IP20
+Electrical endurance More than 6,000 operations
+Mechanical endurance 20,000 operations
+Endurance test reference More than 2,500, as separately stated in the supplied technical data
+Tropical treatment Treatment 2; 95% relative humidity at 55°C
+Referenced standards IEC/EN 60898; product description also cites GB 10963
+Application Circuit protection for homes, buildings and industrial installations
+Origin China
+Certification attribute CE, CCC (product attribute listing; see certificate scope details)
+Minimum order quantity 100 pcs
+Supply capability 400,000 pcs per month
+Delivery time 10–20 days, per product attributes
+Payment terms Western Union, L/C, T/T
+Packaging quantity 240 pcs per carton, per product attributes
+Engineering and Packing Details
+Series configuration and operating data
+Item Series data
+Number of poles 1P, 2P, 3P or 4P
+Rated current range 6, 10, 16, 20, 25, 32, 40, 50 and 63 A in the detailed technical table
+Rated voltage AC 240/415 V in the detailed technical table
+Magnetic release thresholds B curve: 3–5 × In; C curve: 5–10 × In; D curve: 10–15 × In
+Interrupting capacity 6,000 A in the detailed technical table
+Net product weight 100 g per pole
+Inner box 12 poles per box; stated package size 22.5 × 9 × 8 cm
+Carton 20 boxes per carton; 240 poles per carton; net weight 23 kg and gross weight 24 kg
+Carton dimensions and volume 45 × 23.5 × 33.5 cm; approximately 0.036 m³
+Container loading reference 20 ft: 800 cartons, stated as 192,000 poles; 40 ft: 1,600 cartons, stated as 384,000 poles
+Product Description
+Application
+Over-current protection characteristic
+Manufacturer Profile
+Certificates and Scope
+Manufacturer Export and Fulfillment Records
+Consolidated shipment overview
+Timeframe / Period Consolidated Product Categories & HS Codes Target Region / Major Markets Consolidated Volume / Shipment Profile
+June 4, 2026 MCB production components and mechanical parts (85389019, 73209090, 73181510, 73182310, 73182400, 39269099); corrugated paperboard packaging (48191000) Vietnam Approximately 227,000 component pieces and 892 packaging pieces
+Buyer due-diligence checklist
+Bulk Procurement FAQ
+Procurement team compliance checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+1000000-1200000
+Model Number
+10-20days
+IEC/EN60898
+Model
+Breaking capacity
+2P, 220/440 V attribute listing
+Model number
+Series ratings: 1, 2, 3, 4, 6, 10, 16, 20, 25, 32, 40, 50 and 63 A. Detailed technical table specifies 6–63 A.
+Rated voltage
+Product attributes: 220/440 V; series technical data: AC 240/415 V. Confirm the required voltage configuration for the order.
+IP20
+More than 2,500, as separately stated in the supplied technical data
+IEC/EN 60898; product description also cites GB 10963
+Certification attribute
+CE, CCC (product attribute listing; see certificate scope details)
+6, 10, 16, 20, 25, 32, 40, 50 and 63 A in the detailed technical table
+AC 240/415 V in the detailed technical table
+Interrupting capacity
+6,000 A in the detailed technical table
+20 boxes per carton; 240 poles per carton; net weight 23 kg and gross weight 24 kg
+The series description states conformity with GB 10963 and IEC 60898. Refer to the exact model documentation and applicable local installation requirements when selecting a unit.
+The supplied technical information defines time-delay and instantaneous operating points by rated current multiple and trip curve. Verify the required curve and coordination with the protected circuit design before specifying.
+The certificates below are displayed with their stated product or management-system scope. Certificate references apply only to the named product, standard and scope shown; they should not be interpreted as blanket certification of every NBSX1 configuration. Confirm validity, current status and applicability to the ordered model with the issuing organization and supplier.
+Certificate No. HU-001389-M1
+Issuer: TÜV Rheinland InterCert Kft.
+Standard: IEC 60898-1:2002 (Ed. 1) + A1 + A2, EU Group Differences
+Issued: 2016-01-25
+BN60 10 kA CB testing report
+ISO 9001:2015
+Certificate No. 1317GQ10005R1M
+Standard: ISO 9001:2015
+Issued: 2017-12-01
+Scope: Design, development, production and service of miniature circuit breakers, earth leakage circuit breakers and moulded-case circuit breaker products within the qualification certificate scope.
+Certificate No. AN 50285263 0001
+Issuer: TÜV Rheinland LGA Products GmbH
+Standard: Low Voltage Directive 2006/95/EC
+Issued: 2015-04-16
+Certificate No. AN 50293384 0001
+Issued: 2015-04-01
+RCCB BF62 CE
+Certificate No. AN 50282314 0001
+Issued: 2015-05-15
+Match the model, rated current, pole count, voltage, trip curve and breaking capacity to the approved part number and drawings.
+The listed MOQ is 100 pcs. Confirm requested model mix, pole count, current rating, trip curve, branding and packaging with the supplier before order acceptance, as custom configurations may affect commercial terms and production planning.
+The listed materials are copper and flame-resistant plastic. Agree the approved bill of materials, critical dimensions, fit and function checks, visual criteria and sampling plan in the purchase specification. Request the applicable material declarations and inspection records for the ordered configuration.
+Can inspection records or third-party test reports be arranged?
+Which technical details should be confirmed before selecting a breaker?
+Match the exact product model and configuration to approved drawings, samples and purchase specifications.
+Review certificate issuer, certificate number, date, product scope and applicability to the ordered model.
+Document delivery milestones, warranty terms, payment conditions and any agreed technical support responsibilities.
+Specifications, performance metrics, certification details and export records are synthesized from manufacturer documentation, third-party databases and customs data. This content is for reference only and does not guarantee absolute accuracy or timeliness. Buyers should independently verify product and supplier details before placing orders or transferring payments. ECER and its affiliates do not endorse, certify or guarantee any supplier, product or supplier conduct, and assume no liability for the accuracy of supplier-provided information.
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+856d8acc6d380c60  24593756_s-w800xh800.jpg
+22eca76bf9426c60  24594248_s-w800xh800.jpg
+652afa0c7bff1cb9  24594455_s-w800xh800.jpg

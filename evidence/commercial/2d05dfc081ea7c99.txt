@@ -1,0 +1,50 @@
+Public page extract
+Source host  www.certipedia.com
+Source SHA-256  2d05dfc081ea7c99484f997e2310e0ef300e7424c057188917c64ccae490f55d
+
+Page title
+Zertifikatsnr. AE 50285263
+
+Selected text in the captured page
+Kontakt
+Gültiges Zertifikat
+Zertifikatsinhaber
+Shenzhen Huadian Lighting Co., Ltd.
+1st - 3rd Floors, Building A,
+and Building B, Baojia Industrial Park,
+No. 1 Huating Road, Shanghenglang Community
+Shenzhen City,
+518109 Guangdong
+China
+Zertifikatsnummer
+AE 50285263
+Auftragsnummer
+164014179
+Zertifiziertes Produkt
+LED-Leuchtmittel (T8 LED Tube Light)
+Produktspezifikation:
+HD-T806S72P4014-8WXT HD-T806S72P4014-8WT
+HD-T809S96P4014-14WXT HD-T809S96P4014-14WT
+HD-T812S144P4014-18WXT HD-T812S144P4014-18WT
+HD-T815S168P4014-24WXT HD-T815S168P4014-24WT
+HD-T815S168P4014-27WXT HD-T815S168P4014-27WT
+Prüfgrundlage(n)
+EN 61000-3-3:2008
+EN 61000-3-2:2006+A1+A2
+EN 61547:2009
+EN 55015:2013
+Diese Standards geben den Status zum Zeitpunkt der Erstellung des Zertifikates wieder.
+Ausstellungsdatum
+2014-06-10
+Zertifikatstyp
+Konformitätsbesch. EMV Richtl.
+CoC (Certificate of Conformity, dt.
+Konformitätszertifikat)
+Konformitätszertifikat
+Das Konformitätszertifikat (CoC) bezieht sich auf das Produkt, das im Zertifikat spezifiziert ist. Das Zertifikat zeigt, dass ein Produktmuster zu einem bestimmten Zeitpunkt geprüft und bewertet wurde, und dass dieses die Beurteilungskriterien, die im Zertifikat festgelegt sind, erfüllt.
+Ein CoC betrifft Importeure und Exporteure und es beweist, dass ein Produkt den örtlichen Vorschriften entspricht.
+Dieses Zertifikat beinhaltet keine Beurteilung der Herstellung des Produktes und das Anbringen eines Prüfzeichens von TÜV Rheinland ist nicht gestattet.
+Der Halter des Zertifikates ist autorisiert, das Zertifikat in Verbindung mit der EC-Konformitätserklärung zu verwenden, es sei denn, das Produkt wurde verändert.
+Weiterführende Links
+Mehr Informationen zu Shenzhen Huadian Lighting Co., Ltd. anfordern
+Alle Bescheinigungen für Produkte von Shenzhen Huadian Lighting Co., Ltd.

@@ -1,0 +1,114 @@
+Public page extract
+Source host  www.ecer.com
+Source SHA-256  9642a8e28a74b89fd5dc5128e8972129e16220375e15eca7242d5902cc225dfc
+
+Page title
+300 L Vacuum Tube Solar Water Heater | SUS 304 Tank
+
+Selected text in the captured page
+300 L SUS 304 Stainless Steel Vacuum Tube Solar Water Heater with 58 mm Glass Tubes
+Key attributes
+Other recommendations for your business
+300 L Non-Pressurized Solar Water Heater with 304 Stainless Steel Tank
+100 L Non-Pressurized Vacuum Tube Solar Water Heater with 58 mm Evacuated Glass Tubes
+300 L Non-Pressurized Vacuum Tube Solar Water Heater with SUS304 Tank
+180L Compact Vacuum Tube Solar Water Heater with 58mm Evacuated Tubes
+300 L Non-Pressurized Vacuum Tube Solar Water Heater with SUS 304 Tank
+200 L Non-Pressurized Vacuum Tube Solar Water Heater with SUS304 Tank
+200 L Non-Pressurized Vacuum Tube Solar Water Heater with 304 Stainless Steel Tank
+150 L Non-Pressurized Vacuum Tube Solar Water Heater with 15 Evacuated Glass Tubes
+200 L Non-Pressurized Solar Water Heater with 58 × 1,800 mm Evacuated Tubes
+200 L Vacuum Tube Solar Water Heater with 304 Stainless Steel Tank and OEM Options
+304 Stainless Steel Solar Water Heater, 300 L Vacuum-Tube Collector
+Procurement parameter Specification
+Product type Integrated evacuated-tube solar water heater; non-pressurized, open-loop circulation
+Listed capacity / model 250 L / 300 L; model number listed as 250 L / 300 L
+Tank materials Inner tank: SUS 304 stainless steel. Outer tank: described in the technical data as PVDF-coated steel; confirm the selected configuration against the purchase specification.
+Collector tubes All-glass evacuated tubes; 58 mm outer diameter, 47 mm inner diameter, 1,800 mm length
+Insulation and heat retention Polyurethane foam insulation, 50–60 mm in the technical data; nominal heat retention stated as 72 hours
+Frame 1.5 mm galvanized steel; adjustable installation angle stated as 0–50°
+Included / available accessories Magnesium rod, electric auxiliary heater, and controller
+Minimum order quantity 1 unit
+Supply ability 5,000 units per month, as stated by the manufacturer
+Price and payment Negotiable; L/C, T/T, and D/P listed
+Delivery information Attribute listing: 10 working days. Description: 15 working days for a 20-foot GP container and 20 days for a 40-foot HQ container. Confirm schedule against order quantity and configuration.
+Packaging Cartons, plywood cases, or pallets listed in attributes; description references cartons and wooden cases for sample vacuum tubes
+Origin and branding China; PASSION / OEM
+Technical Specifications
+Component / parameter Manufacturer-stated technical data
+Inner tank material and thickness SUS 304 stainless steel; 0.41 mm stated
+Inner tank diameter 360 mm or 380 mm
+Outer tank construction PVDF steel, 0.40 mm thickness, in the technical data. The overview description separately refers to a colored steel-sheet outer shell.
+Outer tank diameter 460 mm, 470 mm, or 480 mm
+Capacity range in technical data 100–360 L; listed product models include 250 L and 300 L
+Insulation High-density polyurethane foam, 50–60 mm; foam density stated as at least 32 kg/m³
+Heat retention 72 hours stated; operating conditions and test method should be agreed in the purchase specification
+Evacuated tube coating Three-target coating: AL-N-AL / SS / CU, as stated
+Glass tube dimensions Outer diameter 58 mm; inner diameter 47 mm; length 1,800 mm; glass thickness 1.6 mm
+Support frame Galvanized steel, 1.5 mm; described as adaptable to flat or sloped roofs; adjustable angle 0–50°
+Frame fasteners SUS 202 stainless-steel screws, 8 mm diameter
+Sealing material Silicone rubber polymer
+Absorption / thermal radiation Absorption rate stated as at least 93%; thermal radiation rate stated as no more than 6%. Confirm measurement method and test conditions before using for design calculations.
+Impact and service-life statements Description states resistance to 25 mm hail and a service life of 15 years. These are manufacturer-stated claims; project requirements should define applicable test conditions and acceptance criteria.
+Stagnation temperature statement Temperature in sunlight without water stated as 250°C. The description also states approximately 2.5 hours to boiling when using a single tube; this is not a system-wide performance guarantee.
+Reference Model Series and Loading Quantities
+Reference model Tube count Tube diameter × length Capacity Loading quantity (20' GP / 40' GP / 40' HQ)
+150-1800/58-15-HP 15 Ø58 × 1,800 mm 150 L 42 / 89 / 105
+200-1800/58-20-HP 20 Ø58 × 1,800 mm 200 L 35 / 74 / 86
+240-1800/58-24-HP 24 Ø58 × 1,800 mm 240 L 31 / 65 / 77
+300-1800/58-30-HP 30 Ø58 × 1,800 mm 300 L 26 / 54 / 64
+Operating Principle and Installation Considerations
+Installation and operating checks
+Product Images
+Manufacturer Profile
+Certification Records
+CE certificate — Solar Water Heater
+CE certificate — Electric Auxiliary Heating Solar Water Storage Tank
+Bulk Buyer FAQ
+Procurement Due-Diligence Checklist
+Information Sources and Disclaimer
+Supplier's popular products
+Trade Alert - Delivery new products to you
+3000000-5000000
+Model Number
+CE certificates listed
+Listed capacity / model
+250 L / 300 L; model number listed as 250 L / 300 L
+Inner tank: SUS 304 stainless steel. Outer tank: described in the technical data as PVDF-coated steel; confirm the selected configuration against the purchase specification.
+Polyurethane foam insulation, 50–60 mm in the technical data; nominal heat retention stated as 72 hours
+Attribute listing: 10 working days. Description: 15 working days for a 20-foot GP container and 20 days for a 40-foot HQ container. Confirm schedule against order quantity and configuration.
+Manufacturer-stated technical data
+PVDF steel, 0.40 mm thickness, in the technical data. The overview description separately refers to a colored steel-sheet outer shell.
+Capacity range in technical data
+100–360 L; listed product models include 250 L and 300 L
+High-density polyurethane foam, 50–60 mm; foam density stated as at least 32 kg/m³
+Verify tank outer-shell material, capacity, tube count, accessories, and applicable test criteria on the pro forma invoice and approved technical drawing before production.
+The supplied tube schedule lists four reference capacities. Container quantities are stated as 20-foot GP / 40-foot GP / 40-foot HQ. Confirm actual loading plans with the final packing dimensions and packaging method.
+Reference model
+Capacity
+150-1800/58-15-HP
+200-1800/58-20-HP
+240-1800/58-24-HP
+300-1800/58-30-HP
+The reference schedule includes 150 L, 200 L, and 240 L variants in addition to the listed 250 L / 300 L product attributes. Confirm the exact commercial model and tube count for the order.
+The following certificate records are presented with their stated issuing organizations, standards, dates, and scopes. The listed scopes are specific to the wording on each record and should not be interpreted as blanket certification of every product configuration.
+Certificate number:
+IT041448PS170410
+Low Voltage Directive 2014/35/EU; Electromagnetic Compatibility Directive 2014/30/EU
+AN 50313305 T0001
+TÜV Rheinland LGA Products GmbH
+Low Voltage Directive 2006/95/EC
+Certificate records are shown according to the supplied certificate details. Buyers should verify certificate validity, applicable directives, model coverage, and current regulatory requirements with the relevant issuing body and supplier before procurement.
+Agree a written inspection and test plan covering incoming material checks, tank and frame dimensions, weld appearance, leak or functional checks, tube condition, accessory verification, and final packing inspection. Material test certificates, product test reports, or third-party inspection can be requested as contract deliverables where available and applicable.
+Are technical support and after-sales arrangements defined?
+Confirm capacity, tube count, tank materials, dimensions, outer-shell finish, accessories, and approved drawings.
+Agree inspection criteria, applicable test reports, certificate scope, and third-party inspection requirements in writing.
+30-Tube Heat Pipe Solar Collector with 58 mm by 1800 mm Evacuated Tubes
+3LSIS 24V Solar Water Pump with Screw Impeller and Integrated MPPT Controller
+USD10/UNIT
+SR609C Solar Water Heater Controller, 220 V or 110 V, 0–99°C Temperature Range
+
+Document filenames present in the page source
+The left column is the start of the corresponding archived source hash.
+Only the presence of a filename is established. Some appear in inactive markup.
+65d26a7347abbf53  16358355_s-w800xh800.jpg
